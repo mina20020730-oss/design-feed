@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T08:10:45.479Z",
+  "updated": "2026-11-28T20:25:06.216Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,252 +472,362 @@
   "public": true,
   "items": [
     {
-      "id": "557b1ca7fbec",
+      "id": "7152baf8dca7",
       "sourceId": "verge",
       "sourceName": "The Verge",
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "mode": "pulse",
-      "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-      "excerpt": "If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June, you’re in luck. The 13-inch M5 MacBook Air is on sale at Amazon and Best Buy with 16GB of RAM and 512GB of storage starting at $999 ($300 off) for Black Friday, which is the lowest […].",
-      "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-      "publishedAt": "2026-11-28T03:30:00.000Z",
-      "firstSeen": "2026-11-28T08:08:27.899Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268408_Apple_MacBook_Air_15_M5_laptop_ADiBenedetto_0010.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "title": "A tech girlie’s Black Friday guide to fabulous nails",
+      "excerpt": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented in posts, asking where I get these nails.",
+      "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+      "publishedAt": "2026-11-28T20:15:00.000Z",
+      "firstSeen": "2026-11-28T20:22:52.088Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25553271/247186_Tippy_Type_AKrales_0089.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
       "tags": [
+        "Product",
         "Tech Industry"
       ],
       "digest": {
-        "brief": "If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June, you’re in luck. The 13-inch M5 MacBook Air is on sale at Amazon and Best Buy with 16GB of RAM and 512GB of storage starting at $999 ($300 off) for Black Friday, which is the lowest price we’ve seen since the hike.",
+        "brief": "The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber Monday, as well as Amazon’s various Prime Days. Chillhouse has some more of the elevated nail art, while Olive & June always has eye-popping cat’s eye effects, but they’re both affordable. 40 at Amazon, and the Obsessed Velvet set that was featured in our Apple Watch Series 10 review, priced at just $7.",
         "keywords": [
-          "MacBook Air",
-          "Apple",
-          "RAM",
-          "raised"
+          "Velvet set",
+          "nail",
+          "Chillhouse",
+          "featured"
         ],
         "by": "extract"
       },
       "contentHtml": null
     },
     {
-      "id": "7c1769739d07",
+      "id": "95f064fb056d",
       "sourceId": "verge",
       "sourceName": "The Verge",
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "mode": "pulse",
-      "title": "The absolute best Black Friday deals you can still get",
-      "excerpt": "Black Friday is nearly over, but many of this year’s best deals are still available. You can still find some of the lowest prices we’ve seen in-store and online for video games, wireless earbuds, TVs, robot vacuums, and so much more.",
-      "url": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-      "publishedAt": "2026-11-28T03:28:32.000Z",
-      "firstSeen": "2026-11-27T21:29:13.861Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_BLACK_FRIDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "title": "People are pissed about Shrek 5’s new look",
+      "excerpt": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks.",
+      "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
+      "publishedAt": "2026-11-28T20:04:57.000Z",
+      "firstSeen": "2026-11-28T20:21:52.089Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Swiz1XyfhcI-HD.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
       "digest": {
-        "brief": "This year’s Black Friday deals have launched in waves over the past several weeks, but now the floodgates have officially opened. As usual, we sorted through thousands of deals to find the ones truly worth sharing, with an eye for the products and services we’ve tested here at The Verge. With prices up across multiple categories due to RAMageddon, some deals may not seem as big as in prior years.",
+        "brief": "Shrek’s cast is getting a modern make over and fans want nothing to do with it. In the clip, Shrek rides up on his onion carriage, then a ton of characters pile out, clown car-style, including Fiona and their children, Pinocchio, the Big Bad Wolf, the Three Little Pigs, the Three Blind Mice, the Gingerbread Man, two Gingerbread Ladies, Dragon, and Donkey.",
         "keywords": [
+          "Three Little",
+          "Bad Wolf",
+          "Shrek",
+          "fans"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "1ebc535f29cb",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
+      "excerpt": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and Home models.",
+      "url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
+      "publishedAt": "2026-11-28T19:15:00.000Z",
+      "firstSeen": "2026-11-28T20:20:52.090Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/LR6B6206-1.jpeg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and Home models. If you’re curious about the differences between the available options, my colleague Jennifer Pattison Tuohy compared both the Nook and Home to the older Pro Solar.",
+        "keywords": [
+          "Pro Solar",
+          "Birdbuddy",
+          "Nook",
+          "smart"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "c79375125df1",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Almost every great Black Friday deal is still happening this weekend",
+      "excerpt": "Black Friday has passed, but that doesn’t mean you missed out. Posts from this topic will be added to your daily email digest and your homepage feed.",
+      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+      "publishedAt": "2026-11-28T19:02:00.000Z",
+      "firstSeen": "2026-11-28T20:19:52.090Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SATURDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "True, expired deals you had your eye on are likely to return for Cyber Monday, though there’s no guarantee of that happening. In the run-up to the event yesterday, we sorted through thousands of deals to find the ones truly worth sharing, with an eye for the products and services we’ve tested here at The Verge.",
+        "keywords": [
+          "Cyber Monday",
           "deals",
-          "several",
-          "Black",
-          "Friday"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "6b0ef3f83195",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "We found 60-odd Black Friday deals we love for $100 or less",
-      "excerpt": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year.",
-      "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-      "publishedAt": "2026-11-28T01:30:00.000Z",
-      "firstSeen": "2026-11-28T08:06:27.901Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24662269/DSCF0790_Enhanced_NR_2.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Black Friday deals we’ve seen.",
-        "keywords": [
-          "deals",
-          "Black",
-          "Friday"
+          "happening"
         ],
         "by": "extract"
       },
       "contentHtml": null
     },
     {
-      "id": "f7299fca6240",
+      "id": "73f44d865de3",
       "sourceId": "verge",
       "sourceName": "The Verge",
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "mode": "pulse",
-      "title": "This purple electric Chinese minivan can go up to 559 miles on a charge",
-      "excerpt": "Electric minivans could be the ultimate in utility, with room for passengers, gear, and huge batteries. While VW's ID Buzz only gave us 200 miles of real-world driving on a charge in 2023, China's BYD has just announced a flagship purple peoplemover that can go an estimated 559 miles (900 km) on electricity.",
-      "url": "https://www.theverge.com/transportation/1044706/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge",
-      "publishedAt": "2026-11-28T00:02:49.000Z",
-      "firstSeen": "2026-11-28T08:05:27.901Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/img_20261127171000_s224i5s0.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "excerpt": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it.",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "publishedAt": "2026-11-28T18:54:58.000Z",
+      "firstSeen": "2026-11-28T20:18:52.090Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
       "tags": [
-        "HMI / Mobility",
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "Electric minivans could be the ultimate in utility, with room for passengers, gear, and huge batteries. While VW’s ID Buzz only gave us 200 miles of real-world driving on a charge in 2023, China’s BYD has just announced a flagship purple peoplemover that can go an estimated 559 miles (900 km) on electricity.",
-        "keywords": [
-          "miles",
-          "charge",
-          "Electric",
-          "purple"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "badc48b15acb",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear",
-      "excerpt": "Black Friday is entering the evening, which means one of the best times of the year to save some cash on a new pair of AirPods or the latest Apple Watch is coming to a close.",
-      "url": "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
-      "publishedAt": "2026-11-27T23:53:19.000Z",
-      "firstSeen": "2026-11-27T21:21:13.863Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268836_MacBook_Pro_touchscreen_OLED_handson_ADiBenedetto_0048.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Black Friday is one of the best times of the year to save some cash on a new pair of AirPods or the latest Apple Watch. Apple’s last-gen earbuds lack active noise cancellation, but they still deliver good, relatively bass-rich sound, even if they don’t quite match the newer AirPods 5. The 14-inch M6-powered MacBook Pro is on sale starting at $1,749 ($250 off) at Amazon and Best Buy, which is a new low price.",
-        "keywords": [
-          "Apple Watch",
-          "MacBook Pro",
-          "noise cancellation",
-          "low price"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "f86289b36212",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The best robot vacuums we’ve tested are up to 60 percent off for Black Friday",
-      "excerpt": "Black Friday is here, and if you want a little help keeping your floors clean this holiday season, now is a great time to pick up a robot vacuum.",
-      "url": "https://www.theverge.com/gadgets/1044487/best-black-friday-robot-vacuum-mop-deals-2026",
-      "publishedAt": "2026-11-27T23:32:17.000Z",
-      "firstSeen": "2026-11-28T08:03:27.902Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/8A0A6240.jpeg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "Black Friday is here, and if you want a little help keeping your floors clean this holiday season, now is a great time to pick up a robot vacuum. Some of the best models we’ve tested over the last year or two are on sale for up to 60 percent off, whether you’re after a basic robovac for quick cleanups or a more advanced model that vacuums, mops, and practically takes care of itself.",
-        "keywords": [
-          "vacuums",
-          "robot",
-          "tested",
-          "percent"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "9fdfb6028ef4",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Sony’s 1000XM4C headphones are a Black Friday bargain at $198",
-      "excerpt": "Instead of purely looking forward with its headphone designs, Sony went back to its popular WH-1000XM4 design and made some improvements to make it even better.",
-      "url": "https://www.theverge.com/gadgets/1043976/sony-wh1000xm4c-noise-canceling-headphones-black-friday-2026-deal-sale",
-      "publishedAt": "2026-11-27T23:32:00.000Z",
-      "firstSeen": "2026-11-28T08:02:27.902Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268823_Sony_XM4C_JHiggins_0006.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "The 2026 version, called the WH-1000XM4C, sounds nearly as good as the pricier XM6 model (currently $348), but is down to $198 during Black Friday at Amazon, Best Buy, and Walmart. Now, with the XM4C, there are further improvements, most notably a 10-band equalizer in the app (compared to the original XM4’s five-band) that my colleague John Higgins says really helped the headphones’ midrange frequencies open up.",
-        "keywords": [
-          "Black Friday",
-          "headphones",
-          "XM4C",
-          "Buy"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "59992b622cec",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Yooka-Laylee’s free upgrade is skipping Xbox",
-      "excerpt": "Playtronic Games is getting ready to launch Yooka-Laylee and the Impossible Lair: Definitive Edition as a free update on PlayStation 5, Switch 2, and PC on December 15th.",
-      "url": "https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox",
-      "publishedAt": "2026-11-27T23:30:32.000Z",
-      "firstSeen": "2026-11-28T08:01:27.902Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/V1-scaled-1.png?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
+        "AI",
         "Tech Industry",
+        "UX"
+      ],
+      "digest": {
+        "brief": "A new AI Recompose feature for One UI could let you reframe photos in 3D. 5 referring to a feature called Recompose that might let you change the angle of a photo after you’ve taken it. The Photo Assistant’s move and erase settings also say you can “change the angle and perspective of your photos.”",
+        "keywords": [
+          "Recompose feature",
+          "reframe photos",
+          "angle",
+          "taken"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "c82336863a2d",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
+      "excerpt": "Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.",
+      "url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
+      "publishedAt": "2026-11-28T18:15:00.000Z",
+      "firstSeen": "2026-11-28T20:17:52.090Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/nimble-sharepower-charger.png?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59. The discount extends to all four colors, too, though only the blue hue is currently only available directly from Nimble. The SharePower’s unique magnetic design lets you operate the power brick as either one 10,000mAh charger or two individual 5,000mAh chargers.",
+        "keywords": [
+          "Nimble",
+          "power"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "80c984f58bc2",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
+      "excerpt": "Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days are gone, and flagship phones now start at a grand or more.",
+      "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
+      "publishedAt": "2026-11-28T17:15:00.000Z",
+      "firstSeen": "2026-11-28T20:16:52.090Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Not to mention that you can easily spend double that on a phone that folds in half. The Pixel 11 Pro is a few months old at this point, not brand-new, which helps. The bigger 11 Pro XL is also receiving a decent discount at Amazon and Best Buy, and the Pixel 10A got a $100 price cut on Amazon (but nowhere else).",
+        "keywords": [
+          "Pixel",
+          "Pro",
+          "Amazon",
+          "phone"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "1ffc7cc4b7f9",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Here’s what other Verge readers bought during Black Friday",
+      "excerpt": "We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others.",
+      "url": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
+      "publishedAt": "2026-11-28T16:17:05.000Z",
+      "firstSeen": "2026-11-28T20:15:52.090Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/xteink3_1.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Deals on streaming services were extremely popular with readers this year because the savings are outstanding, and I think most of us are sick of paying an arm and a leg for monthly access. Streaming aside, Verge readers proved they have good taste in gear, as you can see below in our small collection of the most-bought products.",
+        "keywords": [
+          "readers",
+          "Verge"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "a50bf0a6ff6d",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+      "excerpt": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters.",
+      "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+      "publishedAt": "2026-11-28T16:04:47.000Z",
+      "firstSeen": "2026-11-28T20:14:52.090Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/STK043_VRG_Illo_N_Barclay_5_Meta.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta’s offices, according to Reuters. The protests are just the latest from the party’s youth wing, which has accused Meta of bowing to pressure from Prime Minister Narendra ​Modi’s Bharatiya Janata Party (BJP) and censoring Congress party accounts.",
+        "keywords": [
+          "Congress party",
+          "youth wing",
+          "Meta",
+          "Police"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "aa5492e1b29d",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "nari ward talks ‘relationship to history’ and sculpture in public art abu dhabi biennial",
+      "excerpt": "referencing the region's classic dhow, ward’s new public artwork responds to the maritime history of abu dhabi’s historic port. The post nari ward talks ‘relationship to history’ and sculpture in public art abu dhabi biennial appeared first on designboom | architecture & design magazine .",
+      "url": "https://www.designboom.com/art/nari-ward-talks-relationship-to-history-and-sculpture-in-public-art-abu-dhabi-biennial/",
+      "publishedAt": "2026-11-28T15:15:57.000Z",
+      "firstSeen": "2026-11-28T20:23:59.618Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/nari-ward-abudhabi-designboom-700-1-500x400-22b08q85r470.jpg",
+      "extractionStatus": "full",
+      "tags": [
         "Product"
       ],
       "digest": {
-        "brief": "Unfortunately for Xbox owners, the developer says it “can’t commit to any additional platforms for the foreseeable future.” Others, like John Linneman of Digital Foundry, have countered that Yooka-Laylee and the Impossible Lair: Definitive Edition is ultimately a minor update and pointed out that the Xbox Series X version was already available in native 4K, unlike the PS4 and Switch versions.",
+        "brief": "For the second Public Art Abu Dhabi Biennial, Jamaican-American artist Nari Ward has created a giant, land-bound vessel, titled Ground Break Duty, that looks out onto the historical Mina Zayed port, or MiZa for short. Ward’s Ground Break Duty is a new commission for the event and one of eleven pieces in Mina Zayed area, with the Biennial itself consisting of twenty-two works in total.",
         "keywords": [
-          "Definitive Edition",
-          "Impossible Lair",
-          "Xbox",
-          "Yooka-Laylee"
+          "Abu Dhabi",
+          "Nari Ward",
+          "Public Art",
+          "Mina Zayed"
         ],
         "by": "extract"
       },
       "contentHtml": null
     },
     {
-      "id": "78335544791d",
+      "id": "891556bf5d03",
       "sourceId": "verge",
       "sourceName": "The Verge",
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "mode": "pulse",
-      "title": "Many of our favorite Blu-ray movies are over 50 percent off for Black Friday",
-      "excerpt": "No shade to those who love their subscription services, but viewing physical movies is a time-honored tradition that shouldn’t go away.",
-      "url": "https://www.theverge.com/gadgets/1040471/4k-bluray-movie-film-black-friday-deal-sale",
-      "publishedAt": "2026-11-27T23:30:00.000Z",
-      "firstSeen": "2026-11-28T08:00:27.902Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/9349173/BR-TRL-059_2040.0.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "title": "Kodak’s adorable Charmera keychain camera is on sale for just $30",
+      "excerpt": "We wouldn’t normally recommend a bad camera, but we’ll make an exception for the Kodak Charmera. As my colleague Andrew Liszewski pointed out in his review, the tiny retro keychain camera takes pretty lackluster photos, yet it’s charming enough that he kept using it anyway.",
+      "url": "https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026",
+      "publishedAt": "2026-11-28T15:13:51.000Z",
+      "firstSeen": "2026-11-28T20:13:52.091Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/kodakcharmera.jpeg?w=300",
       "extractionStatus": "full",
       "tags": [
         "Tech Industry"
       ],
       "digest": {
-        "brief": "No shade to those who love their subscription services, but viewing physical movies is a time-honored tradition that shouldn’t go away. While standard Blu-ray players that display movies at up to 1080p are fairly inexpensive, 4K Blu-ray counterparts that can show movies in all their 4K HDR glory are significantly pricier (but totally worth it if you’re a movie buff).",
+        "brief": "As my colleague Andrew Liszewski pointed out in his review, the tiny retro keychain camera takes pretty lackluster photos, yet it’s charming enough that he kept using it anyway. The Charmera is small enough to carry on your keys and comes in a blind box, so you won’t know which of the six retro designs or the rarer transparent version you’re getting until you open it.",
         "keywords": [
-          "movies",
-          "Blu-ray",
-          "movie"
+          "Charmera",
+          "camera",
+          "keychain",
+          "Liszewski"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "44c0647fa96a",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Five novelty streetwear products that add a touch of fun to the everyday",
+      "excerpt": "For our latest roundup, we have gathered five unusual streetwear designs by big brands, from a hoodie designed to smuggle Chipotle burritos in to Crocs shaped like giant Lego bricks.",
+      "url": "https://www.dezeen.com/2026/11/28/novelty-streetwear-products-elevate-everyday/",
+      "publishedAt": "2026-11-28T10:00:00.000Z",
+      "firstSeen": "2026-11-28T20:23:55.439Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2025/10/aldi-jacket-potato-jacket-sq-411x411.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "For our latest roundup, we have gathered five unusual streetwear designs by big brands, from a hoodie designed to smuggle Chipotle burritos to Crocs shaped like giant Lego bricks. American fast-food chain Chipotle has also created streetwear with a food connection – a hoodie with a hidden, insulated pocket built specifically for people to smuggle burritos into the cinema.",
+        "keywords": [
+          "streetwear",
+          "five",
+          "Chipotle",
+          "Crocs"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "cb386bdb12dc",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "The Dark Wood of the Golden Birds: Margaret Wise Brown’s Lost Masterpiece about Mortality and the Meaning of Life, Newly Illustrated",
+      "excerpt": "In early September 1948, a year after she rewilded the landscape of literature with Goodnight Moon, Margaret Wise Brown watched the love of her life fade to black.",
+      "url": "https://www.themarginalian.org/2026/11/27/dark-wood-margaret-wise-brown-ofra-amit/",
+      "publishedAt": "2026-11-28T04:47:12.000Z",
+      "firstSeen": "2026-11-28T20:24:34.770Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/10/darkwood_ofraamit_cover.jpg?fit=320%2C516&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "In early September 1948, a year after she rewilded the landscape of literature with Goodnight Moon, Margaret Wise Brown watched the love of her life fade to black. Soon, back in New York, she was surprised to receive a lunch invitation from Michael, who had shown up dressed in fur from head to toe, asking bold questions about her love life while sipping sherry.",
+        "keywords": [
+          "Margaret",
+          "Michael",
+          "life",
+          "love"
         ],
         "by": "extract"
       },
@@ -736,9 +846,6 @@
       "firstSeen": "2026-11-28T08:09:35.875Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/tgv-re-use-jean-couvreur-objects-train-parts-designboom-700-500x400-22b08q85r918.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "To celebrate the 45th anniversary of the TGV, SNCF invited designer Jean Couvreur to create new objects from salvaged train parts. By leveraging its formal and functional features, Jean Couvreur conceived three distinct creations: bookends that utilize the tool’s weight, a wall hook incorporating its rounded edges, and a candlestick crafted from its handle.",
         "keywords": [
@@ -749,31 +856,35 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
-      "id": "214aefd03e6a",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The new iPad Mini is getting its first major discount for Black Friday",
-      "excerpt": "We were big fans of Apple’s new iPad Mini when we reviewed it in early November, but its steep starting price of $699 was hard to swallow. Thankfully, the small tablet is already getting a sizable discount for Black Friday.",
-      "url": "https://www.theverge.com/gadgets/1042705/ipad-mini-black-friday-deal-sale-2026",
-      "publishedAt": "2026-11-27T22:30:00.000Z",
-      "firstSeen": "2026-11-28T07:59:27.902Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268850_iPad_Mini_2026_DPierce_0010.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "id": "7941aa9ff3a9",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "The Pain in You and the God in You: Carl Jung on the Relationship Between Psychological Suffering and Creativity",
+      "excerpt": "When AI first began colonizing language — which is still our best instrument for bridging the abyss between us, a container for thought and feeling that shapes the contents — I asked chatGPT to compose a poem about a solar eclipse in the style of Walt Whitman.",
+      "url": "https://www.themarginalian.org/2026/11/27/carl-jung-neurosis-creativity/",
+      "publishedAt": "2026-11-27T21:51:07.000Z",
+      "firstSeen": "2026-11-28T20:23:34.771Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2021/12/carljung_letters.jpg?fit=320%2C508&ssl=1",
       "extractionStatus": "full",
       "tags": [
-        "Tech Industry"
+        "Speculative",
+        "AI"
       ],
       "digest": {
-        "brief": "Thankfully, the small tablet is already getting a sizable discount for Black Friday. Right now, Amazon and Walmart are both selling the 2026 iPad Mini with Wi-Fi and 128GB of storage starting at $599 ($100 off), its lowest price to date. The last-gen iPad Mini, which runs on Apple’s A17 Pro chip, is available for under $500 if you’d rather save another $100 and can live without the OLED screen and water resistance.",
+        "brief": "When AI first began colonizing language — which is still our best instrument for bridging the abyss between us, a container for thought and feeling that shapes the contents — I asked chatGPT to compose a poem about a solar eclipse in the style of Walt Whitman. In 1943, a scholar of Kierkegaard asked Jung’s opinion of the relationship between “psychological problems” and creative genius.",
         "keywords": [
-          "iPad Mini",
-          "Black Friday",
-          "Pro chip",
-          "water resistance"
+          "creative genius",
+          "Jung",
+          "asked",
+          "Whitman"
         ],
         "by": "extract"
       },
@@ -833,7 +944,7 @@
       "url": "https://www.designboom.com/technology/pliavo-folding-piano-84-keys-accordion-style-compact-kickstarter/",
       "publishedAt": "2026-11-27T20:05:45.000Z",
       "firstSeen": "2026-11-27T21:30:24.584Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/84-key-foldable-piano-PLIAVO-designboom-700-500x400-22b08q85r772.jpg",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/84-key-foldable-piano-PLIAVO-designboom-700-500x400-22b08q85r657.jpg",
       "extractionStatus": "full",
       "digest": {
         "brief": "Denver-based Pliavo introduces its Fold-and-Go Piano, a portable digital instrument whose 84 keys collapse into a compact bundle small enough to carry inside a backpack. While many compact electronic pianos take the form of flexible silicone mats, here the musician plays across a continuous arrangement of rigid keys with three millimeters of vertical travel.",
@@ -849,6 +960,34 @@
         "Tech Industry",
         "Product"
       ],
+      "contentHtml": null
+    },
+    {
+      "id": "f0de7c4aff74",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "Nobel-Winning Biochemist Gerty Cori on the Single Most Important Element of a Meaningful Life",
+      "excerpt": "We call it “the long run,” life, and spend it trying to understand what keeps us running, trying to run toward, to see the true goal through all the false trophies promised us by the merchants of approval and acclaim.",
+      "url": "https://www.themarginalian.org/2026/11/27/gerty-cori-this-i-believe/",
+      "publishedAt": "2026-11-27T18:26:56.000Z",
+      "firstSeen": "2026-11-28T20:22:34.771Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/05/Red-HeadedWoodpecker_purpose.jpg?resize=680%2C1052&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "What keeps the body running is glycogen — the essential fuel of muscles. Czech biochemist Gerty Cori (August 15, 1896–October 26, 1957) — the third woman to win the Nobel Prize in science, for her discovery of how glycogen works in the body — articulated with poetic precision the animating spirit of a purposeful life when she appeared on Edward R.",
+        "keywords": [
+          "animating spirit",
+          "life",
+          "Cori",
+          "running"
+        ],
+        "by": "extract"
+      },
       "contentHtml": null
     },
     {
@@ -1626,34 +1765,6 @@
       "contentHtml": null
     },
     {
-      "id": "fe91aace4bda",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "concrete, lime-washed brick, and color-blocked zones organize movebon boutique training studio",
-      "excerpt": "designed by jotajota+, movebon is a 126-sqm boutique training studio organized around an elliptical tubular lighting fixture, a concrete block focal wall, color-blocked zones, and custom galvanized steel and timber storage units.",
-      "url": "https://www.designboom.com/architecture/concrete-block-lime-washed-brick-color-blocked-zones-movebon-boutique-training-studio-jotajotamas/",
-      "publishedAt": "2026-11-26T16:55:16.000Z",
-      "firstSeen": "2026-11-26T21:44:09.268Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/movebon-boutique-training-studio-jotajotamas-madrid-designboom-700-500x400-22b08q85r890.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Occupying 126 sqm, Movebon is a boutique training studio in Madrid designed by JOTAJOTA+ around a clear spatial division between an open workout area and private service facilities. In the main workout space, both the floor and ceiling are coated in brown-red (RAL 3011), framing sightlines toward a newly built concrete block wall at the rear.",
-        "keywords": [
-          "training studio",
-          "concrete block",
-          "Movebon",
-          "boutique"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "df757b3ca1dd",
       "sourceId": "mittr",
       "sourceName": "MIT Technology Review",
@@ -1878,6 +1989,29 @@
       "contentHtml": null
     },
     {
+      "id": "21481b3fb89d",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "There and back",
+      "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche.",
+      "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
+      "publishedAt": "2026-11-26T11:00:00.000Z",
+      "firstSeen": "2026-11-26T21:46:27.975Z",
+      "thumbnail": "https://images.aeonmedia.co/images/d78fd84c-6589-4089-ac48-f2f7f41cb932/pam-projects-main.jpg?top=283&left=9&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "At first, our cluster of 19 buildings in an East New York housing project had felt like a little town; we walked safely everywhere, just us kids. In our new ‘luxe digs’ in Co-op City in the Bronx, I carried the world that made me: the asphalt park called the Circle, where I raced on roller skates tightened by key; nights on concrete barrels, transistor radios straining with Stevie Wonder and the early Stones.",
+        "keywords": [],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
       "id": "abfcb376bbab",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -1898,29 +2032,6 @@
           "France",
           "Protestant"
         ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "21481b3fb89d",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "There and back",
-      "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche.",
-      "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
-      "publishedAt": "2026-11-26T11:00:00.000Z",
-      "firstSeen": "2026-11-26T21:46:27.975Z",
-      "thumbnail": "https://images.aeonmedia.co/images/d78fd84c-6589-4089-ac48-f2f7f41cb932/pam-projects-main.jpg?top=283&left=9&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "At first, our cluster of 19 buildings in an East New York housing project had felt like a little town; we walked safely everywhere, just us kids. In our new ‘luxe digs’ in Co-op City in the Bronx, I carried the world that made me: the asphalt park called the Circle, where I raced on roller skates tightened by key; nights on concrete barrels, transistor radios straining with Stevie Wonder and the early Stones.",
-        "keywords": [],
         "by": "extract"
       },
       "tags": [
@@ -2373,34 +2484,6 @@
         "AI",
         "Product",
         "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "97c635019728",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Staff at Edinburgh College of Art criticise \"financially-driven\" closure of design courses",
-      "excerpt": "Over one hundred staff at Edinburgh College of Art have signed an open letter addressed to the university, calling on the institution to reverse its decision to cut three craft-focussed design courses from its programme.",
-      "url": "https://www.dezeen.com/2026/11/25/staff-edinburgh-college-of-art-financially-driven-closure-design-courses-news/",
-      "publishedAt": "2026-11-25T09:30:00.000Z",
-      "firstSeen": "2026-11-25T10:29:52.035Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/11/edinburgh-college-of-art-sq-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Over one hundred staff at Edinburgh College of Art have signed an open letter addressed to the university, calling on the institution to reverse its decision to cut three craft-focussed design courses from its programme. The move is part of a wider decision by the University of Edinburgh, which the art college merged with in 2011, to make £140 million's worth of cuts to arts and humanities courses.",
-        "keywords": [
-          "Edinburgh College",
-          "design courses",
-          "open letter",
-          "staff"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -3169,83 +3252,6 @@
       },
       "tags": [
         "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "4111c30d371f",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "The Only Three Distinctions Between People",
-      "excerpt": "It may be that consciousness evolved to sieve the relevant from the incomprehensible allness of all there is, to parse the world into concepts and find an organizing principle for the chaos of them.",
-      "url": "https://www.themarginalian.org/2026/11/21/nathaniel-hawthorne-classification/",
-      "publishedAt": "2026-11-22T02:37:53.000Z",
-      "firstSeen": "2026-11-24T13:08:52.429Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2025/10/hawthorne_notebooks.jpg?fit=320%2C480&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Our cognitive inheritance is a restless yearning to fathom how things cohere and where they belong, a yearning we have given shape to in laws and labels, weights and balances, hierarchies and categories. Two centuries ago, Nathaniel Hawthorne (July 4, 1804–May 19, 1864) offered a pithy, powerful antidote to this double-edged instinct.",
-        "keywords": [],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "bd70f4818e7a",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "How to Criticize with Kindness: Philosopher Daniel Dennett on the Four Steps to Arguing Intelligently",
-      "excerpt": "\"Just how charitable are you supposed to be when criticizing the views of an opponent?\" Every month, I spend hundreds of hours and thousands of dollars keeping The Marginalian going.",
-      "url": "https://www.themarginalian.org/2026/11/20/daniel-dennett-rapoport-rules-criticism/",
-      "publishedAt": "2026-11-21T04:01:45.000Z",
-      "firstSeen": "2026-11-24T13:07:52.429Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2013/05/intuitionpumpsdennett.jpg?w=680&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "“In disputes upon moral or scientific points,” Arthur Martine counseled in his magnificent 1866 guide to the art of conversation, “let your aim be to come at truth, not to conquer your opponent. Compare and contrast with Susan Sontag’s three steps to refuting any argument, and treat yourself to Dennett’s wholly excellent Intuition Pumps and Other Tools for Thinking.",
-        "keywords": [
-          "steps",
-          "Dennett"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "f0589fe50bee",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "The Relief of Rock Bottom: George Orwell and the Secret Springboard of Success",
-      "excerpt": "It happens to everyone — to kings and paupers, to astronauts and poets. Nothing will protect you from it — not money, not love, not perfect health — for it spares no life that is fully lived, not the sunniest or the most privileged or the best planned.",
-      "url": "https://www.themarginalian.org/2026/11/20/rock-bottom/",
-      "publishedAt": "2026-11-20T19:50:52.000Z",
-      "firstSeen": "2026-11-24T13:06:52.429Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/11/orwell_downandout.jpg?fit=320%2C479&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The floorboards of despair, cold as granite, absolute as gravity. “It is a fairly trivial story,” he writes at the end of his memoir — trivial because its essence is so common, no matter the guise; trivial because it touches an elemental truth: The relief of rock bottom is not that you have sunk to it but that, having survived it, you can only rise.",
-        "keywords": [
-          "rock bottom",
-          "relief",
-          "trivial"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative",
-        "Health"
       ],
       "contentHtml": null
     },
