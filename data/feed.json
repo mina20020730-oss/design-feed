@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T07:46:21.534Z",
+  "updated": "2026-11-29T20:45:37.389Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,281 +472,335 @@
   "public": true,
   "items": [
     {
-      "id": "c79375125df1",
+      "id": "ca1651dd82c9",
       "sourceId": "verge",
       "sourceName": "The Verge",
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "mode": "pulse",
-      "title": "Almost every great Black Friday deal is still available",
-      "excerpt": "Black Friday has passed, but that doesn’t mean you missed out. Posts from this topic will be added to your daily email digest and your homepage feed.",
-      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "publishedAt": "2026-11-29T00:29:18.000Z",
-      "firstSeen": "2026-11-28T20:19:52.090Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SATURDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
+      "excerpt": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving Day leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend.",
+      "url": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
+      "publishedAt": "2026-11-29T20:30:00.000Z",
+      "firstSeen": "2026-11-29T20:43:22.168Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B7018.jpeg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
       "digest": {
-        "brief": "True, expired deals you had your eye on are likely to return for Cyber Monday, though there’s no guarantee of that happening. In the run-up to the event yesterday, we sorted through thousands of deals to find the ones truly worth sharing, with an eye for the products and services we’ve tested here at The Verge.",
+        "brief": "After an hour, we’d deduced the Frame was kaput — or more specifically, its One Connect box was likely dead. This ingenious gadget holds all the TV’s cables in a black box you stow in your console, connected to the flush-mounted art TV by one thin, almost invisible wire. Brian hates seeing cables, and I hate the big black holes most TVs become when they’re off.",
+        "keywords": [
+          "Connect box",
+          "Frame",
+          "black",
+          "art"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "a77f363508fa",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "RuneScape breached, dev says change your password ASAP",
+      "excerpt": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information.",
+      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+      "publishedAt": "2026-11-29T20:02:26.000Z",
+      "firstSeen": "2026-11-29T20:42:22.169Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lgrheader.png?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. Service has been restored, and Jagex is recommending that all players immediately change their passwords. Jagex also said that if you were using an authenticator app for two-factor it has been temporarily disabled, and you’ll need to use email authentication to sign in.",
+        "keywords": [
+          "RuneScape",
+          "Jagex",
+          "change"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "f2b641fe5b36",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Qobuz is my streaming service of choice and it’s on sale during Cyber Monday",
+      "excerpt": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20% off on streaming gift cards and up to 60% off on selected album downloads.",
+      "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
+      "publishedAt": "2026-11-29T20:00:00.000Z",
+      "firstSeen": "2026-11-29T20:41:22.170Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/qobuz-player-redesign.png?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Every audio review I do, I stream music with Qobuz. As always, you can also try out the streaming service free for 30 days. Streaming and downloads are available lossless at up to 24-bit/192kHz quality as WAV, AIFF, ALAC, and FLAC files.",
+        "keywords": [
+          "streaming service",
+          "Qobuz",
+          "audio",
+          "music"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "6b0ef3f83195",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "These are some of our favorite Cyber Monday deals under $100",
+      "excerpt": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year.",
+      "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
+      "publishedAt": "2026-11-29T19:48:46.000Z",
+      "firstSeen": "2026-11-29T20:40:22.170Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268654_Nothing_Ear_3A_JHiggins_0010.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Cyber Monday deals we’ve seen. Updated Nov 29th: Removed expired deals and added a few more.",
+        "keywords": [
+          "deals",
+          "Cyber",
+          "Monday"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "0fc6e1b13a12",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "excerpt": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon.",
+      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "publishedAt": "2026-11-29T18:33:42.000Z",
+      "firstSeen": "2026-11-29T20:39:22.170Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268675_HP_HyperX_Omen_15_gaming_laptop_ADiBenedetto_0011.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Not all gaming laptops have good battery life or the best trackpads and build quality, but each of these has it where it counts — the GPU — for a decent price. The Acer Nitro V is the quintessential bargain gaming laptop, but for just $100 more you can get the HyperX Omen 15 with an AMD chip, RTX 5060, and double the storage — definitely worth it.",
+        "keywords": [
+          "gaming laptop",
+          "GPU",
+          "RTX",
+          "AMD"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "61bc2845fc1a",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
+      "excerpt": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too.",
+      "url": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
+      "publishedAt": "2026-11-29T17:53:06.000Z",
+      "firstSeen": "2026-11-29T20:38:22.170Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268732_Dell_XPS_13_2026_review_ADiBenedetto_0016.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The biggest savings are typically reserved for more expensive laptops, like models running Nvidia’s new RTX Spark platform — which are getting their first major discounts. As always, the deals below are for laptops we’ve reviewed or tested firsthand in some way at The Verge — either that exact model or a similar one we expect to be equally good.",
+        "keywords": [
+          "RTX Spark",
+          "deals",
+          "laptops",
+          "models"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "3e59ac106319",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
+      "excerpt": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years.",
+      "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
+      "publishedAt": "2026-11-29T17:46:36.000Z",
+      "firstSeen": "2026-11-29T20:37:22.170Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258218_Sony_Bravia_8_II_TV_JHiggins_0015.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. Cyber Monday sales will make it easier to find something great for a lot less than it’d usually cost. With several different types of TVs out there, it can get confusing which ones are worth it.",
         "keywords": [
           "Cyber Monday",
-          "deals",
-          "happening"
+          "TVs",
+          "worth"
         ],
         "by": "extract"
       },
-      "tags": [
-        "Tech Industry"
-      ],
       "contentHtml": null
     },
     {
-      "id": "908feb6a31f2",
+      "id": "ca920e826f92",
       "sourceId": "verge",
       "sourceName": "The Verge",
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "mode": "pulse",
-      "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
-      "excerpt": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date.",
-      "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
-      "publishedAt": "2026-11-28T21:15:00.000Z",
-      "firstSeen": "2026-11-29T07:43:06.354Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/govee.webp?quality=90&strip=all&crop=0,0,100,100",
+      "title": "How GoPro built a better action camera at the exact right time",
+      "excerpt": "The early days of GoPro are a prototypical Silicon Valley tale. One guy - Nick Woodman - gets obsessed with a new technology, and with a combination of smart ideas and sheer force of will builds a generational company.",
+      "url": "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history",
+      "publishedAt": "2026-11-29T17:14:57.000Z",
+      "firstSeen": "2026-11-29T20:36:22.170Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/VRG_VRH_GoPro_Site.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
       "tags": [
         "Tech Industry"
       ],
       "digest": {
-        "brief": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125. 99 ($100 off) at Amazon, Walmart, and Govee, while the lengthier 150-foot strand is going for around $319. The app can also use AI to generate lighting designs from text, voice, or photo prompts, while a music mode lets the lights sync to your favorite holiday songs.",
+        "brief": "(There are other GoPro stories to tell, as the company extended too far and began to wane in the face of some huge competition; that’s another Version History episode.) David Pierce is joined by two former Verge colleagues and camera experts, Sean O’Kane and Vjeran Pavic, and together they discuss what made GoPros great, and what made GoPro more than just a camera company.",
         "keywords": [
-          "Govee",
-          "Lights",
-          "holidays",
-          "foot"
+          "Version History",
+          "GoPro",
+          "camera",
+          "episode"
         ],
         "by": "extract"
       },
       "contentHtml": null
     },
     {
-      "id": "7152baf8dca7",
+      "id": "8400b48488a4",
       "sourceId": "verge",
       "sourceName": "The Verge",
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "mode": "pulse",
-      "title": "A tech girlie’s Black Friday guide to fabulous nails",
-      "excerpt": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails.",
-      "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
-      "publishedAt": "2026-11-28T20:15:00.000Z",
-      "firstSeen": "2026-11-28T20:22:52.088Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25553271/247186_Tippy_Type_AKrales_0089.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "title": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday",
+      "excerpt": "Black Friday and Cyber Monday aren’t just a good time to save on a big-screen 4K TV; they’re a chance to spend less on what you watch on it.",
+      "url": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026",
+      "publishedAt": "2026-11-29T17:12:12.000Z",
+      "firstSeen": "2026-11-29T20:35:22.170Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25490123/matt_smith.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "digest": {
-        "brief": "The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber Monday, as well as Amazon’s various Prime Days. Chillhouse has some more of the elevated nail art, while Olive & June always has eye-popping cat’s eye effects, but they’re both affordable. 40 at Amazon, and the Obsessed Velvet set that was featured in our Apple Watch Series 10 review, priced at just $7.",
-        "keywords": [
-          "Velvet set",
-          "nail",
-          "Chillhouse",
-          "featured"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "95f064fb056d",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "People are pissed about Shrek 5’s new look",
-      "excerpt": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks.",
-      "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
-      "publishedAt": "2026-11-28T20:04:57.000Z",
-      "firstSeen": "2026-11-28T20:21:52.089Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Swiz1XyfhcI-HD.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Shrek’s cast is getting a modern make over and fans want nothing to do with it. In the clip, Shrek rides up on his onion carriage, then a ton of characters pile out, clown car-style, including Fiona and their children, Pinocchio, the Big Bad Wolf, the Three Little Pigs, the Three Blind Mice, the Gingerbread Man, two Gingerbread Ladies, Dragon, and Donkey.",
-        "keywords": [
-          "Three Little",
-          "Bad Wolf",
-          "Shrek",
-          "fans"
-        ],
-        "by": "extract"
-      },
       "tags": [
         "Tech Industry"
       ],
+      "digest": {
+        "brief": "HBO Max, Apple TV, and Hulu are all offering deals, with several plans going for just a few dollars a month. With everything from Disney classics and Marvel movies to FX dramas like The Bear and Shōgun, the Disney Plus and Hulu bundle offers plenty for the whole family to watch. 99 per month ($8 off) for a year via Hulu or Disney Plus, saving you $96 in total.",
+        "keywords": [
+          "Disney Plus",
+          "HBO Max",
+          "Hulu bundle",
+          "Marvel movies"
+        ],
+        "by": "extract"
+      },
       "contentHtml": null
     },
     {
-      "id": "1ebc535f29cb",
+      "id": "6208597f5ba1",
       "sourceId": "verge",
       "sourceName": "The Verge",
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "mode": "pulse",
-      "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
-      "excerpt": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and Home models.",
-      "url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
-      "publishedAt": "2026-11-28T19:15:00.000Z",
-      "firstSeen": "2026-11-28T20:20:52.090Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/LR6B6206-1.jpeg?quality=90&strip=all&crop=0,0,100,100",
+      "title": "The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday",
+      "excerpt": "Whenever runners ask me what non-earbud headphones they should buy, I always recommend the Shokz OpenRun Pro 2. Posts from this topic will be added to your daily email digest and your homepage feed.",
+      "url": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale",
+      "publishedAt": "2026-11-29T16:30:00.000Z",
+      "firstSeen": "2026-11-29T20:34:22.170Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25591692/shokzopenrunpro2_2.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "digest": {
-        "brief": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and Home models. If you’re curious about the differences between the available options, my colleague Jennifer Pattison Tuohy compared both the Nook and Home to the older Pro Solar.",
-        "keywords": [
-          "Pro Solar",
-          "Birdbuddy",
-          "Nook",
-          "smart"
-        ],
-        "by": "extract"
-      },
       "tags": [
         "Tech Industry"
       ],
-      "contentHtml": null
-    },
-    {
-      "id": "73f44d865de3",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "excerpt": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it.",
-      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "publishedAt": "2026-11-28T18:54:58.000Z",
-      "firstSeen": "2026-11-28T20:18:52.090Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "digest": {
-        "brief": "A new AI Recompose feature for One UI could let you reframe photos in 3D. 5 referring to a feature called Recompose that might let you change the angle of a photo after you’ve taken it. The Photo Assistant’s move and erase settings also say you can “change the angle and perspective of your photos.”",
+        "brief": "Whenever runners ask me what non-earbud headphones they should buy, I always recommend the Shokz OpenRun Pro 2. 95 ($55 off) at Amazon, Best Buy, and Walmart for Black Friday / Cyber Monday, which matches their lowest price to date. Battery life is also great, and these finally added USB-C instead of a proprietary charger for more convenience.",
         "keywords": [
-          "Recompose feature",
-          "reframe photos",
-          "angle",
-          "taken"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry",
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "c82336863a2d",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
-      "excerpt": "Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.",
-      "url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
-      "publishedAt": "2026-11-28T18:15:00.000Z",
-      "firstSeen": "2026-11-28T20:17:52.090Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/nimble-sharepower-charger.png?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59. The discount extends to all four colors, too, though only the blue hue is currently only available directly from Nimble. The SharePower’s unique magnetic design lets you operate the power brick as either one 10,000mAh charger or two individual 5,000mAh chargers.",
-        "keywords": [
-          "Nimble",
-          "power"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "80c984f58bc2",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
-      "excerpt": "Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days are gone, and flagship phones now start at a grand or more.",
-      "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
-      "publishedAt": "2026-11-28T17:15:00.000Z",
-      "firstSeen": "2026-11-28T20:16:52.090Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Not to mention that you can easily spend double that on a phone that folds in half. The Pixel 11 Pro is a few months old at this point, not brand-new, which helps. The bigger 11 Pro XL is also receiving a decent discount at Amazon and Best Buy, and the Pixel 10A got a $100 price cut on Amazon (but nowhere else).",
-        "keywords": [
-          "Pixel",
+          "Shokz",
+          "OpenRun",
           "Pro",
-          "Amazon",
-          "phone"
+          "Cyber"
         ],
         "by": "extract"
       },
-      "tags": [
-        "Tech Industry"
-      ],
       "contentHtml": null
     },
     {
-      "id": "1ffc7cc4b7f9",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Here’s what other Verge readers bought during Black Friday",
-      "excerpt": "We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others.",
-      "url": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
-      "publishedAt": "2026-11-28T16:17:05.000Z",
-      "firstSeen": "2026-11-28T20:15:52.090Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/xteink3_1.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "id": "c89074b9e5fc",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "cattelan in a locomotive factory: how former factories have been transformed by culture",
+      "excerpt": "artists and architects reshape vast industrial interiors into exhibition spaces, giving former factories and infrastructure a new public life.",
+      "url": "https://www.designboom.com/architecture/cattelan-in-a-locomotive-factory-how-former-factories-have-been-transformed-by-culture/",
+      "publishedAt": "2026-11-29T15:15:16.000Z",
+      "firstSeen": "2026-11-29T20:44:32.627Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/factories-turned-museums-designboom-700-500x400-22b08q85r847.jpg",
       "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
       "digest": {
-        "brief": "Deals on streaming services were extremely popular with readers this year because the savings are outstanding, and I think most of us are sick of paying an arm and a leg for monthly access. Streaming aside, Verge readers proved they have good taste in gear, as you can see below in our small collection of the most-bought products.",
+        "brief": "Often close to increasingly desirable city centers, these former industrial districts became fertile ground for a new kind of urban development: the adaptive reuse of industrial architecture as cultural space. Power Station of Art Shanghai, China’s first state-owned museum dedicated to contemporary art in mainland China, echoes the Tate Modern in the UK in its occupation of a former power station.",
         "keywords": [
-          "readers",
-          "Verge"
+          "contemporary art",
+          "industrial architecture",
+          "Power Station",
+          "former"
         ],
         "by": "extract"
       },
-      "tags": [
-        "Tech Industry"
-      ],
       "contentHtml": null
     },
     {
-      "id": "a50bf0a6ff6d",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
-      "excerpt": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters.",
-      "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
-      "publishedAt": "2026-11-28T16:04:47.000Z",
-      "firstSeen": "2026-11-28T20:14:52.090Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/STK043_VRG_Illo_N_Barclay_5_Meta.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "id": "fc6a2b330f41",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "54 mirror-polished metallic spheres and inscribed memorial wall anchor remembrance garden in riga",
+      "excerpt": "designed by alps landscape workshop and design studio h2e in riga, latvia, the zolitūde remembrance garden commemorates the victims of the 2013 collapse within a therapeutic neighborhood park.",
+      "url": "https://www.designboom.com/art/54-mirror-polished-metallic-spheres-inscribed-memorial-wall-zolitude-remembrance-garden-riga/",
+      "publishedAt": "2026-11-29T08:45:05.000Z",
+      "firstSeen": "2026-11-29T20:43:32.628Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/riga-latvia-zolitude-remembrance-garden-mirror-spheres-memorial-wall-designboom-700-500x400-22b08q85r947.jpg",
       "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
       "digest": {
-        "brief": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta’s offices, according to Reuters. The protests are just the latest from the party’s youth wing, which has accused Meta of bowing to pressure from Prime Minister Narendra ​Modi’s Bharatiya Janata Party (BJP) and censoring Congress party accounts.",
+        "brief": "Developed by ALPS Landscape Workshop and Design Studio H2E in dialogue with the Zolitūde 21. At the center of the site, the Gathering Plaza anchors communal activity within perimeter plantings, where 54 mirror-polished metallic tear-shaped spheres of varying sizes commemorate the lives lost in the 2013 collapse while reflecting the surrounding greenery and sky.",
         "keywords": [
-          "Congress party",
-          "youth wing",
-          "Meta",
-          "Police"
+          "mirror-polished metallic",
+          "spheres",
+          "Plaza"
         ],
         "by": "extract"
       },
-      "tags": [
-        "Tech Industry"
-      ],
       "contentHtml": null
     },
     {
@@ -818,11 +872,6 @@
       "firstSeen": "2026-11-29T07:44:16.955Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/radio-ga-ga-agentic-ai-domestic-appliance-designboom-700-500x400-22b08q85r134.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "AI",
-        "Product"
-      ],
       "digest": {
         "brief": "Housed in a 3D printed PLA enclosure that blends mid-century radio proportions with contemporary hardware detailing, the object replaces apps, touchscreens, and voice wake words with tactile physical controls and a low-power Waveshare e-ink display. The post radio ga ga replaces smartphone screens with analog dials and e-ink display for AI audio appeared first on designboom | architecture & design magazine.",
         "keywords": [
@@ -833,6 +882,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry",
+        "AI",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1571,34 +1625,6 @@
       "contentHtml": null
     },
     {
-      "id": "fe448fc34973",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "rounded volumes and sweet color palettes shape dessert-inspired lighting collection",
-      "excerpt": "what if a lamp could be as tempting as your favorite dessert? decadent studio presents chubby, a collection of table lamps inspired by the shapes, colors and textures of sweet treats.",
-      "url": "https://www.designboom.com/design/rounded-volumes-sweet-color-palettes-dessert-inspired-lighting-collection-chubby-decadent-studio/",
-      "publishedAt": "2026-11-27T03:10:04.000Z",
-      "firstSeen": "2026-11-27T08:51:59.331Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/rounded-volumes-sweet-color-palettes-dessert-lighting-collection-chubby-decadent-studio-designboom-700-500x400-22b08q85r288.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Chubby is the first lighting collection by Decadent Studio, an independent design studio based in Galicia, Spain. Inspired by desserts such as pavlova, cherry pie and tangerine ice cream, the collection explores the relationship between food, design and desire. Decadent Studio pays special attention to every detail, from the color of the textile cable to the back of the lamp.",
-        "keywords": [
-          "lighting collection",
-          "Decadent Studio",
-          "color",
-          "lamp"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "595d11ee7ffa",
       "sourceId": "core77",
       "sourceName": "Core77",
@@ -1617,34 +1643,6 @@
           "Lamp",
           "Carlo",
           "Nason"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "5386766dec60",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "charred wooden modules conceal six-sided mirror chamber inside interactive play installation",
-      "excerpt": "alchemy is a two-module free-play installation that guides children and adults through dark inflatable chambers, a six-sided mirror room, and a pink recycled foam space.",
-      "url": "https://www.designboom.com/art/charred-wooden-modules-six-sided-mirror-chamber-interactive-play-installation-alchemy-florian-lopez/",
-      "publishedAt": "2026-11-26T21:35:15.000Z",
-      "firstSeen": "2026-11-26T21:46:09.268Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/alchemy-interactive-free-play-installation-exhibition-space-florian-lopez-designboom-700-500x400-22b08q85r122.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Designed by Florian López, Alchemy is an interactive free-play installation for children and adults that organizes an exhibition space as an anatomical body to be traversed. The post charred wooden modules conceal six-sided mirror chamber inside interactive play installation appeared first on designboom | architecture & design magazine.",
-        "keywords": [
-          "interactive",
-          "modules",
-          "charred",
-          "six-sided"
         ],
         "by": "extract"
       },
