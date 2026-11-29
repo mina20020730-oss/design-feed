@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T20:25:06.216Z",
+  "updated": "2026-11-29T07:46:21.534Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,22 +472,73 @@
   "public": true,
   "items": [
     {
+      "id": "c79375125df1",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Almost every great Black Friday deal is still available",
+      "excerpt": "Black Friday has passed, but that doesn’t mean you missed out. Posts from this topic will be added to your daily email digest and your homepage feed.",
+      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+      "publishedAt": "2026-11-29T00:29:18.000Z",
+      "firstSeen": "2026-11-28T20:19:52.090Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SATURDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "True, expired deals you had your eye on are likely to return for Cyber Monday, though there’s no guarantee of that happening. In the run-up to the event yesterday, we sorted through thousands of deals to find the ones truly worth sharing, with an eye for the products and services we’ve tested here at The Verge.",
+        "keywords": [
+          "Cyber Monday",
+          "deals",
+          "happening"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Tech Industry"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "908feb6a31f2",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+      "excerpt": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date.",
+      "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+      "publishedAt": "2026-11-28T21:15:00.000Z",
+      "firstSeen": "2026-11-29T07:43:06.354Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/govee.webp?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125. 99 ($100 off) at Amazon, Walmart, and Govee, while the lengthier 150-foot strand is going for around $319. The app can also use AI to generate lighting designs from text, voice, or photo prompts, while a music mode lets the lights sync to your favorite holiday songs.",
+        "keywords": [
+          "Govee",
+          "Lights",
+          "holidays",
+          "foot"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "7152baf8dca7",
       "sourceId": "verge",
       "sourceName": "The Verge",
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "mode": "pulse",
       "title": "A tech girlie’s Black Friday guide to fabulous nails",
-      "excerpt": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented in posts, asking where I get these nails.",
+      "excerpt": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails.",
       "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
       "publishedAt": "2026-11-28T20:15:00.000Z",
       "firstSeen": "2026-11-28T20:22:52.088Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25553271/247186_Tippy_Type_AKrales_0089.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber Monday, as well as Amazon’s various Prime Days. Chillhouse has some more of the elevated nail art, while Olive & June always has eye-popping cat’s eye effects, but they’re both affordable. 40 at Amazon, and the Obsessed Velvet set that was featured in our Apple Watch Series 10 review, priced at just $7.",
         "keywords": [
@@ -498,6 +549,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -513,9 +568,6 @@
       "firstSeen": "2026-11-28T20:21:52.089Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Swiz1XyfhcI-HD.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Shrek’s cast is getting a modern make over and fans want nothing to do with it. In the clip, Shrek rides up on his onion carriage, then a ton of characters pile out, clown car-style, including Fiona and their children, Pinocchio, the Big Bad Wolf, the Three Little Pigs, the Three Blind Mice, the Gingerbread Man, two Gingerbread Ladies, Dragon, and Donkey.",
         "keywords": [
@@ -526,6 +578,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -541,9 +596,6 @@
       "firstSeen": "2026-11-28T20:20:52.090Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/LR6B6206-1.jpeg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and Home models. If you’re curious about the differences between the available options, my colleague Jennifer Pattison Tuohy compared both the Nook and Home to the older Pro Solar.",
         "keywords": [
@@ -554,33 +606,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "c79375125df1",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Almost every great Black Friday deal is still happening this weekend",
-      "excerpt": "Black Friday has passed, but that doesn’t mean you missed out. Posts from this topic will be added to your daily email digest and your homepage feed.",
-      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "publishedAt": "2026-11-28T19:02:00.000Z",
-      "firstSeen": "2026-11-28T20:19:52.090Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SATURDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
         "Tech Industry"
       ],
-      "digest": {
-        "brief": "True, expired deals you had your eye on are likely to return for Cyber Monday, though there’s no guarantee of that happening. In the run-up to the event yesterday, we sorted through thousands of deals to find the ones truly worth sharing, with an eye for the products and services we’ve tested here at The Verge.",
-        "keywords": [
-          "Cyber Monday",
-          "deals",
-          "happening"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -596,11 +624,6 @@
       "firstSeen": "2026-11-28T20:18:52.090Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry",
-        "UX"
-      ],
       "digest": {
         "brief": "A new AI Recompose feature for One UI could let you reframe photos in 3D. 5 referring to a feature called Recompose that might let you change the angle of a photo after you’ve taken it. The Photo Assistant’s move and erase settings also say you can “change the angle and perspective of your photos.”",
         "keywords": [
@@ -611,6 +634,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry",
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -626,9 +654,6 @@
       "firstSeen": "2026-11-28T20:17:52.090Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/nimble-sharepower-charger.png?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59. The discount extends to all four colors, too, though only the blue hue is currently only available directly from Nimble. The SharePower’s unique magnetic design lets you operate the power brick as either one 10,000mAh charger or two individual 5,000mAh chargers.",
         "keywords": [
@@ -637,6 +662,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -652,9 +680,6 @@
       "firstSeen": "2026-11-28T20:16:52.090Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Not to mention that you can easily spend double that on a phone that folds in half. The Pixel 11 Pro is a few months old at this point, not brand-new, which helps. The bigger 11 Pro XL is also receiving a decent discount at Amazon and Best Buy, and the Pixel 10A got a $100 price cut on Amazon (but nowhere else).",
         "keywords": [
@@ -665,6 +690,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -680,9 +708,6 @@
       "firstSeen": "2026-11-28T20:15:52.090Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/xteink3_1.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Deals on streaming services were extremely popular with readers this year because the savings are outstanding, and I think most of us are sick of paying an arm and a leg for monthly access. Streaming aside, Verge readers proved they have good taste in gear, as you can see below in our small collection of the most-bought products.",
         "keywords": [
@@ -691,6 +716,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -706,9 +734,6 @@
       "firstSeen": "2026-11-28T20:14:52.090Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/STK043_VRG_Illo_N_Barclay_5_Meta.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta’s offices, according to Reuters. The protests are just the latest from the party’s youth wing, which has accused Meta of bowing to pressure from Prime Minister Narendra ​Modi’s Bharatiya Janata Party (BJP) and censoring Congress party accounts.",
         "keywords": [
@@ -719,6 +744,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -734,9 +762,6 @@
       "firstSeen": "2026-11-28T20:23:59.618Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/nari-ward-abudhabi-designboom-700-1-500x400-22b08q85r470.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "For the second Public Art Abu Dhabi Biennial, Jamaican-American artist Nari Ward has created a giant, land-bound vessel, titled Ground Break Duty, that looks out onto the historical Mina Zayed port, or MiZa for short. Ward’s Ground Break Duty is a new commission for the event and one of eleven pieces in Mina Zayed area, with the Biennial itself consisting of twenty-two works in total.",
         "keywords": [
@@ -747,34 +772,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "891556bf5d03",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Kodak’s adorable Charmera keychain camera is on sale for just $30",
-      "excerpt": "We wouldn’t normally recommend a bad camera, but we’ll make an exception for the Kodak Charmera. As my colleague Andrew Liszewski pointed out in his review, the tiny retro keychain camera takes pretty lackluster photos, yet it’s charming enough that he kept using it anyway.",
-      "url": "https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026",
-      "publishedAt": "2026-11-28T15:13:51.000Z",
-      "firstSeen": "2026-11-28T20:13:52.091Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/kodakcharmera.jpeg?w=300",
-      "extractionStatus": "full",
       "tags": [
-        "Tech Industry"
+        "Product"
       ],
-      "digest": {
-        "brief": "As my colleague Andrew Liszewski pointed out in his review, the tiny retro keychain camera takes pretty lackluster photos, yet it’s charming enough that he kept using it anyway. The Charmera is small enough to carry on your keys and comes in a blind box, so you won’t know which of the six retro designs or the rarer transparent version you’re getting until you open it.",
-        "keywords": [
-          "Charmera",
-          "camera",
-          "keychain",
-          "Liszewski"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -790,9 +790,6 @@
       "firstSeen": "2026-11-28T20:23:55.439Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2025/10/aldi-jacket-potato-jacket-sq-411x411.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "For our latest roundup, we have gathered five unusual streetwear designs by big brands, from a hoodie designed to smuggle Chipotle burritos to Crocs shaped like giant Lego bricks. American fast-food chain Chipotle has also created streetwear with a food connection – a hoodie with a hidden, insulated pocket built specifically for people to smuggle burritos into the cinema.",
         "keywords": [
@@ -800,6 +797,39 @@
           "five",
           "Chipotle",
           "Crocs"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Product"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "cbcbf5576f1b",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "radio ga ga replaces smartphone screens with analog dials and e-ink display for AI audio",
+      "excerpt": "what if the best way for AI agents to find each other wasn't through a software protocol, but through a friend handing you a key?",
+      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+      "publishedAt": "2026-11-28T08:45:43.000Z",
+      "firstSeen": "2026-11-29T07:44:16.955Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/radio-ga-ga-agentic-ai-domestic-appliance-designboom-700-500x400-22b08q85r134.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry",
+        "AI",
+        "Product"
+      ],
+      "digest": {
+        "brief": "Housed in a 3D printed PLA enclosure that blends mid-century radio proportions with contemporary hardware detailing, the object replaces apps, touchscreens, and voice wake words with tactile physical controls and a low-power Waveshare e-ink display. The post radio ga ga replaces smartphone screens with analog dials and e-ink display for AI audio appeared first on designboom | architecture & design magazine.",
+        "keywords": [
+          "e-ink display",
+          "radio",
+          "replaces",
+          "audio"
         ],
         "by": "extract"
       },
@@ -818,9 +848,6 @@
       "firstSeen": "2026-11-28T20:24:34.770Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/10/darkwood_ofraamit_cover.jpg?fit=320%2C516&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "In early September 1948, a year after she rewilded the landscape of literature with Goodnight Moon, Margaret Wise Brown watched the love of her life fade to black. Soon, back in New York, she was surprised to receive a lunch invitation from Michael, who had shown up dressed in fur from head to toe, asking bold questions about her love life while sipping sherry.",
         "keywords": [
@@ -831,6 +858,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -874,10 +904,6 @@
       "firstSeen": "2026-11-28T20:23:34.771Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2021/12/carljung_letters.jpg?fit=320%2C508&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative",
-        "AI"
-      ],
       "digest": {
         "brief": "When AI first began colonizing language — which is still our best instrument for bridging the abyss between us, a container for thought and feeling that shapes the contents — I asked chatGPT to compose a poem about a solar eclipse in the style of Walt Whitman. In 1943, a scholar of Kierkegaard asked Jung’s opinion of the relationship between “psychological problems” and creative genius.",
         "keywords": [
@@ -888,6 +914,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative",
+        "AI"
+      ],
       "contentHtml": null
     },
     {
@@ -975,9 +1005,6 @@
       "firstSeen": "2026-11-28T20:22:34.771Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/05/Red-HeadedWoodpecker_purpose.jpg?resize=680%2C1052&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "What keeps the body running is glycogen — the essential fuel of muscles. Czech biochemist Gerty Cori (August 15, 1896–October 26, 1957) — the third woman to win the Nobel Prize in science, for her discovery of how glycogen works in the body — articulated with poetic precision the animating spirit of a purposeful life when she appeared on Edward R.",
         "keywords": [
@@ -988,6 +1015,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -1624,34 +1654,6 @@
       "contentHtml": null
     },
     {
-      "id": "78109675cb58",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "sinuous stone-roofed visitor center meanders through the mountains of china",
-      "excerpt": "a river's movement informs the geometry of two visitor centers, where sweeping roofs choreograph pedestrian journeys through the mountains.",
-      "url": "https://www.designboom.com/architecture/sinuous-stone-roofed-visitor-center-mountains-china-huangguoshu-scenic-area/",
-      "publishedAt": "2026-11-26T19:10:19.000Z",
-      "firstSeen": "2026-11-26T21:45:09.268Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/huangguoshu-waterfall-tianxingqiao-scenic-area-china-designboom-700-500x400-22b08q85r823.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The Huangguoshu Scenic Area in China‘s mountainous Guizhou province welcomes visitors beneath a pair of serpentine roofs designed by the China Academy of Urban Planning and Design (CAUPD) and AEPA&TSC. At the Great Waterfall visitor center, the design team takes advantage of an existing five-meter difference in elevation between the entrance and exit of the scenic area.",
-        "keywords": [
-          "visitor center",
-          "Scenic Area",
-          "China",
-          "Waterfall"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "81f72210a874",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -1989,29 +1991,6 @@
       "contentHtml": null
     },
     {
-      "id": "21481b3fb89d",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "There and back",
-      "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche.",
-      "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
-      "publishedAt": "2026-11-26T11:00:00.000Z",
-      "firstSeen": "2026-11-26T21:46:27.975Z",
-      "thumbnail": "https://images.aeonmedia.co/images/d78fd84c-6589-4089-ac48-f2f7f41cb932/pam-projects-main.jpg?top=283&left=9&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "At first, our cluster of 19 buildings in an East New York housing project had felt like a little town; we walked safely everywhere, just us kids. In our new ‘luxe digs’ in Co-op City in the Bronx, I carried the world that made me: the asphalt park called the Circle, where I raced on roller skates tightened by key; nights on concrete barrels, transistor radios straining with Stevie Wonder and the early Stones.",
-        "keywords": [],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "abfcb376bbab",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -2032,6 +2011,29 @@
           "France",
           "Protestant"
         ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "21481b3fb89d",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "There and back",
+      "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche.",
+      "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
+      "publishedAt": "2026-11-26T11:00:00.000Z",
+      "firstSeen": "2026-11-26T21:46:27.975Z",
+      "thumbnail": "https://images.aeonmedia.co/images/d78fd84c-6589-4089-ac48-f2f7f41cb932/pam-projects-main.jpg?top=283&left=9&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "At first, our cluster of 19 buildings in an East New York housing project had felt like a little town; we walked safely everywhere, just us kids. In our new ‘luxe digs’ in Co-op City in the Bronx, I carried the world that made me: the asphalt park called the Circle, where I raced on roller skates tightened by key; nights on concrete barrels, transistor radios straining with Stevie Wonder and the early Stones.",
+        "keywords": [],
         "by": "extract"
       },
       "tags": [
