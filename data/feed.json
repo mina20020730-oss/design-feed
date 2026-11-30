@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:45:37.389Z",
+  "updated": "2026-11-30T08:48:36.613Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,21 +472,239 @@
   "public": true,
   "items": [
     {
+      "id": "87f2119e5073",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Live session on how OpenAI ships to a billion users",
+      "excerpt": "OpenAI joins Chromatic to talk about building and shipping UI at startup speed. Live Thursday, Dec 10, 1 PM ET. Register in link.",
+      "url": "https://bit.ly/side-chr1",
+      "publishedAt": "2026-11-30T08:08:00.000Z",
+      "firstSeen": "2026-11-30T08:46:34.998Z",
+      "thumbnail": "https://us02web.zoom.us/w_p/89604951167/fb62728b-7779-4743-89b9-04bd4ad478d7.jpg",
+      "extractionStatus": "excerpt-only",
+      "tags": [
+        "UX",
+        "Tech Industry"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "ed366076bd05",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "What working with AI is doing to us",
+      "excerpt": "Essays from designers in the middle of the AI storm.",
+      "url": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66",
+      "publishedAt": "2026-11-30T08:07:04.000Z",
+      "firstSeen": "2026-11-30T08:45:34.998Z",
+      "thumbnail": null,
+      "extractionStatus": null,
+      "tags": [
+        "AI",
+        "UX"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "02a12ac8770d",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "UI style guides",
+      "excerpt": "A library of every single UI style guide and guideline document. This is a collection of preserved UI style guides a.",
+      "url": "https://aresluna.org/ui-style-guides/",
+      "publishedAt": "2026-11-30T08:06:34.000Z",
+      "firstSeen": "2026-11-30T08:44:34.998Z",
+      "thumbnail": "https://aresluna.org/images/ui-style-guides/ogimage.png",
+      "extractionStatus": "full",
+      "tags": [
+        "UX"
+      ],
+      "digest": {
+        "brief": "Some of the mirrors were lightly cleaned up to make their consumption easier – stuff like pixellating images better, inlining images instead of linking to them, or fixing YouTube embeds. Please let me know if you have any thoughts and particularly if you have some style guides that are missing from the above list. (The archive also contains a few miscellaneous style guides not presented above.)",
+        "keywords": [
+          "style guides"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "102e40152891",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "The AI illusion",
+      "excerpt": "Five illusions about AI, and what real progress looks like. Over my career I have lived through more than one wave of excitement that ran well ahead of the technology underneath it.",
+      "url": "https://voiceinthemachine.com/2026/11/26/the-ai-illusion/",
+      "publishedAt": "2026-11-30T08:05:45.000Z",
+      "firstSeen": "2026-11-30T08:43:34.998Z",
+      "thumbnail": "https://i0.wp.com/voiceinthemachine.com/wp-content/uploads/2026/11/gemini_generated_image_avy6f5avy6f5avy6.jpeg?fit=1200%2C634&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "UX"
+      ],
+      "digest": {
+        "brief": "The illusion lies in believing that more agents means more intelligence, and that the architecture itself is where the value comes from. Speech recognition advanced because we had word error rate, a single, global, quantifiable measure that everyone agreed on, together with shared test sets and regular public evaluations, so that any claim of progress could be checked by anyone.",
+        "keywords": [
+          "Speech recognition",
+          "word error",
+          "illusion",
+          "single"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "731330eec3a0",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Button Sounds",
+      "excerpt": "A free collection of 50+ professionally-recorded multi-sampled clicks and toggles. Distributed via NPM.",
+      "url": "https://buttons.joshwcomeau.com/",
+      "publishedAt": "2026-11-30T08:05:15.000Z",
+      "firstSeen": "2026-11-30T08:42:34.998Z",
+      "thumbnail": "/og-button-sounds.png",
+      "extractionStatus": "failed",
+      "tags": [
+        "UX"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "b8f4a81adddc",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "\"Crazy cantilever\" shows strength of stone in The Long Reach installation",
+      "excerpt": "A boulder roughly the weight of a pickup truck counterbalances a precariously protruding beam in this prototype for a structural stone frame, created by engineering firm Webb Yates and architecture firm Groupwork for the University of Toronto.",
+      "url": "https://www.dezeen.com/2026/11/30/the-long-reach-groupwork-webb-yates/",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "firstSeen": "2026-11-30T08:47:27.700Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/11/sq-the-long-reach-webb-yates-groupwork_dezeen_2364_col_0-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product",
+        "UX"
+      ],
+      "digest": {
+        "brief": "A boulder roughly the weight of a pickup truck counterbalances a precariously protruding beam in this prototype for a structural stone frame, created by engineering firm Webb Yates and architecture firm Groupwork for the University of Toronto. The post \"Crazy cantilever\" shows strength of stone in The Long Reach installation appeared first on Dezeen.",
+        "keywords": [
+          "Long Reach",
+          "Webb Yates",
+          "Crazy cantilever",
+          "stone frame"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "75abd9e9ab51",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The best Cyber Monday deals you can already shop",
+      "excerpt": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays.",
+      "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+      "publishedAt": "2026-11-29T22:21:43.000Z",
+      "firstSeen": "2026-11-30T08:46:27.612Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SUNDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. Many of the best deals are still available, and while there’s no guarantee, it’s possible those that have expired may return for Cyber Monday. With prices up across multiple categories due to RAMageddon and general inflation, some deals may not seem as big as in prior years.",
+        "keywords": [
+          "Cyber Monday",
+          "deals"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "5e8e56494bfe",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "excerpt": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "publishedAt": "2026-11-29T21:43:48.000Z",
+      "firstSeen": "2026-11-30T08:45:27.614Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Nvidia’s on-again, off-again CEO is scheduled to testify before both houses of Congress this week. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down for a private session. House Democrats and Senate Minority Leader Chuck Schumer have made it clear that they’re not inclined to let Jensen Huang off the hook.",
+        "keywords": [
+          "House committees",
+          "Huang",
+          "week",
+          "scheduled"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "71f888891a2f",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+      "excerpt": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic.",
+      "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
+      "publishedAt": "2026-11-29T21:01:01.000Z",
+      "firstSeen": "2026-11-30T08:44:27.614Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/a0908375874_10.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Where Hex Dealer sometimes felt like pieces from several different jigsaw puzzles forced together, Theft World feels more like a particularly disturbing mosaic. The more careful arrangements, thoughtful lyrics, and assured performances make for an album that’s more dynamic and approachable, despite its noisy sound palette, than anything else in Lip Critic’s catalog.",
+        "keywords": [
+          "Lip Critic",
+          "Hex Dealer",
+          "Theft"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "ca1651dd82c9",
       "sourceId": "verge",
       "sourceName": "The Verge",
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "mode": "pulse",
       "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
-      "excerpt": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving Day leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend.",
+      "excerpt": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend.",
       "url": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
       "publishedAt": "2026-11-29T20:30:00.000Z",
       "firstSeen": "2026-11-29T20:43:22.168Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B7018.jpeg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "After an hour, we’d deduced the Frame was kaput — or more specifically, its One Connect box was likely dead. This ingenious gadget holds all the TV’s cables in a black box you stow in your console, connected to the flush-mounted art TV by one thin, almost invisible wire. Brian hates seeing cables, and I hate the big black holes most TVs become when they’re off.",
         "keywords": [
@@ -497,6 +715,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -512,9 +733,6 @@
       "firstSeen": "2026-11-29T20:42:22.169Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lgrheader.png?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. Service has been restored, and Jagex is recommending that all players immediately change their passwords. Jagex also said that if you were using an authenticator app for two-factor it has been temporarily disabled, and you’ll need to use email authentication to sign in.",
         "keywords": [
@@ -524,6 +742,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -532,16 +753,13 @@
       "sourceName": "The Verge",
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "mode": "pulse",
-      "title": "Qobuz is my streaming service of choice and it’s on sale during Cyber Monday",
-      "excerpt": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20% off on streaming gift cards and up to 60% off on selected album downloads.",
+      "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
+      "excerpt": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads.",
       "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
       "publishedAt": "2026-11-29T20:00:00.000Z",
       "firstSeen": "2026-11-29T20:41:22.170Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/qobuz-player-redesign.png?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Every audio review I do, I stream music with Qobuz. As always, you can also try out the streaming service free for 30 days. Streaming and downloads are available lossless at up to 24-bit/192kHz quality as WAV, AIFF, ALAC, and FLAC files.",
         "keywords": [
@@ -552,6 +770,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -567,9 +788,6 @@
       "firstSeen": "2026-11-29T20:40:22.170Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268654_Nothing_Ear_3A_JHiggins_0010.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Cyber Monday deals we’ve seen. Updated Nov 29th: Removed expired deals and added a few more.",
         "keywords": [
@@ -579,34 +797,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "0fc6e1b13a12",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
-      "excerpt": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon.",
-      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
-      "publishedAt": "2026-11-29T18:33:42.000Z",
-      "firstSeen": "2026-11-29T20:39:22.170Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268675_HP_HyperX_Omen_15_gaming_laptop_ADiBenedetto_0011.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
         "Tech Industry"
       ],
-      "digest": {
-        "brief": "Not all gaming laptops have good battery life or the best trackpads and build quality, but each of these has it where it counts — the GPU — for a decent price. The Acer Nitro V is the quintessential bargain gaming laptop, but for just $100 more you can get the HyperX Omen 15 with an AMD chip, RTX 5060, and double the storage — definitely worth it.",
-        "keywords": [
-          "gaming laptop",
-          "GPU",
-          "RTX",
-          "AMD"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -622,9 +815,6 @@
       "firstSeen": "2026-11-29T20:38:22.170Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268732_Dell_XPS_13_2026_review_ADiBenedetto_0016.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "The biggest savings are typically reserved for more expensive laptops, like models running Nvidia’s new RTX Spark platform — which are getting their first major discounts. As always, the deals below are for laptops we’ve reviewed or tested firsthand in some way at The Verge — either that exact model or a similar one we expect to be equally good.",
         "keywords": [
@@ -635,6 +825,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -650,9 +843,6 @@
       "firstSeen": "2026-11-29T20:37:22.170Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258218_Sony_Bravia_8_II_TV_JHiggins_0015.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. Cyber Monday sales will make it easier to find something great for a lot less than it’d usually cost. With several different types of TVs out there, it can get confusing which ones are worth it.",
         "keywords": [
@@ -662,90 +852,37 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
-      "id": "ca920e826f92",
+      "id": "0fc6e1b13a12",
       "sourceId": "verge",
       "sourceName": "The Verge",
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "mode": "pulse",
-      "title": "How GoPro built a better action camera at the exact right time",
-      "excerpt": "The early days of GoPro are a prototypical Silicon Valley tale. One guy - Nick Woodman - gets obsessed with a new technology, and with a combination of smart ideas and sheer force of will builds a generational company.",
-      "url": "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history",
-      "publishedAt": "2026-11-29T17:14:57.000Z",
-      "firstSeen": "2026-11-29T20:36:22.170Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/VRG_VRH_GoPro_Site.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "excerpt": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon.",
+      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "publishedAt": "2026-11-29T17:17:00.000Z",
+      "firstSeen": "2026-11-29T20:39:22.170Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268675_HP_HyperX_Omen_15_gaming_laptop_ADiBenedetto_0011.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
-        "brief": "(There are other GoPro stories to tell, as the company extended too far and began to wane in the face of some huge competition; that’s another Version History episode.) David Pierce is joined by two former Verge colleagues and camera experts, Sean O’Kane and Vjeran Pavic, and together they discuss what made GoPros great, and what made GoPro more than just a camera company.",
+        "brief": "Not all gaming laptops have good battery life or the best trackpads and build quality, but each of these has it where it counts — the GPU — for a decent price. The Acer Nitro V is the quintessential bargain gaming laptop, but for just $100 more you can get the HyperX Omen 15 with an AMD chip, RTX 5060, and double the storage — definitely worth it.",
         "keywords": [
-          "Version History",
-          "GoPro",
-          "camera",
-          "episode"
+          "gaming laptop",
+          "GPU",
+          "RTX",
+          "AMD"
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "8400b48488a4",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday",
-      "excerpt": "Black Friday and Cyber Monday aren’t just a good time to save on a big-screen 4K TV; they’re a chance to spend less on what you watch on it.",
-      "url": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026",
-      "publishedAt": "2026-11-29T17:12:12.000Z",
-      "firstSeen": "2026-11-29T20:35:22.170Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25490123/matt_smith.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
         "Tech Industry"
       ],
-      "digest": {
-        "brief": "HBO Max, Apple TV, and Hulu are all offering deals, with several plans going for just a few dollars a month. With everything from Disney classics and Marvel movies to FX dramas like The Bear and Shōgun, the Disney Plus and Hulu bundle offers plenty for the whole family to watch. 99 per month ($8 off) for a year via Hulu or Disney Plus, saving you $96 in total.",
-        "keywords": [
-          "Disney Plus",
-          "HBO Max",
-          "Hulu bundle",
-          "Marvel movies"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "6208597f5ba1",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday",
-      "excerpt": "Whenever runners ask me what non-earbud headphones they should buy, I always recommend the Shokz OpenRun Pro 2. Posts from this topic will be added to your daily email digest and your homepage feed.",
-      "url": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale",
-      "publishedAt": "2026-11-29T16:30:00.000Z",
-      "firstSeen": "2026-11-29T20:34:22.170Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25591692/shokzopenrunpro2_2.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "Whenever runners ask me what non-earbud headphones they should buy, I always recommend the Shokz OpenRun Pro 2. 95 ($55 off) at Amazon, Best Buy, and Walmart for Black Friday / Cyber Monday, which matches their lowest price to date. Battery life is also great, and these finally added USB-C instead of a proprietary charger for more convenience.",
-        "keywords": [
-          "Shokz",
-          "OpenRun",
-          "Pro",
-          "Cyber"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -761,9 +898,6 @@
       "firstSeen": "2026-11-29T20:44:32.627Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/factories-turned-museums-designboom-700-500x400-22b08q85r847.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Often close to increasingly desirable city centers, these former industrial districts became fertile ground for a new kind of urban development: the adaptive reuse of industrial architecture as cultural space. Power Station of Art Shanghai, China’s first state-owned museum dedicated to contemporary art in mainland China, echoes the Tate Modern in the UK in its occupation of a former power station.",
         "keywords": [
@@ -774,6 +908,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -789,9 +926,6 @@
       "firstSeen": "2026-11-29T20:43:32.628Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/riga-latvia-zolitude-remembrance-garden-mirror-spheres-memorial-wall-designboom-700-500x400-22b08q85r947.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Developed by ALPS Landscape Workshop and Design Studio H2E in dialogue with the Zolitūde 21. At the center of the site, the Gathering Plaza anchors communal activity within perimeter plantings, where 54 mirror-polished metallic tear-shaped spheres of varying sizes commemorate the lives lost in the 2013 collapse while reflecting the surrounding greenery and sky.",
         "keywords": [
@@ -801,6 +935,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1849,91 +1986,6 @@
       "contentHtml": null
     },
     {
-      "id": "04d35893c30b",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "High fidelity, low definition",
-      "excerpt": "Form clarity through deliberate design fidelity. In the beginning of my career I worked as an identity designer. Gradually I moved into digital products as a \"visual designer,\" where I worked alongside an information architect that would spec out wireframes.",
-      "url": "https://www.seangood.win/articles/high-fidelity-low-definition",
-      "publishedAt": "2026-11-26T11:11:36.000Z",
-      "firstSeen": "2026-11-26T21:43:09.802Z",
-      "thumbnail": null,
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Later, when the industry collapsed both roles into the \"product designer,\" I still found it common to move from low to high fidelity in many of my projects. Now I am seeing a pattern on AI-native teams: they start in high fidelity prototypes. Low fidelity enables your team to move at high velocity in the stages of early definition.",
-        "keywords": [
-          "high fidelity",
-          "low",
-          "definition",
-          "Later"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product",
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "288e32210c2c",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Forward-deployed design as plumbing",
-      "excerpt": "Notes on forward-deployed design, coordination debt and two classroom builds of scoped public fixes. I'm revisiting the forward-deployed design discussion, and I think the shape of teams is less important to me.",
-      "url": "https://blog.ronbronson.com/forward-deployed-design-as-plumbing",
-      "publishedAt": "2026-11-26T11:11:10.000Z",
-      "firstSeen": "2026-11-26T21:42:09.802Z",
-      "thumbnail": "https://masthead.ronbronson.com/blog/forward-deployed-design-as-plumbing/og.png",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The product designer was closer to the designer-engineer archetype that’s always existed in some orgs, but AI is upending this and making everyone feel some need to rebrand into some kind of engineer to stay semirelevant in these complicated times. The whole “Design as Repair” ethos was really about what I told friends: designers as the folks who get into coveralls and tackle the problem.",
-        "keywords": [
-          "Design",
-          "designers",
-          "problem",
-          "orgs"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "e6379652ae1b",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Tegaki",
-      "excerpt": "Open-source handwriting animation library and generator: any font, written stroke by stroke in natural stroke order. An open-source handwriting animation library for any font.",
-      "url": "https://tegaki.ink/",
-      "publishedAt": "2026-11-26T11:10:19.000Z",
-      "firstSeen": "2026-11-26T21:41:09.802Z",
-      "thumbnail": "https://tegaki.ink/tegaki-card.png",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Tegaki extracts each glyph's strokes, their order and width, and draws them stroke by stroke on a canvas over real, selectable text. Hebrew and Arabic right to left with positional forms, Devanagari and Bengali headlines drawn across the word, and Japanese, Korean and Chinese in reference stroke order (KanjiVG, Make Me a Hanzi).",
-        "keywords": [
-          "stroke",
-          "text",
-          "Tegaki",
-          "order"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "854de6bb1c4c",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -1989,6 +2041,29 @@
       "contentHtml": null
     },
     {
+      "id": "21481b3fb89d",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "There and back",
+      "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche.",
+      "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
+      "publishedAt": "2026-11-26T11:00:00.000Z",
+      "firstSeen": "2026-11-26T21:46:27.975Z",
+      "thumbnail": "https://images.aeonmedia.co/images/d78fd84c-6589-4089-ac48-f2f7f41cb932/pam-projects-main.jpg?top=283&left=9&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "At first, our cluster of 19 buildings in an East New York housing project had felt like a little town; we walked safely everywhere, just us kids. In our new ‘luxe digs’ in Co-op City in the Bronx, I carried the world that made me: the asphalt park called the Circle, where I raced on roller skates tightened by key; nights on concrete barrels, transistor radios straining with Stevie Wonder and the early Stones.",
+        "keywords": [],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
       "id": "abfcb376bbab",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -2009,29 +2084,6 @@
           "France",
           "Protestant"
         ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "21481b3fb89d",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "There and back",
-      "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche.",
-      "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
-      "publishedAt": "2026-11-26T11:00:00.000Z",
-      "firstSeen": "2026-11-26T21:46:27.975Z",
-      "thumbnail": "https://images.aeonmedia.co/images/d78fd84c-6589-4089-ac48-f2f7f41cb932/pam-projects-main.jpg?top=283&left=9&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "At first, our cluster of 19 buildings in an East New York housing project had felt like a little town; we walked safely everywhere, just us kids. In our new ‘luxe digs’ in Co-op City in the Bronx, I carried the world that made me: the asphalt park called the Circle, where I raced on roller skates tightened by key; nights on concrete barrels, transistor radios straining with Stevie Wonder and the early Stones.",
-        "keywords": [],
         "by": "extract"
       },
       "tags": [
@@ -2430,34 +2482,6 @@
       "contentHtml": null
     },
     {
-      "id": "74021f10ae40",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Five key projects by Dezeen Awards emerging designer of the year Simon Skinner",
-      "excerpt": "This year Simon Skinner was named emerging designer of the year at the Dezeen Awards. Here, he selects five projects that demonstrate the ethos of his work.",
-      "url": "https://www.dezeen.com/2026/11/25/simon-skinner-key-projects-designer-year-2026/",
-      "publishedAt": "2026-11-25T10:15:00.000Z",
-      "firstSeen": "2026-11-25T10:30:52.035Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/11/simon-skinner-portrait_dezeen_2364_col_0-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "This year Simon Skinner was named emerging designer of the year at the Dezeen Awards. Swedish designer Skinner set up his studio in 2020 and has rapidly become known for his sculptural furniture and installations that explore rethinking and reusing found materials. \"My practice is centred around material culture, exploring the relationship between objects, meaning and everyday life,\" Skinner told Dezeen.",
-        "keywords": [
-          "Simon Skinner",
-          "Dezeen Awards",
-          "emerging designer",
-          "material"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "cb4782794f2f",
       "sourceId": "mittr",
       "sourceName": "MIT Technology Review",
@@ -2484,52 +2508,6 @@
         "AI",
         "Product",
         "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "81a6c02cf905",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Mirror mode",
-      "excerpt": "Why not both? Designers should work in the production codebase. Designers should maintain a prototyping sandbox. Should designers code work in production?",
-      "url": "https://mattstromawn.com/writing/mirror-mode/",
-      "publishedAt": "2026-11-25T09:09:50.000Z",
-      "firstSeen": "2026-11-25T10:30:00.126Z",
-      "thumbnail": "https://mattstromawn.com/images/og/og-89456771dc-1200.jpeg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Even before the Cambrian explosion of AI-enabled-design, design engineers introduced a new genre of hot takes: designers should either work directly from the production codebase, or ignore production and build and maintain a separate prototyping sandbox. In a recent project, my prototype branch went from being 100% mock APIs to 100% real APIs over the course of 6 months as we built the product 0 → 1.",
-        "keywords": [
-          "prototype branch",
-          "mock APIs",
-          "production codebase",
-          "separate prototyping"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "dc0dcb4a0564",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "A visual identity for Reset that adapts like its app",
-      "excerpt": "Reset is a weight-loss app for people who would rather not count every calorie.",
-      "url": "https://the-brandidentity.com/project/studio-kiln-designs-an-identity-for-reset-that-adapts-like-its-app",
-      "publishedAt": "2026-11-25T09:08:29.000Z",
-      "firstSeen": "2026-11-25T10:29:00.126Z",
-      "thumbnail": null,
-      "extractionStatus": null,
-      "tags": [
-        "UX"
       ],
       "contentHtml": null
     },
