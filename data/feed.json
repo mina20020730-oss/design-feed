@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T08:48:36.613Z",
+  "updated": "2026-12-01T02:46:59.695Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,903 @@
   "public": true,
   "items": [
     {
+      "id": "307efcd0dce0",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "red spiral stair and steel canopy by studio RE+N transform vacant slab into neighborhood hub in china",
+      "excerpt": "in songyang, studio RE+N reuses a disused rooftop as a neighborhood gathering place with a painted platform that adapts from a badminton court to an open-air stage.",
+      "url": "https://www.designboom.com/architecture/red-spiral-stair-steel-canopy-studio-re-n-vacant-slab-neighborhood-hub-china-youth-commons/",
+      "publishedAt": "2026-12-01T02:45:05.000Z",
+      "firstSeen": "2026-12-01T02:45:51.816Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/studio-re-n-youth-commons-neighborhood-rooftop-gathering-space-designboom-700-500x400-22b08q85r419.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "In Songyang, Zhejiang, Studio RE+N converts a long-vacant second-floor slab enclosed by apartment blocks into Youth Commons, a neighborhood rooftop gathering space serving surrounding subsidized youth housing. Integrated linear lighting traces the steel canopy frame, keeping the stair entry and rooftop activity legible from the street after dark.",
+        "keywords": [
+          "steel canopy",
+          "slab",
+          "Studio",
+          "stair"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "3b2c6faed5c6",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "Industrial Design Case Study: Alessandro Stabile's More Humanist Exoskeleton",
+      "excerpt": "\"Over the past three years,\" writes Italian industrial designer Alessandro Stabile , \"I have worked with the Istituto Italiano di Tecnologia to develop, on behalf of INAIL, the new design of the XoTrunk Vest exoskeleton.",
+      "url": "https://www.core77.com/posts/146043/Industrial-Design-Case-Study-Alessandro-Stabiles-More-Humanist-Exoskeleton",
+      "publishedAt": null,
+      "firstSeen": "2026-12-01T02:44:42.911Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858603_lead_400_146043_.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "\"Over the past three years,\" writes Italian industrial designer Alessandro Stabile, \"I have worked with the Istituto Italiano di Tecnologia to develop, on behalf of INAIL, the new design of the XoTrunk Vest exoskeleton. INAIL asked us to develop an exoskeleton for workers, able to reduce fatigue and the risk of injury for ordinary people who carry out physically demanding jobs.",
+        "keywords": [
+          "XoTrunk Vest",
+          "Istituto Italiano",
+          "exoskeleton",
+          "injury"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "f3a9db72d1c7",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "The Shade of a Tree, in Sheet Form",
+      "excerpt": "As in America, Japan is experiencing a shortage of tradespeople. Eager to retain workers, Japanese homebuilding company Polus Group has an arm dedicated to researching their workers' pain points.",
+      "url": "https://www.core77.com/posts/146040/The-Shade-of-a-Tree-in-Sheet-Form",
+      "publishedAt": null,
+      "firstSeen": "2026-12-01T02:43:42.911Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858580_lead_400_146040_.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "The workers \"have expressed their distress, saying, 'My body can't take it anymore,'\" the company reports, \"and with the labor shortage becoming increasingly severe, we felt it was urgent to improve working conditions outdoors.\" Something Polus' researchers found at hot, sunny jobsites was that workers often attempted to improvise overhead shade using blue tarps.",
+        "keywords": [
+          "shade",
+          "workers",
+          "company"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "773102357151",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "From Germany, a Tool Vest Rather Than a Tool Belt",
+      "excerpt": "In America, tradespeople typically wear tool belts to keep their tools at hand. Wearing loaded belts can get cumbersome, but like American cops with their duty belts, tradies get used to it.",
+      "url": "https://www.core77.com/posts/146035/From-Germany-a-Tool-Vest-Rather-Than-a-Tool-Belt",
+      "publishedAt": null,
+      "firstSeen": "2026-12-01T02:42:42.911Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858547_lead_400_146035_.jpg",
+      "extractionStatus": "excerpt-only",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "In America, tradespeople typically wear tool belts to keep their tools at hand. German workwear company Strauss feels it's better to wear tools on the torso. Thus their Tool Vest, which they refer to as \"a wearable toolbox:\"",
+        "keywords": [
+          "Vest",
+          "tool",
+          "belts"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "4dbf22084a20",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Many of our favorite holiday gifts are heavily discounted for Cyber Monday",
+      "excerpt": "Cyber Monday can be a great time to get some holiday shopping done, but sifting through thousands upon thousands of discounts can take a while.",
+      "url": "https://www.theverge.com/gadgets/1046897/best-cyber-monday-gift-deals-2026",
+      "publishedAt": "2026-12-01T01:00:00.000Z",
+      "firstSeen": "2026-12-01T02:44:41.560Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B6928.jpeg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Cyber Monday can be a great time to get some holiday shopping done, but sifting through thousands upon thousands of discounts can take a while. Luckily for you, we’ve revisited our past holiday gift guides and rounded up the best discounts on the litany of presents we’ve recommended over the past several years.",
+        "keywords": [
+          "holiday",
+          "Monday",
+          "Cyber"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "bbf5bbe4ab26",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The SE 3 is the Apple Watch most people should buy on Cyber Monday",
+      "excerpt": "Thanks to an ongoing Black Friday / Cyber Monday promotion, the Apple Watch SE 3 is on sale in the 40mm / GPS configuration at Amazon and Target starting around $179 ($70 off), $20 less than its previous low.",
+      "url": "https://www.theverge.com/gadgets/1040313/apple-watch-se-3-black-friday-2026-deal-sale",
+      "publishedAt": "2026-12-01T00:44:30.000Z",
+      "firstSeen": "2026-12-01T02:43:41.562Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/257945_Applewatch_Series_11_AKrales_0052.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Thanks to an ongoing Black Friday / Cyber Monday promotion, the Apple Watch SE 3 is on sale in the 40mm / GPS configuration at Amazon and Target starting around $179 ($70 off), $20 less than its previous low. Despite having launched over a year ago, the Apple Watch SE 3 is still the Apple Watch model we recommend for most people.",
+        "keywords": [
+          "Apple Watch",
+          "previous low",
+          "Target starting",
+          "Monday"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "6b0ef3f83195",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The 72 best last-minute Cyber Monday deals still available for $100 or less",
+      "excerpt": "Between holiday travel, gifts, and the rising cost of almost everything, expenses can quickly add up this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the best Cyber Monday deals we’ve seen… as long as you act fast.",
+      "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
+      "publishedAt": "2026-12-01T00:24:30.000Z",
+      "firstSeen": "2026-11-29T20:40:22.170Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/hoto.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Cyber Monday deals we’ve seen. Updated Nov 29th: Removed expired deals and added a few more.",
+        "keywords": [
+          "deals",
+          "Cyber",
+          "Monday"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Tech Industry"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "fd29c5b33a19",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The best deals and discounts to grab before Cyber Monday ends",
+      "excerpt": "Cyber Monday is drawing to a close, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals have expired in the last few days; however, as the hours drag on and we approach midnight, more items — including AirPods Pro 3 and […].",
+      "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+      "publishedAt": "2026-12-01T00:14:35.000Z",
+      "firstSeen": "2026-12-01T02:41:41.562Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_CYBER_MONDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Cyber Monday is drawing to a close, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals have expired in the last few days; however, as the hours drag on and we approach midnight, more items — including AirPods Pro 3 and LG’s C6 OLED TV — are beginning to sell out at various retailers.",
+        "keywords": [
+          "deals",
+          "discounts",
+          "Monday",
+          "Cyber"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "6a845cde9949",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "8BitDo’s Ultimate 2 is a Verge-favorite controller that’s rarely under $50 dollars",
+      "excerpt": "Looking for a compact, capable gaming controller at an excellent price? The 8BitDo Ultimate 2 Bluetooth is currently on sale for between $45 and $48 at Amazon, depending on color, and $52.",
+      "url": "https://www.theverge.com/gadgets/1046779/8bitdo-ultimate-2-bluetooth-controller-cyber-monday-2026-deal-sale",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "firstSeen": "2026-12-01T02:40:41.562Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/8bitdo_ultimate_2_1.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The 8BitDo Ultimate 2 Bluetooth is currently on sale for between $45 and $48 at Amazon, depending on color, and $52. With TMR joysticks, adjustable trigger pull distances, and customizable back buttons, this controller is surprisingly well-equipped for such a low price point. The less expensive Ultimate 2 Wireless normally retails for $59.",
+        "keywords": [
+          "TMR joysticks",
+          "Ultimate",
+          "controller",
+          "Bluetooth"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "5b99e12f173a",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too",
+      "excerpt": "I have an unhealthy love for the Asus ROG Flow Z13. I was so intrigued by the chunky “Surface Pro for gamers” tablet / laptop hybrid when I reviewed it that it’s lived rent-free in my head ever since.",
+      "url": "https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale",
+      "publishedAt": "2026-11-30T23:10:39.000Z",
+      "firstSeen": "2026-12-01T02:39:41.562Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/257597_Asus_ROG_Flow_Z13_2025_ADiBenedetto_0003.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "At times, I’ve tried convincing friends and family who’re into gaming that the Z13 could be a good fit, but they’ve always opted for a traditional laptop. If you want the best graphics in the Z13, you can get it with a higher-end Max Plus 395 chip at Amazon, which now starts at $1,979. 99 at Best Buy (AMD Ryzen AI Max Plus 395, 64GB, 1TB)",
+        "keywords": [
+          "Max Plus",
+          "AMD Ryzen",
+          "laptop",
+          "gaming"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "aee7a0c119df",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
+      "excerpt": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "publishedAt": "2026-11-30T23:06:28.000Z",
+      "firstSeen": "2026-12-01T02:38:41.562Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: “Cryptography Incident Review Group,” followed by a link to a bare-bones website. All weekend, AI commentators had speculated that Anthropic had found an important vulnerability in RSA-2048, one of the core encryption algorithms anchoring modern cybersecurity.",
+        "keywords": [
+          "Anthropic",
+          "modern cybersecurity",
+          "encryption",
+          "Cryptography"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "ca08b159df1d",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Ugreen’s 240W USB-C cable with a built-in screen is a Cyber Monday bargain at $16",
+      "excerpt": "If you search for “USB-C cables with display” on Amazon, you’ll get countless results of varying quality. The thing is, these cables rule, and everyone should have at least one to make sure they’re getting the advertised charging speeds.",
+      "url": "https://www.theverge.com/gadgets/1046974/ugreen-usb-c-cable-with-screen-240w-cyber-monday-2026-deal-sale",
+      "publishedAt": "2026-11-30T21:30:00.000Z",
+      "firstSeen": "2026-12-01T02:37:41.562Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/nexodecable.png?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "If you search for “USB-C cables with display” on Amazon, you’ll get countless results of varying quality. Ugreen’s Nexode brand is reliable, and its latest USB-C cable has a nice touchscreen. Thankfully, Ugreen’s proprietary Nexode 200W four-port USB-C charger — which can deliver up to 140W to a single device or split it among four — is down to $59.",
+        "keywords": [
+          "USB-C cable",
+          "single device",
+          "Ugreen"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "e5898c174d58",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "13 must-see design installations during Miami art week 2026",
+      "excerpt": "Brands including Lego and Play-Doh, established and emerging designers such as SOM and Office of Tangible Space and a giant disco ball are descending on Miami for this year's annual art week.",
+      "url": "https://www.dezeen.com/2026/11/30/13-design-installations-miami-art-week-2026/",
+      "publishedAt": "2026-11-30T21:17:03.000Z",
+      "firstSeen": "2026-12-01T02:45:44.829Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/11/design-miami-2026-preview_dezeen_2364_sq-2-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Brands including Lego and Play-Doh, established and emerging designers such as SOM and Office of Tangible Space and a giant disco ball are descending on Miami for this year's annual art week. Read on for thirteen design-oriented installations not to be missed, and check out Dezeen Events Guide for a dedicated Miami art week schedule.",
+        "keywords": [
+          "Miami art",
+          "Dezeen Events",
+          "Tangible Space",
+          "giant disco"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "0fc6e1b13a12",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs",
+      "excerpt": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon.",
+      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "publishedAt": "2026-11-30T20:38:00.000Z",
+      "firstSeen": "2026-11-29T20:39:22.170Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258164_MSI_Stealth_16_AI_Plus_CES_2026_ADiBeedetto_0002.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "Not all gaming laptops have good battery life or the best trackpads and build quality, but each of these has it where it counts — the GPU — for a decent price. The Acer Nitro V is the quintessential bargain gaming laptop, but for just $100 more you can get the HyperX Omen 15 with an AMD chip, RTX 5060, and double the storage — definitely worth it.",
+        "keywords": [
+          "gaming laptop",
+          "GPU",
+          "RTX",
+          "AMD"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Tech Industry"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "abd4926eaff0",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "excerpt": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "publishedAt": "2026-11-30T20:32:52.000Z",
+      "firstSeen": "2026-12-01T02:35:41.562Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used “sophisticated AI tools” to access systems used to create accounts and apply for financial aid.",
+        "keywords": [
+          "College Board",
+          "financial aid",
+          "access",
+          "accounts"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "d04af107aa0e",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "petrol-blue boxes and champagne metal spiral stair reorganize prague duplex",
+      "excerpt": "esté architekti reconfigures a turn-of-the-millennium apartment, introducing western gable glazing, a metal spiral staircase, freestanding petrol-blue volumes, natural stone surfaces, and an intensive rooftop garden.",
+      "url": "https://www.designboom.com/architecture/petrol-blue-boxes-champagne-metal-spiral-stair-prague-brevnov-duplex-este-architekti/",
+      "publishedAt": "2026-11-30T19:10:07.000Z",
+      "firstSeen": "2026-12-01T02:44:51.816Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/este-architekti-apartment-prague-brevnov-petrol-blue-boxes-champagne-spiral-stair-designboom-700-500x400-22b08q85r820.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Located on the edge of the Tejnka urban conservation area in Prague’s Břevnov district, Břevnov Duplex is the renovation of a two-level apartment originally designed by architect Jan Kupka at the turn of the millennium. Repositioning the entrance away from the building’s common staircase redirects circulation out of the central living zone and introduces a walk-in closet behind mirrored doors.",
+        "keywords": [
+          "Prague",
+          "Duplex",
+          "area"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "dc902ab0ee5a",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "excerpt": "Top labs have their sights set on ending disease next. Don’t hold your breath. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in 1998, reflected on the news that Levent Alpöge, a mathematician at the AI firm Anthropic, had used the chatbot Claude to help crack the Riemann hypothesis, perhaps the most famous unsolved problem in math.",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "publishedAt": "2026-11-30T18:19:07.000Z",
+      "firstSeen": "2026-12-01T02:46:38.331Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/math-wn2.jpg?resize=1200,600",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The encryption scare: Rumors are swirling that top AI labs may be sitting on math results capable of breaking encryption, the backbone of internet security. Medicine is not math: AI CEOs are promising to cure cancer and Alzheimer's within a decade, but experts warn that biology doesn't work like equations.",
+        "keywords": [
+          "math results",
+          "cure cancer",
+          "internet security",
+          "Medicine"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "707585796694",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "excerpt": "Frontier labs may have broken one of the key pillars of cryptography. This is what it could mean. MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next.",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "publishedAt": "2026-11-30T16:40:30.000Z",
+      "firstSeen": "2026-12-01T02:45:38.331Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/encryption.jpg?resize=1200,600",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Why factoring numbers is such a big deal: RSA encryption — which secures vast swaths of the internet — relies on the near-impossibility of breaking large numbers into their prime factors. The difficulty of factoring large numbers is the key to RSA encryption, which underpins the security of many online systems.",
+        "keywords": [
+          "RSA encryption",
+          "large numbers",
+          "prime factors",
+          "online systems"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "3c63de77efaa",
+      "sourceId": "noema",
+      "sourceName": "Noema",
+      "feedUrl": "https://www.noemamag.com/feed/",
+      "mode": "deep",
+      "title": "The Road To Modernity Leads West From China",
+      "excerpt": "The post The Road To Modernity Leads West From China appeared first on NOEMA . To see how Chinese technology is changing the world, start in Kazakhstan.",
+      "url": "https://www.noemamag.com/the-road-to-modernity-leads-west-from-china",
+      "publishedAt": "2026-11-30T16:11:21.000Z",
+      "firstSeen": "2026-12-01T02:46:23.634Z",
+      "thumbnail": "https://noemamag.imgix.net/2026/11/20250707_174254_E-scaled.jpg?fm=pjpg&amp;ixlib=php-3.3.1&amp;s=da00d8d14b6c4c51797f22bed6bc3705",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "The corridor stretches from China’s industrial metropolises — Shanghai, Wuhan, Chongqing and Xi’an — through Xinjiang and the Khorgos land port to the planned city of Alatau (largely still empty steppe) and on across the Caspian Sea to Azerbaijan and Turkey and finally Europe. Chinese AI underpins Kazakhstan’s civil service; Chinese solar panels and windmills are almost as prevalent here as in China itself.",
+        "keywords": [
+          "solar panels",
+          "China",
+          "Kazakhstan",
+          "Chinese"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "14fcce95077a",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "meet ardan, the colorful little robot giving workplace automation a friendlier look",
+      "excerpt": "moving away from the familiar humanoid silhouette, the robot uses rounded proportions, concealed mechanics, and a playful color palette to rethink how people interact with workplace automation.",
+      "url": "https://www.designboom.com/technology/ardan-colorful-little-robot-workplace-automation-friendlier-look-heirloom-verne-robotics/",
+      "publishedAt": "2026-11-30T14:30:57.000Z",
+      "firstSeen": "2026-12-01T02:43:51.816Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/ardan-robot-humanoid-looks-soft-shapes-human-automation-heirloom-verne-robotics-designboom-700-500x400-22b08q85r708.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry",
+        "AI",
+        "Product"
+      ],
+      "digest": {
+        "brief": "Design consultancy Heirloom collaborates with physical AI company Verne Robotics to develop Ardan, a general-purpose workplace robot designed to work alongside people. Moving away from the humanoid forms associated with robotics, Ardan adopts a rounded silhouette, concealed mechanical components, and a palette of soft pinks, yellows, and terracotta-orange.",
+        "keywords": [
+          "Verne Robotics",
+          "humanoid forms",
+          "Ardan",
+          "robot"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "5ef9c88a4550",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "studio Mc+G uncovers the forgotten architecture of miami beach’s iconic delano hotel",
+      "excerpt": "the delano's restoration reveals a history of celestial interiors, sculptural columns, and a mezzanine bridge dating back to 1947.",
+      "url": "https://www.designboom.com/architecture/studio-mcg-uncovers-the-forgotten-architecture-of-miami-beachs-iconic-delano-hotel/",
+      "publishedAt": "2026-11-30T14:07:18.000Z",
+      "firstSeen": "2026-12-01T02:42:51.816Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/delano-miami-restoration-miami-studio-mcg-architects-designboom-700-500x400-22b08q85r028.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Nearly eighty years after the Delano first opened along Collins Avenue on Miami Beach, Studio Mc+G Architecture revisits the original design of one of the city’s most recognizable Art Deco landmarks. Working alongside the interior designers, the team at Studio Mc+G brought these angular forms back into view while preserving the familiar procession of columns toward the pool and beach.",
+        "keywords": [
+          "Miami Beach",
+          "Delano",
+          "Studio",
+          "Architecture"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "74bd35bb1a96",
+      "sourceId": "claude",
+      "sourceName": "Claude",
+      "feedUrl": "https://claude.com/resources/articles/rss.xml",
+      "mode": "practice",
+      "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+      "excerpt": "Verified public sector security teams can now use Claude Mythos 5.",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "publishedAt": "2026-11-30T14:03:58.000Z",
+      "firstSeen": "2026-12-01T02:46:54.530Z",
+      "thumbnail": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud/opengraph-image/og",
+      "extractionStatus": "full",
+      "tags": [
+        "AI"
+      ],
+      "digest": {
+        "brief": "5 for cyber defense through Amazon Bedrock in AWS GovCloud (US). 2 in AWS GovCloud (US), verified defenders can find and fix vulnerabilities faster, on infrastructure built for ITAR workloads and operated by U. 2 in AWS GovCloud (US) is limited to verified organizations through the Cyber Verification Program (“CVP”) and additional eligibility requirements.",
+        "keywords": [
+          "AWS GovCloud",
+          "verified organizations",
+          "Cyber Verification",
+          "Amazon Bedrock"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "c21cbd212b9f",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
+      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI learns from us. How can we learn from AI?",
+      "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+      "publishedAt": "2026-11-30T13:10:00.000Z",
+      "firstSeen": "2026-12-01T02:44:38.331Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/06/TR_Geoengineering_r2_layers.jpg?w=840",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "In this excerpt from their new book, The Prediction Revolution: AI and the Future of Science, out December 3, AI reporter Grace Huckins explores whether we will ever gain new insights from neural networks—or whether they will remain forever obscure to us. Even experts who are doggedly optimistic about the potential for neural networks to advance human understanding take this possibility seriously.",
+        "keywords": [
+          "neural networks",
+          "Prediction",
+          "Revolution",
+          "human"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "19245c866fca",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "derrick adams invites miami art week visitors to build a giant LEGO unicorn pool float",
+      "excerpt": "during miami art week, visitors can help artist derrick adams build a nine-foot LEGO unicorn at 1111 lincoln road. The post derrick adams invites miami art week visitors to build a giant LEGO unicorn pool float appeared first on designboom | architecture & design magazine .",
+      "url": "https://www.designboom.com/art/derrick-adams-miami-week-build-giant-lego-unicorn-pool-float-party-avant-gallery/",
+      "publishedAt": "2026-11-30T13:01:37.000Z",
+      "firstSeen": "2026-12-01T02:41:51.816Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/LEGO-derrick-adams-unicorn-floater-interactive-miami-art-week-designboom-700-500x400-22b08q85r496.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "During Miami Art Week this December, artist Derrick Adams and the LEGO Group will bring a nine-foot unicorn pool float to Miami Beach. Built from LEGO bricks, the oversized figure will sit at the center of Pool Party, a colorful installation at Avant Gallery inside 1111 Lincoln Road. ‘This is the first time the unicorn will take on a scale this monumental,‘ Adams tells designboom.",
+        "keywords": [
+          "unicorn pool",
+          "Miami Art",
+          "Derrick Adams",
+          "LEGO bricks"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "08654c12bf15",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "excerpt": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch.",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "publishedAt": "2026-11-30T13:00:00.000Z",
+      "firstSeen": "2026-12-01T02:43:38.331Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Greater-Zurich-The-frontier-lab-for-physical-AI-Faces.png",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The Greater Zurich Area stretches from Schaffhausen on the German border to Ticino south of the Alps, across ten administrative divisions, or cantons (Aargau, Glarus, Graubünden, Schaffhausen, Schwyz, Solothurn, Ticino, Uri, Zug, and Zurich). Follow a robot through Greater Zurich, and its journey begins in a lab.",
+        "keywords": [
+          "Greater Zurich",
+          "lab",
+          "Area",
+          "robot"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "9523b1121f7f",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "some cars are built for the road, others have much stranger plans",
+      "excerpt": "from impossible proportions and fish-scale bodywork to rotating cabins and cars that dive underwater, these unconventional creations reveal what happens when automotive designers abandon the usual rules.",
+      "url": "https://www.designboom.com/design/cars-road-stranger-plans-experimental-unusual-concept/",
+      "publishedAt": "2026-11-30T11:50:07.000Z",
+      "firstSeen": "2026-12-01T02:40:51.816Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/cars-road-stranger-plans-experimental-unusual-concept-designboom-500-500x400-22b08q85r608.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product",
+        "HMI / Mobility"
+      ],
+      "digest": {
+        "brief": "Some designers modify familiar models until they are almost unrecognizable, while others create vehicles with unusual shapes, unexpected features or functions that seem far removed from everyday driving. From an extraordinarily narrow Fiat Panda to a car that can travel underwater, these projects show just how varied automotive design can become when there is room to experiment.",
+        "keywords": [
+          "Fiat Panda",
+          "automotive design",
+          "unusual shapes",
+          "others"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "8914e4a98587",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://aeon.co/feed.rss",
+      "mode": "deep",
+      "title": "Cricket, grasshopper and beetle jumps",
+      "excerpt": "Slowed down and zoomed in, the dazzling legwork of grasshoppers and crickets makes for a beautifully efficient exit - by Aeon Video Watch on Aeon.",
+      "url": "https://aeon.co/videos/in-slo-mo-grasshopper-leaps-are-a-thing-of-rare-biological-beauty",
+      "publishedAt": "2026-11-30T11:01:00.000Z",
+      "firstSeen": "2026-12-01T02:46:07.296Z",
+      "thumbnail": "https://images.aeonmedia.co/images/e023e0de-c5ec-4219-8149-7996ae890eb0/cricket_-grasshopper-and-beetle-jumps-landscape-1.jpg?width=1200&quality=75&format=auto",
+      "extractionStatus": "excerpt-only",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "Insects of the order Orthoptera, which includes grasshoppers and crickets, are known for their loud chirps and jumping abilities. Capturing several species of Orthoptera, as well as flea beetles, which spring similarly from their hind legs, Smith details how these jumps offer the creatures mobility and a rapid defence against would-be predators.",
+        "keywords": [
+          "jumps"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "95f3f58bbb00",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Paper trail",
+      "excerpt": "From a toddler’s first scribbles to love letters and paperwork, watch a life unfold one fleeting page at a time - Directed by Don Hertzfeldt Watch on Psyche.",
+      "url": "https://psyche.co/videos/the-story-of-a-life-emerges-from-lines-on-paper-in-this-acclaimed-short",
+      "publishedAt": "2026-11-30T11:01:00.000Z",
+      "firstSeen": "2026-12-01T02:46:09.440Z",
+      "thumbnail": "https://images.aeonmedia.co/images/993b7f3b-4680-4e25-8962-af6550f3c5f9/paper-trail-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
+      "extractionStatus": "excerpt-only",
+      "tags": [
+        "Health"
+      ],
+      "digest": {
+        "brief": "The latest work from the celebrated US animator Don Hertzfeldt, the acclaimed short Paper Trail traces a lifetime via marks made on pieces of paper. From a toddler’s inscrutable scribbles that begin to form primordial shapes to the love letters of adolescence and the office paperwork of adulthood, Hertzfeldt builds an immersive, poignant and intimate portrait of a life without a single spoken word.",
+        "keywords": [
+          "Paper",
+          "Trail"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "1c24648c6eb6",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://aeon.co/feed.rss",
+      "mode": "deep",
+      "title": "Striving blind and raw",
+      "excerpt": "At the heart of all things, Arthur Schopenhauer saw a ceaseless will to exist. It took the world decades to see it too - by David Bather Woods Read on Aeon.",
+      "url": "https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation",
+      "publishedAt": "2026-11-30T11:00:00.000Z",
+      "firstSeen": "2026-12-01T02:45:07.297Z",
+      "thumbnail": "https://images.aeonmedia.co/images/f49d55d6-2c70-4c36-a3b4-ae4115c075a3/sz-essay-gettyimages-120384594.jpg?width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "‘I am one of those readers of Schopenhauer,’ Nietzsche later wrote of himself, ‘who when they have read one page of him know for certain they will go on to read all the pages and will pay heed to every word he ever said.’ Brockhaus published a third and final edition of The World as Will and Representation with an initial print run of 2,250 copies, double the amount he was ever offered for any of his previous books.",
+        "keywords": [
+          "Nietzsche later",
+          "print run",
+          "Representation",
+          "Schopenhauer"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "8d814feff632",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Schizophrenia was never just a brain disease",
+      "excerpt": "Psychiatry has long sought the roots of schizophrenia in biology. Its history shows we must also look to our social worlds - by Orna Ophir Read on Psyche.",
+      "url": "https://psyche.co/ideas/schizophrenia-was-never-just-a-brain-disease",
+      "publishedAt": "2026-11-30T11:00:00.000Z",
+      "firstSeen": "2026-12-01T02:45:09.440Z",
+      "thumbnail": "https://images.aeonmedia.co/images/bbd1f3c8-5c14-4ac8-b568-0cc05fd83af7/sz-final-par91029.jpg?top=183&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "tags": [
+        "Health"
+      ],
+      "digest": {
+        "brief": "Schizophrenia may be the most dreaded diagnosis in psychiatry. Over time, schizophrenia has been understood as a degenerative brain disease, a disorder of psychic fragmentation, a manifestation of unconscious conflict, a product of social adversity, and an expression of genetically influenced abnormalities in neural circuitry.",
+        "keywords": [
+          "Schizophrenia",
+          "brain",
+          "disease",
+          "social"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "282d3df92955",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "BYD debuts fold-away steering wheel in production car",
+      "excerpt": "Chinese carmaker BYD has launched a hybrid SUV with a collapsible steering wheel that disappears into the dashboard, marking a potential first for the car industry.",
+      "url": "https://www.dezeen.com/2026/11/30/byd-tai-9-fangchengbao/",
+      "publishedAt": "2026-11-30T10:45:00.000Z",
+      "firstSeen": "2026-12-01T02:44:44.830Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/11/b-byd-fang-cheng-bao-tai-9_dezeen_2364_col_1-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product",
+        "Tech Industry",
+        "HMI / Mobility"
+      ],
+      "digest": {
+        "brief": "Chinese carmaker BYD has launched a hybrid SUV with a collapsible steering wheel that disappears into the dashboard, marking a potential first for the car industry. Check out the demo video of #BYD FCB Tai 9’s fold-away steering wheel. The post BYD debuts fold-away steering wheel in production car appeared first on Dezeen.",
+        "keywords": [
+          "steering wheel",
+          "production car",
+          "BYD",
+          "fold-away"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "764b97b04e88",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "AI learns from us. How can we learn from AI?",
+      "excerpt": "Researchers are trying to develop tools that will help us humans make sense of AI’s most mind-boggling conclusions. “Is data failing us?”",
+      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "publishedAt": "2026-11-30T10:00:00.000Z",
+      "firstSeen": "2026-12-01T02:42:38.331Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/green-2.jpg?resize=1200,600",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "In this excerpt, Huckins explores whether we will ever manage to gain new insights from neural networks—or if they will remain forever obscure to us. Figuring out what a trained neural network has learned about a physical system is a mighty problem, and solving it would be a major step forward. Deep neural networks, on the other hand, might solve problems in ways that are utterly alien to us.",
+        "keywords": [
+          "neural networks",
+          "alien",
+          "Deep",
+          "Huckins"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "87f2119e5073",
       "sourceId": "sidebar",
       "sourceName": "Sidebar",
@@ -522,9 +1419,6 @@
       "firstSeen": "2026-11-30T08:44:34.998Z",
       "thumbnail": "https://aresluna.org/images/ui-style-guides/ogimage.png",
       "extractionStatus": "full",
-      "tags": [
-        "UX"
-      ],
       "digest": {
         "brief": "Some of the mirrors were lightly cleaned up to make their consumption easier – stuff like pixellating images better, inlining images instead of linking to them, or fixing YouTube embeds. Please let me know if you have any thoughts and particularly if you have some style guides that are missing from the above list. (The archive also contains a few miscellaneous style guides not presented above.)",
         "keywords": [
@@ -532,6 +1426,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -547,10 +1444,6 @@
       "firstSeen": "2026-11-30T08:43:34.998Z",
       "thumbnail": "https://i0.wp.com/voiceinthemachine.com/wp-content/uploads/2026/11/gemini_generated_image_avy6f5avy6f5avy6.jpeg?fit=1200%2C634&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "UX"
-      ],
       "digest": {
         "brief": "The illusion lies in believing that more agents means more intelligence, and that the architecture itself is where the value comes from. Speech recognition advanced because we had word error rate, a single, global, quantifiable measure that everyone agreed on, together with shared test sets and regular public evaluations, so that any claim of progress could be checked by anyone.",
         "keywords": [
@@ -561,6 +1454,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -594,10 +1491,6 @@
       "firstSeen": "2026-11-30T08:47:27.700Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/11/sq-the-long-reach-webb-yates-groupwork_dezeen_2364_col_0-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "UX"
-      ],
       "digest": {
         "brief": "A boulder roughly the weight of a pickup truck counterbalances a precariously protruding beam in this prototype for a structural stone frame, created by engineering firm Webb Yates and architecture firm Groupwork for the University of Toronto. The post \"Crazy cantilever\" shows strength of stone in The Long Reach installation appeared first on Dezeen.",
         "keywords": [
@@ -608,280 +1501,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "75abd9e9ab51",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The best Cyber Monday deals you can already shop",
-      "excerpt": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays.",
-      "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
-      "publishedAt": "2026-11-29T22:21:43.000Z",
-      "firstSeen": "2026-11-30T08:46:27.612Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SUNDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. Many of the best deals are still available, and while there’s no guarantee, it’s possible those that have expired may return for Cyber Monday. With prices up across multiple categories due to RAMageddon and general inflation, some deals may not seem as big as in prior years.",
-        "keywords": [
-          "Cyber Monday",
-          "deals"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "5e8e56494bfe",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "excerpt": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "publishedAt": "2026-11-29T21:43:48.000Z",
-      "firstSeen": "2026-11-30T08:45:27.614Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "Nvidia’s on-again, off-again CEO is scheduled to testify before both houses of Congress this week. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down for a private session. House Democrats and Senate Minority Leader Chuck Schumer have made it clear that they’re not inclined to let Jensen Huang off the hook.",
-        "keywords": [
-          "House committees",
-          "Huang",
-          "week",
-          "scheduled"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "71f888891a2f",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
-      "excerpt": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic.",
-      "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
-      "publishedAt": "2026-11-29T21:01:01.000Z",
-      "firstSeen": "2026-11-30T08:44:27.614Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/a0908375874_10.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "Where Hex Dealer sometimes felt like pieces from several different jigsaw puzzles forced together, Theft World feels more like a particularly disturbing mosaic. The more careful arrangements, thoughtful lyrics, and assured performances make for an album that’s more dynamic and approachable, despite its noisy sound palette, than anything else in Lip Critic’s catalog.",
-        "keywords": [
-          "Lip Critic",
-          "Hex Dealer",
-          "Theft"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "ca1651dd82c9",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
-      "excerpt": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend.",
-      "url": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
-      "publishedAt": "2026-11-29T20:30:00.000Z",
-      "firstSeen": "2026-11-29T20:43:22.168Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B7018.jpeg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "After an hour, we’d deduced the Frame was kaput — or more specifically, its One Connect box was likely dead. This ingenious gadget holds all the TV’s cables in a black box you stow in your console, connected to the flush-mounted art TV by one thin, almost invisible wire. Brian hates seeing cables, and I hate the big black holes most TVs become when they’re off.",
-        "keywords": [
-          "Connect box",
-          "Frame",
-          "black",
-          "art"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "a77f363508fa",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "RuneScape breached, dev says change your password ASAP",
-      "excerpt": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information.",
-      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
-      "publishedAt": "2026-11-29T20:02:26.000Z",
-      "firstSeen": "2026-11-29T20:42:22.169Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lgrheader.png?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. Service has been restored, and Jagex is recommending that all players immediately change their passwords. Jagex also said that if you were using an authenticator app for two-factor it has been temporarily disabled, and you’ll need to use email authentication to sign in.",
-        "keywords": [
-          "RuneScape",
-          "Jagex",
-          "change"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "f2b641fe5b36",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
-      "excerpt": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads.",
-      "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
-      "publishedAt": "2026-11-29T20:00:00.000Z",
-      "firstSeen": "2026-11-29T20:41:22.170Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/qobuz-player-redesign.png?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Every audio review I do, I stream music with Qobuz. As always, you can also try out the streaming service free for 30 days. Streaming and downloads are available lossless at up to 24-bit/192kHz quality as WAV, AIFF, ALAC, and FLAC files.",
-        "keywords": [
-          "streaming service",
-          "Qobuz",
-          "audio",
-          "music"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "6b0ef3f83195",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "These are some of our favorite Cyber Monday deals under $100",
-      "excerpt": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year.",
-      "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-      "publishedAt": "2026-11-29T19:48:46.000Z",
-      "firstSeen": "2026-11-29T20:40:22.170Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268654_Nothing_Ear_3A_JHiggins_0010.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Cyber Monday deals we’ve seen. Updated Nov 29th: Removed expired deals and added a few more.",
-        "keywords": [
-          "deals",
-          "Cyber",
-          "Monday"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "61bc2845fc1a",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
-      "excerpt": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too.",
-      "url": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
-      "publishedAt": "2026-11-29T17:53:06.000Z",
-      "firstSeen": "2026-11-29T20:38:22.170Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268732_Dell_XPS_13_2026_review_ADiBenedetto_0016.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The biggest savings are typically reserved for more expensive laptops, like models running Nvidia’s new RTX Spark platform — which are getting their first major discounts. As always, the deals below are for laptops we’ve reviewed or tested firsthand in some way at The Verge — either that exact model or a similar one we expect to be equally good.",
-        "keywords": [
-          "RTX Spark",
-          "deals",
-          "laptops",
-          "models"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "3e59ac106319",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
-      "excerpt": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years.",
-      "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
-      "publishedAt": "2026-11-29T17:46:36.000Z",
-      "firstSeen": "2026-11-29T20:37:22.170Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258218_Sony_Bravia_8_II_TV_JHiggins_0015.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. Cyber Monday sales will make it easier to find something great for a lot less than it’d usually cost. With several different types of TVs out there, it can get confusing which ones are worth it.",
-        "keywords": [
-          "Cyber Monday",
-          "TVs",
-          "worth"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "0fc6e1b13a12",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
-      "excerpt": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon.",
-      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
-      "publishedAt": "2026-11-29T17:17:00.000Z",
-      "firstSeen": "2026-11-29T20:39:22.170Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268675_HP_HyperX_Omen_15_gaming_laptop_ADiBenedetto_0011.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Not all gaming laptops have good battery life or the best trackpads and build quality, but each of these has it where it counts — the GPU — for a decent price. The Acer Nitro V is the quintessential bargain gaming laptop, but for just $100 more you can get the HyperX Omen 15 with an AMD chip, RTX 5060, and double the storage — definitely worth it.",
-        "keywords": [
-          "gaming laptop",
-          "GPU",
-          "RTX",
-          "AMD"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
+        "Product",
+        "UX"
       ],
       "contentHtml": null
     },
@@ -1055,34 +1677,6 @@
       "contentHtml": null
     },
     {
-      "id": "ec4a209e1285",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "jean couvreur transforms iconic train emergency hammers into bookends, wall hooks, and candlesticks",
-      "excerpt": "to celebrate the 45th anniversary of the TGV, designer jean couvreur composes new objects using iconic parts salvaged from the train.",
-      "url": "https://www.designboom.com/design/jean-couvreur-iconic-tgv-train-emergency-hammers-bookends-wall-hooks-candlesticks/",
-      "publishedAt": "2026-11-27T22:35:33.000Z",
-      "firstSeen": "2026-11-28T08:09:35.875Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/tgv-re-use-jean-couvreur-objects-train-parts-designboom-700-500x400-22b08q85r918.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "To celebrate the 45th anniversary of the TGV, SNCF invited designer Jean Couvreur to create new objects from salvaged train parts. By leveraging its formal and functional features, Jean Couvreur conceived three distinct creations: bookends that utilize the tool’s weight, a wall hook incorporating its rounded edges, and a candlestick crafted from its handle.",
-        "keywords": [
-          "Jean Couvreur",
-          "train",
-          "bookends",
-          "wall"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "7941aa9ff3a9",
       "sourceId": "marginalian",
       "sourceName": "The Marginalian",
@@ -1155,35 +1749,6 @@
       "contentHtml": null
     },
     {
-      "id": "05eeaa9c3fd8",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "pliavo’s portable piano folds 84 keys accordion-style into a compact block",
-      "excerpt": "an accordion-like system of hinges allows musicians to compress an entire seven-octave keyboard into a block just over 6 inches long.",
-      "url": "https://www.designboom.com/technology/pliavo-folding-piano-84-keys-accordion-style-compact-kickstarter/",
-      "publishedAt": "2026-11-27T20:05:45.000Z",
-      "firstSeen": "2026-11-27T21:30:24.584Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/84-key-foldable-piano-PLIAVO-designboom-700-500x400-22b08q85r657.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Denver-based Pliavo introduces its Fold-and-Go Piano, a portable digital instrument whose 84 keys collapse into a compact bundle small enough to carry inside a backpack. While many compact electronic pianos take the form of flexible silicone mats, here the musician plays across a continuous arrangement of rigid keys with three millimeters of vertical travel.",
-        "keywords": [
-          "Pliavo",
-          "keys",
-          "Piano",
-          "compact"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry",
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "f0de7c4aff74",
       "sourceId": "marginalian",
       "sourceName": "The Marginalian",
@@ -1208,35 +1773,6 @@
       },
       "tags": [
         "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "707c11767f9b",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "aluminum composite shell and bamboo interior define lavvu mobile home unit in armenia",
-      "excerpt": "lavvu introduces a transportable modular home that combines automotive-inspired engineering, panoramic glazing and a carefully crafted interior to create a more flexible way of living close to nature.",
-      "url": "https://www.designboom.com/architecture/aluminum-composite-shell-bamboo-interior-lavvu-mobile-home-unit-armenia-re-buro/",
-      "publishedAt": "2026-11-27T17:15:48.000Z",
-      "firstSeen": "2026-11-27T21:29:24.584Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/lavvu-xl-re-buro-armenia-modular-mobile-home-unit-designboom-700-500x400-22b08q85r439.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Developed and manufactured in Armenia by Re:Büro, LAVVU XL is a transportable modular dwelling that applies automotive manufacturing principles to residential architecture. At the core of the module is a welded steel frame paired with lightweight internal framing, mineral wool insulation, and an aluminum composite exterior shell.",
-        "keywords": [
-          "aluminum composite",
-          "LAVVU",
-          "shell",
-          "Armenia"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "HMI / Mobility",
-        "Product"
       ],
       "contentHtml": null
     },
@@ -1299,34 +1835,6 @@
       "contentHtml": null
     },
     {
-      "id": "c7cb49a9f718",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "a review of midcentury kinetic environments: when artists turned entire rooms into moving machines",
-      "excerpt": "in the 1960s, artists began using motors, elastic structures, and pneumatic systems to transform the spaces we inhabit. The post a review of midcentury kinetic environments: when artists turned entire rooms into moving machines appeared first on designboom | architecture & design magazine .",
-      "url": "https://www.designboom.com/art/review-midcentury-kinetic-environments-artist-rooms-moving-machines/",
-      "publishedAt": "2026-11-27T11:50:12.000Z",
-      "firstSeen": "2026-11-27T21:28:24.585Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/midcentury-kinetic-environments-states-motion-designboom-700-500x400-22b08q85r760.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Throughout the 1950s and 1960s, an international network of artists began to explore the possibilities of kinetic art at the scale of architecture. Over the following decade, some of the most ambitious projects in kinetic art would take the form of environments that visitors could physically enter. Schöffer also developed an animated light wall for the neighboring building.",
-        "keywords": [
-          "kinetic art",
-          "environments",
-          "artists",
-          "light"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "45a0522be609",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -1377,34 +1885,6 @@
       },
       "tags": [
         "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "16fca699b55e",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "singapore’s artscience museum shows design beyond the human realm",
-      "excerpt": "discover how design goes beyond humans to include animals and ecosystems as active collaborators in this expanded exhibition The post singapore’s artscience museum shows design beyond the human realm appeared first on designboom | architecture & design magazine .",
-      "url": "https://www.designboom.com/design/artscience-museum-singapore-more-than-human-exhibition/",
-      "publishedAt": "2026-11-27T11:00:57.000Z",
-      "firstSeen": "2026-11-27T21:27:24.585Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/artscience-museum-singapore-more-than-human-exhibition-designboom700-500x400-22b08q85r712.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "From November 28, 2026, to May 16, 2027, visitors can experience More than Human: Making With the Living World at ArtScience Museum. Building on the original London presentation, the Singapore edition has been significantly expanded and co-curated by ArtScience Museum and the Design Museum, London, with support from the DesignSingapore Council.",
-        "keywords": [
-          "ArtScience Museum",
-          "Singapore",
-          "Human",
-          "Design"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -1545,35 +2025,6 @@
       "tags": [
         "AI",
         "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "6f2298d795a0",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "1960s grand touring car design shapes acte deux’s paris apartment renovation",
-      "excerpt": "inspired by automotive interiors and streamlined bodywork, the 65-square-meter renovation combines lacquered surfaces, polished metal and warm timber to rethink domestic space.",
-      "url": "https://www.designboom.com/architecture/1960s-grand-touring-car-design-acte-deux-renovation-paris-apartment/",
-      "publishedAt": "2026-11-27T08:45:23.000Z",
-      "firstSeen": "2026-11-27T21:26:24.585Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/1960s-grand-touring-car-design-acte-deux-renovation-paris-apartment-designboom-700-500x400-22b08q85r121.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Acte Deux, founded by Johanna Lapray and Hugo L’ahélec, renovates a 65-square-meter apartment in the Paris’s 18th arrondissement, drawing on the streamlined forms and richly appointed interiors of 1960s grand touring cars. Paris-based design studio Acte Deux reorganizes the living spaces into a continuous horizontal sequence.",
-        "keywords": [
-          "Acte Deux",
-          "grand touring",
-          "living spaces",
-          "apartment"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "HMI / Mobility",
-        "Product"
       ],
       "contentHtml": null
     },
@@ -2261,34 +2712,6 @@
       "contentHtml": null
     },
     {
-      "id": "fe20b76d4a35",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Jabez Bartlett channels “brutalist-folk” spirit for debut furniture collection",
-      "excerpt": "The London maker of Milan design week's much-discussed inflatable coffee table has unveiled his debut furniture collection, which includes veiny wax chairs and a rug adorned with cattle tags.",
-      "url": "https://www.dezeen.com/2026/11/26/jabez-bartlett-channels-brutalist-folk-spirit-for-debut-furniture-collection/",
-      "publishedAt": "2026-11-26T06:00:00.000Z",
-      "firstSeen": "2026-11-26T08:40:28.068Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/11/jabez-bartlett-debut-furniture-exhibition-hackney-london_dezeen_2364_col_0-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The London maker of Milan design week's much-discussed inflatable coffee table has unveiled his debut furniture collection, which includes veiny wax chairs and a rug adorned with cattle tags. A circular version followed, and both pieces are part of The Freight Proportioned to the Groove, an exhibition of his debut furniture collection that opens today in Hackney, London.",
-        "keywords": [
-          "furniture collection",
-          "coffee table",
-          "Freight Proportioned",
-          "Milan design"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "756604ab9283",
       "sourceId": "marginalian",
       "sourceName": "The Marginalian",
@@ -2342,64 +2765,6 @@
       "contentHtml": null
     },
     {
-      "id": "ddad6bd46fa1",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "How data centers are driving a US natural-gas boom",
-      "excerpt": "Rising electricity demand is locking in fossil-fuel generation. In May 2025, my colleague David Rotman wrote a feature story describing how AI could keep us dependent on natural gas.",
-      "url": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
-      "publishedAt": "2026-11-25T17:00:00.000Z",
-      "firstSeen": "2026-11-26T08:41:21.139Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_RichlandParishDataCenter.jpg?resize=1200,600",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Sure, it’s technically possible to meet the world’s rising electricity demand with other power sources, including renewables like wind and solar supported by batteries. Just one example: Plans for the Meta data center in Louisiana that David focused on in his story have expanded, and its power needs have too.",
-        "keywords": [
-          "data center",
-          "electricity demand",
-          "power",
-          "solar"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "HMI / Mobility",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "79d027e2e048",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "The Download: AI swamping open records, and firefighting for permafrost",
-      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.",
-      "url": "https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/",
-      "publishedAt": "2026-11-25T13:10:00.000Z",
-      "firstSeen": "2026-11-25T13:47:13.437Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/08/3_HighChair-crop.jpg?w=840",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Over the last few years, venture-backed startups have raised upwards of $100 million to collect data from thousands of agencies and turn it into AI-powered “signals” that help businesses sell to governments. In July 2021, a wildfire burned through a forest on the University of Alaska, Fairbanks campus, stripping away the moss and soil insulating the permafrost below.",
-        "keywords": [
-          "permafrost",
-          "million",
-          "data"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "0d990107490e",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -2422,34 +2787,6 @@
       "tags": [
         "Health",
         "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "fbabe09e11e1",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Meet Laerke Ryom, Patricia Urquiola's pick for the most influential designer of the next 20 years",
-      "excerpt": "Patricia Urquiola has chosen fellow multidisciplinary Laerke Ryom as her pick for Dezeen’s 20x20 project in partnership with Kohler. Here, Ryom discusses her innovative work and how it's still rooted in Danish design traditions.",
-      "url": "https://www.dezeen.com/2026/11/25/laerke-ryom-interview-patricia-urquiola-20x20/",
-      "publishedAt": "2026-11-25T11:00:00.000Z",
-      "firstSeen": "2026-11-25T13:46:19.768Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/11/laerke-ryom-20x20-portrait-sq_dezeen_2364_col_0-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Architect and designer Patricia Urquiola has chosen fellow multidisciplinary Laerke Ryom as her pick for Dezeen’s 20x20 project, in partnership with Kohler. Since graduating from the Royal Academy of Fine Art in Copenhagen's master’s program in furniture and object in 2022, Ryom's tactile designs have continued to evolve, and she has worked with a range of materials and products.",
-        "keywords": [
-          "Laerke Ryom",
-          "Patricia Urquiola",
-          "Royal Academy",
-          "designer"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -2478,36 +2815,6 @@
       },
       "tags": [
         "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "cb4782794f2f",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "AI is straining America’s open records systems",
-      "excerpt": "Startups are mining public data for AI products, while citizens use chatbots to file more requests. In Panton, Vermont, population 660, town clerk Kyle Rowe did it all.",
-      "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-      "publishedAt": "2026-11-25T10:00:00.000Z",
-      "firstSeen": "2026-11-25T10:31:43.551Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/loc-sales2a.jpg?resize=1200,600",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "During morning office hours at the town hall—a wood-frame structure built as a church in 1858—he also fielded public records requests. “I’m happy to answer public records requests from people,” says Rowe, who recently moved into a position at a nearby town. At the same time, AI tools have made it easier for individuals to draft public records requests.",
-        "keywords": [
-          "records requests",
-          "public",
-          "town",
-          "Rowe"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Product",
-        "Tech Industry"
       ],
       "contentHtml": null
     },
@@ -2652,34 +2959,6 @@
       "contentHtml": null
     },
     {
-      "id": "38f3d822d564",
-      "sourceId": "claude",
-      "sourceName": "Claude",
-      "feedUrl": "https://claude.com/resources/articles/rss.xml",
-      "mode": "practice",
-      "title": "Turn artifacts into Mac and Windows apps",
-      "excerpt": "Open the artifacts you use every day like any other app, and let them do more on your computer. Rolling out in beta in Claude for Mac and Windows.",
-      "url": "https://claude.com/resources/articles/install-as-app",
-      "publishedAt": "2026-11-24T19:27:45.000Z",
-      "firstSeen": "2026-11-25T10:32:00.108Z",
-      "thumbnail": "https://claude.com/resources/articles/install-as-app/opengraph-image/og",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Starting today, you can use Claude artifacts to create, run, and share desktop apps. The \"Install as app\" feature is rolling out in beta in Claude for Mac and Windows. When an artifact is installed as a Mac or Windows app, it gets its own icon and opens in its own window instead of inside Claude.",
-        "keywords": [
-          "apps",
-          "Windows",
-          "artifacts",
-          "Mac"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "44f76c8bfa0f",
       "sourceId": "claude",
       "sourceName": "Claude",
@@ -2734,121 +3013,6 @@
         "Product",
         "Tech Industry",
         "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "c7ab3514b5d6",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "An Industrial Designer with Synesthesia Reimagines the Clock",
-      "excerpt": "This Geometry Clock is a self-directed project by industrial designer Mauricio Romano . Romano has synesthesia , \"a phenomenon that causes sensory crossovers,\" according to the Cleveland Clinic.",
-      "url": "https://www.core77.com/posts/145991/An-Industrial-Designer-with-Synesthesia-Reimagines-the-Clock",
-      "publishedAt": null,
-      "firstSeen": "2026-11-24T13:29:57.906Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1857976_lead_400_145991_.png",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "This Geometry Clock is a self-directed project by industrial designer Mauricio Romano. Romano has synesthesia, \"a phenomenon that causes sensory crossovers,\" according to the Cleveland Clinic. Over the centuries there's been variation, but lately, the standard has evolved into two: digital and analog.",
-        "keywords": [
-          "Geometry Clock",
-          "synesthesia",
-          "industrial",
-          "designer"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health",
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "867c3efaf9dc",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "A Water Bottle with a Retractable Stainless Steel Straw",
-      "excerpt": "The Multi is a stainless steel vacuum-insulated water bottle by Australian brand Ever Vessel. While we've seen such products before, the Multi offers something unique: A stainless steel drinking straw that retracts when you put the cap on.",
-      "url": "https://www.core77.com/posts/145989/A-Water-Bottle-with-a-Retractable-Stainless-Steel-Straw",
-      "publishedAt": null,
-      "firstSeen": "2026-11-24T13:28:57.906Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1857941_lead_400_145989_.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The Multi is a stainless steel vacuum-insulated water bottle by Australian brand Ever Vessel. While we've seen such products before, the Multi offers something unique: A stainless steel drinking straw that retracts when you put the cap on. The benefit of stainless steel over say, a plastic flip-out spout, is that you're not drinking through plastic.",
-        "keywords": [
-          "stainless steel",
-          "straw",
-          "water",
-          "Multi"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "ae44fcf6983a",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "New Chinese SUV has a Disappearing Steering Wheel",
-      "excerpt": "Fang Cheng Bao is a subsidiary of Chinese automaker BYD, something like what GMC is to General Motors. This month they released their flagship Tai 9 , a six-seat luxury plug-in hybrid SUV.",
-      "url": "https://www.core77.com/posts/145987/New-Chinese-SUV-has-a-Disappearing-Steering-Wheel",
-      "publishedAt": null,
-      "firstSeen": "2026-11-24T13:27:57.906Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1857921_lead_400_145987_.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Fang Cheng Bao is a subsidiary of Chinese automaker BYD, something like what GMC is to General Motors. This month they released their flagship Tai 9, a six-seat luxury plug-in hybrid SUV. The feat would've been impossible to accomplish with a conventional steering wheel, whose pesky steering column would be in the way.",
-        "keywords": [
-          "steering wheel",
-          "Fang Cheng",
-          "Bao",
-          "SUV"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "5ece1567bced",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "The Download: AI’s gas power boom and a consciousness reality check",
-      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.",
-      "url": "https://www.technologyreview.com/2026/11/24/1149669/the-download-data-centers-gas-ai-consciousness/",
-      "publishedAt": "2026-11-24T13:10:00.000Z",
-      "firstSeen": "2026-11-24T13:32:10.339Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2024/06/MIT_Gamification_Badges-thumb.png?w=840",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Some developers won’t wait and are instead building their own off-grid gas power plants to fuel the AI boom. As of October 2026, developers had announced plans for more than 100 such gas power plants at data centers in the US. Find out how the push for gas power could shape the grid—and the climate—for decades.",
-        "keywords": [
-          "gas power",
-          "climate",
-          "grid",
-          "Find"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Speculative",
-        "Tech Industry"
       ],
       "contentHtml": null
     },
@@ -2909,31 +3073,30 @@
       "contentHtml": null
     },
     {
-      "id": "9f04eb00d9b2",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "Data centers are getting their own natural gas power plants",
-      "excerpt": "The numbers behind the off-grid gas power boom. One of the biggest roadblocks to starting up a data center is getting approval to connect to the electric grid—a wait that could last as long as a decade.",
-      "url": "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/",
-      "publishedAt": "2026-11-24T11:00:00.000Z",
-      "firstSeen": "2026-11-24T13:31:10.339Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/AP25350020551834.jpg?resize=1200,600",
+      "id": "38f3d822d564",
+      "sourceId": "claude",
+      "sourceName": "Claude",
+      "feedUrl": "https://claude.com/resources/articles/rss.xml",
+      "mode": "practice",
+      "title": "Turn artifacts into Mac and Windows apps",
+      "excerpt": "Open the artifacts you use every day like any other app, and let them do more on your computer. Rolling out in beta in Claude for Mac and Windows.",
+      "url": "https://claude.com/resources/articles/install-as-app",
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "firstSeen": "2026-11-25T10:32:00.108Z",
+      "thumbnail": "https://claude.com/resources/articles/install-as-app/opengraph-image/og",
       "extractionStatus": "full",
       "digest": {
-        "brief": "Some developers aren’t willing to wait and are instead opting to build their own off-grid, or behind-the-meter, gas power plants to fuel the AI boom. As of October 2026, data center developers have announced plans for more than 100 behind-the-meter gas power plants at facilities in the US, according to data from Cleanview, a market intelligence company.",
+        "brief": "Starting today, you can use Claude artifacts to create, run, and share desktop apps. The \"Install as app\" feature is rolling out in beta in Claude for Mac and Windows. When an artifact is installed as a Mac or Windows app, it gets its own icon and opens in its own window instead of inside Claude.",
         "keywords": [
-          "power plants",
-          "behind-the-meter gas",
-          "data center",
-          "grid"
+          "apps",
+          "Windows",
+          "artifacts",
+          "Mac"
         ],
         "by": "extract"
       },
       "tags": [
-        "AI",
-        "Tech Industry"
+        "AI"
       ],
       "contentHtml": null
     },
@@ -2962,34 +3125,6 @@
       },
       "tags": [
         "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "7f47a4932182",
-      "sourceId": "claude",
-      "sourceName": "Claude",
-      "feedUrl": "https://claude.com/resources/articles/rss.xml",
-      "mode": "practice",
-      "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
-      "excerpt": "Enterprise Frontier Safeguards is now in public beta, providing detection of sophisticated misuse while remaining compatible with zero data retention.",
-      "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
-      "publishedAt": "2026-11-23T18:02:38.000Z",
-      "firstSeen": "2026-11-24T12:26:43.955Z",
-      "thumbnail": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards/opengraph-image/og",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Over the past few months, we've been developing Enterprise Frontier Safeguards (EFS) for our business customers. EFS provides state-of-the-art detection of sophisticated misuse, while remaining compatible with zero data retention (ZDR): neither Anthropic nor any cloud providers retain enterprises' data.",
-        "keywords": [
-          "neither Anthropic",
-          "data",
-          "EFS",
-          "cloud"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI"
       ],
       "contentHtml": null
     },
@@ -3568,32 +3703,6 @@
       "contentHtml": null
     },
     {
-      "id": "4070f8bb4cb8",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://aeon.co/feed.rss",
-      "mode": "deep",
-      "title": "Dreams of birds",
-      "excerpt": "When bird populations decline, certain songs may be lost forever. One physicist’s mission is to revive lost melodies - by Aeon Video Watch on Aeon.",
-      "url": "https://aeon.co/videos/a-physicists-audacious-plan-to-teach-birds-long-lost-songs",
-      "publishedAt": "2026-11-18T11:01:00.000Z",
-      "firstSeen": "2026-11-24T13:06:13.212Z",
-      "thumbnail": "https://images.aeonmedia.co/images/f6569bab-ec9d-4c43-b83d-aba8d9e34b4d/dreams-of-birds-cover.jpg?width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The Argentine physicist Gabriel Mindlin has spent much of his career researching how birds learn to sing. As in other songbirds, the male’s song is not innate but passed down from adult males to younger ones, who sing it throughout their lives to guard territory and find a mate. In this short documentary, the Argentine director Martín Benchimol chronicles Mindlin’s latest breakthrough.",
-        "keywords": [
-          "birds",
-          "Mindlin"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "f90fbc52dc42",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3618,34 +3727,6 @@
       },
       "tags": [
         "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "78c2a2ff32f4",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://aeon.co/feed.rss",
-      "mode": "deep",
-      "title": "Catwalks and crackdowns",
-      "excerpt": "Women in Tehran are changing society by dressing as they choose, in numbers too large to stop. This is the ‘art of presence’ - by Parisa Khoshnami Read on Aeon.",
-      "url": "https://aeon.co/essays/its-not-political-the-young-fashionistas-of-tehran",
-      "publishedAt": "2026-11-17T11:00:00.000Z",
-      "firstSeen": "2026-11-24T13:05:13.212Z",
-      "thumbnail": "https://images.aeonmedia.co/images/aadc8bad-88e2-4670-bc0a-b6a8c5190408/essay-gettyimages-2294390691.jpg?width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In December 2017, Vida Movahed, a woman in her 30s, climbed onto a utility box on Enghelab Street in Tehran, took off her white headscarf and held it up on a stick. Unlike the women on the boxes, she was not an activist: aged 22, a Kurdish woman visiting from Saqqez, a city 600 km west of Tehran, she’d been stopped because her loose headscarf was not covering enough of her hair.",
-        "keywords": [
-          "Enghelab Street",
-          "woman",
-          "Tehran",
-          "women"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
       ],
       "contentHtml": null
     },
@@ -3702,59 +3783,6 @@
       },
       "tags": [
         "AI"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "603f8d4bfc5d",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Against the tide",
-      "excerpt": "After a breakup, Gill contemplates a new, off-grid life on a remote Scottish island. Will the community accept her? - Directed by Giulia Candussi Watch on Psyche.",
-      "url": "https://psyche.co/videos/the-trade-offs-of-life-in-a-remote-off-the-grid-island-community",
-      "publishedAt": "2026-11-16T11:01:00.000Z",
-      "firstSeen": "2026-11-24T13:07:19.139Z",
-      "thumbnail": "https://images.aeonmedia.co/images/a7b05d5c-274d-40f6-a72b-292053d695c3/against-the-tide-landscape-2v2.jpg?top=21&left=0&cropWidth=2000&cropHeight=1125&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "On the small Scottish island of Erraid, members of an off-the-grid community seek to live as close to nature as possible, pursuing a sustainable alternative to the consumerism of the outside world. Against the Tide follows a woman named Gill who decided to upend her life after a relationship breakup, and ‘risk the unknown’ by moving to the island.",
-        "keywords": [
-          "Tide"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "2c4436e42a64",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "After Ma and Pa",
-      "excerpt": "My parents were gone, yet I held on to their apartment. Could I honour the past and learn to let go? - by Susan Hornik Read on Psyche.",
-      "url": "https://psyche.co/turning-points/after-my-parents-died-why-did-i-hold-on-to-their-home",
-      "publishedAt": "2026-11-16T11:00:00.000Z",
-      "firstSeen": "2026-11-24T13:06:19.139Z",
-      "thumbnail": "https://images.aeonmedia.co/images/a1263f8c-7299-4f63-a96c-da13673ae769/test-collage-v2-.jpg?top=156&left=0&cropWidth=2992&cropHeight=1683&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Last year, I sold my parents’ co-op apartment in Queens, after holding on to it for two decades and paying the monthly maintenance fees – even though I lived 2,500 miles away in Los Angeles. The locals tell me el restaurante is across the road, so I start the car back up, go to the worn Stop sign, then move behind a large truck, thinking the driver is about to make what they call a retorno, or U-turn.",
-        "keywords": [
-          "Los Angeles",
-          "parents",
-          "car",
-          "large"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
       ],
       "contentHtml": null
     },
@@ -4594,34 +4622,6 @@
       "contentHtml": null
     },
     {
-      "id": "2a7a3f7ddf02",
-      "sourceId": "noema",
-      "sourceName": "Noema",
-      "feedUrl": "https://www.noemamag.com/feed/",
-      "mode": "deep",
-      "title": "The Sediment Of Culture Shapes Political Order",
-      "excerpt": "The post The Sediment Of Culture Shapes Political Order appeared first on NOEMA . Governing systems are effective when power, ideology and deep culture are aligned. Nathan Gardels is the editor-in-chief of Noema Magazine.",
-      "url": "https://www.noemamag.com/the-sediment-of-culture-shapes-political-order",
-      "publishedAt": "2026-10-30T16:53:38.000Z",
-      "firstSeen": "2026-11-24T13:03:41.278Z",
-      "thumbnail": "https://noemamag.imgix.net/2026/10/Feature_Color_V1-scaled.jpg?fm=pjpg&amp;ixlib=php-3.3.1&amp;s=1988f2d3c685d7572b672b20bbcff77f",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In his note to Noema, Gay makes explicit what I only implied: To the extent China’s determined continuity clogs corrective feedback loops, a policy ordained by the Party can go off in the wrong direction for a very long time, causing damage not easily repaired. Gay expanded on this useful frame elsewhere in an essay titled, “Power, Ideology And Culture: The Sediment Beneath Politics.”",
-        "keywords": [
-          "corrective feedback",
-          "Culture",
-          "Sediment",
-          "China"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "fef6bfb8093d",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -4823,35 +4823,6 @@
       },
       "tags": [
         "Product",
-        "Tech Industry",
-        "HMI / Mobility"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "989086904a53",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/technology/feed/",
-      "mode": "inspiration",
-      "title": "Tuesday Labs debuts \"droid butler\" Voxel",
-      "excerpt": "New York technology company Tuesday Labs has debuted its first semi-autonomous robot Voxel Series-1, designed to help with household chores and to avoid the appearance of an \"uncanny valley\" humanoid robot.",
-      "url": "https://www.dezeen.com/2026/10/22/tuesday-labs-voxel-series-1/",
-      "publishedAt": "2026-10-22T17:24:56.000Z",
-      "firstSeen": "2026-11-24T13:00:48.949Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/10/tuesday-labs-voxel-robot_dezeen_2364_sq-1-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "New York technology company Tuesday Labs has debuted its first semi-autonomous robot Voxel Series-1, designed to help with household chores and to avoid the appearance of an \"uncanny valley\" humanoid robot. Tuesday Labs founder Rosalind Shinkle told Dezeen that initial designs were informed by home objects such as lamps, chairs and briefcases.",
-        "keywords": [
-          "Tuesday Labs",
-          "Voxel Series-1",
-          "humanoid robot",
-          "household chores"
-        ],
-        "by": "extract"
-      },
-      "tags": [
         "Tech Industry",
         "HMI / Mobility"
       ],
