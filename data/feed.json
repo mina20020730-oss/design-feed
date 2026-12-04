@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T08:06:48.996Z",
+  "updated": "2026-12-04T21:04:09.163Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,839 @@
   "public": true,
   "items": [
     {
+      "id": "8973084029a3",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "Core77 Weekly Roundup (11-30-26 to 12-4-26)",
+      "excerpt": "Here's what we looked at this week: From Germany, a Tool Vest rather than a tool belt. The shade of a tree, in sheet form. Polus Group's Slit-Cool was designed to keep construction workers cool.",
+      "url": "https://www.core77.com/posts/146039/Core77-Weekly-Roundup-11-30-26-to-12-4-26",
+      "publishedAt": null,
+      "firstSeen": "2026-12-04T21:01:54.569Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858573_lead_400_146039_.jpg",
+      "extractionStatus": "no-digest",
+      "tags": [
+        "Product"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "4439605f6831",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "Fugat: A Cargo Bike That Breaks Down Into a Rolling Suitcase",
+      "excerpt": "German company Fold makes a cargo bike that folds in half for storage. Spanish industrial designer Nuño González Rebaque set a slightly different goal for himself: Design a cargo bike that can break down into a piece of rolling luggage.",
+      "url": "https://www.core77.com/posts/146084/Fugat-A-Cargo-Bike-That-Breaks-Down-Into-a-Rolling-Suitcase",
+      "publishedAt": null,
+      "firstSeen": "2026-12-04T21:00:54.569Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1859210_lead_400_146084_.jpg",
+      "extractionStatus": "excerpt-only",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "German company Fold makes a cargo bike that folds in half for storage. Spanish industrial designer Nuño González Rebaque set a slightly different goal for himself: Design a cargo bike that can break down into a piece of rolling luggage. The Milan-based designer has launched an Italian startup to get it into production.",
+        "keywords": [
+          "cargo bike",
+          "rolling"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "905e7398baa3",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
+      "excerpt": "Omnifixo is a \"third hand\" system, like the \"helping hands\" many of us use for soldering. It was designed by Swedish mechanical engineer Johann Zita.",
+      "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
+      "publishedAt": null,
+      "firstSeen": "2026-12-04T20:59:54.569Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1859187_lead_400_146083_.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Omnifixo is a \"third hand\" system, like the \"helping hands\" many of us use for soldering. \"The original product was born out of frustration with current offerings,\" Zita writes, \"and was originally only made for private use in my home makerspace. The second is that each individual set of third hands can be placed anywhere along the included steel plate.",
+        "keywords": [
+          "helping hands",
+          "plate",
+          "third",
+          "Zita"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "89d2a35976f4",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The Verge’s 2026 holiday gift guide",
+      "excerpt": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though.",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "publishedAt": "2026-12-04T19:27:07.000Z",
+      "firstSeen": "2026-12-04T21:01:53.332Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Existentialism aside, the Cricut StickerPix offers a new way to play with photos, providing you with everything you need to turn any picture into a pro-quality print or sticker. The cordless, adjustable iron makes the perfect gift for your favorite DIYer, especially since it features customizable presets for virtually any job.",
+        "keywords": [
+          "perfect gift",
+          "offers",
+          "pro",
+          "customizable"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "4e02ed2490cf",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "excerpt": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\"",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "publishedAt": "2026-12-04T18:45:03.000Z",
+      "firstSeen": "2026-12-04T21:00:53.333Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang — for now. Friday morning, after Huang’s two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been “nothing criminal, certainly.” Trump seems to understand that his own fate — and much of his fortune — is tied to Huang’s.",
+        "keywords": [
+          "Donald Trump",
+          "Huang",
+          "Nvidia",
+          "Jensen"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "3e70e1b89d61",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Objects of Common Interest places sculptural \"phenomena\" in Miami Design District",
+      "excerpt": "Objects of Common Interest has created a series of resin-and-stone public works for the yearly Miami Design District commission for the city's art week.",
+      "url": "https://www.dezeen.com/2026/12/04/objects-of-common-interest-miami-design-district-sculptures/",
+      "publishedAt": "2026-12-04T18:00:00.000Z",
+      "firstSeen": "2026-12-04T21:02:55.040Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/objects-of-common-interest-miami-design-district_dezeen_2364_sq-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Design studio Objects of Common Interest has created a series of resin-and-stone public works for the yearly Miami Design District commission during the city's art week. Called Out of This World – A Field of Conditions, the installation features six sculptures spread along the pedestrianised zone of the district, which is lined with numerous luxury shops, trees and plazas.",
+        "keywords": [
+          "Design District",
+          "Common Interest",
+          "Miami",
+          "art week"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "7883b7df236b",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+      "excerpt": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30 […].",
+      "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+      "publishedAt": "2026-12-04T17:53:03.000Z",
+      "firstSeen": "2026-12-04T20:59:53.334Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268737_AirPods_5_AKrales_0125.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. Normally, we wouldn’t recommend picking up the base AirPods 5 over the higher-end model that comes with a wireless charging case and swipe-based volume controls for $149. AirPods being AirPods, half the appeal still lies in their attractive ecosystem tricks and the way they seamlessly integrate with other Apple products.",
+        "keywords": [
+          "AirPods",
+          "Apple"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "05aa7a2074be",
+      "sourceId": "noema",
+      "sourceName": "Noema",
+      "feedUrl": "https://www.noemamag.com/feed/",
+      "mode": "deep",
+      "title": "The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel",
+      "excerpt": "The post The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel appeared first on NOEMA . Nathan Gardels is the editor-in-chief of Noema Magazine. He is also the co-founder of and a senior adviser to the Berggruen Institute.",
+      "url": "https://www.noemamag.com/the-2026-berggruen-philosophy-prize-goes-to-thomas-nagel",
+      "publishedAt": "2026-12-04T16:50:41.000Z",
+      "firstSeen": "2026-12-04T21:03:30.041Z",
+      "thumbnail": "https://noemamag.imgix.net/2026/12/2026Prize_NG.jpg?fm=pjpg&amp;ixlib=php-3.3.1&amp;s=b34a35cdf8afabe91c0b875a79bc98f3",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "Nagel doubted that unique subjective experience, or qualia, could be sufficiently explained by the objective laws of physical science looking in from the outside. One signal counterpoint to Nagel’s “natural teleology” is the idea of “neural Darwinism” propounded by the neuroscientist Gerald Edelman, who was awarded the Nobel Prize in 1972 for biology and physiology.",
+        "keywords": [
+          "natural teleology",
+          "Nagel",
+          "Prize",
+          "idea"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "9ce333282800",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "sumakshi singh builds architecture from thread and lace for art basel miami beach",
+      "excerpt": "the indian artist transforms brickwork, ornamental staircases, and even beams of sunlight into translucent sculptures of embroidered thread.",
+      "url": "https://www.designboom.com/art/sumakshi-singh-architecture-thread-lace-art-basel-miami-beach/",
+      "publishedAt": "2026-12-04T16:03:32.000Z",
+      "firstSeen": "2026-12-04T21:02:58.863Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/subodh-kerkar-lace-weaving-art-basel-miami-beach-2026-designboom-700-500x400-22b08q85r093.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "At Art Basel Miami Beach 2026, Indian artist Sumakshi Singh reconstructs fragments of demolished architecture with little more than thread and lace. Much of Sumakshi Singh’s work traces the architecture of her ancestral home at 33 Link Road in New Delhi. At Art Basel Miami Beach, a spiral staircase curls through the air without its steps, its ornamental railing articulated entirely in thread.",
+        "keywords": [
+          "Miami Beach",
+          "Sumakshi Singh",
+          "Art Basel",
+          "architecture"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "b3b3c9618e2f",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Sonos adds iPhone home screen widgets to its iOS app",
+      "excerpt": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app.",
+      "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+      "publishedAt": "2026-12-04T16:00:12.000Z",
+      "firstSeen": "2026-12-04T20:58:53.334Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/sonos.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "After adding support for iOS’ Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget starts playing music you’ve recently enjoyed with a single tap, while Sonos Favorites plays tracks at the top of your Sonos Favorites list.",
+        "keywords": [
+          "Sonos Favorites",
+          "home screen",
+          "single tap",
+          "widgets"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "9ddae4b85f3a",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
+      "excerpt": "Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a level of appreciation that only seems to have grown over time.",
+      "url": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "firstSeen": "2026-12-04T20:57:53.334Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ray_Gunn_n_01_38_38_00.png?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Ray Gunn is set in a bustling retrofuturistic city, one full of flying cars, jetpacks, and aliens, but also black-and-white televisions and video phones with rotary dials. Aliens are clear second-class citizens — one of Ray’s first cases involves forged immigration papers — and this factors into much of the unnamed city’s criminal underworld and, in turn, the larger mystery at the core of the film.",
+        "keywords": [
+          "Ray Gunn",
+          "flying cars",
+          "aliens",
+          "full"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "8b1e7a7a2f3c",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Iris van Herpen creates sculpture informed by phytoplankton for Maison Perrier-Jouët at Design Miami",
+      "excerpt": "Dutch fashion designer Iris van Herpen has partnered with Champagne house Maison Perrier-Jouët to present an aerial sculpture based on ocean-dwelling phytoplankton blooms, as seen in this exclusive video produced by Dezeen.",
+      "url": "https://www.dezeen.com/2026/12/04/iris-van-herpen-perrier-jouet-design-miami/",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "firstSeen": "2026-12-04T21:01:55.040Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/sq_1-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Dutch fashion designer Iris van Herpen has partnered with Champagne house Maison Perrier-Jouët to present an aerial sculpture based on ocean-dwelling phytoplankton blooms, as seen in this exclusive video produced by Dezeen. Van Herpen hopes fair visitors will observe the piece as a way to celebrate the creative power of the ocean, while preserving our responsibility to protect it.",
+        "keywords": [
+          "van Herpen",
+          "Maison Perrier-Jou",
+          "phytoplankton blooms",
+          "sculpture"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "e6e5063bc333",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Jensen Huang’s testimony does not compute",
+      "excerpt": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse.",
+      "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+      "publishedAt": "2026-12-04T15:03:43.000Z",
+      "firstSeen": "2026-12-04T20:56:53.334Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/VRG_VST_120426_Site.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "On The Vergecast: chip smuggling, Elvis being alive, and everything else facing the CEO of Nvidia going forward. On this episode of The Vergecast, Nilay and David talk through Huang’s Thursday hearing — what we learned, what we didn’t, and what this remarkably bipartisan approach means going forward.",
+        "keywords": [
+          "else facing",
+          "chip smuggling",
+          "Huang",
+          "Vergecast"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "dfd832859d79",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
+      "excerpt": "Many of our favorite gadgets are back to full price now that Black Friday and Cyber Monday are behind us, but thankfully, that’s not the case with Google’s latest smartwatch.",
+      "url": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale",
+      "publishedAt": "2026-12-04T15:01:58.000Z",
+      "firstSeen": "2026-12-04T20:55:53.334Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/googlepixelwatch5vergedeals.png?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Many of our favorite gadgets are back to full price now that Black Friday and Cyber Monday are behind us, but thankfully, that’s not the case with Google’s latest smartwatch. The 41mm, GPS-enabled Google Pixel Watch 5 is still going for $284. Like its predecessor, the Pixel Watch 5 charges quickly, with the larger 45mm model lasting between 36 and 40 hours on a single charge in our testing.",
+        "keywords": [
+          "Pixel Watch",
+          "Black Friday",
+          "single charge",
+          "Google"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "6a687286a25e",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "bjarke ingels group wins competition to design new sant’anselmo church in rome",
+      "excerpt": "the 980-square-meter proposal brings together a central octagonal worship space, a parish center, and a public park in southern rome.",
+      "url": "https://www.designboom.com/architecture/bjarke-ingels-group-big-competition-new-santanselmo-church-rome-b15a-architettura/",
+      "publishedAt": "2026-12-04T15:00:54.000Z",
+      "firstSeen": "2026-12-04T21:01:58.863Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/bjarke-ingels-group-big-competition-new-santanselmo-church-rome-b15a-architettura-designboom-700-500x400-22b08q85r450.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "BIG (Bjarke Ingels Group) and b15a architettura win the competition to design Sant’Anselmo Church and Parish Center in Cecchignola, southern Rome, Italy. Developed with artist Andrea Mastrovito and engineering firm Manens, the 980-square-meter proposal reinterprets the traditional cross-shaped church through a timber roof structure that generates both the building’s geometry and its central octagonal worship space.",
+        "keywords": [
+          "Bjarke Ingels",
+          "worship space",
+          "Parish Center",
+          "central octagonal"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "867a899a5f85",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The Kindle is finally a great gadget",
+      "excerpt": "I don't think I've ever described a Kindle as an impressive piece of hardware. Come to think of it, I'm not sure I've ever really described a Kindle at all. What is there to say?",
+      "url": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
+      "publishedAt": "2026-12-04T14:00:00.000Z",
+      "firstSeen": "2026-12-04T20:54:53.334Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0031.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry",
+        "Product"
+      ],
+      "digest": {
+        "brief": "The base Kindle is very good, but it’s now too expensive to feel like a deal, and if you’re going to get it, you should spring for the aluminum one. The 2024 model is technically slightly thicker and slightly heavier (unless you get the new one in aluminum, which adds about an ounce to the weight), but I don’t notice the difference in either case, even after long reading sessions.",
+        "keywords": [
+          "Kindle",
+          "aluminum",
+          "slightly",
+          "reading"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "e4ba90862f68",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Nine illuminating lighting designs on Dezeen Showroom",
+      "excerpt": "From Christmas tree lights to lamps with removable elements, the following lighting designs have recently been covered on our Showroom section.",
+      "url": "https://www.dezeen.com/2026/12/04/illuminating-lighting-designs-dezeen-showroom/",
+      "publishedAt": "2026-12-04T14:00:00.000Z",
+      "firstSeen": "2026-12-04T21:00:55.040Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/11/marset-fragile-lighting-showroom_dezeen_2364_col_0-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "From Christmas tree lights to lamps with removable elements, the following lighting designs have recently been covered on our Showroom section. Dezeen Showroom publishes many different varieties of lighting, including table, wall, pendant, and rechargeable lights, as well as broader lighting systems.",
+        "keywords": [
+          "lighting designs",
+          "Dezeen Showroom",
+          "Christmas tree",
+          "lights"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "3acae8b22898",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "excerpt": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November.",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "publishedAt": "2026-12-04T13:57:34.000Z",
+      "firstSeen": "2026-12-04T20:53:53.334Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using “automated AI tools,” and users who have had their information exposed have been directly contacted.",
+        "keywords": [
+          "contact information",
+          "DoorDash",
+          "systems",
+          "accessed"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "991c0bb33808",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.",
+      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "publishedAt": "2026-12-04T13:10:00.000Z",
+      "firstSeen": "2026-12-04T21:03:40.242Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/04/FD3C0ADB-581A-4E96-8A81-E339F9F312B5.jpg?w=840",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. A DARPA program aims to solve it with an air-breathing electric engine, which would use the thin air around it as propellant. Lately, Anthropic seems to be making a similar statement to the drug industry.",
+        "keywords": [
+          "air-breathing",
+          "drug",
+          "industry"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "00c98b283c43",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Valve’s canceled indie showcase has left some developers scrambling",
+      "excerpt": "Sebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty's Adventure.",
+      "url": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
+      "publishedAt": "2026-12-04T13:00:00.000Z",
+      "firstSeen": "2026-12-04T20:52:53.334Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_b932bafa13abb017ca4f82191ab5e56e0377e078.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Sebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty’s Adventure. In its blog post about the February 2027 Next Fest cancellation, Valve acknowledged a “recent substantial increase in games” — an issue that has already caused indie developers to miss planned launch dates because Steam’s review queue is so backed up.",
+        "keywords": [
+          "indie developers",
+          "Fest cancellation",
+          "making games",
+          "Valve"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "c7742bbc73e7",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "when a rolls-royce becomes a canvas: gumball 3000 foundation’s vehicles for change 2026",
+      "excerpt": "thirty-four artists including felipe pantone, kelly anna, and pascal möhlmann transform salvaged car parts into artworks for this charity auction in london.",
+      "url": "https://www.designboom.com/art/rolls-royce-becomes-canvas-gumball-3000-foundation-vehicles-for-change-2026/",
+      "publishedAt": "2026-12-04T11:50:00.000Z",
+      "firstSeen": "2026-12-04T21:00:58.863Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/vehicles-for-change-26-designboom-700-GIF-500x400-22b08q85r858.gif",
+      "extractionStatus": "full",
+      "tags": [
+        "HMI / Mobility",
+        "Product"
+      ],
+      "digest": {
+        "brief": "At Vehicles for Change 2026, canvases take a back seat to exhaust pipes, hoods, and carburetors. With artists such as Pascal Möhlmann, Kelly Anna, and Felipe Pantone participating, the profits from the sales, facilitated by the auction platform 4bysix, will go toward the Gumball 3000 Foundation’s youth outreach initiatives.",
+        "keywords": [
+          "Kelly Anna",
+          "Vehicles",
+          "Change",
+          "Gumball"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "dcf381d262ac",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "robotics, mobility, and spatial design find common ground at hongik university’s graduation exhibition",
+      "excerpt": "the 2026 industrial design graduation exhibition at seoul’s hongik university puts coexistence in reach, featuring everyday objects, vehicles, and living environments built on shared understanding between humans, society, and nature.",
+      "url": "https://www.designboom.com/design/hongik-university-design-graduation-exhibition/",
+      "publishedAt": "2026-12-04T11:00:20.000Z",
+      "firstSeen": "2026-12-04T20:59:58.863Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/hongik-university_designboom_700--500x400-22b08q85r917.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product",
+        "AI",
+        "HMI / Mobility"
+      ],
+      "digest": {
+        "brief": "The Department of Industrial Design at Seoul-based Hongik University grounds its annual Graduation Exhibition under the theme COEXIST. Translating these evolving connections into tangible objects and systems across robotics, mobility, AR, and spatial design, the graduating students point toward a future where industrial design measures success not by visual spectacle, but by how well things live alongside us.",
+        "keywords": [
+          "spatial design",
+          "Graduation Exhibition",
+          "Hongik University",
+          "robotics"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "a0daaa8b0a63",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://aeon.co/feed.rss",
+      "mode": "deep",
+      "title": "When I vanished",
+      "excerpt": "A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed - by Webb Wright Read on Aeon.",
+      "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
+      "publishedAt": "2026-12-04T11:00:00.000Z",
+      "firstSeen": "2026-12-04T21:03:15.408Z",
+      "thumbnail": "https://images.aeonmedia.co/images/cd03847d-2315-482e-878e-94207b1e5bf7/essay-nn11525145.jpg?width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "Within minutes, the whole system would be engulfed in an electrical firestorm, and I would succumb to a full-blown grand mal seizure, the kind that involves generalised convulsions and a loss of consciousness. In Metzinger’s view, altered states – regarded for so long by mainstream science as deviations from a healthy baseline – are crucial if we are to build a more complete picture of the human mind.",
+        "keywords": [
+          "altered states",
+          "Metzinger",
+          "consciousness",
+          "seizure"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "baafa5bbf6ab",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "How the ‘surreal’ was drained of its radical potential",
+      "excerpt": "A century after Surrealism’s revolutionary origins, the word has come to mean nearly the opposite of what it used to - by Brittany Rosemary Jones Read on Psyche.",
+      "url": "https://psyche.co/ideas/how-the-surreal-was-drained-of-its-radical-potential",
+      "publishedAt": "2026-12-04T11:00:00.000Z",
+      "firstSeen": "2026-12-04T21:03:16.577Z",
+      "thumbnail": "https://images.aeonmedia.co/images/82c6ead4-4121-401b-9826-c42967f268ac/sz-parade-gettyimages-1136637479.jpg?top=131&left=0&cropWidth=2512&cropHeight=1413&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "tags": [
+        "Health"
+      ],
+      "digest": {
+        "brief": "As an art historian specialising in Surrealism, my ears prick up whenever I hear the term ‘surreal’ invoked in everyday language. In usages like this one, the word ‘surreal’ is used to describe real-life events that are so unexpected or surprising that they feel unreal. The word ‘surreal’ was coined in 1917 by the French playwright and poet Guillaume Apollinaire.",
+        "keywords": [
+          "surreal",
+          "word",
+          "Surrealism",
+          "term"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "9166d0b5e8ef",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "OMA designs yeonhoji media art gallery around former reservoir in south korea",
+      "excerpt": "a 10-meter screen cylinder offers three exhibition modes, shifting between full digital immersion and uninterrupted views of the surrounding landscape.",
+      "url": "https://www.designboom.com/architecture/oma-yeonhoji-media-art-gallery-former-reservoir-south-korea-chris-van-duijn/",
+      "publishedAt": "2026-12-04T10:40:17.000Z",
+      "firstSeen": "2026-12-04T20:58:58.863Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/oma-yeonhoji-media-art-gallery-former-reservoir-south-korea-chris-van-duijn-designboom-700-500x400-22b08q85r306.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "OMA, led by partner Chris van Duijn, unveils the design for Yeonhoji Media Art Gallery in Daegu, South Korea, a project in which the team uses the landscape as an active part of the exhibition experience. Located beside a former agricultural reservoir, the architects reconsider the relationship between digital installations and their physical setting, allowing the surroundings to enter the space.",
+        "keywords": [
+          "Yeonhoji Media",
+          "Art Gallery",
+          "agricultural reservoir",
+          "South Korea"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "d87d6037f642",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Is Aqua Splash the right colour of the year?",
+      "excerpt": "It's the moment in the design calendar that people love to hate: the Pantone colour of the year. Is this year's pick strangely apt? The post Is Aqua Splash the right colour of the year? appeared first on Dezeen .",
+      "url": "https://www.dezeen.com/2026/12/04/pantone-aqua-splash-london-museum-kanal-brussels-dezeen-weekly/",
+      "publishedAt": "2026-12-04T10:30:00.000Z",
+      "firstSeen": "2026-12-04T20:59:55.040Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/dezeen-weekly-podcast-4-december-2026-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "In this week's episode, Nat Barker, Jennifer Hahn and Tom Ravenscroft discuss Pantone selecting Aqua Splash as its 2027 colour of the year. After that, they consider two major museum openings in converted historic buildings: the London Museum in Smithfield Market and Kanal in Brussels' former Citroën Garage.",
+        "keywords": [
+          "Aqua Splash",
+          "London Museum",
+          "colour",
+          "episode"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "81df4b47cf7a",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "excerpt": "Pfizer says AI is already affecting \"every\" part of the drug development process. In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.”",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "publishedAt": "2026-12-04T10:00:00.000Z",
+      "firstSeen": "2026-12-04T21:02:40.242Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg?resize=1200,600",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry.",
+        "keywords": [
+          "drug",
+          "cargo ship",
+          "industry"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "1d0781313883",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "excerpt": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. To combat drag from Earth’s wispy atmosphere, companies are working on ways to collect that air as a perpetual propellant.",
+      "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+      "publishedAt": "2026-12-04T10:00:00.000Z",
+      "firstSeen": "2026-12-04T21:01:40.242Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Redwires-SabreSat.jpg?resize=1200,600",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Most satellites occupy low Earth orbit, or LEO, which extends from 100 to 2,000 kilometers. Air-breathing electric propulsion could remove this limitation by scooping up the thin air in very low Earth orbit and using the nitrogen and oxygen there as propellant.",
+        "keywords": [
+          "Earth orbit",
+          "Air-breathing electric",
+          "thin air",
+          "propulsion"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "e6e6ce0d74f3",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Zohran Mamdani hires Mona Chalabi as first artist-in-residence for New York mayor's office",
+      "excerpt": "Illustrator and Pulitzer Prize-winning data journalist Mona Chalabi has been named artist-in-residence for the office of New York mayor Zohran Mamdani, where she will help to visualise the city's affordability crisis as public art.",
+      "url": "https://www.dezeen.com/2026/12/04/zohran-mamdani-mona-chalabi-artist-in-residence/",
+      "publishedAt": "2026-12-04T09:00:00.000Z",
+      "firstSeen": "2026-12-04T20:58:55.040Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/mona-chalabi-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Illustrator and Pulitzer Prize-winning data journalist Mona Chalabi has been named artist-in-residence for the office of New York mayor Zohran Mamdani, where she will help to visualise the city's affordability crisis as public art. In Chalabi's new post, Mamdani said that the journalist will help visualise financial issues faced by New Yorkers and communicate what the mayor and his team are doing to cut costs.",
+        "keywords": [
+          "Mona Chalabi",
+          "York mayor",
+          "Zohran Mamdani",
+          "office"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "43d32d598fbb",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "jenny holzer turns times square billboards into public memorial for world AIDS day",
+      "excerpt": "drawing on joe brainard’s 1970 book 'I remember', the artist brings personal recollections and the history of the AIDS epidemic into one of new york’s most visible public spaces.",
+      "url": "https://www.designboom.com/art/jenny-holzer-times-square-arts-billboards-public-memorial-world-aids-day/",
+      "publishedAt": "2026-12-04T08:45:21.000Z",
+      "firstSeen": "2026-12-04T20:57:58.863Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/jenny-holzer-times-square-arts-billboards-public-memorial-world-aids-day-designboom-700-500x400-22b08q85r640.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Jenny Holzer transforms more than 100 digital billboards across New York’s Times Square into a public memorial with I REMEMBER Joe Brainard, a digital installation presented by Times Square Arts for World AIDS Day. Projected across Times Square, Brainard’s words take on a collective dimension, bringing personal memories into one of New York’s busiest public spaces.",
+        "keywords": [
+          "Jenny Holzer",
+          "public memorial",
+          "Joe Brainard",
+          "personal memories"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "39508a7e14a1",
       "sourceId": "core77",
       "sourceName": "Core77",
@@ -484,9 +1317,6 @@
       "firstSeen": "2026-12-04T08:04:36.264Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1859093_lead_400_146077_.jpg",
       "extractionStatus": "excerpt-only",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "While conventional pens rely on clicks and buttons, KACO takes a different approach to writing: less, but better. A simple twist, and the tip glides out—turning an everyday writing moment into a small ritual. The experience invites you to slow down, clear your mind, and immerse yourself in the simple pleasure of putting pen to paper.",
         "keywords": [
@@ -496,6 +1326,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -511,10 +1344,6 @@
       "firstSeen": "2026-12-04T08:03:36.264Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1859031_lead_400_146074_.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Product"
-      ],
       "digest": {
         "brief": "The researchers used another interesting set of data points: They fed the AI celebrity photos from Wikipedia, in instances where both the date of the photo and the date of the celebrity's death was known. The Early Warning Score is a system used by doctors in the UK and Scandinavia to predict a patient's early death.",
         "keywords": [
@@ -525,6 +1354,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -540,10 +1373,6 @@
       "firstSeen": "2026-12-04T08:02:36.264Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858961_lead_400_146070_.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "HMI / Mobility",
-        "Product"
-      ],
       "digest": {
         "brief": "Germany might not seem particularly dog friendly; just 21% of German households own a dog, versus 25% for Europe overall, 36% in the UK and 53% in the US. A survey by Dogorama, an app for dog owners in Germany, says a whopping 93. \"According to the German Animal Welfare Federation, the best way to travel for a dog is by car.\"",
         "keywords": [
@@ -554,6 +1383,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "HMI / Mobility",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -569,9 +1402,6 @@
       "firstSeen": "2026-12-04T08:05:40.953Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/folding-new-york-central-park-vertical-public-skyscraper-manhattan-designboom-700-500x400-22b08q85r207.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "At the heart of Manhattan, Central Park remains a great public void, open to all, while the towers surrounding it embody wealth, exclusivity, and the power of private real estate. Folding New York reimagines this paradox, transforming the relationship between public landscape and private verticality.",
         "keywords": [
@@ -582,6 +1412,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -595,12 +1428,8 @@
       "url": "https://www.dezeen.com/2026/12/04/sharkninja-shark-jet-hairdryer/",
       "publishedAt": "2026-12-04T06:00:00.000Z",
       "firstSeen": "2026-12-04T08:05:37.490Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/sharkninja-jet-hairdryer-b_dezeen_1704_col_2-1024x1024.jpg",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/sq-sharkninja-shark-jet-dryer_dezeen_2364_col_0-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Consumer tech company SharkNinja has launched a tiny hairdryer that can be gripped from all angles thanks to its uniquely shaped handle. The rear handle works much like that on a standard hairdryer for quick, all-over drying, while the curved front handle allows users to grip right under the nozzle.",
         "keywords": [
@@ -611,6 +1440,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -645,10 +1478,6 @@
       "firstSeen": "2026-12-04T08:03:42.577Z",
       "thumbnail": "https://elchdl.com/_astro/lock-7.t31soodY_ZreQrP.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "UX"
-      ],
       "digest": {
         "brief": "Designers have always wanted developers who carry our ideas into the code faithfully, with as little left to interpret as possible. Figma’s code layers clone a repository into the canvas, the infinite surface where a design tool lays out screens. Where design and engineering already work closely, designers read the code or run the project, and every pull request has a review step.",
         "keywords": [
@@ -659,6 +1488,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -691,7 +1524,7 @@
       "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
       "publishedAt": "2026-12-04T05:02:00.000Z",
       "firstSeen": "2026-12-04T08:01:42.577Z",
-      "thumbnail": "https://www.apple.com/newsroom/images/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/tile/Apple-App-Store-Awards-2026-hero-lp.jpg.og.jpg?202612031400",
+      "thumbnail": "https://www.apple.com/newsroom/images/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/tile/Apple-App-Store-Awards-2026-hero-lp.jpg.og.jpg?202612031401",
       "extractionStatus": "no-digest",
       "tags": [
         "UX",
@@ -718,257 +1551,27 @@
       "contentHtml": null
     },
     {
-      "id": "ddbe07626352",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
-      "excerpt": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.",
-      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
-      "publishedAt": "2026-12-04T00:06:25.000Z",
-      "firstSeen": "2026-12-04T08:04:34.830Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK022_ELON_MUSK_CVIRGINIA4_I.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "id": "0a99d6a231bd",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "reused scrap metal plates shape suspended steel canopy beside blast furnace in spain",
+      "excerpt": "four six-meter-high steel masts braced by inclined struts and triangular base plates support a 12-meter-diameter circular roof via tension cables.",
+      "url": "https://www.designboom.com/art/reused-scrap-metal-plates-suspended-steel-canopy-blast-furnace-spain-ferrum-sestaos-tac2026-corma/",
+      "publishedAt": "2026-12-04T02:45:08.000Z",
+      "firstSeen": "2026-12-04T20:55:58.863Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/reused-scrap-metal-plates-suspended-steel-canopy-blast-furnace-spain-ferrum-corma-designboom-700-500x400-22b08q85r711.jpg",
       "extractionStatus": "full",
       "tags": [
-        "Tech Industry",
-        "HMI / Mobility",
-        "Speculative"
+        "Product"
       ],
       "digest": {
-        "brief": "At Tesla’s annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk’s sci-fi roadmap — robotaxis, humanoid armies, and an “abundant” future — while dutifully ignoring the $3. 7 trillion elephant in the room: a potential merger with SpaceX. Denholm actually joked about the crowd’s silence after banning merger questions, saying, “I thought I’d get booed, but that’s okay.”",
+        "brief": "Rather than replicating historic forms, the project engages Sestao’s steelmaking legacy by materializing different phases of the local steel recycling cycle into a demountable, dry-assembled civic shelter. At ground level, shaped mounds of steel slag organize public seating and pedestrian circulation beneath the canopy while tracing the footprint of former railway tracks and the demolished Blast Furnace No.",
         "keywords": [
-          "Tesla",
-          "shareholders",
-          "merger",
-          "Musk"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "a9a9d5e638d8",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Silicon Valley, is this your king?",
-      "excerpt": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "publishedAt": "2026-12-03T23:15:00.000Z",
-      "firstSeen": "2026-12-04T08:03:34.831Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "Take, for instance, his insistence that lawyers told him it was a-okay not to disclose his relationship with Alice “No Relation” Huang on his security forms, which require a running list of foreign nationals one associates with. Surely not Nvidia General Counsel Tim Teter, who sang like a canary yesterday — he seemed particularly miffed that Huang hadn’t told him the truth about his affair.",
-        "keywords": [
-          "Huang",
-          "Nvidia",
-          "Teter",
-          "affair"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "dd6541651691",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "excerpt": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "publishedAt": "2026-12-03T22:59:14.000Z",
-      "firstSeen": "2026-12-04T08:02:34.832Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "Over the weekend, fears swirled that then-unpublished Anthropic research would break fundamental encryption tech. While some systems would simply roll out patches if certain types of encryption algorithms were no longer secure, Heilman said that an attack on elliptic curves would be much harder to recover from in the Bitcoin world, which relies on them.",
-        "keywords": [
-          "encryption algorithms",
-          "Anthropic research",
-          "elliptic curves",
-          "break"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "57945d7bb351",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "9 big moments from Jensen Huang’s hearing",
-      "excerpt": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China.",
-      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-      "publishedAt": "2026-12-03T21:47:18.000Z",
-      "firstSeen": "2026-12-04T08:01:34.832Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "AI"
-      ],
-      "digest": {
-        "brief": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. Huang responded by saying that his statement was “not a lie,” adding, “It is my belief that Megaspeed had not diverted chips to China.”",
-        "keywords": [
-          "national security",
-          "Huang",
-          "statement",
-          "Megaspeed"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "4cffe1e2bccb",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Congress to Jensen: Seriously?",
-      "excerpt": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man.",
-      "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
-      "publishedAt": "2026-12-03T21:36:56.000Z",
-      "firstSeen": "2026-12-04T08:00:34.832Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307444562.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. Huang spent years arguing to the US government that looser restrictions on advanced chip sales to Chinese companies would ultimately benefit the US by making the world dependent on American-made chips.",
-        "keywords": [
-          "Chinese companies",
-          "Huang",
-          "chips",
-          "Nvidia"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "f6b4e4be5f8b",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Twitch’s new CEO says gaming prepared him to become an executive",
-      "excerpt": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he would be stepping down.",
-      "url": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
-      "publishedAt": "2026-12-03T21:33:10.000Z",
-      "firstSeen": "2026-12-04T07:59:34.832Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2021278602.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "Health"
-      ],
-      "digest": {
-        "brief": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch’s current CEO, said he would be stepping down. Gillett, who in 2019 published a blog post titled “How Gaming Prepared Me for the Business World,” highlighted his history as a gamer in a Twitch blog post.",
-        "keywords": [
-          "Twitch",
-          "blog post",
-          "CEO",
-          "Gaming"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "c66f0b51e1ab",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
-      "excerpt": "When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup.",
-      "url": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
-      "publishedAt": "2026-12-03T21:28:07.000Z",
-      "firstSeen": "2026-12-04T07:58:34.832Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24202196/226408_Google_Nest_Wifi_Pro_JTuohy_0001.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. 99 — the prospect of equipping my home with fast, consistent Wi-Fi without having to look at a browser-based configuration panel is very appealing.",
-        "keywords": [
-          "Google",
-          "home"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "868471174bd5",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "excerpt": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "publishedAt": "2026-12-03T20:22:46.000Z",
-      "firstSeen": "2026-12-04T07:57:34.832Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "OpenAI is failing to prevent “human rights harms” brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint, filed by international organization ClientEarth and European think tank Leitmotiv, won’t require OpenAI to appear in court.",
-        "keywords": [
-          "human rights",
-          "climate change",
-          "complaint filed",
-          "OpenAI"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "7c0d1b722dd7",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
-      "excerpt": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one.",
-      "url": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
-      "publishedAt": "2026-12-03T20:13:23.000Z",
-      "firstSeen": "2026-12-04T07:56:34.832Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25072864/110923_new_Playstation_5_Slim_ADiBenedetto_0001.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Sony is currently accepting preorders for refurbished PlayStation 5 slim consoles — both the digital edition and the disc drive variants.",
-        "keywords": [
-          "Sony",
-          "refurbished",
-          "consoles",
-          "preorders"
+          "Blast Furnace",
+          "steel",
+          "canopy"
         ],
         "by": "extract"
       },
@@ -987,9 +1590,6 @@
       "firstSeen": "2026-12-04T08:04:40.953Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/romania-u-house-studio-1408-pitched-roofs-designboom-700-500x400-22b08q85r934.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Located in the woodland residential development of Dumbrava Vlăsiei, Romania, U House by studio 1408 is a 155-sqm near-zero energy residence designed for a family of four. Guided by landscape integration and spatial efficiency, the compact dwelling is topped by two steeply pitched roofs that mirror the vertical proportions of the surrounding mature forest.",
         "keywords": [
@@ -1000,34 +1600,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "589b2dbfba8b",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
-      "excerpt": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday.",
-      "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
-      "publishedAt": "2026-12-03T18:42:42.000Z",
-      "firstSeen": "2026-12-04T07:55:34.832Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/ss_39f75ae27f9b1a9c8d2d6ed93c672e88dac75943.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
-        "Tech Industry"
+        "Product"
       ],
-      "digest": {
-        "brief": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. Better yet, Best Buy and Amazon are running competing post-Cyber Monday gaming deals that are definitely worth your attention. When you add three games to your cart from the list of almost 250 eligible titles, the cheapest of the three will cost nothing at checkout.",
-        "keywords": [
-          "three games",
-          "Amazon",
-          "Buy",
-          "cart"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -1043,9 +1618,6 @@
       "firstSeen": "2026-12-04T08:06:38.704Z",
       "thumbnail": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code/opengraph-image/og",
       "extractionStatus": "full",
-      "tags": [
-        "AI"
-      ],
       "digest": {
         "brief": "As software engineering organizations increasingly adopt coding agents like Claude Code to accelerate and modernize the software development life cycle, leaders need to understand where these tools add value and how to measure it. According to an IDC study, software engineering teams using Claude Code reported an average time saving of 46.",
         "keywords": [
@@ -1056,6 +1628,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI"
+      ],
       "contentHtml": null
     },
     {
@@ -1071,11 +1646,6 @@
       "firstSeen": "2026-12-04T08:05:16.501Z",
       "thumbnail": "https://microsoft.design/wp-content/uploads/2026/12/Human-Centered-01.png",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "UX",
-        "Speculative"
-      ],
       "digest": {
         "brief": "For decades, UX research helped product teams understand people’s needs, behaviors and experiences so they could make better decisions about what to build. Each one gives product teams a different way to bring research into AI product decisions and each build on what research has always done well: understanding humans, generating evidence, recognizing patterns, and improving decisions.",
         "keywords": [
@@ -1086,6 +1656,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "UX",
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -1101,11 +1676,6 @@
       "firstSeen": "2026-12-04T08:05:09.647Z",
       "thumbnail": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "UX",
-        "Product"
-      ],
       "digest": {
         "brief": "A border, background, or label color now uses a hardcoded value where a token reference belongs. If a state or usage rule is missing from the context altogether, the agent may guess how the component should behave. In Figma, that means checking variable bindings across every variant and state of the button, confirming that nested buttons are still instances of the intended component.",
         "keywords": [
@@ -1113,6 +1683,39 @@
           "token reference",
           "component",
           "button"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "AI",
+        "UX",
+        "Product"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "dfdc0e1cf7bb",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "What It’s Like to Be an Owl",
+      "excerpt": "“We need another and a wiser and perhaps a more mystical concept of animals,” the great nature writer Henry Beston wrote in his lovely century-old meditation on otherness and the web of life.",
+      "url": "https://www.themarginalian.org/2026/12/03/owls-auditory-map/",
+      "publishedAt": "2026-12-03T14:51:42.000Z",
+      "firstSeen": "2026-12-04T21:03:32.536Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2023/12/whatanowlknows_ackerman.jpg?fit=320%2C486&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "Observing the neural response, they discovered something never before seen in nature — particular auditory neurons in the owl’s brain were responding only when a sound was coming from a particular direction: geolocation not by satellite but by sound, doing overground what cetaceans do underwater. The resulting auditory map allows owls to “see” the world in two dimensions with their ears.",
+        "keywords": [
+          "allows owls",
+          "sound",
+          "brain",
+          "auditory"
         ],
         "by": "extract"
       },
@@ -1131,9 +1734,6 @@
       "firstSeen": "2026-12-04T08:03:40.953Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/sunday-morning-load-art-basel-miami-beach-2026-designboom-700-500x400-22b08q85r802.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Among the digital artworks at Art Basel Miami Beach 2026 sits half of a battered blue Lada taxi, brought over from Ethiopia by artist collective Yatreda ያጥሬዳ in collaboration with Barcelona-based Load Gallery. The project looks back on a familiar way of traveling through Addis Ababa as the Ethiopian capital undergoes a dramatic shift toward electric mobility.",
         "keywords": [
@@ -1144,34 +1744,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "cb9d4a8dd7b2",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "marcel dzama builds his dream world beneath the moon for miami art week 2026",
-      "excerpt": "the artist gives architectural scale to three decades of imaginary worlds, complete with puppetry, optical illusions, and a lunar theater.",
-      "url": "https://www.designboom.com/art/marcel-dzama-miami-who-loves-moon-cultivist/",
-      "publishedAt": "2026-12-03T14:50:55.000Z",
-      "firstSeen": "2026-12-04T08:02:40.953Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/who-loves-the-moon-marcel-dzama-capital-one-cultivist-miami-designboom-700-500x400-22b08q85r242.jpg",
-      "extractionStatus": "full",
       "tags": [
         "Product"
       ],
-      "digest": {
-        "brief": "A monumental moon with a mischievous expression has appeared along Miami Beach’s Lincoln Road, where Canadian artist Marcel Dzama presents Who Loves the Moon? Just a short walk from Art Basel and Design Miami, the former Beach Theatre has become a world of Dzama’s own invention. Miami City Ballet performs during the installation’s special programming in costumes designed by the artist himself.",
-        "keywords": [
-          "Marcel Dzama",
-          "City Ballet",
-          "moon",
-          "Miami"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -1187,10 +1762,6 @@
       "firstSeen": "2026-12-04T08:06:12.491Z",
       "thumbnail": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fm=pjpg&amp;ixlib=php-3.3.1&amp;s=0bcf4a8a5ed637a6e74b3d1135f16499",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Speculative"
-      ],
       "digest": {
         "brief": "Today, generative AI has made intellectual debt routine in knowledge work, extending it beyond hospitals and credit bureaus to how culture is consumed and, more significantly, produced. The proliferation of large language models following OpenAI’s launch of ChatGPT in November 2022 made the accumulation of intellectual debt much more commonplace among users who involve it in almost any task requiring composition.",
         "keywords": [
@@ -1201,6 +1772,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -1216,10 +1791,6 @@
       "firstSeen": "2026-12-04T08:06:21.832Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-e-Brief-cover.png",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "“The top AI governance programs are able to balance structural thinking with an ability to communicate and negotiate in ways that resonate with stakeholders,” he says. To dig into how organizations are accomplishing this (or falling short), MIT Technology Review Insights polled 250 enterprise leaders across seven industries about their AI governance preparedness.",
         "keywords": [
@@ -1228,6 +1799,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -1243,10 +1818,6 @@
       "firstSeen": "2026-12-04T08:05:21.832Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687_c42369.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. Ahmed Bashir, CTO of enterprise software firm DevRev, believes the line between assistance and autonomy should be less of a hard boundary and strike more of a balance between two complementary modes of AI work, which he calls teammates and operators.",
         "keywords": [
@@ -1257,6 +1828,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -1272,10 +1847,6 @@
       "firstSeen": "2026-12-04T08:04:21.832Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/05/Hatch_2.jpg?w=840",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "The sun doesn’t always shine and the wind doesn’t always blow, so neither resource produces electricity all the time. The trick is meeting demand during extended periods of low wind and solar output, such as a weeklong stretch of cloudy, still days. 3 The White House has signaled it will stop blocking renewablesThe shift follows Congress passing a sweeping permitting law.",
         "keywords": [
@@ -1284,34 +1855,10 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "92b2494b7907",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "richard estes captures the shifting perspectives of a city in motion",
-      "excerpt": "the american photorealist reveals how light, reflections, and changing viewpoints shape our perception of the built environment. The post richard estes captures the shifting perspectives of a city in motion appeared first on designboom | architecture & design magazine .",
-      "url": "https://www.designboom.com/art/richard-estes-shifting-perspectives-city-motion-camera-sketchbook/",
-      "publishedAt": "2026-12-03T11:50:08.000Z",
-      "firstSeen": "2026-12-04T08:01:40.953Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/richard-estes-shifting-perspectives-city-motion-camera-sketchbook-designboom-700-500x400-22b08q85r949.jpg",
-      "extractionStatus": "full",
       "tags": [
-        "Product"
+        "AI",
+        "Tech Industry"
       ],
-      "digest": {
-        "brief": "Richard Estes uses photography to question how we see and understand the built environment, turning the movement of people, vehicles, and light into complex images of urban space. Escalators at Penn Station, subway carriages, ferry journeys, and bridges become subjects through which Estes examines the systems that organize urban life.",
-        "keywords": [
-          "Richard Estes",
-          "Penn Station",
-          "ferry journeys",
-          "movement"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -1327,9 +1874,6 @@
       "firstSeen": "2026-12-04T08:05:57.320Z",
       "thumbnail": "https://images.aeonmedia.co/images/a724da12-a40b-4a6a-a78d-ab30188b1288/a-people_s-history-of-cement-landscape-1.jpg?width=1200&quality=75&format=auto",
       "extractionStatus": "excerpt-only",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "Built on a limestone deposit on the California coast, the town of Davenport became a small but bustling cement hub in the wake of the devastating 1906 San Francisco earthquake. In A People’s History of Cement, the California filmmakers Kyle Baker and Colin Rosemont capture Davenport after its cement plant closed in 2010.",
         "keywords": [
@@ -1338,34 +1882,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "aa612e002fae",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "paf atelier turns mixte’s 30th anniversary into walk-through magazine",
-      "excerpt": "mixte magazine marks its 30th anniversary with paf atelier, turning its pages into an exhibition. The post paf atelier turns mixte’s 30th anniversary into walk-through magazine appeared first on designboom | architecture & design magazine .",
-      "url": "https://www.designboom.com/design/paf-atelier-mixte-magazine-30th-anniversary-exhibition/",
-      "publishedAt": "2026-12-03T11:00:01.000Z",
-      "firstSeen": "2026-12-04T08:00:40.953Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/mixte-magazine_@anthony-goujjane_8-1-1-500x400-22b08q85r143.jpg",
-      "extractionStatus": "full",
       "tags": [
-        "Product"
+        "Speculative"
       ],
-      "digest": {
-        "brief": "Thirty years ago, Paris witnessed the launch of MiXTE magazine, an editorial project at the intersection of fashion, culture, diversity and freedom. Three decades later, Paf atelier developed an immersive exhibition paying tribute to the publication’s history. Inspired by the way a reader moves through a magazine, each display wall designed by Paf atelier emulates a page.",
-        "keywords": [
-          "Paf atelier",
-          "MiXTE magazine",
-          "exhibition",
-          "Paris"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -1381,9 +1900,6 @@
       "firstSeen": "2026-12-04T08:04:57.320Z",
       "thumbnail": "https://images.aeonmedia.co/images/03309417-8c7f-4a76-b482-4ab454c65c98/essay-panos_00147920.jpg?width=1200&quality=75&format=auto",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "Even in societies where politics is male-dominated and leaders are coercive, women have consistently held crucial leadership roles using different strategies to those typically employed by men. The link between public health leadership and the broader political influence of women is also evident in Native American history.",
         "keywords": [
@@ -1394,6 +1910,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -1409,9 +1928,6 @@
       "firstSeen": "2026-12-04T08:05:58.472Z",
       "thumbnail": "https://images.aeonmedia.co/images/28174f44-bcd8-4543-8b1c-15732302f0a7/sz-par183703.jpg?top=133&left=0&cropWidth=2544&cropHeight=1431&width=1200&quality=75&format=auto",
       "extractionStatus": "full",
-      "tags": [
-        "Health"
-      ],
       "digest": {
         "brief": "After his fall, he began to tell me about a Rilke poem where the poet stands looking at a classical Greek sculpture and experiences a moment of clarity: ‘Du musst dein Leben ändern / You must change your life.’ The district nurse authorised an NHS hospital bed, and the local authority delivered a huge contraption called a Sara Stedy to help him transfer from one place to another.",
         "keywords": [
@@ -1422,36 +1938,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "56909c1fa348",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "this typeface lets humans read your words but turns them into gibberish for AI",
-      "excerpt": "developed at RMIT University, the typeface-based tool explores how typography can become a form of digital protection, allowing writers to share their work without making its underlying text easily accessible to automated crawlers.",
-      "url": "https://www.designboom.com/design/typeface-humans-words-gibberish-sans-ai-artificial-intelligence-rmit-university-eino-korkala-daniel-coull/",
-      "publishedAt": "2026-12-03T09:55:32.000Z",
-      "firstSeen": "2026-12-04T07:59:40.953Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/typeface-humans-words-gibberish-sans-ai-artificial-intelligence-rmit-university-eino-korkala-daniel-coull-designboom-700-500x400-22b08q85r700.jpg",
-      "extractionStatus": "full",
       "tags": [
-        "Product",
-        "AI",
-        "UX"
+        "Health"
       ],
-      "digest": {
-        "brief": "Developed at RMIT University’s School of Media and Communication in collaboration with Helsinki-based design studio Public Letters, Sans AI is a typeface-based tool designed by Eino Korkala and Daniel Coull to protect online writing from unauthorized AI scraping. Although the text remains fully legible on screen, attempts to copy or extract its underlying content produce unreadable sequences.",
-        "keywords": [
-          "RMIT University",
-          "typeface",
-          "text",
-          "Sans"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -1467,9 +1956,6 @@
       "firstSeen": "2026-12-04T08:04:37.490Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/gastrolabe-bompas-parr_dezeen_2364_sq_3-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "London studio Bompas & Parr has designed a 51-seat table formed of two rotating rings, so that guests experience different views and dining companions throughout their meal. This 51-seat table was the showpiece of The Gastrolabe, a pop-up restaurant that Bompas & Parr installed on the 14th floor of London's brutalist-style Space House from 3 to 8 November.",
         "keywords": [
@@ -1480,6 +1966,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1495,9 +1984,6 @@
       "firstSeen": "2026-12-04T08:03:37.490Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/design_doha_2_dezeen_2364_sq-1-1024x1024.png",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Architect Noura Al Sayeh, curator of the Arab Design Now exhibition in Doha, describes how the show reflects the growing confidence and cultural diversity of the region in this video produced by Dezeen for Design Doha. In an exclusive video interview with Dezeen filmed at the exhibition in Qatar’s capital, Al Sayeh reflected on the state of contemporary Arab design.",
         "keywords": [
@@ -1508,6 +1994,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1589,34 +2078,6 @@
       "tags": [
         "Product"
       ],
-      "contentHtml": null
-    },
-    {
-      "id": "2d74a2137ea7",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "charred wood sculpts timber undulating installation and sheltered civic seating in norway",
-      "excerpt": "beside the town hall in bruhagen, norway, poetic designs and builds community landscape averøy, a low, undulating sculpture that traces a post-glacial strait while creating wind- and rain-sheltered public seating.",
-      "url": "https://www.designboom.com/architecture/charred-wood-timber-undulating-installation-sheltered-civic-seating-norway-averoy-poetic/",
-      "publishedAt": "2026-12-03T07:15:29.000Z",
-      "firstSeen": "2026-12-04T07:58:40.953Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/charred-wood-timber-undulating-installation-sheltered-civic-seating-norway-averoy-poetic-designboom-700-500x400-22b08q85r333.jpg",
-      "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
-      "digest": {
-        "brief": "Located beside the town hall in Bruhagen on Norway’s Averøy island, Community Landscape Averøy is a site-specific timber sculpture designed and built by practice POETIC for Averøy kommune. Constructed from laminated timber treated with shou sugi ban (surface charring) and finished with linseed oil, the structure was fabricated on POETIC’s farm on Averøy before being assembled on-site.",
-        "keywords": [
-          "town hall",
-          "Community Landscape",
-          "timber",
-          "Norway"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -1743,34 +2204,6 @@
       "contentHtml": null
     },
     {
-      "id": "8d9c617dcb8b",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "how design studios host image-heavy portfolios and large client files without slowdowns",
-      "excerpt": "to prevent slow loading times from undercutting a studio’s first client impression, design teams apply practical methods that keep image-heavy portfolios and large project files fast, secure, and reliable.",
-      "url": "https://www.designboom.com/readers/design-studios-image-heavy-portfolios-large-client-files-without-slowdowns-bluevps/",
-      "publishedAt": "2026-12-03T02:45:05.000Z",
-      "firstSeen": "2026-12-03T07:55:52.620Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/bluevps-design-studios-portfolios-client-files-slowdowns-designboom-700-500x400-22b08q85r746.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Architecture, product design, and branding portfolios rely on bandwidth-intensive assets, including architectural drawings, 3D visualizations, high-resolution photography, and motion previews. 5-second threshold for Largest Contentful Paint on hero visuals, design studios separate public presentation layers from back-end file delivery and adopt dedicated virtual infrastructure such as BlueVPS.",
-        "keywords": [
-          "design studios",
-          "portfolios",
-          "delivery",
-          "public"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "81642ee2c065",
       "sourceId": "ideo",
       "sourceName": "IDEO",
@@ -1783,10 +2216,6 @@
       "firstSeen": "2026-12-04T08:01:51.029Z",
       "thumbnail": "https://cdn.prod.website-files.com/68c99b3e3a4f357e8af47a40/6b11a28e10c4c3001ca0b2b1_6afde41690fb0c8b30fc29d1_Hero1.webp",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "UX"
-      ],
       "digest": {
         "brief": "Whether it’s having a baby, passing a driving test, or drawing a pension, engaging with government services is as assured for all of us as, well, death and taxes. Government Digital Service (GDS) launched shortly afterward, with a remit to redesign government practices for the digital era, guided by the deeply pragmatic mantra: “the strategy is delivery.”",
         "keywords": [
@@ -1797,6 +2226,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -1810,11 +2243,8 @@
       "url": "https://www.themarginalian.org/2026/12/02/so-you-want-to-change-your-life/",
       "publishedAt": "2026-12-02T20:54:18.000Z",
       "firstSeen": "2026-12-04T08:06:16.095Z",
-      "thumbnail": "https://www.themarginalian.org/wp-content/uploads/2026/12/mountains_mariapopova.jpg?fit=1200%2C630&ssl=1",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/mountains_mariapopova_0.jpg?resize=680%2C613&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "For seventeen years, I have been spending hundreds of hours and thousands of dollars each month composing The Marginalian (which bore the outgrown name Brain Pickings for its first fifteen years). If this labor makes your own life more livable in any way, please consider lending a helping hand with a donation.",
         "keywords": [
@@ -1822,33 +2252,8 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "b861842f07cf",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "PLP Architecture’s maritime-inspired facade shapes NYK’s new tokyo headquarters",
-      "excerpt": "the building features a serrated glass and anodized aluminum facade modeled on a ship’s bow and an open street-level stone colonnade linking three central streets.",
-      "url": "https://www.designboom.com/architecture/plp-architectures-maritime-inspired-facade-shapes-nyks-new-tokyo-headquarters/",
-      "publishedAt": "2026-12-02T19:10:39.000Z",
-      "firstSeen": "2026-12-03T07:54:52.620Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/plp-architecture-nyk-tokyo-headquarters-designboom-700-1-500x400-22b08q85r506.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Positioned between Tokyo Station and the Imperial Palace in the Marunouchi district, the new 19-story global headquarters for shipping and logistics group Nippon Yusen Kabushiki Kaisha (NYK) is designed by PLP Architecture. 1-million-square-meter Tokyo Cross Park masterplan and NTT Hibiya Tower, the NYK headquarters contributes to the ongoing urban redevelopment of Tokyo’s Hibiya-dori corridor.",
-        "keywords": [
-          "PLP Architecture",
-          "NYK",
-          "headquarters",
-          "Tokyo"
-        ],
-        "by": "extract"
-      },
       "tags": [
-        "Product"
+        "Speculative"
       ],
       "contentHtml": null
     },
@@ -2509,122 +2914,6 @@
       "contentHtml": null
     },
     {
-      "id": "7bca0090a315",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "The Download: AI’s impacts on cryptography and medicine",
-      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.",
-      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
-      "publishedAt": "2026-12-01T13:10:00.000Z",
-      "firstSeen": "2026-12-02T03:10:42.601Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2024/08/woman-walking-with-bacteria-attacking-her_thumb.jpg?w=840",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum attacks. The discovery concerns lattice cryptography, which hides secrets inside high-dimensional grids. Anthropic’s breakthrough concerns lattice-based cryptography, but it’s not the only potential threat AI poses to encryption.",
-        "keywords": [
-          "cryptography",
-          "Anthropic",
-          "breakthrough"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Health",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "a599c67566d2",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "Securing the enterprise with AI detection and response",
-      "excerpt": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results.",
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "publishedAt": "2026-12-01T13:00:00.000Z",
-      "firstSeen": "2026-12-02T03:09:42.601Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-e-Brief-cover.png",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In the first wave of AI adoption, security leaders were focused on data leakage, intellectual property exposure, and reliable model outputs, but AI agents add a new requirement: organizations must secure systems that take actions, not merely generate answers. A single request made to an agent running on an endpoint sets off a chain of events, and most security controls see only fragments of this chain.",
-        "keywords": [
-          "actions",
-          "endpoint",
-          "organizations",
-          "systems"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "9a96ec1d4535",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "excerpt": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load.",
-      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "publishedAt": "2026-12-01T12:00:00.000Z",
-      "firstSeen": "2026-12-02T03:08:42.601Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Tata-report-cover.jpg?w=840",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. As AI inference shifts from hyperscale training clouds—the huge centralized data centers where raw AI models ingest vast datasets and learn—to real-time, latency-sensitive applications, the need for on-premises or near-premises infrastructure grows.",
-        "keywords": [
-          "inference",
-          "infrastructure",
-          "network",
-          "on-premises"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "c2e4b462f9fc",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Pantone Colour of the Year 2027 announced as \"motivating and sharpening\" Aqua Splash",
-      "excerpt": "Colour specialist Pantone has named Aqua Splash, a blue and green blend intended as an antidote to \"screen-based culture and AI \", as its 2027 colour of the year.",
-      "url": "https://www.dezeen.com/2026/12/01/pantone-colour-of-the-year-2027-aqua-splash/",
-      "publishedAt": "2026-12-01T11:01:20.000Z",
-      "firstSeen": "2026-12-02T03:09:53.181Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/11/pantone-colour-of-the-year-aqua-splash-sq-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Colour specialist Pantone has named Aqua Splash, a blue and green blend intended as an antidote to \"screen-based culture and AI\", its 2027 colour of the year. Pantone 14-4812 Aqua Splash is described by the Pantone Colour Institute as \"a water-borne blue-green hue that refreshes and revives\". For 2027, the institute picked Aqua Splash to \"provide a motivating and sharpening focus in a deeply digital world\".",
-        "keywords": [
-          "Pantone Colour",
-          "Aqua Splash",
-          "screen-based culture",
-          "motivating"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product",
-        "AI"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "8df4568b1171",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -2682,90 +2971,6 @@
       "contentHtml": null
     },
     {
-      "id": "bd746f9125ac",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Five architecture and design events in December from Dezeen Events Guide",
-      "excerpt": "Biennale dello Stretto and Share Architecture Festival are among the key architecture, design and art events featured in Dezeen Events Guide this December.",
-      "url": "https://www.dezeen.com/2026/12/01/eight-architecture-and-design-events-in-december-from-dezeen-events-guide/",
-      "publishedAt": "2026-12-01T10:30:00.000Z",
-      "firstSeen": "2026-12-02T03:08:53.181Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/11/Biennale-dello-Stretto-2026_dezeen_2364_col_0-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Biennale dello Stretto and Share Architecture Festival are among the key architecture, design and art events featured in Dezeen Events Guide this December. Other events taking place during the month include the exhibitions Inner Child: Playing with Design, Strangely Familiar and 3rd Poem: Es Devlin, Come Home Again.",
-        "keywords": [
-          "Dezeen Events",
-          "Architecture Festival",
-          "Inner Child",
-          "Biennale dello"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "aadc14d9e09b",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "IKEA reveals expressive speaker with “unexpected shape”",
-      "excerpt": "Swedish retailer IKEA has unveiled a sculptural, metal speaker with a wave-like form that was designed by Johanna Jelinek to have an expressive presence in the home.",
-      "url": "https://www.dezeen.com/2026/12/01/ikea-speaker-kulturell-metal/",
-      "publishedAt": "2026-12-01T10:00:00.000Z",
-      "firstSeen": "2026-12-02T03:07:53.181Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/ikea-speaker-kulturell-metal_dezeen_2364_sq_1-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Swedish retailer IKEA has unveiled a sculptural, metal speaker with a wave-like form that was designed by Johanna Jelinek to have an expressive presence in the home. \"Few would link this unexpected shape to a speaker.\" Named Kulturell, the piece is the first speaker designed by Jelinek, who has worked at IKEA as a designer for 20 years.",
-        "keywords": [
-          "unexpected shape",
-          "speaker",
-          "IKEA",
-          "expressive"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "07894c6b438b",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Design Doha Biennial 2026 acts as a \"city activator\" says director Fahad Al Obaidly",
-      "excerpt": "Fahad Al Obaidly, the director of Design Doha Biennial, explains how it addresses urban issues by exhibiting contemporary design amid traditional Qatari architecture in this video produced by Dezeen for the event.",
-      "url": "https://www.dezeen.com/2026/12/01/design-doha-biennial-2026/",
-      "publishedAt": "2026-12-01T08:00:00.000Z",
-      "firstSeen": "2026-12-02T03:06:53.181Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/11/design_doha_dezeen_2364_sq-1024x1024.png",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Fahad Al Obaidly, the director of Design Doha Biennial, explains how the event addresses urban issues by exhibiting contemporary design amid traditional Qatari architecture in this video produced by Dezeen for the biennial. \"The program of the biennial became almost like a city activator,\" he said. Design Doha Biennial 2026 exhibitions and installations will be on show until 31 January 2027 in Doha, Qatar.",
-        "keywords": [
-          "Doha Biennial",
-          "city activator",
-          "contemporary design",
-          "Obaidly"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "05f3a1ef9967",
       "sourceId": "google",
       "sourceName": "Google Design",
@@ -2796,88 +3001,6 @@
       "contentHtml": null
     },
     {
-      "id": "3b2c6faed5c6",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "Industrial Design Case Study: Alessandro Stabile's More Humanist Exoskeleton",
-      "excerpt": "\"Over the past three years,\" writes Italian industrial designer Alessandro Stabile , \"I have worked with the Istituto Italiano di Tecnologia to develop, on behalf of INAIL, the new design of the XoTrunk Vest exoskeleton.",
-      "url": "https://www.core77.com/posts/146043/Industrial-Design-Case-Study-Alessandro-Stabiles-More-Humanist-Exoskeleton",
-      "publishedAt": null,
-      "firstSeen": "2026-12-01T02:44:42.911Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858603_lead_400_146043_.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "\"Over the past three years,\" writes Italian industrial designer Alessandro Stabile, \"I have worked with the Istituto Italiano di Tecnologia to develop, on behalf of INAIL, the new design of the XoTrunk Vest exoskeleton. INAIL asked us to develop an exoskeleton for workers, able to reduce fatigue and the risk of injury for ordinary people who carry out physically demanding jobs.",
-        "keywords": [
-          "XoTrunk Vest",
-          "Istituto Italiano",
-          "exoskeleton",
-          "injury"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "f3a9db72d1c7",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "The Shade of a Tree, in Sheet Form",
-      "excerpt": "As in America, Japan is experiencing a shortage of tradespeople. Eager to retain workers, Japanese homebuilding company Polus Group has an arm dedicated to researching their workers' pain points.",
-      "url": "https://www.core77.com/posts/146040/The-Shade-of-a-Tree-in-Sheet-Form",
-      "publishedAt": null,
-      "firstSeen": "2026-12-01T02:43:42.911Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858580_lead_400_146040_.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The workers \"have expressed their distress, saying, 'My body can't take it anymore,'\" the company reports, \"and with the labor shortage becoming increasingly severe, we felt it was urgent to improve working conditions outdoors.\" Something Polus' researchers found at hot, sunny jobsites was that workers often attempted to improvise overhead shade using blue tarps.",
-        "keywords": [
-          "shade",
-          "workers",
-          "company"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "773102357151",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "From Germany, a Tool Vest Rather Than a Tool Belt",
-      "excerpt": "In America, tradespeople typically wear tool belts to keep their tools at hand. Wearing loaded belts can get cumbersome, but like American cops with their duty belts, tradies get used to it.",
-      "url": "https://www.core77.com/posts/146035/From-Germany-a-Tool-Vest-Rather-Than-a-Tool-Belt",
-      "publishedAt": null,
-      "firstSeen": "2026-12-01T02:42:42.911Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858547_lead_400_146035_.jpg",
-      "extractionStatus": "excerpt-only",
-      "digest": {
-        "brief": "In America, tradespeople typically wear tool belts to keep their tools at hand. German workwear company Strauss feels it's better to wear tools on the torso. Thus their Tool Vest, which they refer to as \"a wearable toolbox:\"",
-        "keywords": [
-          "Vest",
-          "tool",
-          "belts"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "60d886745134",
       "sourceId": "marginalian",
       "sourceName": "The Marginalian",
@@ -2900,34 +3023,6 @@
       "tags": [
         "Speculative",
         "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "e5898c174d58",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Thirteen must-see design installations during Miami art week 2026",
-      "excerpt": "Brands including Lego and Play-Doh, established and emerging designers such as SOM and Office of Tangible Space and a giant disco ball are descending on Miami for this year's annual art week.",
-      "url": "https://www.dezeen.com/2026/11/30/13-design-installations-miami-art-week-2026/",
-      "publishedAt": "2026-11-30T21:17:03.000Z",
-      "firstSeen": "2026-12-01T02:45:44.829Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/11/design-miami-2026-preview_dezeen_2364_sq-2-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Brands including Lego and Play-Doh, established and emerging designers such as SOM and Office of Tangible Space and a giant disco ball are descending on Miami for this year's annual art week. Read on for thirteen design-oriented installations not to be missed, and check out Dezeen Events Guide for a dedicated Miami art week schedule.",
-        "keywords": [
-          "Miami art",
-          "Dezeen Events",
-          "Tangible Space",
-          "giant disco"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -3431,34 +3526,6 @@
       "contentHtml": null
     },
     {
-      "id": "bda483ee1bcd",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "The Third Thing: Poet Donald Hall on the Secret to Lasting Love",
-      "excerpt": "\"Third things are essential to marriages, objects or practices or habits or arts or institutions or games or human beings that provide a site of joint rapture or contentment.\"",
-      "url": "https://www.themarginalian.org/2026/11/26/donald-hall-the-third-thing/",
-      "publishedAt": "2026-11-26T17:33:39.000Z",
-      "firstSeen": "2026-11-27T08:51:36.921Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2022/07/donaldhall_without.jpg?fit=320%2C479&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "“The encounter between two differences is an event,” French philosopher Alain Badiou wrote in his tremendous treatise on why we fall and how we stay in love. Reflecting on his life with the love of his life — the poet Jane Kenyon, herself the keeper and giver of uncommonly clarifying wisdom on writing and life — Hall considers the secret to the kind of lasting love that blooms between the mundane and the magical.",
-        "keywords": [
-          "Jane Kenyon",
-          "Hall",
-          "love",
-          "secret"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "854de6bb1c4c",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3514,29 +3581,6 @@
       "contentHtml": null
     },
     {
-      "id": "21481b3fb89d",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "There and back",
-      "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche.",
-      "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
-      "publishedAt": "2026-11-26T11:00:00.000Z",
-      "firstSeen": "2026-11-26T21:46:27.975Z",
-      "thumbnail": "https://images.aeonmedia.co/images/d78fd84c-6589-4089-ac48-f2f7f41cb932/pam-projects-main.jpg?top=283&left=9&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "At first, our cluster of 19 buildings in an East New York housing project had felt like a little town; we walked safely everywhere, just us kids. In our new ‘luxe digs’ in Co-op City in the Bronx, I carried the world that made me: the asphalt park called the Circle, where I raced on roller skates tightened by key; nights on concrete barrels, transistor radios straining with Stevie Wonder and the early Stones.",
-        "keywords": [],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "abfcb376bbab",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3557,6 +3601,29 @@
           "France",
           "Protestant"
         ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "21481b3fb89d",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "There and back",
+      "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche.",
+      "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
+      "publishedAt": "2026-11-26T11:00:00.000Z",
+      "firstSeen": "2026-11-26T21:46:27.975Z",
+      "thumbnail": "https://images.aeonmedia.co/images/d78fd84c-6589-4089-ac48-f2f7f41cb932/pam-projects-main.jpg?top=283&left=9&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "At first, our cluster of 19 buildings in an East New York housing project had felt like a little town; we walked safely everywhere, just us kids. In our new ‘luxe digs’ in Co-op City in the Bronx, I carried the world that made me: the asphalt park called the Circle, where I raced on roller skates tightened by key; nights on concrete barrels, transistor radios straining with Stevie Wonder and the early Stones.",
+        "keywords": [],
         "by": "extract"
       },
       "tags": [
@@ -3733,34 +3800,6 @@
       "contentHtml": null
     },
     {
-      "id": "312f55b632b2",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Feeling at home in a new country makes you a stranger in the old",
-      "excerpt": "A five-month stay in Berlin has become nearly nine years, my sense of self and home changed by a peculiar arithmetic - by Iuri Portalegre Read on Psyche.",
-      "url": "https://psyche.co/ideas/feeling-at-home-in-a-new-country-makes-you-a-stranger-in-the-old",
-      "publishedAt": "2026-11-24T11:00:00.000Z",
-      "firstSeen": "2026-11-24T13:12:19.139Z",
-      "thumbnail": "https://images.aeonmedia.co/images/4ed838c6-53f7-49a6-aa7b-40598a28fc00/sz-final-par305491.jpg?top=120&left=0&cropWidth=2288&cropHeight=1287&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Under the bluest of skies, I was driven to Lisbon’s airport, where I bid my parents farewell. This misalignment between parent and child, between what home means to those who stayed and what it means to those who left, is felt but seldom acknowledged. The unbothered blasé and the unsettled stranger are entangled in their need for familiarity.",
-        "keywords": [
-          "stranger",
-          "home",
-          "blas",
-          "felt"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "38f3d822d564",
       "sourceId": "claude",
       "sourceName": "Claude",
@@ -3785,30 +3824,6 @@
       },
       "tags": [
         "AI"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "6edeea2b4b92",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://aeon.co/feed.rss",
-      "mode": "deep",
-      "title": "The wind and the song: the treachery of AI",
-      "excerpt": "As AI learns to look, talk and think ever more like us, this short film asks how we can stay fully human alongside it - by Aeon Video Watch on Aeon.",
-      "url": "https://aeon.co/videos/what-does-it-mean-when-humans-and-technology-become-indistinguishable",
-      "publishedAt": "2026-11-23T11:01:00.000Z",
-      "firstSeen": "2026-11-24T13:11:13.212Z",
-      "thumbnail": "https://images.aeonmedia.co/images/843e9a5c-2745-49cd-bb43-931674e4832d/the-wind-and-the-song-landscape-2-ai.jpg?width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "From finding human figures in the stars to creating prehistoric cave art, we’ve been anthropomorphising our world for millennia. Now, machine-learning technologies can generate photorealistic images, synthetic voices that laugh and pause for breath, and chatbots that crush the Turing test. We’re seeing the first generation in history for whom the line between humans and their representations could all but vanish.",
-        "keywords": [],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Speculative"
       ],
       "contentHtml": null
     },
@@ -4577,34 +4592,6 @@
       },
       "tags": [
         "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "ada186fddc74",
-      "sourceId": "noema",
-      "sourceName": "Noema",
-      "feedUrl": "https://www.noemamag.com/feed/",
-      "mode": "deep",
-      "title": "Democrats Should Not Revert To The Status Quo Ante",
-      "excerpt": "The post Democrats Should Not Revert To The Status Quo Ante appeared first on NOEMA . Nathan Gardels is the editor-in-chief of Noema Magazine. He is also the co-founder of and a senior adviser to the Berggruen Institute.",
-      "url": "https://www.noemamag.com/democrats-should-not-revert-to-the-status-quo-ante",
-      "publishedAt": "2026-11-06T17:46:46.000Z",
-      "firstSeen": "2026-11-24T13:06:41.278Z",
-      "thumbnail": "https://noemamag.imgix.net/2026/11/election-final.jpg?fm=pjpg&amp;ixlib=php-3.3.1&amp;s=3d8e5dfa057e01ea505a90ec2739484b",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The great blue wave that washed over America in the election should not lure Democrats into the delusion that they are once again lovingly embraced by the body politic. If the pervasive sense of gross inequality is a key driver of social and political division, then the answer is broader wealth sharing so all Americans are pulling in the same direction.",
-        "keywords": [
-          "gross inequality",
-          "blue wave",
-          "body politic",
-          "pervasive sense"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
       ],
       "contentHtml": null
     },
