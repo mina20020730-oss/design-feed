@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T21:04:09.163Z",
+  "updated": "2026-12-05T08:08:35.485Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,204 @@
   "public": true,
   "items": [
     {
+      "id": "182b9f920830",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "This week Pantone revealed its Colour of the Year",
+      "excerpt": "This week on Dezeen, we revealed Pantone's Colour of the Year for 2027 – a watery turqoise called Aqua Splash. The post This week Pantone revealed its Colour of the Year appeared first on Dezeen .",
+      "url": "https://www.dezeen.com/2026/12/05/pantone-colour-of-the-year-aqua-this-week/",
+      "publishedAt": "2026-12-05T06:00:00.000Z",
+      "firstSeen": "2026-12-05T08:07:30.400Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/b-aqua-splash-colour-of-the-year-pantone-2027-1643x2048-1-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "This week on Dezeen, we revealed Pantone's Colour of the Year for 2027 – a watery turqoise called Aqua Splash. The Pantone Colour Institute, which has selected a Colour of the Year since 2000, told Dezeen it chose the colour because it offers an antidote to the \"alienation and spiritual emptiness\" brought on by AI and our constant attachment to screens.",
+        "keywords": [
+          "Pantone Colour",
+          "week",
+          "revealed",
+          "Dezeen"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "796228134297",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "grotto baths brings brazilian modernism and austrian bathing rituals to miami’s wynwood",
+      "excerpt": "historic bathhouse architecture is reinterpreted through geometric tilework, sculptural arches, and a miami-inspired color palette.",
+      "url": "https://www.designboom.com/architecture/grotto-baths-brazilian-modernism-miami-wynwood-bathhouse/",
+      "publishedAt": "2026-12-05T01:04:48.000Z",
+      "firstSeen": "2026-12-05T08:07:33.058Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/grotto-baths-bathhouse-wynwood-miami-designboom-700-500x400-22b08q85r224.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Grotto Baths opens to the public on December 7th, 2026, in Miami’s Wynwood Arts District with a playful take on the communal bathhouse. Designed by Antoinette Marie Johnson, founder of creative agency Cohere and a founding partner of Grotto, together with Stokes Architecture + Design, the 7,500-square-foot space draws inspiration from Brazilian modernism and bathing traditions around the world.",
+        "keywords": [
+          "Grotto Baths",
+          "Brazilian modernism",
+          "bathing",
+          "Wynwood"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "5e55ff9edc4a",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "natalia triantafylli fuses ceramics with 3D printing to create folkloric objects in miami",
+      "excerpt": "the future perfect’s ‘under the libra sun’ fills the century-old interiors of miami's former cuban consulate with botanical ornament.",
+      "url": "https://www.designboom.com/design/natalia-triantafylli-ceramic-3d-printing-miami-future-perfect-under-libra-sun/",
+      "publishedAt": "2026-12-05T00:28:51.000Z",
+      "firstSeen": "2026-12-05T08:06:33.058Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/natalia-triantafylli-under-libra-sun-future-perfect-miami-designboom-700-500x400-22b08q85r207.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product",
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "Greek designer Natalia Triantafylli fills the historic rooms of Villa Paula in Miami’s Little Haiti with Under the Libra Sun, a solo ceramic exhibition with The Future Perfect during Miami Art Week 2026. During designboom’s visit, we find Natalia Triantafylli’s glossy ceramic flowers among patterned floor tiles, colored glass windows, and beautifully weathered yellow walls.",
+        "keywords": [
+          "Natalia Triantafylli",
+          "Villa Paula",
+          "Future Perfect",
+          "Libra Sun"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "175b0aa52e14",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "excerpt": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees.",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "publishedAt": "2026-12-04T23:32:35.000Z",
+      "firstSeen": "2026-12-05T08:06:31.499Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry",
+        "AI"
+      ],
+      "digest": {
+        "brief": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. The Anomaly Detection feature uses AI and machine learning to attempt to recognize patterns in when a user and members of their household arrive and leave home.",
+        "keywords": [
+          "Chamberlain Group",
+          "garage door",
+          "leave home",
+          "recognize patterns"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "558c594cb6d2",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "excerpt": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report.",
+      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "publishedAt": "2026-12-04T22:57:28.000Z",
+      "firstSeen": "2026-12-05T08:05:31.500Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "President Donald Trump, Tim Cook, and Lisa Su joined TSMC’s groundbreaking ceremony in Phoenix. “We’re proud to be TSMC Arizona’s first and largest customer,” Cook said following the ceremony, adding that the company’s US facilities will produce over 100 million chips for Apple devices this year. TSMC also highlighted its $100 billion investment into US manufacturing, which it first announced in July.",
+        "keywords": [
+          "joined TSMC",
+          "groundbreaking ceremony",
+          "Tim Cook",
+          "President Donald"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "54cb3d776a56",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Drugs aren’t good for everyone",
+      "excerpt": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left.",
+      "url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+      "publishedAt": "2026-12-04T22:57:14.000Z",
+      "firstSeen": "2026-12-05T08:04:31.501Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/gettyimages-2200924488.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Serious practitioners will tell you about “set and setting” — for psychedelic drugs, your mindset and where you are determine what the trip will be like. A person in the grips of Turbo Hitler Syndrome cannot bear any kind of disagreement, even from friends or loved ones. Risk factors for Turbo Hitler Syndrome include: Thinking drugs will make you cool.",
+        "keywords": [
+          "Turbo Hitler",
+          "drugs",
+          "Syndrome",
+          "psychedelic"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "47b82b52be2e",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+      "excerpt": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas.",
+      "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+      "publishedAt": "2026-12-04T21:42:36.000Z",
+      "firstSeen": "2026-12-05T08:03:31.501Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-viper-test-model-2.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney’s Office for the Southern District of Texas. The wheel Garcia stole was from NASA’s Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and other resources in the Moon’s South Pole region.",
+        "keywords": [
+          "wheel",
+          "rover",
+          "Garcia",
+          "NASA"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "8973084029a3",
       "sourceId": "core77",
       "sourceName": "Core77",
@@ -502,9 +700,6 @@
       "firstSeen": "2026-12-04T21:00:54.569Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1859210_lead_400_146084_.jpg",
       "extractionStatus": "excerpt-only",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "German company Fold makes a cargo bike that folds in half for storage. Spanish industrial designer Nuño González Rebaque set a slightly different goal for himself: Design a cargo bike that can break down into a piece of rolling luggage. The Milan-based designer has launched an Italian startup to get it into production.",
         "keywords": [
@@ -513,6 +708,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -528,9 +726,6 @@
       "firstSeen": "2026-12-04T20:59:54.569Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1859187_lead_400_146083_.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Omnifixo is a \"third hand\" system, like the \"helping hands\" many of us use for soldering. \"The original product was born out of frustration with current offerings,\" Zita writes, \"and was originally only made for private use in my home makerspace. The second is that each individual set of third hands can be placed anywhere along the included steel plate.",
         "keywords": [
@@ -541,6 +736,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -556,9 +754,6 @@
       "firstSeen": "2026-12-04T21:01:53.332Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Existentialism aside, the Cricut StickerPix offers a new way to play with photos, providing you with everything you need to turn any picture into a pro-quality print or sticker. The cordless, adjustable iron makes the perfect gift for your favorite DIYer, especially since it features customizable presets for virtually any job.",
         "keywords": [
@@ -569,6 +764,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -584,10 +782,6 @@
       "firstSeen": "2026-12-04T21:00:53.333Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang — for now. Friday morning, after Huang’s two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been “nothing criminal, certainly.” Trump seems to understand that his own fate — and much of his fortune — is tied to Huang’s.",
         "keywords": [
@@ -595,6 +789,64 @@
           "Huang",
           "Nvidia",
           "Jensen"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "6bd1bf4494d7",
+      "sourceId": "nngroup",
+      "sourceName": "NN/g",
+      "feedUrl": "https://www.nngroup.com/feed/rss/",
+      "mode": "practice",
+      "title": "UX Research Cheat Sheet",
+      "excerpt": "User research can be done at any point in the design cycle. This list of methods and activities can help you decide which to use when.",
+      "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/",
+      "publishedAt": "2026-12-04T18:00:00.000Z",
+      "firstSeen": "2026-12-05T08:07:29.286Z",
+      "thumbnail": "https://media.nngroup.com/media/articles/opengraph_images/UXResearchCheatSheet_Social-Media-Posts_2021-03.png",
+      "extractionStatus": "full",
+      "tags": [
+        "UX"
+      ],
+      "digest": {
+        "brief": "Summary: User research can be done at any point in the design cycle. User-experience research methods are great at producing data and insights, while ongoing activities help get the right things done. Some methods may be more appropriate than others, depending on time constraints, system maturity, type of product or service, and the current top concerns.",
+        "keywords": [
+          "User research",
+          "design cycle",
+          "methods",
+          "activities"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "24ab2e786b40",
+      "sourceId": "nngroup",
+      "sourceName": "NN/g",
+      "feedUrl": "https://www.nngroup.com/feed/rss/",
+      "mode": "practice",
+      "title": "Design Systems 101",
+      "excerpt": "A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across channels.",
+      "url": "https://www.nngroup.com/articles/design-systems-101/",
+      "publishedAt": "2026-12-04T18:00:00.000Z",
+      "firstSeen": "2026-12-05T08:06:29.286Z",
+      "thumbnail": "https://media.nngroup.com/media/articles/opengraph_images/Design-Systems-101_Social-Medial-Posts_2021-92.png",
+      "extractionStatus": "full",
+      "tags": [
+        "UX"
+      ],
+      "digest": {
+        "brief": "Summary: A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across channels. Design systems emerged as organizations outgrew their ability to keep design consistent by hand. Design systems gave teams one shared set of standards, components, and patterns to build from.",
+        "keywords": [
+          "Design systems",
+          "teams"
         ],
         "by": "extract"
       },
@@ -613,9 +865,6 @@
       "firstSeen": "2026-12-04T21:02:55.040Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/objects-of-common-interest-miami-design-district_dezeen_2364_sq-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Design studio Objects of Common Interest has created a series of resin-and-stone public works for the yearly Miami Design District commission during the city's art week. Called Out of This World – A Field of Conditions, the installation features six sculptures spread along the pedestrianised zone of the district, which is lined with numerous luxury shops, trees and plazas.",
         "keywords": [
@@ -626,6 +875,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -641,9 +893,6 @@
       "firstSeen": "2026-12-04T20:59:53.334Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268737_AirPods_5_AKrales_0125.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. Normally, we wouldn’t recommend picking up the base AirPods 5 over the higher-end model that comes with a wireless charging case and swipe-based volume controls for $149. AirPods being AirPods, half the appeal still lies in their attractive ecosystem tricks and the way they seamlessly integrate with other Apple products.",
         "keywords": [
@@ -652,6 +901,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -667,9 +919,6 @@
       "firstSeen": "2026-12-04T21:03:30.041Z",
       "thumbnail": "https://noemamag.imgix.net/2026/12/2026Prize_NG.jpg?fm=pjpg&amp;ixlib=php-3.3.1&amp;s=b34a35cdf8afabe91c0b875a79bc98f3",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "Nagel doubted that unique subjective experience, or qualia, could be sufficiently explained by the objective laws of physical science looking in from the outside. One signal counterpoint to Nagel’s “natural teleology” is the idea of “neural Darwinism” propounded by the neuroscientist Gerald Edelman, who was awarded the Nobel Prize in 1972 for biology and physiology.",
         "keywords": [
@@ -680,6 +929,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -695,9 +947,6 @@
       "firstSeen": "2026-12-04T21:02:58.863Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/subodh-kerkar-lace-weaving-art-basel-miami-beach-2026-designboom-700-500x400-22b08q85r093.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "At Art Basel Miami Beach 2026, Indian artist Sumakshi Singh reconstructs fragments of demolished architecture with little more than thread and lace. Much of Sumakshi Singh’s work traces the architecture of her ancestral home at 33 Link Road in New Delhi. At Art Basel Miami Beach, a spiral staircase curls through the air without its steps, its ornamental railing articulated entirely in thread.",
         "keywords": [
@@ -708,6 +957,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -723,9 +975,6 @@
       "firstSeen": "2026-12-04T20:58:53.334Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/sonos.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "After adding support for iOS’ Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget starts playing music you’ve recently enjoyed with a single tap, while Sonos Favorites plays tracks at the top of your Sonos Favorites list.",
         "keywords": [
@@ -736,6 +985,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -751,9 +1003,6 @@
       "firstSeen": "2026-12-04T20:57:53.334Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ray_Gunn_n_01_38_38_00.png?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Ray Gunn is set in a bustling retrofuturistic city, one full of flying cars, jetpacks, and aliens, but also black-and-white televisions and video phones with rotary dials. Aliens are clear second-class citizens — one of Ray’s first cases involves forged immigration papers — and this factors into much of the unnamed city’s criminal underworld and, in turn, the larger mystery at the core of the film.",
         "keywords": [
@@ -764,6 +1013,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -779,9 +1031,6 @@
       "firstSeen": "2026-12-04T21:01:55.040Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/sq_1-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Dutch fashion designer Iris van Herpen has partnered with Champagne house Maison Perrier-Jouët to present an aerial sculpture based on ocean-dwelling phytoplankton blooms, as seen in this exclusive video produced by Dezeen. Van Herpen hopes fair visitors will observe the piece as a way to celebrate the creative power of the ocean, while preserving our responsibility to protect it.",
         "keywords": [
@@ -792,6 +1041,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -807,9 +1059,6 @@
       "firstSeen": "2026-12-04T20:56:53.334Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/VRG_VST_120426_Site.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "On The Vergecast: chip smuggling, Elvis being alive, and everything else facing the CEO of Nvidia going forward. On this episode of The Vergecast, Nilay and David talk through Huang’s Thursday hearing — what we learned, what we didn’t, and what this remarkably bipartisan approach means going forward.",
         "keywords": [
@@ -820,34 +1069,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "dfd832859d79",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
-      "excerpt": "Many of our favorite gadgets are back to full price now that Black Friday and Cyber Monday are behind us, but thankfully, that’s not the case with Google’s latest smartwatch.",
-      "url": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale",
-      "publishedAt": "2026-12-04T15:01:58.000Z",
-      "firstSeen": "2026-12-04T20:55:53.334Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/googlepixelwatch5vergedeals.png?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
         "Tech Industry"
       ],
-      "digest": {
-        "brief": "Many of our favorite gadgets are back to full price now that Black Friday and Cyber Monday are behind us, but thankfully, that’s not the case with Google’s latest smartwatch. The 41mm, GPS-enabled Google Pixel Watch 5 is still going for $284. Like its predecessor, the Pixel Watch 5 charges quickly, with the larger 45mm model lasting between 36 and 40 hours on a single charge in our testing.",
-        "keywords": [
-          "Pixel Watch",
-          "Black Friday",
-          "single charge",
-          "Google"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -863,9 +1087,6 @@
       "firstSeen": "2026-12-04T21:01:58.863Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/bjarke-ingels-group-big-competition-new-santanselmo-church-rome-b15a-architettura-designboom-700-500x400-22b08q85r450.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "BIG (Bjarke Ingels Group) and b15a architettura win the competition to design Sant’Anselmo Church and Parish Center in Cecchignola, southern Rome, Italy. Developed with artist Andrea Mastrovito and engineering firm Manens, the 980-square-meter proposal reinterprets the traditional cross-shaped church through a timber roof structure that generates both the building’s geometry and its central octagonal worship space.",
         "keywords": [
@@ -876,35 +1097,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "867a899a5f85",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The Kindle is finally a great gadget",
-      "excerpt": "I don't think I've ever described a Kindle as an impressive piece of hardware. Come to think of it, I'm not sure I've ever really described a Kindle at all. What is there to say?",
-      "url": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
-      "publishedAt": "2026-12-04T14:00:00.000Z",
-      "firstSeen": "2026-12-04T20:54:53.334Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0031.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
-        "Tech Industry",
         "Product"
       ],
-      "digest": {
-        "brief": "The base Kindle is very good, but it’s now too expensive to feel like a deal, and if you’re going to get it, you should spring for the aluminum one. The 2024 model is technically slightly thicker and slightly heavier (unless you get the new one in aluminum, which adds about an ounce to the weight), but I don’t notice the difference in either case, even after long reading sessions.",
-        "keywords": [
-          "Kindle",
-          "aluminum",
-          "slightly",
-          "reading"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -920,9 +1115,6 @@
       "firstSeen": "2026-12-04T21:00:55.040Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/11/marset-fragile-lighting-showroom_dezeen_2364_col_0-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "From Christmas tree lights to lamps with removable elements, the following lighting designs have recently been covered on our Showroom section. Dezeen Showroom publishes many different varieties of lighting, including table, wall, pendant, and rechargeable lights, as well as broader lighting systems.",
         "keywords": [
@@ -933,35 +1125,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "3acae8b22898",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "excerpt": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November.",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "publishedAt": "2026-12-04T13:57:34.000Z",
-      "firstSeen": "2026-12-04T20:53:53.334Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
-        "AI",
-        "Tech Industry"
+        "Product"
       ],
-      "digest": {
-        "brief": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using “automated AI tools,” and users who have had their information exposed have been directly contacted.",
-        "keywords": [
-          "contact information",
-          "DoorDash",
-          "systems",
-          "accessed"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -977,10 +1143,6 @@
       "firstSeen": "2026-12-04T21:03:40.242Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/04/FD3C0ADB-581A-4E96-8A81-E339F9F312B5.jpg?w=840",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. A DARPA program aims to solve it with an air-breathing electric engine, which would use the thin air around it as propellant. Lately, Anthropic seems to be making a similar statement to the drug industry.",
         "keywords": [
@@ -990,34 +1152,10 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "00c98b283c43",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Valve’s canceled indie showcase has left some developers scrambling",
-      "excerpt": "Sebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty's Adventure.",
-      "url": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
-      "publishedAt": "2026-12-04T13:00:00.000Z",
-      "firstSeen": "2026-12-04T20:52:53.334Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_b932bafa13abb017ca4f82191ab5e56e0377e078.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
+        "AI",
         "Tech Industry"
       ],
-      "digest": {
-        "brief": "Sebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty’s Adventure. In its blog post about the February 2027 Next Fest cancellation, Valve acknowledged a “recent substantial increase in games” — an issue that has already caused indie developers to miss planned launch dates because Steam’s review queue is so backed up.",
-        "keywords": [
-          "indie developers",
-          "Fest cancellation",
-          "making games",
-          "Valve"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -1033,10 +1171,6 @@
       "firstSeen": "2026-12-04T21:00:58.863Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/vehicles-for-change-26-designboom-700-GIF-500x400-22b08q85r858.gif",
       "extractionStatus": "full",
-      "tags": [
-        "HMI / Mobility",
-        "Product"
-      ],
       "digest": {
         "brief": "At Vehicles for Change 2026, canvases take a back seat to exhaust pipes, hoods, and carburetors. With artists such as Pascal Möhlmann, Kelly Anna, and Felipe Pantone participating, the profits from the sales, facilitated by the auction platform 4bysix, will go toward the Gumball 3000 Foundation’s youth outreach initiatives.",
         "keywords": [
@@ -1047,6 +1181,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "HMI / Mobility",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1062,11 +1200,6 @@
       "firstSeen": "2026-12-04T20:59:58.863Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/hongik-university_designboom_700--500x400-22b08q85r917.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "AI",
-        "HMI / Mobility"
-      ],
       "digest": {
         "brief": "The Department of Industrial Design at Seoul-based Hongik University grounds its annual Graduation Exhibition under the theme COEXIST. Translating these evolving connections into tangible objects and systems across robotics, mobility, AR, and spatial design, the graduating students point toward a future where industrial design measures success not by visual spectacle, but by how well things live alongside us.",
         "keywords": [
@@ -1077,6 +1210,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product",
+        "AI",
+        "HMI / Mobility"
+      ],
       "contentHtml": null
     },
     {
@@ -1092,9 +1230,6 @@
       "firstSeen": "2026-12-04T21:03:15.408Z",
       "thumbnail": "https://images.aeonmedia.co/images/cd03847d-2315-482e-878e-94207b1e5bf7/essay-nn11525145.jpg?width=1200&quality=75&format=auto",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "Within minutes, the whole system would be engulfed in an electrical firestorm, and I would succumb to a full-blown grand mal seizure, the kind that involves generalised convulsions and a loss of consciousness. In Metzinger’s view, altered states – regarded for so long by mainstream science as deviations from a healthy baseline – are crucial if we are to build a more complete picture of the human mind.",
         "keywords": [
@@ -1105,6 +1240,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -1120,9 +1258,6 @@
       "firstSeen": "2026-12-04T21:03:16.577Z",
       "thumbnail": "https://images.aeonmedia.co/images/82c6ead4-4121-401b-9826-c42967f268ac/sz-parade-gettyimages-1136637479.jpg?top=131&left=0&cropWidth=2512&cropHeight=1413&width=1200&quality=75&format=auto",
       "extractionStatus": "full",
-      "tags": [
-        "Health"
-      ],
       "digest": {
         "brief": "As an art historian specialising in Surrealism, my ears prick up whenever I hear the term ‘surreal’ invoked in everyday language. In usages like this one, the word ‘surreal’ is used to describe real-life events that are so unexpected or surprising that they feel unreal. The word ‘surreal’ was coined in 1917 by the French playwright and poet Guillaume Apollinaire.",
         "keywords": [
@@ -1133,6 +1268,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Health"
+      ],
       "contentHtml": null
     },
     {
@@ -1148,9 +1286,6 @@
       "firstSeen": "2026-12-04T20:58:58.863Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/oma-yeonhoji-media-art-gallery-former-reservoir-south-korea-chris-van-duijn-designboom-700-500x400-22b08q85r306.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "OMA, led by partner Chris van Duijn, unveils the design for Yeonhoji Media Art Gallery in Daegu, South Korea, a project in which the team uses the landscape as an active part of the exhibition experience. Located beside a former agricultural reservoir, the architects reconsider the relationship between digital installations and their physical setting, allowing the surroundings to enter the space.",
         "keywords": [
@@ -1161,6 +1296,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1176,9 +1314,6 @@
       "firstSeen": "2026-12-04T20:59:55.040Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/dezeen-weekly-podcast-4-december-2026-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "In this week's episode, Nat Barker, Jennifer Hahn and Tom Ravenscroft discuss Pantone selecting Aqua Splash as its 2027 colour of the year. After that, they consider two major museum openings in converted historic buildings: the London Museum in Smithfield Market and Kanal in Brussels' former Citroën Garage.",
         "keywords": [
@@ -1189,6 +1324,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1204,10 +1342,6 @@
       "firstSeen": "2026-12-04T21:02:40.242Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg?resize=1200,600",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry.",
         "keywords": [
@@ -1217,6 +1351,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -1232,10 +1370,6 @@
       "firstSeen": "2026-12-04T21:01:40.242Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Redwires-SabreSat.jpg?resize=1200,600",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Most satellites occupy low Earth orbit, or LEO, which extends from 100 to 2,000 kilometers. Air-breathing electric propulsion could remove this limitation by scooping up the thin air in very low Earth orbit and using the nitrogen and oxygen there as propellant.",
         "keywords": [
@@ -1246,6 +1380,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -1261,9 +1399,6 @@
       "firstSeen": "2026-12-04T20:58:55.040Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/mona-chalabi-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Illustrator and Pulitzer Prize-winning data journalist Mona Chalabi has been named artist-in-residence for the office of New York mayor Zohran Mamdani, where she will help to visualise the city's affordability crisis as public art. In Chalabi's new post, Mamdani said that the journalist will help visualise financial issues faced by New Yorkers and communicate what the mayor and his team are doing to cut costs.",
         "keywords": [
@@ -1274,6 +1409,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1289,9 +1427,6 @@
       "firstSeen": "2026-12-04T20:57:58.863Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/jenny-holzer-times-square-arts-billboards-public-memorial-world-aids-day-designboom-700-500x400-22b08q85r640.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Jenny Holzer transforms more than 100 digital billboards across New York’s Times Square into a public memorial with I REMEMBER Joe Brainard, a digital installation presented by Times Square Arts for World AIDS Day. Projected across Times Square, Brainard’s words take on a collective dimension, bringing personal memories into one of New York’s busiest public spaces.",
         "keywords": [
@@ -1302,6 +1437,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1524,7 +1662,7 @@
       "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
       "publishedAt": "2026-12-04T05:02:00.000Z",
       "firstSeen": "2026-12-04T08:01:42.577Z",
-      "thumbnail": "https://www.apple.com/newsroom/images/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/tile/Apple-App-Store-Awards-2026-hero-lp.jpg.og.jpg?202612031401",
+      "thumbnail": "https://www.apple.com/newsroom/images/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/tile/Apple-App-Store-Awards-2026-hero-lp.jpg.og.jpg?202612031400",
       "extractionStatus": "no-digest",
       "tags": [
         "UX",
@@ -1563,40 +1701,12 @@
       "firstSeen": "2026-12-04T20:55:58.863Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/reused-scrap-metal-plates-suspended-steel-canopy-blast-furnace-spain-ferrum-corma-designboom-700-500x400-22b08q85r711.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Rather than replicating historic forms, the project engages Sestao’s steelmaking legacy by materializing different phases of the local steel recycling cycle into a demountable, dry-assembled civic shelter. At ground level, shaped mounds of steel slag organize public seating and pedestrian circulation beneath the canopy while tracing the footprint of former railway tracks and the demolished Blast Furnace No.",
         "keywords": [
           "Blast Furnace",
           "steel",
           "canopy"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "44ded909868a",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "twin steeply pitched roofs anchor studio 1408’s near-zero energy U House in romanian forest",
-      "excerpt": "a restrained palette of materials and colors keeps visual attention directed outward toward the surrounding landscape. The post twin steeply pitched roofs anchor studio 1408’s near-zero energy U House in romanian forest appeared first on designboom | architecture & design magazine .",
-      "url": "https://www.designboom.com/architecture/twin-steeply-pitched-roofs-anchor-studio-1408s-near-zero-energy-u-house-in-romanian-forest/",
-      "publishedAt": "2026-12-03T19:10:20.000Z",
-      "firstSeen": "2026-12-04T08:04:40.953Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/romania-u-house-studio-1408-pitched-roofs-designboom-700-500x400-22b08q85r934.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Located in the woodland residential development of Dumbrava Vlăsiei, Romania, U House by studio 1408 is a 155-sqm near-zero energy residence designed for a family of four. Guided by landscape integration and spatial efficiency, the compact dwelling is topped by two steeply pitched roofs that mirror the vertical proportions of the surrounding mature forest.",
-        "keywords": [
-          "steeply pitched",
-          "near-zero energy",
-          "House",
-          "roofs"
         ],
         "by": "extract"
       },
@@ -1706,9 +1816,6 @@
       "firstSeen": "2026-12-04T21:03:32.536Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2023/12/whatanowlknows_ackerman.jpg?fit=320%2C486&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "Observing the neural response, they discovered something never before seen in nature — particular auditory neurons in the owl’s brain were responding only when a sound was coming from a particular direction: geolocation not by satellite but by sound, doing overground what cetaceans do underwater. The resulting auditory map allows owls to “see” the world in two dimensions with their ears.",
         "keywords": [
@@ -1719,33 +1826,8 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "35168c5f17f9",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "salvaged ethiopian taxi becomes a double-sided cinema at art basel miami beach",
-      "excerpt": "with a pair of digital screens, yatreda transports visitors through the streets of ethiopia inside a salvaged 1970s-era automobile.",
-      "url": "https://www.designboom.com/art/salvaged-ethiopian-taxi-becomes-a-double-sided-cinema-at-art-basel-miami-beach/",
-      "publishedAt": "2026-12-03T14:51:00.000Z",
-      "firstSeen": "2026-12-04T08:03:40.953Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/sunday-morning-load-art-basel-miami-beach-2026-designboom-700-500x400-22b08q85r802.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Among the digital artworks at Art Basel Miami Beach 2026 sits half of a battered blue Lada taxi, brought over from Ethiopia by artist collective Yatreda ያጥሬዳ in collaboration with Barcelona-based Load Gallery. The project looks back on a familiar way of traveling through Addis Ababa as the Ethiopian capital undergoes a dramatic shift toward electric mobility.",
-        "keywords": [
-          "Basel Miami",
-          "Addis Ababa",
-          "artist collective",
-          "taxi"
-        ],
-        "by": "extract"
-      },
       "tags": [
-        "Product"
+        "Speculative"
       ],
       "contentHtml": null
     },
@@ -2853,34 +2935,6 @@
       },
       "tags": [
         "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "fa484c74e041",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "AK Sleeper Sofa by Another Kind among 10 new products on Dezeen Showroom",
-      "excerpt": "A Scandi-style sofa bed put into production after the original piece went viral is among 11 new products published on our Showroom section.",
-      "url": "https://www.dezeen.com/2026/12/01/ak-sleeper-sofa-kind-products-furniture-seating-lighting-dezeen-showroom/",
-      "publishedAt": "2026-12-01T19:00:00.000Z",
-      "firstSeen": "2026-12-02T03:10:53.181Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/ak-sleeper-another-kind-dezeen-showroom_dezeen_2364_col_0-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "A Scandi-style sofa bed put into production after the original piece went viral is among 11 new products published on our Showroom section. Alongside the seat, recently-published products include a dining table informed by surfboards and a cordless table lamp that takes cues from art deco architecture.",
-        "keywords": [
-          "sofa bed",
-          "table lamp",
-          "art deco",
-          "products"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -4568,34 +4622,6 @@
       "contentHtml": null
     },
     {
-      "id": "876308ae9d8d",
-      "sourceId": "nngroup",
-      "sourceName": "NN/g",
-      "feedUrl": "https://www.nngroup.com/feed/rss/",
-      "mode": "practice",
-      "title": "Usability 101: Introduction to Usability",
-      "excerpt": "Usability refers to how easily people can complete tasks with a design. Improve it by watching representative users do realistic tasks, early and repeatedly.",
-      "url": "https://www.nngroup.com/articles/usability-101-introduction-to-usability/",
-      "publishedAt": "2026-11-06T18:00:00.000Z",
-      "firstSeen": "2026-11-24T13:29:23.135Z",
-      "thumbnail": "https://media.nngroup.com/media/articles/opengraph_images/Usability_101___.png",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Summary: Usability refers to how easily people can complete tasks with a design. This article replaces our original Usability 101, written by Jakob Nielsen in 2012. For qualitative usability testing, where the goal is to find and fix problems, testing with 5 users is often sufficient to identify many of the more important usability issues in a design.",
-        "keywords": [
-          "usability testing",
-          "tasks",
-          "easily",
-          "problems"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "e3705d8cc17d",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -4621,34 +4647,6 @@
       "tags": [
         "Tech Industry",
         "HMI / Mobility"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "6fb8bb2d5370",
-      "sourceId": "nngroup",
-      "sourceName": "NN/g",
-      "feedUrl": "https://www.nngroup.com/feed/rss/",
-      "mode": "practice",
-      "title": "UX Conference January Announced (Jan 19 - Feb 1)",
-      "excerpt": "Take up to 5 in-depth training courses, teaching user experience best practices for successful design. Training focused on long-lasting skills for UX professionals. January 19 - February 1, 2026.",
-      "url": "https://www.nngroup.com/training/january/",
-      "publishedAt": "2026-11-06T04:34:21.000Z",
-      "firstSeen": "2026-11-24T13:28:23.135Z",
-      "thumbnail": "https://media.nngroup.com/media/events/opengraph_images/NNG_LOT_Jan19-Feb1_card1.png",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Live virtual courses about UX best practices, proven methods, and hands-on exercises led by NN/G experts and world-class invited speakers. Attend and pass exams for any 5 courses to earn a UX Certificate. Pass at least 5 courses in one topic, and receive Specialty recognition on your UX Certificate.",
-        "keywords": [
-          "pass exams",
-          "receive Specialty",
-          "Certificate",
-          "Attend"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "UX"
       ],
       "contentHtml": null
     },
