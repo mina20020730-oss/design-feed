@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T08:08:35.485Z",
+  "updated": "2026-12-05T20:46:13.380Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,231 @@
   "public": true,
   "items": [
     {
+      "id": "522bd8ee1c33",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Fortnite launches its ‘next era’ with a new way to play",
+      "excerpt": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one.",
+      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+      "publishedAt": "2026-12-05T20:33:04.000Z",
+      "firstSeen": "2026-12-05T20:44:03.547Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_67633.png?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Epic Games is rebooting Fortnite once again, and the game’s “next era,” called Fortnite Infinite, comes with a major change. Epic isn’t afraid to drastically change Fortnite, which is part of why it has remained popular after nearly a decade. Epic describes this new first-person battle royale as a “limited-time” mode, so it may not stick around for long.",
+        "keywords": [
+          "Fortnite Infinite",
+          "battle royale",
+          "Epic",
+          "first-person"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "aa094c677227",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "excerpt": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "publishedAt": "2026-12-05T19:49:32.000Z",
+      "firstSeen": "2026-12-05T20:43:03.548Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Two of the biggest AI firms back US government’s call to speed up the adoption of post-quantum cryptography. OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. The weaknesses are in the underlying mathematics and have always existed.",
+        "keywords": [
+          "post-quantum cryptography",
+          "weaknesses",
+          "Anthropic",
+          "OpenAI"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "4fa12ebb52f0",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+      "excerpt": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist.",
+      "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+      "publishedAt": "2026-12-05T16:00:00.000Z",
+      "firstSeen": "2026-12-05T20:42:03.548Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Charl-Laubscher-Co-founder-and-CEO-Telepathic-Instruments-Credit_-Adam-Katz-Sinding.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of Telepathic Instruments, where he acts as CEO. While Laubscher has spent most of his career in design and as an entrepreneur (a term he says he hates), Telepathic Instruments is actually an opportunity for him to get back to his roots.",
+        "keywords": [
+          "Telepathic Instruments",
+          "Laubscher",
+          "design"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "169b2362f1e2",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+      "excerpt": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95.",
+      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+      "publishedAt": "2026-12-05T15:58:00.000Z",
+      "firstSeen": "2026-12-05T20:41:03.548Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/psornament.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95. Like Hallmark’s Xbox 360 replica from last year, the company’s PlayStation version is a miniature light-and-sound homage meant to hang from your tree. 5-volt coin batteries, saving you an unwanted trek to the store when it’s time to decorate the tree.",
+        "keywords": [
+          "PlayStation",
+          "console",
+          "Hallmark",
+          "replica"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "48e68f8992ea",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "oscar-winning production designer patrice vermette on dune: part three, carlo scarpa, and ornithopters",
+      "excerpt": "a closer look at the practical sets, visual references, and intricate world-building behind denis villeneuve’s final instalment of the dune trilogy.",
+      "url": "https://www.designboom.com/design/oscar-winning-production-designer-patrice-vermette-dune-part-three/",
+      "publishedAt": "2026-12-05T15:45:02.000Z",
+      "firstSeen": "2026-12-05T20:45:07.385Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/patrice-vermette-dune3-designboom-700-01-500x400-22b08q85r267.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "In some of the original behind-the-scenes images for the Dune trilogy, Denis Villeneuve’s film adaptation of Frank Herbert’s sci-fi odyssey, fans went wild for the built ornithopters that brought characters around the planet of Arrakis. In conversation with designboom, Vermette talks about creating two new ornithopters for the final film, Dune: Part Three, the Manta and Irulan’s (Florence Pugh) Cicada.",
+        "keywords": [
+          "Dune trilogy",
+          "Vermette",
+          "ornithopters",
+          "Three"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "84099a80f39a",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "excerpt": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world.",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "publishedAt": "2026-12-05T15:00:00.000Z",
+      "firstSeen": "2026-12-05T20:40:03.548Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Oliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the systems used for self-driving are pretty narrow. As Oliver sees it, this could be the secret to unlocking a robotic explosion, and the market for the video data to train these world models is enormous and growing.",
+        "keywords": [
+          "self-driving cars",
+          "video data",
+          "train",
+          "Oliver"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "70c809c48ec1",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Solitaire is having a moment",
+      "excerpt": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire.",
+      "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "firstSeen": "2026-12-05T20:39:03.548Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/solitaireish_Key-Art.png?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "At the same time that I’ve been immersed in the most realistic virtual world ever created, I’ve also been spending a lot of time with a much simpler game: humble old solitaire. First up is Solitaire(ish), an Apple Arcade exclusive from the internal development team at Playstack, the indie publisher behind a little game called Balatro.",
+        "keywords": [
+          "solitaire",
+          "game",
+          "Balatro",
+          "little"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "bc4948da7c35",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "A great new app for saving almost anything",
+      "excerpt": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.)",
+      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "firstSeen": "2026-12-05T20:38:03.548Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/installer-154.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Some good reasons to go to the movies, a couple of apps worth a look, and the camera every photography enthusiast is going to be chasing for a while. A fabulous new (Apple devices-only) app for saving and storing, well, almost anything. The apps: Phone, Photos, Fantastical, Reeder, Ivory, Instagram, Narwhal, Letterpress, Notes, Recur, Carrot Weather, C-Maps, C-News, ChatGPT, Messages, Mail, Safari, Camera.",
+        "keywords": [
+          "Carrot Weather",
+          "app",
+          "saving",
+          "Notes"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "182b9f920830",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -484,9 +709,6 @@
       "firstSeen": "2026-12-05T08:07:30.400Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/b-aqua-splash-colour-of-the-year-pantone-2027-1643x2048-1-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "This week on Dezeen, we revealed Pantone's Colour of the Year for 2027 – a watery turqoise called Aqua Splash. The Pantone Colour Institute, which has selected a Colour of the Year since 2000, told Dezeen it chose the colour because it offers an antidote to the \"alienation and spiritual emptiness\" brought on by AI and our constant attachment to screens.",
         "keywords": [
@@ -494,6 +716,37 @@
           "week",
           "revealed",
           "Dezeen"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Product"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "5bf593e767dd",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "How to Be Kinder: Two Thousand Years of Wisdom, from Marcus Aurelius to Einstein",
+      "excerpt": "From Marcus Aurelius to Einstein, poets and philosophers on the deepest wellspring of our humanity. Every month, I spend hundreds of hours and thousands of dollars keeping The Marginalian going.",
+      "url": "https://www.themarginalian.org/2026/12/04/kindness/",
+      "publishedAt": "2026-12-05T03:16:32.000Z",
+      "firstSeen": "2026-12-05T20:45:42.773Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2008/10/treebrain.jpg?w=680&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "“Practice kindness all day to everybody and you will realize you’re already in heaven now,” Jack Kerouac wrote in a beautiful 1957 letter to his first wife turned lifelong friend. For each day of the year, Tolstoy had selected several quotes by great thinkers around a particular theme, then contributed his own thoughts on the subject, with kindness as the pillar of the book’s moral sensibility.",
+        "keywords": [
+          "kindness",
+          "everybody",
+          "Tolstoy",
+          "book"
         ],
         "by": "extract"
       },
@@ -512,9 +765,6 @@
       "firstSeen": "2026-12-05T08:07:33.058Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/grotto-baths-bathhouse-wynwood-miami-designboom-700-500x400-22b08q85r224.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Grotto Baths opens to the public on December 7th, 2026, in Miami’s Wynwood Arts District with a playful take on the communal bathhouse. Designed by Antoinette Marie Johnson, founder of creative agency Cohere and a founding partner of Grotto, together with Stokes Architecture + Design, the 7,500-square-foot space draws inspiration from Brazilian modernism and bathing traditions around the world.",
         "keywords": [
@@ -525,6 +775,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -540,10 +793,6 @@
       "firstSeen": "2026-12-05T08:06:33.058Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/natalia-triantafylli-under-libra-sun-future-perfect-miami-designboom-700-500x400-22b08q85r207.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "Speculative"
-      ],
       "digest": {
         "brief": "Greek designer Natalia Triantafylli fills the historic rooms of Villa Paula in Miami’s Little Haiti with Under the Libra Sun, a solo ceramic exhibition with The Future Perfect during Miami Art Week 2026. During designboom’s visit, we find Natalia Triantafylli’s glossy ceramic flowers among patterned floor tiles, colored glass windows, and beautifully weathered yellow walls.",
         "keywords": [
@@ -554,6 +803,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product",
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -569,10 +822,6 @@
       "firstSeen": "2026-12-05T08:06:31.499Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "AI"
-      ],
       "digest": {
         "brief": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. The Anomaly Detection feature uses AI and machine learning to attempt to recognize patterns in when a user and members of their household arrive and leave home.",
         "keywords": [
@@ -583,6 +832,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry",
+        "AI"
+      ],
       "contentHtml": null
     },
     {
@@ -598,9 +851,6 @@
       "firstSeen": "2026-12-05T08:05:31.500Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "President Donald Trump, Tim Cook, and Lisa Su joined TSMC’s groundbreaking ceremony in Phoenix. “We’re proud to be TSMC Arizona’s first and largest customer,” Cook said following the ceremony, adding that the company’s US facilities will produce over 100 million chips for Apple devices this year. TSMC also highlighted its $100 billion investment into US manufacturing, which it first announced in July.",
         "keywords": [
@@ -611,6 +861,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -626,9 +879,6 @@
       "firstSeen": "2026-12-05T08:04:31.501Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/gettyimages-2200924488.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Serious practitioners will tell you about “set and setting” — for psychedelic drugs, your mindset and where you are determine what the trip will be like. A person in the grips of Turbo Hitler Syndrome cannot bear any kind of disagreement, even from friends or loved ones. Risk factors for Turbo Hitler Syndrome include: Thinking drugs will make you cool.",
         "keywords": [
@@ -639,34 +889,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "47b82b52be2e",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
-      "excerpt": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas.",
-      "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
-      "publishedAt": "2026-12-04T21:42:36.000Z",
-      "firstSeen": "2026-12-05T08:03:31.501Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-viper-test-model-2.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
         "Tech Industry"
       ],
-      "digest": {
-        "brief": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney’s Office for the Southern District of Texas. The wheel Garcia stole was from NASA’s Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and other resources in the Moon’s South Pole region.",
-        "keywords": [
-          "wheel",
-          "rover",
-          "Garcia",
-          "NASA"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -742,63 +967,6 @@
       "contentHtml": null
     },
     {
-      "id": "89d2a35976f4",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The Verge’s 2026 holiday gift guide",
-      "excerpt": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though.",
-      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "publishedAt": "2026-12-04T19:27:07.000Z",
-      "firstSeen": "2026-12-04T21:01:53.332Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Existentialism aside, the Cricut StickerPix offers a new way to play with photos, providing you with everything you need to turn any picture into a pro-quality print or sticker. The cordless, adjustable iron makes the perfect gift for your favorite DIYer, especially since it features customizable presets for virtually any job.",
-        "keywords": [
-          "perfect gift",
-          "offers",
-          "pro",
-          "customizable"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "4e02ed2490cf",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "excerpt": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\"",
-      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "publishedAt": "2026-12-04T18:45:03.000Z",
-      "firstSeen": "2026-12-04T21:00:53.333Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang — for now. Friday morning, after Huang’s two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been “nothing criminal, certainly.” Trump seems to understand that his own fate — and much of his fortune — is tied to Huang’s.",
-        "keywords": [
-          "Donald Trump",
-          "Huang",
-          "Nvidia",
-          "Jensen"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "6bd1bf4494d7",
       "sourceId": "nngroup",
       "sourceName": "NN/g",
@@ -811,9 +979,6 @@
       "firstSeen": "2026-12-05T08:07:29.286Z",
       "thumbnail": "https://media.nngroup.com/media/articles/opengraph_images/UXResearchCheatSheet_Social-Media-Posts_2021-03.png",
       "extractionStatus": "full",
-      "tags": [
-        "UX"
-      ],
       "digest": {
         "brief": "Summary: User research can be done at any point in the design cycle. User-experience research methods are great at producing data and insights, while ongoing activities help get the right things done. Some methods may be more appropriate than others, depending on time constraints, system maturity, type of product or service, and the current top concerns.",
         "keywords": [
@@ -824,6 +989,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -839,9 +1007,6 @@
       "firstSeen": "2026-12-05T08:06:29.286Z",
       "thumbnail": "https://media.nngroup.com/media/articles/opengraph_images/Design-Systems-101_Social-Medial-Posts_2021-92.png",
       "extractionStatus": "full",
-      "tags": [
-        "UX"
-      ],
       "digest": {
         "brief": "Summary: A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across channels. Design systems emerged as organizations outgrew their ability to keep design consistent by hand. Design systems gave teams one shared set of standards, components, and patterns to build from.",
         "keywords": [
@@ -850,6 +1015,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -877,32 +1045,6 @@
       },
       "tags": [
         "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "7883b7df236b",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
-      "excerpt": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30 […].",
-      "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
-      "publishedAt": "2026-12-04T17:53:03.000Z",
-      "firstSeen": "2026-12-04T20:59:53.334Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268737_AirPods_5_AKrales_0125.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. Normally, we wouldn’t recommend picking up the base AirPods 5 over the higher-end model that comes with a wireless charging case and swipe-based volume controls for $149. AirPods being AirPods, half the appeal still lies in their attractive ecosystem tricks and the way they seamlessly integrate with other Apple products.",
-        "keywords": [
-          "AirPods",
-          "Apple"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
       ],
       "contentHtml": null
     },
@@ -963,62 +1105,6 @@
       "contentHtml": null
     },
     {
-      "id": "b3b3c9618e2f",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Sonos adds iPhone home screen widgets to its iOS app",
-      "excerpt": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app.",
-      "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
-      "publishedAt": "2026-12-04T16:00:12.000Z",
-      "firstSeen": "2026-12-04T20:58:53.334Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/sonos.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "After adding support for iOS’ Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget starts playing music you’ve recently enjoyed with a single tap, while Sonos Favorites plays tracks at the top of your Sonos Favorites list.",
-        "keywords": [
-          "Sonos Favorites",
-          "home screen",
-          "single tap",
-          "widgets"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "9ddae4b85f3a",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
-      "excerpt": "Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a level of appreciation that only seems to have grown over time.",
-      "url": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
-      "publishedAt": "2026-12-04T16:00:00.000Z",
-      "firstSeen": "2026-12-04T20:57:53.334Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ray_Gunn_n_01_38_38_00.png?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Ray Gunn is set in a bustling retrofuturistic city, one full of flying cars, jetpacks, and aliens, but also black-and-white televisions and video phones with rotary dials. Aliens are clear second-class citizens — one of Ray’s first cases involves forged immigration papers — and this factors into much of the unnamed city’s criminal underworld and, in turn, the larger mystery at the core of the film.",
-        "keywords": [
-          "Ray Gunn",
-          "flying cars",
-          "aliens",
-          "full"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "8b1e7a7a2f3c",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -1043,34 +1129,6 @@
       },
       "tags": [
         "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "e6e5063bc333",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Jensen Huang’s testimony does not compute",
-      "excerpt": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse.",
-      "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
-      "publishedAt": "2026-12-04T15:03:43.000Z",
-      "firstSeen": "2026-12-04T20:56:53.334Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/VRG_VST_120426_Site.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "On The Vergecast: chip smuggling, Elvis being alive, and everything else facing the CEO of Nvidia going forward. On this episode of The Vergecast, Nilay and David talk through Huang’s Thursday hearing — what we learned, what we didn’t, and what this remarkably bipartisan approach means going forward.",
-        "keywords": [
-          "else facing",
-          "chip smuggling",
-          "Huang",
-          "Vergecast"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
       ],
       "contentHtml": null
     },
@@ -1685,33 +1743,6 @@
       "extractionStatus": "excerpt-only",
       "tags": [
         "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "0a99d6a231bd",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "reused scrap metal plates shape suspended steel canopy beside blast furnace in spain",
-      "excerpt": "four six-meter-high steel masts braced by inclined struts and triangular base plates support a 12-meter-diameter circular roof via tension cables.",
-      "url": "https://www.designboom.com/art/reused-scrap-metal-plates-suspended-steel-canopy-blast-furnace-spain-ferrum-sestaos-tac2026-corma/",
-      "publishedAt": "2026-12-04T02:45:08.000Z",
-      "firstSeen": "2026-12-04T20:55:58.863Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/reused-scrap-metal-plates-suspended-steel-canopy-blast-furnace-spain-ferrum-corma-designboom-700-500x400-22b08q85r711.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Rather than replicating historic forms, the project engages Sestao’s steelmaking legacy by materializing different phases of the local steel recycling cycle into a demountable, dry-assembled civic shelter. At ground level, shaped mounds of steel slag organize public seating and pedestrian circulation beneath the canopy while tracing the footprint of former railway tracks and the demolished Blast Furnace No.",
-        "keywords": [
-          "Blast Furnace",
-          "steel",
-          "canopy"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -3635,6 +3666,29 @@
       "contentHtml": null
     },
     {
+      "id": "21481b3fb89d",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "There and back",
+      "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche.",
+      "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
+      "publishedAt": "2026-11-26T11:00:00.000Z",
+      "firstSeen": "2026-11-26T21:46:27.975Z",
+      "thumbnail": "https://images.aeonmedia.co/images/d78fd84c-6589-4089-ac48-f2f7f41cb932/pam-projects-main.jpg?top=283&left=9&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "At first, our cluster of 19 buildings in an East New York housing project had felt like a little town; we walked safely everywhere, just us kids. In our new ‘luxe digs’ in Co-op City in the Bronx, I carried the world that made me: the asphalt park called the Circle, where I raced on roller skates tightened by key; nights on concrete barrels, transistor radios straining with Stevie Wonder and the early Stones.",
+        "keywords": [],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
       "id": "abfcb376bbab",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3659,57 +3713,6 @@
       },
       "tags": [
         "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "21481b3fb89d",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "There and back",
-      "excerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche.",
-      "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
-      "publishedAt": "2026-11-26T11:00:00.000Z",
-      "firstSeen": "2026-11-26T21:46:27.975Z",
-      "thumbnail": "https://images.aeonmedia.co/images/d78fd84c-6589-4089-ac48-f2f7f41cb932/pam-projects-main.jpg?top=283&left=9&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "At first, our cluster of 19 buildings in an East New York housing project had felt like a little town; we walked safely everywhere, just us kids. In our new ‘luxe digs’ in Co-op City in the Bronx, I carried the world that made me: the asphalt park called the Circle, where I raced on roller skates tightened by key; nights on concrete barrels, transistor radios straining with Stevie Wonder and the early Stones.",
-        "keywords": [],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "756604ab9283",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "How to Love the World More: Artist and Poet Rachel Hébert’s Breathtaking Catalogue of Gratitudes",
-      "excerpt": "Here we are, living these lives bright and perishable as a poppy, hard and shimmering as obsidian. We know that they are entirely improbable, that we bless that bright improbability with each flash of gratitude for it all, that if we pay attention closely and generously enough we are always repaid in gladness, that it is the handle of the door to the world.",
-      "url": "https://www.themarginalian.org/2026/11/25/rachel-hebert-thanks/",
-      "publishedAt": "2026-11-26T02:29:10.000Z",
-      "firstSeen": "2026-11-26T08:41:10.517Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2025/11/hebert_thanks1.jpg?fit=320%2C407&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In our age of competitive prostration, this is a headstand hard to hold for long. Artist and poet Rachel Hébert offers a bright patch of training ground in The Book of Thanks: A Catalogue of Gratitudes — one of the most miraculous books I have ever encountered, trembling with tenacious tenderness for the bewilderment of being alive.",
-        "keywords": [
-          "bright",
-          "poet",
-          "Rachel",
-          "bert"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
       ],
       "contentHtml": null
     },
