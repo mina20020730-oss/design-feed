@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T07:54:24.756Z",
+  "updated": "2026-12-06T20:47:08.493Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,176 @@
   "public": true,
   "items": [
     {
+      "id": "de9e873ad996",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Apple could build an App Store for AI agents",
+      "excerpt": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "publishedAt": "2026-12-06T19:11:59.000Z",
+      "firstSeen": "2026-12-06T20:45:01.190Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Bloomberg’s Mark Gurman says Apple is embracing a ‘legacy approach to software’ But the latest from Bloomberg’s Mark Gurman suggests the company might go further, essentially bundling an app with its own AI agent that Siri could hook into. This would let Apple update its model for the AI age without fully abandoning the App Store model that has been so successful for it.",
+        "keywords": [
+          "App Store",
+          "Mark Gurman",
+          "legacy approach",
+          "Apple"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "356d99c3a25b",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The uncredited father of the CD has died",
+      "excerpt": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964.",
+      "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+      "publishedAt": "2026-12-06T18:25:27.000Z",
+      "firstSeen": "2026-12-06T20:44:01.191Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/DSCF1155-EDIT.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Unlike CDs, his version of optical music storage would have used a transparent card rather than a spinning disc, because he reportedly deemed it too unstable. According to The New York Times, a number of companies, including Sony and Philips, visited Russell, but declined to license his technology. Eventually, Sony and Philips collaborated on the standard that would become the compact disc in 1982.",
+        "keywords": [
+          "Philips",
+          "Russell",
+          "Sony",
+          "music"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "59c6f2f7c7df",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "YouTube is demonetizing AI music",
+      "excerpt": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "publishedAt": "2026-12-06T16:21:15.000Z",
+      "firstSeen": "2026-12-06T20:43:01.192Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Google is also launching an AI likeness detection tool for singing voices. YouTube is demonetizing AI-generated music across its platforms. In a blog post announcing the move, Universal Music Group’s Chief Digital Officer Michael Nash, said that “YouTube is taking a very meaningful step by excluding fully AI-generated tracks from subscription payouts.",
+        "keywords": [
+          "singing voices",
+          "likeness detection",
+          "AI-generated music",
+          "subscription payouts"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "45444eaeffbf",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "cyprien gaillard’s tutti zitti looks at the loss of public space through 35mm film",
+      "excerpt": "opera, surveillance, and hostile architecture converge in this fondazione prada exhibition on the deterioration of public space. The post cyprien gaillard’s tutti zitti looks at the loss of public space through 35mm film appeared first on designboom | architecture & design magazine .",
+      "url": "https://www.designboom.com/art/cyprien-gaillard-tutti-zitti-public-space-35mm-film/",
+      "publishedAt": "2026-12-06T15:45:54.000Z",
+      "firstSeen": "2026-12-06T20:46:03.762Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/cyprien-gaillard-tutti-zitti-designboom-700-02-500x400-22b08q85r686.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Above one of Milan’s most famous commercial destinations, the ornate glass palace of Galleria Vittorio Emanuele II, Cyprien Gaillard recreates an almost opposite experience to the hustle, bustle, and opulence just below for his exhibition Tutti zitti, at Osservatorio Fondazione Prada. This exhibition began when Gaillard heard the sounds of an opera while passing through California’s San Fernando Valley.",
+        "keywords": [
+          "Tutti zitti",
+          "Cyprien Gaillard",
+          "Fondazione Prada",
+          "exhibition"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "b68409c2c496",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+      "excerpt": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11.",
+      "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+      "publishedAt": "2026-12-06T14:00:00.000Z",
+      "firstSeen": "2026-12-06T20:42:01.192Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268894_Framework_Laptop_12_2026_Fedora_Linux_ADiBenedetto_0026.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. In addition to new Intel Wildcat Lake chips offering better battery life, and options for a backlit keyboard and fingerprint reader, the Laptop 12 now comes standard with Fedora Linux.",
+        "keywords": [
+          "Framework laptop",
+          "Fedora Linux",
+          "Wildcat Lake",
+          "backlit keyboard"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "43fd9c9978f8",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "There are too many yearly app recaps",
+      "excerpt": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here.",
+      "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+      "publishedAt": "2026-12-06T13:00:00.000Z",
+      "firstSeen": "2026-12-06T20:41:01.192Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268890_The_Stepback-_Year_in_reviews_are_getting_out_of_control_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Although many people associate year-end app recaps with Spotify, the trend didn’t exactly start there. In 2016, Spotify rebranded your yearly listening stats as “Wrapped.” Although it initially fell short of Spotify Wrapped by presenting your stats in a less shareable web view, Apple began offering the feature natively in its Music app in 2025.",
+        "keywords": [
+          "app recaps",
+          "Spotify Wrapped",
+          "listening stats",
+          "yearly"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "f9c8f6bb2c9b",
       "sourceId": "verge",
       "sourceName": "The Verge",
@@ -484,10 +654,6 @@
       "firstSeen": "2026-12-06T07:52:19.264Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Pioneer Works apologized for hosting Palantir ‘whose mission is misaligned with ours.’ Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir’s holiday party. According to reports, most staff only found out who was renting the space as Palantir began loadout for its party, prompting the resignation of at least one employee.",
         "keywords": [
@@ -495,6 +661,38 @@
           "party",
           "space",
           "Pioneer"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "df16717df959",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "unknown surface studio wraps terraced urban forest inside U-shaped black roof for bangkok restaurant",
+      "excerpt": "inspired by the concept of pandora’s box, the design places nature at its heart, with terraced gardens, flowing pathways, and a sculptural roof that embraces the landscape.",
+      "url": "https://www.designboom.com/architecture/unknown-surface-studio-terraced-urban-forest-u-shaped-black-roof-bangkok-restaurant-taitaan/",
+      "publishedAt": "2026-12-05T21:35:36.000Z",
+      "firstSeen": "2026-12-06T20:45:03.762Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/bangkok-taitaan-restaurant-unknown-surface-studio-designboom-700-1-500x400-22b08q85r084.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Located in the dense, sun-exposed neighborhood of Don Mueang, Bangkok, TAITAAN is a restaurant and café complex designed by Unknown Surface Studio. Over 60 percent of the rectangular plot is allocated to landscape, positioning a central planted court between the restaurant and café wings so both programs share outward views into a dense urban forest.",
+        "keywords": [
+          "urban forest",
+          "Unknown Surface",
+          "restaurant",
+          "Bangkok"
         ],
         "by": "extract"
       },
@@ -513,14 +711,14 @@
       "firstSeen": "2026-12-06T07:51:19.266Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-05-at-3.52.37-PM.png?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "At the time, Yo was often derided as dumb and annoying, but in 2026, its minimal to the point of absurdity feature set feels appealingly quaint. Yo was a product of a more innocent time, when the internet in general seemed less like a mistake and could, at times, actually be fun. The new version of Yo even adds some modern features like support for Apple Watch, CarPlay, and widgets.",
         "keywords": [],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -608,34 +806,6 @@
       "contentHtml": null
     },
     {
-      "id": "169b2362f1e2",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
-      "excerpt": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95.",
-      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
-      "publishedAt": "2026-12-05T15:58:00.000Z",
-      "firstSeen": "2026-12-05T20:41:03.548Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/psornament.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95. Like Hallmark’s Xbox 360 replica from last year, the company’s PlayStation version is a miniature light-and-sound homage meant to hang from your tree. 5-volt coin batteries, saving you an unwanted trek to the store when it’s time to decorate the tree.",
-        "keywords": [
-          "PlayStation",
-          "console",
-          "Hallmark",
-          "replica"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "48e68f8992ea",
       "sourceId": "designboom",
       "sourceName": "designboom",
@@ -660,91 +830,6 @@
       },
       "tags": [
         "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "84099a80f39a",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "excerpt": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world.",
-      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "publishedAt": "2026-12-05T15:00:00.000Z",
-      "firstSeen": "2026-12-05T20:40:03.548Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Oliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the systems used for self-driving are pretty narrow. As Oliver sees it, this could be the secret to unlocking a robotic explosion, and the market for the video data to train these world models is enormous and growing.",
-        "keywords": [
-          "self-driving cars",
-          "video data",
-          "train",
-          "Oliver"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "70c809c48ec1",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Solitaire is having a moment",
-      "excerpt": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire.",
-      "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
-      "publishedAt": "2026-12-05T13:00:00.000Z",
-      "firstSeen": "2026-12-05T20:39:03.548Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/solitaireish_Key-Art.png?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "At the same time that I’ve been immersed in the most realistic virtual world ever created, I’ve also been spending a lot of time with a much simpler game: humble old solitaire. First up is Solitaire(ish), an Apple Arcade exclusive from the internal development team at Playstack, the indie publisher behind a little game called Balatro.",
-        "keywords": [
-          "solitaire",
-          "game",
-          "Balatro",
-          "little"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "bc4948da7c35",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "A great new app for saving almost anything",
-      "excerpt": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.)",
-      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
-      "publishedAt": "2026-12-05T13:00:00.000Z",
-      "firstSeen": "2026-12-05T20:38:03.548Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/installer-154.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Some good reasons to go to the movies, a couple of apps worth a look, and the camera every photography enthusiast is going to be chasing for a while. A fabulous new (Apple devices-only) app for saving and storing, well, almost anything. The apps: Phone, Photos, Fantastical, Reeder, Ivory, Instagram, Narwhal, Letterpress, Notes, Recur, Carrot Weather, C-Maps, C-News, ChatGPT, Messages, Mail, Safari, Camera.",
-        "keywords": [
-          "Carrot Weather",
-          "app",
-          "saving",
-          "Notes"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
       ],
       "contentHtml": null
     },
@@ -862,35 +947,6 @@
       "contentHtml": null
     },
     {
-      "id": "175b0aa52e14",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "excerpt": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees.",
-      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "publishedAt": "2026-12-04T23:32:35.000Z",
-      "firstSeen": "2026-12-05T08:06:31.499Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. The Anomaly Detection feature uses AI and machine learning to attempt to recognize patterns in when a user and members of their household arrive and leave home.",
-        "keywords": [
-          "Chamberlain Group",
-          "garage door",
-          "leave home",
-          "recognize patterns"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry",
-        "AI"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "8973084029a3",
       "sourceId": "core77",
       "sourceName": "Core77",
@@ -969,11 +1025,11 @@
       "feedUrl": "https://www.nngroup.com/feed/rss/",
       "mode": "practice",
       "title": "UX Research Cheat Sheet",
-      "excerpt": "User research can be done at any point in the design cycle. This list of methods and activities can help you decide which to use when.",
+      "excerpt": "Use this cheat sheet to choose UX research methods and activities for each stage of product development: Discover, Explore, Test, and Listen.",
       "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/",
       "publishedAt": "2026-12-04T18:00:00.000Z",
       "firstSeen": "2026-12-05T08:07:29.286Z",
-      "thumbnail": "https://media.nngroup.com/media/articles/opengraph_images/UXResearchCheatSheet_Social-Media-Posts_2021-03.png",
+      "thumbnail": "https://media.nngroup.com/media/articles/opengraph_images/UX_Methods_Across_the_Product__Development_Cycle.png",
       "extractionStatus": "full",
       "digest": {
         "brief": "Summary: User research can be done at any point in the design cycle. User-experience research methods are great at producing data and insights, while ongoing activities help get the right things done. Some methods may be more appropriate than others, depending on time constraints, system maturity, type of product or service, and the current top concerns.",
@@ -986,6 +1042,7 @@
         "by": "extract"
       },
       "tags": [
+        "Product",
         "UX"
       ],
       "contentHtml": null
@@ -1001,7 +1058,7 @@
       "url": "https://www.nngroup.com/articles/design-systems-101/",
       "publishedAt": "2026-12-04T18:00:00.000Z",
       "firstSeen": "2026-12-05T08:06:29.286Z",
-      "thumbnail": "https://media.nngroup.com/media/articles/opengraph_images/Design-Systems-101_Social-Medial-Posts_2021-92.png",
+      "thumbnail": "https://media.nngroup.com/media/articles/opengraph_images/Design_Systems_101.png",
       "extractionStatus": "full",
       "digest": {
         "brief": "Summary: A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across channels. Design systems emerged as organizations outgrew their ability to keep design consistent by hand. Design systems gave teams one shared set of standards, components, and patterns to build from.",
@@ -1469,34 +1526,6 @@
       "contentHtml": null
     },
     {
-      "id": "43d32d598fbb",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "jenny holzer turns times square billboards into public memorial for world AIDS day",
-      "excerpt": "drawing on joe brainard’s 1970 book 'I remember', the artist brings personal recollections and the history of the AIDS epidemic into one of new york’s most visible public spaces.",
-      "url": "https://www.designboom.com/art/jenny-holzer-times-square-arts-billboards-public-memorial-world-aids-day/",
-      "publishedAt": "2026-12-04T08:45:21.000Z",
-      "firstSeen": "2026-12-04T20:57:58.863Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/jenny-holzer-times-square-arts-billboards-public-memorial-world-aids-day-designboom-700-500x400-22b08q85r640.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Jenny Holzer transforms more than 100 digital billboards across New York’s Times Square into a public memorial with I REMEMBER Joe Brainard, a digital installation presented by Times Square Arts for World AIDS Day. Projected across Times Square, Brainard’s words take on a collective dimension, bringing personal memories into one of New York’s busiest public spaces.",
-        "keywords": [
-          "Jenny Holzer",
-          "public memorial",
-          "Joe Brainard",
-          "personal memories"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "39508a7e14a1",
       "sourceId": "core77",
       "sourceName": "Core77",
@@ -1577,34 +1606,6 @@
       },
       "tags": [
         "HMI / Mobility",
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "42d78ee09d73",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "folding new york reimagines manhattan’s central park as vertical public skyscraper",
-      "excerpt": "folding new york imagines a city expanded not outward or upward, but folded into itself; a vision that pushes new york’s skyscraper beyond the limits of what today’s technology can build.",
-      "url": "https://www.designboom.com/architecture/folding-new-york-manhattan-central-park-vertical-public-skyscraper-atelier-bxw/",
-      "publishedAt": "2026-12-04T07:15:16.000Z",
-      "firstSeen": "2026-12-04T08:05:40.953Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/folding-new-york-central-park-vertical-public-skyscraper-manhattan-designboom-700-500x400-22b08q85r207.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "At the heart of Manhattan, Central Park remains a great public void, open to all, while the towers surrounding it embody wealth, exclusivity, and the power of private real estate. Folding New York reimagines this paradox, transforming the relationship between public landscape and private verticality.",
-        "keywords": [
-          "York reimagines",
-          "Central Park",
-          "public landscape",
-          "Folding"
-        ],
-        "by": "extract"
-      },
-      "tags": [
         "Product"
       ],
       "contentHtml": null
