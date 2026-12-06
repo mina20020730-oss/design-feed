@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:46:13.380Z",
+  "updated": "2026-12-06T07:54:24.756Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,58 @@
   "public": true,
   "items": [
     {
+      "id": "f9c8f6bb2c9b",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "excerpt": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "publishedAt": "2026-12-05T22:46:47.000Z",
+      "firstSeen": "2026-12-06T07:52:19.264Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Pioneer Works apologized for hosting Palantir ‘whose mission is misaligned with ours.’ Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir’s holiday party. According to reports, most staff only found out who was renting the space as Palantir began loadout for its party, prompting the resignation of at least one employee.",
+        "keywords": [
+          "hosting Palantir",
+          "party",
+          "space",
+          "Pioneer"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "69cd96645768",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Yo, one of the most pointless apps ever, is back",
+      "excerpt": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back.",
+      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+      "publishedAt": "2026-12-05T20:55:57.000Z",
+      "firstSeen": "2026-12-06T07:51:19.266Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-05-at-3.52.37-PM.png?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "At the time, Yo was often derided as dumb and annoying, but in 2026, its minimal to the point of absurdity feature set feels appealingly quaint. Yo was a product of a more innocent time, when the internet in general seemed less like a mistake and could, at times, actually be fun. The new version of Yo even adds some modern features like support for Apple Watch, CarPlay, and widgets.",
+        "keywords": [],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "522bd8ee1c33",
       "sourceId": "verge",
       "sourceName": "The Verge",
@@ -484,9 +536,6 @@
       "firstSeen": "2026-12-05T20:44:03.547Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_67633.png?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Epic Games is rebooting Fortnite once again, and the game’s “next era,” called Fortnite Infinite, comes with a major change. Epic isn’t afraid to drastically change Fortnite, which is part of why it has remained popular after nearly a decade. Epic describes this new first-person battle royale as a “limited-time” mode, so it may not stick around for long.",
         "keywords": [
@@ -497,6 +546,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -512,10 +564,6 @@
       "firstSeen": "2026-12-05T20:43:03.548Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Two of the biggest AI firms back US government’s call to speed up the adoption of post-quantum cryptography. OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. The weaknesses are in the underlying mathematics and have always existed.",
         "keywords": [
@@ -526,6 +574,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -541,9 +593,6 @@
       "firstSeen": "2026-12-05T20:42:03.548Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Charl-Laubscher-Co-founder-and-CEO-Telepathic-Instruments-Credit_-Adam-Katz-Sinding.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of Telepathic Instruments, where he acts as CEO. While Laubscher has spent most of his career in design and as an entrepreneur (a term he says he hates), Telepathic Instruments is actually an opportunity for him to get back to his roots.",
         "keywords": [
@@ -553,6 +602,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -568,9 +620,6 @@
       "firstSeen": "2026-12-05T20:41:03.548Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/psornament.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95. Like Hallmark’s Xbox 360 replica from last year, the company’s PlayStation version is a miniature light-and-sound homage meant to hang from your tree. 5-volt coin batteries, saving you an unwanted trek to the store when it’s time to decorate the tree.",
         "keywords": [
@@ -581,6 +630,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -596,9 +648,6 @@
       "firstSeen": "2026-12-05T20:45:07.385Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/patrice-vermette-dune3-designboom-700-01-500x400-22b08q85r267.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "In some of the original behind-the-scenes images for the Dune trilogy, Denis Villeneuve’s film adaptation of Frank Herbert’s sci-fi odyssey, fans went wild for the built ornithopters that brought characters around the planet of Arrakis. In conversation with designboom, Vermette talks about creating two new ornithopters for the final film, Dune: Part Three, the Manta and Irulan’s (Florence Pugh) Cicada.",
         "keywords": [
@@ -609,6 +658,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -624,10 +676,6 @@
       "firstSeen": "2026-12-05T20:40:03.548Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Oliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the systems used for self-driving are pretty narrow. As Oliver sees it, this could be the secret to unlocking a robotic explosion, and the market for the video data to train these world models is enormous and growing.",
         "keywords": [
@@ -638,6 +686,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -653,9 +705,6 @@
       "firstSeen": "2026-12-05T20:39:03.548Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/solitaireish_Key-Art.png?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "At the same time that I’ve been immersed in the most realistic virtual world ever created, I’ve also been spending a lot of time with a much simpler game: humble old solitaire. First up is Solitaire(ish), an Apple Arcade exclusive from the internal development team at Playstack, the indie publisher behind a little game called Balatro.",
         "keywords": [
@@ -666,6 +715,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -681,9 +733,6 @@
       "firstSeen": "2026-12-05T20:38:03.548Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/installer-154.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Some good reasons to go to the movies, a couple of apps worth a look, and the camera every photography enthusiast is going to be chasing for a while. A fabulous new (Apple devices-only) app for saving and storing, well, almost anything. The apps: Phone, Photos, Fantastical, Reeder, Ivory, Instagram, Narwhal, Letterpress, Notes, Recur, Carrot Weather, C-Maps, C-News, ChatGPT, Messages, Mail, Safari, Camera.",
         "keywords": [
@@ -694,6 +743,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -737,9 +789,6 @@
       "firstSeen": "2026-12-05T20:45:42.773Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2008/10/treebrain.jpg?w=680&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "“Practice kindness all day to everybody and you will realize you’re already in heaven now,” Jack Kerouac wrote in a beautiful 1957 letter to his first wife turned lifelong friend. For each day of the year, Tolstoy had selected several quotes by great thinkers around a particular theme, then contributed his own thoughts on the subject, with kindness as the pillar of the book’s moral sensibility.",
         "keywords": [
@@ -750,6 +799,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -835,62 +887,6 @@
       "tags": [
         "Tech Industry",
         "AI"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "558c594cb6d2",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "excerpt": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report.",
-      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-      "publishedAt": "2026-12-04T22:57:28.000Z",
-      "firstSeen": "2026-12-05T08:05:31.500Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "President Donald Trump, Tim Cook, and Lisa Su joined TSMC’s groundbreaking ceremony in Phoenix. “We’re proud to be TSMC Arizona’s first and largest customer,” Cook said following the ceremony, adding that the company’s US facilities will produce over 100 million chips for Apple devices this year. TSMC also highlighted its $100 billion investment into US manufacturing, which it first announced in July.",
-        "keywords": [
-          "joined TSMC",
-          "groundbreaking ceremony",
-          "Tim Cook",
-          "President Donald"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "54cb3d776a56",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Drugs aren’t good for everyone",
-      "excerpt": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left.",
-      "url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
-      "publishedAt": "2026-12-04T22:57:14.000Z",
-      "firstSeen": "2026-12-05T08:04:31.501Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/gettyimages-2200924488.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Serious practitioners will tell you about “set and setting” — for psychedelic drugs, your mindset and where you are determine what the trip will be like. A person in the grips of Turbo Hitler Syndrome cannot bear any kind of disagreement, even from friends or loved ones. Risk factors for Turbo Hitler Syndrome include: Thinking drugs will make you cool.",
-        "keywords": [
-          "Turbo Hitler",
-          "drugs",
-          "Syndrome",
-          "psychedelic"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
       ],
       "contentHtml": null
     },
