@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T20:47:08.493Z",
+  "updated": "2026-12-07T08:41:14.644Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,91 @@
   "public": true,
   "items": [
     {
+      "id": "c1adf6c27c36",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Pressures of AI will \"make those who are truly creative more valuable\" says Norman Foster",
+      "excerpt": "As artificial intelligence (AI) leads us toward an evermore homogenous creative output, designers who are truly creative will become mre valuable and capable of challenging the status quo, says British architect Norman Foster.",
+      "url": "https://www.dezeen.com/2026/12/07/norman-foster-ai-artificial-intelligence-dezeen-awards/",
+      "publishedAt": "2026-12-07T07:00:00.000Z",
+      "firstSeen": "2026-12-07T08:40:12.609Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/norman-foster-artificial-intelligence-creative-conformity-speech_dezeen_2364_col_3-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product",
+        "AI"
+      ],
+      "digest": {
+        "brief": "As artificial intelligence (AI) leads us toward an evermore homogenous creative output, designers who are truly creative will become mre valuable and capable of challenging the status quo, says British architect Norman Foster. \"So, the pressure of artificial intelligence towards conformity will paradoxically make those who are truly creative more valuable,\" he added.",
+        "keywords": [
+          "truly creative",
+          "Norman Foster",
+          "artificial intelligence",
+          "status quo"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "86c09723bdea",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "excerpt": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom.",
+      "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+      "publishedAt": "2026-12-07T01:05:21.000Z",
+      "firstSeen": "2026-12-07T08:39:09.732Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/gettyimages-2242326163.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The $400 million settlement over accusations of violating childrens’ privacy was used to fund Trump’s DC makeover. The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom.",
+        "keywords": [
+          "fund Trump",
+          "million settlement",
+          "violating childrens",
+          "TikTok"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "b1df19181fb9",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "heated glass molds around collected natural stones in michal ben david’s vessel series",
+      "excerpt": "for 'stone embedded glass', designer michal ben david heats glass until it softens and presses raw natural stone into it, so each vessel takes the exact contour of its own stone.",
+      "url": "https://www.designboom.com/design/heated-glass-collected-natural-stones-michal-ben-david-vessel-series/",
+      "publishedAt": "2026-12-06T21:35:30.000Z",
+      "firstSeen": "2026-12-07T08:40:15.377Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/stone-embedded-glass-michal-ben-david-designboom-700-500x400-22b08q85r998.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Stone Embedded Glass is a series of glass vessels by industrial designer Michal Ben David in which a piece of raw natural stone becomes part of the object. The series includes drinking glasses and a slender drop vase for a single stem, which rests on a natural stone base that Ben David drills and shapes herself. CREATIONS, Ben David’s studio for lighting, tableware, and objects in glass, natural stone, and metal.",
+        "keywords": [
+          "Ben David",
+          "natural stone",
+          "Glass",
+          "series"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "de9e873ad996",
       "sourceId": "verge",
       "sourceName": "The Verge",
@@ -484,10 +569,6 @@
       "firstSeen": "2026-12-06T20:45:01.190Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Bloomberg’s Mark Gurman says Apple is embracing a ‘legacy approach to software’ But the latest from Bloomberg’s Mark Gurman suggests the company might go further, essentially bundling an app with its own AI agent that Siri could hook into. This would let Apple update its model for the AI age without fully abandoning the App Store model that has been so successful for it.",
         "keywords": [
@@ -498,6 +579,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -513,9 +598,6 @@
       "firstSeen": "2026-12-06T20:44:01.191Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/DSCF1155-EDIT.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Unlike CDs, his version of optical music storage would have used a transparent card rather than a spinning disc, because he reportedly deemed it too unstable. According to The New York Times, a number of companies, including Sony and Philips, visited Russell, but declined to license his technology. Eventually, Sony and Philips collaborated on the standard that would become the compact disc in 1982.",
         "keywords": [
@@ -526,6 +608,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -541,10 +626,6 @@
       "firstSeen": "2026-12-06T20:43:01.192Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Google is also launching an AI likeness detection tool for singing voices. YouTube is demonetizing AI-generated music across its platforms. In a blog post announcing the move, Universal Music Group’s Chief Digital Officer Michael Nash, said that “YouTube is taking a very meaningful step by excluding fully AI-generated tracks from subscription payouts.",
         "keywords": [
@@ -555,6 +636,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -570,9 +655,6 @@
       "firstSeen": "2026-12-06T20:46:03.762Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/cyprien-gaillard-tutti-zitti-designboom-700-02-500x400-22b08q85r686.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Above one of Milan’s most famous commercial destinations, the ornate glass palace of Galleria Vittorio Emanuele II, Cyprien Gaillard recreates an almost opposite experience to the hustle, bustle, and opulence just below for his exhibition Tutti zitti, at Osservatorio Fondazione Prada. This exhibition began when Gaillard heard the sounds of an opera while passing through California’s San Fernando Valley.",
         "keywords": [
@@ -583,6 +665,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -598,9 +683,6 @@
       "firstSeen": "2026-12-06T20:42:01.192Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268894_Framework_Laptop_12_2026_Fedora_Linux_ADiBenedetto_0026.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. In addition to new Intel Wildcat Lake chips offering better battery life, and options for a backlit keyboard and fingerprint reader, the Laptop 12 now comes standard with Fedora Linux.",
         "keywords": [
@@ -611,6 +693,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -626,9 +711,6 @@
       "firstSeen": "2026-12-06T20:41:01.192Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268890_The_Stepback-_Year_in_reviews_are_getting_out_of_control_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Although many people associate year-end app recaps with Spotify, the trend didn’t exactly start there. In 2016, Spotify rebranded your yearly listening stats as “Wrapped.” Although it initially fell short of Spotify Wrapped by presenting your stats in a less shareable web view, Apple began offering the feature natively in its Music app in 2025.",
         "keywords": [
@@ -639,6 +721,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -683,9 +768,6 @@
       "firstSeen": "2026-12-06T20:45:03.762Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/bangkok-taitaan-restaurant-unknown-surface-studio-designboom-700-1-500x400-22b08q85r084.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Located in the dense, sun-exposed neighborhood of Don Mueang, Bangkok, TAITAAN is a restaurant and café complex designed by Unknown Surface Studio. Over 60 percent of the rectangular plot is allocated to landscape, positioning a central planted court between the restaurant and café wings so both programs share outward views into a dense urban forest.",
         "keywords": [
@@ -696,6 +778,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -774,33 +859,6 @@
       },
       "tags": [
         "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "4fa12ebb52f0",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
-      "excerpt": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist.",
-      "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
-      "publishedAt": "2026-12-05T16:00:00.000Z",
-      "firstSeen": "2026-12-05T20:42:03.548Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Charl-Laubscher-Co-founder-and-CEO-Telepathic-Instruments-Credit_-Adam-Katz-Sinding.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of Telepathic Instruments, where he acts as CEO. While Laubscher has spent most of his career in design and as an entrepreneur (a term he says he hates), Telepathic Instruments is actually an opportunity for him to get back to his roots.",
-        "keywords": [
-          "Telepathic Instruments",
-          "Laubscher",
-          "design"
-        ],
-        "by": "extract"
-      },
-      "tags": [
         "Tech Industry"
       ],
       "contentHtml": null
@@ -1385,34 +1443,6 @@
       "contentHtml": null
     },
     {
-      "id": "9166d0b5e8ef",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "OMA designs yeonhoji media art gallery around former reservoir in south korea",
-      "excerpt": "a 10-meter screen cylinder offers three exhibition modes, shifting between full digital immersion and uninterrupted views of the surrounding landscape.",
-      "url": "https://www.designboom.com/architecture/oma-yeonhoji-media-art-gallery-former-reservoir-south-korea-chris-van-duijn/",
-      "publishedAt": "2026-12-04T10:40:17.000Z",
-      "firstSeen": "2026-12-04T20:58:58.863Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/oma-yeonhoji-media-art-gallery-former-reservoir-south-korea-chris-van-duijn-designboom-700-500x400-22b08q85r306.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "OMA, led by partner Chris van Duijn, unveils the design for Yeonhoji Media Art Gallery in Daegu, South Korea, a project in which the team uses the landscape as an active part of the exhibition experience. Located beside a former agricultural reservoir, the architects reconsider the relationship between digital installations and their physical setting, allowing the surroundings to enter the space.",
-        "keywords": [
-          "Yeonhoji Media",
-          "Art Gallery",
-          "agricultural reservoir",
-          "South Korea"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "d87d6037f642",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -1717,7 +1747,7 @@
       "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
       "publishedAt": "2026-12-04T05:02:00.000Z",
       "firstSeen": "2026-12-04T08:01:42.577Z",
-      "thumbnail": "https://www.apple.com/newsroom/images/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/tile/Apple-App-Store-Awards-2026-hero-lp.jpg.og.jpg?202612031400",
+      "thumbnail": "https://www.apple.com/newsroom/images/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/tile/Apple-App-Store-Awards-2026-hero-lp.jpg.og.jpg?202612031401",
       "extractionStatus": "no-digest",
       "tags": [
         "UX",
@@ -2744,34 +2774,6 @@
           "Christmas",
           "brand",
           "Steel"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "c1c9e193486b",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Prada Group changes name to 1913 Group to \"reflect the evolution of the group\"",
-      "excerpt": "Italian conglomerate Prada Group has announced that it is changing its name to 1913 Group, effective immediately. The post Prada Group changes name to 1913 Group to \"reflect the evolution of the group\" appeared first on Dezeen .",
-      "url": "https://www.dezeen.com/2026/12/02/prada-group-changes-name-1913-group/",
-      "publishedAt": "2026-12-02T06:00:00.000Z",
-      "firstSeen": "2026-12-03T07:53:48.731Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/prada-group-1913-group-name-_dezeen_2364_col_sq-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Italian conglomerate Prada Group, which is comprised of brands Prada, Miu Miu, Car Shoe, Church's, Marchesi 1824, Versace and Luna Rossa, has announced it is changing its name to 1913 Group, effective immediately. According to the conglomerate, the name change was made to reflect its current, more global collection of brands, following its acquisition of Versace in December 2025.",
-        "keywords": [
-          "Prada Group",
-          "name change",
-          "effective immediately",
-          "reflect"
         ],
         "by": "extract"
       },
