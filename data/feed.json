@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T08:41:14.644Z",
+  "updated": "2026-12-08T02:24:07.276Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,22 +472,837 @@
   "public": true,
   "items": [
     {
+      "id": "da1e58e2eae7",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "D.R.K.'s Custom Cargo Bikes for Hauling Dogs",
+      "excerpt": "Daniel Rayneau-Kirkhope is a British mathematical physicist with a PhD in Structural Design. After six years of working as a physics researcher, Rayneau-Kirkhope gave it up and moved to Italy to pursue his true passion: Making custom bicycles.",
+      "url": "https://www.core77.com/posts/146313/DRKs-Custom-Cargo-Bikes-for-Hauling-Dogs",
+      "publishedAt": null,
+      "firstSeen": "2026-12-08T02:21:56.352Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1865545_lead_400_146313_.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Cycles since 2018 and produces gravel bikes, touring bikes, cargo bikes and fully custom models. A shorter wheelbase, a lightweight, stiff frame, a customizable riding position, and great looks mean this bike will be appreciated by cyclists. The depth of the cargo bay, along with the beautiful trellis beams, offers a super-stiff, strong, and lightweight frame.",
+        "keywords": [
+          "cargo bay",
+          "bikes",
+          "custom",
+          "frame"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "97bd987bc174",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "A 1951 Reference Book for Midcentury Furniture Designers",
+      "excerpt": "In the 1930s and '40s, Italian industrial designer Mario dal Fabbro worked as a furniture designer in Milan. He also wrote for Italian design magazines Domus and Stile. In 1948 he moved to the US, counting Knoll among his clients.",
+      "url": "https://www.core77.com/posts/146312/A-1951-Reference-Book-for-Midcentury-Furniture-Designers",
+      "publishedAt": null,
+      "firstSeen": "2026-12-08T02:20:56.352Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1865510_lead_400_146312_.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "In the 1930s and '40s, Italian industrial designer Mario dal Fabbro worked as a furniture designer in Milan. In 1951, he combined his design background and writing skills to share his Midcentury furniture knowledge, producing the book How to Build Modern Furniture. In it he shares drawings of the proportions of various furniture pieces and how they come together.",
+        "keywords": [
+          "Modern Furniture",
+          "book",
+          "Midcentury"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "47829abcdbe8",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "These Tacit Headphones Can Read Your Lips",
+      "excerpt": "These Tacit headphones capture words that you speak, even though you haven't made a sound. A transmitter in the earcups sends radio waves directly through your head (yuck), from ear to ear.",
+      "url": "https://www.core77.com/posts/146309/These-Tacit-Headphones-Can-Read-Your-Lips",
+      "publishedAt": null,
+      "firstSeen": "2026-12-08T02:19:56.352Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1865476_lead_400_146309_.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "These Tacit headphones capture words that you speak, even though you haven't made a sound. A transmitter in the earcups sends radio waves directly through your head (yuck), from ear to ear. The headphones, developed by a company of the same name, were invented by Tacit founder Tyler Benster.",
+        "keywords": [
+          "radio waves",
+          "headphones",
+          "Tacit",
+          "Benster"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "2051be29fdeb",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+      "excerpt": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them out of plastic reportedly fused together with lasers!",
+      "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
+      "publishedAt": "2026-12-08T00:40:03.000Z",
+      "firstSeen": "2026-12-08T02:21:55.202Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/blt54cb90d1b34c7f80-11391_WEB_SEC05_NOBG_35c3c3.webp?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The company’s beginning to produce new Lego bricks that contain tiny working mechanisms — by 3D-printing them out of plastic reportedly fused together with lasers! Originally, Lego prototyped working pogo sticks, rolling ducks, and drafting machine arms for small-scale sets given away in promos, as documented by New Elementary.",
+        "keywords": [
+          "pogo sticks",
+          "Lego",
+          "working",
+          "sets"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "7d75e0d7e69a",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+      "excerpt": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI?",
+      "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
+      "publishedAt": "2026-12-07T23:51:17.000Z",
+      "firstSeen": "2026-12-08T02:20:55.203Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/Acer-Predator-Atlas-8-hero.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Were you excited by the possibility of getting today’s best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you’d pay for an Intel G3 Extreme-equipped MSI? “The initial product shipment to Best Buy that was targeted at a $1,299 price sold through more quickly than anticipated. New inventory is currently priced at $1,449,” Acer spokesperson Ruth Rosene tells The Verge.",
+        "keywords": [
+          "price sold",
+          "product shipment",
+          "Acer",
+          "handheld"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "615c88c041f5",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+      "excerpt": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy.",
+      "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+      "publishedAt": "2026-12-07T23:46:01.000Z",
+      "firstSeen": "2026-12-08T02:19:55.204Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-roman-first-images-carina-featured.png?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a \"billion-pixel image\" of the Carina Nebula Complex, and the \"first-ever high-resolution, panoramic view\" of the Fornax A (NGC 1316) galaxy.",
+        "keywords": [
+          "NASA",
+          "Roman",
+          "Telescope",
+          "Space"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "2882dcf775b5",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The Verge’s 2026 fitness and wellness gift guide",
+      "excerpt": "We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new hobby or support healthy habits.",
+      "url": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
+      "publishedAt": "2026-12-07T22:04:32.000Z",
+      "firstSeen": "2026-12-08T02:18:55.204Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_FITNESS.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Health",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new hobby or support healthy habits. From pace-setting workout headphones like the Shokz OpenRun Pro 2 and fun fitness gear like the SLK Nexus Max pickleball paddle to luxe cooldown tools like the latest Theragun Mini, there’s something here to fit everyone’s wellness goals.",
+        "keywords": [
+          "fitness gear",
+          "Nexus Max",
+          "gift",
+          "wellness"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "0fcd7dd53a17",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "counterspace founder sumayya vally becomes first architect to receive art basel awards gold medal",
+      "excerpt": "the founder of counterspace receives the cross-disciplinary creator award for a practice that builds on overlooked cultural histories.",
+      "url": "https://www.designboom.com/architecture/counterspace-founder-sumayya-vally-first-architect-receive-art-basel-awards-gold-medal/",
+      "publishedAt": "2026-12-07T21:35:12.000Z",
+      "firstSeen": "2026-12-08T02:22:57.718Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/sumayya-vally-art-basel-awards-miami-beach-designboom-700-500x400-22b08q85r809.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "South African architect Sumayya Vally, founder of Johannesburg- and London-based practice Counterspace, becomes the first architect to receive an Art Basel Awards Gold Medal. Announced on December 3rd, 2026, during Art Basel Miami Beach, the award recognizes Vally in the Cross-Disciplinary Creator category for a body of work that moves between architecture and contemporary art.",
+        "keywords": [
+          "Art Basel",
+          "Sumayya Vally",
+          "Gold Medal",
+          "Miami Beach"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "7f0a590f4bbd",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The Verge’s favorite holiday gifts that cost $50 or less",
+      "excerpt": "You've got $50 to spend on a friend or loved one this shopping season, and you're not sure what to spend it on. First off, that's actually really generous of you.",
+      "url": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026",
+      "publishedAt": "2026-12-07T21:27:55.000Z",
+      "firstSeen": "2026-12-08T02:17:55.204Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_UNDER-50.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "This guide includes a wide range of cool finds at $50 or less, from mainstream hits like KPop Demon Hunters on Blu-ray and popular tech like the DJI Mic Mini to more eccentric picks like VidaBay’s E Ink fridge magnets and the Werewolf USB-C power adapter. Program it from a mobile app, connect it to your old gear, then everything from a PC monitor to an original Game Boy can accept USB-C charging.",
+        "keywords": [
+          "USB-C charging",
+          "Game Boy",
+          "DJI Mic",
+          "fridge magnets"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "e21c327b9668",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
+      "excerpt": "The Fitbit Edge will now turn off its display when it detects you're asleep, disabling calls, notifications, and its tilt-to-wake feature automatically.",
+      "url": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
+      "publishedAt": "2026-12-07T21:06:34.000Z",
+      "firstSeen": "2026-12-08T02:16:55.204Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268783_Fitbit_edge_AKrales_0052.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The Fitbit Edge will now turn off its display when it detects you’re asleep, disabling calls, notifications, and its tilt-to-wake feature automatically. This feature is rolling out as part of Google’s first major update for the Fitbit Edge, a lightweight fitness tracker that launched in October for $180.",
+        "keywords": [
+          "Fitbit Edge",
+          "fitness tracker",
+          "asleep",
+          "automatically"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "0cfcabea1c64",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Amazon’s Echo Time is back down to its Black Friday price",
+      "excerpt": "Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices.",
+      "url": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
+      "publishedAt": "2026-12-07T20:22:14.000Z",
+      "firstSeen": "2026-12-08T02:15:55.204Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268832_Amazon_Echo_Time_JTuohy_0016.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices. My colleague Jennifer Pattison Tuohy liked that it lets you set alarms directly on the touchscreen, meaning you don’t have to use voice commands (the Echo Spot only supports voice for setting alarms).",
+        "keywords": [
+          "Echo Spot",
+          "smart alarm",
+          "Amazon",
+          "clock"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "c6efc0618c9c",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Kindle books are getting author commentaries",
+      "excerpt": "Amazon's new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene.",
+      "url": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
+      "publishedAt": "2026-12-07T19:58:19.000Z",
+      "firstSeen": "2026-12-08T02:14:55.204Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindle-author-notes-jp-amazon-news-261130.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Amazon’s new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene. More titles will be added later, and authors can add them for their own books from the Author Central hub. Passages in Kindle books where the author left a note have a dotted underline beneath them that readers can tap to see the author’s comments.",
+        "keywords": [
+          "Kindle books",
+          "Author",
+          "Notes",
+          "Amazon"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "e805403e5237",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "symmetrical plan and doubled perimeter walls carve casa do cordeiro in brazil",
+      "excerpt": "an axial alignment establishes a precise visual perspective toward the lagoon, fixing a single, unavoidable view. The post symmetrical plan and doubled perimeter walls carve casa do cordeiro in brazil appeared first on designboom | architecture & design magazine .",
+      "url": "https://www.designboom.com/architecture/symmetrical-plan-doubled-perimeter-walls-casa-do-cordeiro-brazil-matteo-arnone/",
+      "publishedAt": "2026-12-07T19:10:35.000Z",
+      "firstSeen": "2026-12-08T02:21:57.718Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/matteo-arnone-casa-do-cordeiro-brazil-symmetrical-geometric-plan-double-walls-designboom-700-500x400-22b08q85r663.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Designed by architect Matteo Arnone, Casa do Cordeiro in Brazil is organized through a symmetrical geometric layout governed by repetition and deep perimeter wall assemblies. Rather than acting as thin partitions, doubled exterior walls form thickened architectural edges that define a sequence of intermediate buffer spaces within the residence.",
+        "keywords": [
+          "deep perimeter",
+          "Matteo Arnone",
+          "Casa",
+          "Cordeiro"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "d74ae2a04c56",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The PlayStation 5 is back in stock",
+      "excerpt": "The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are happy to sell you one for hundreds more than they should cost.",
+      "url": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
+      "publishedAt": "2026-12-07T19:04:46.000Z",
+      "firstSeen": "2026-12-08T02:13:55.204Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/247361_PS5_Pro_VPavic_182.jpg.webp?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The digital edition console was back in stock at Sony’s PS Direct site for $599. 99, its current MSRP, but it’s currently out of stock. Nevertheless, we’ve got our eyes on all of the major retailers for when stock comes in for basically any variant of the PlayStation 5, including the disc drive version and the PlayStation 5 Pro.",
+        "keywords": [
+          "stock",
+          "PlayStation"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "7c6e87c8ffeb",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "excerpt": "A week of secrecy, speculation, and contradictory claims about AI’s ability to break encryption made it nearly impossible to know how worried we should be.",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "publishedAt": "2026-12-07T18:28:21.000Z",
+      "firstSeen": "2026-12-08T02:23:38.598Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/communicators3.jpg?resize=1200,600",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. Anthropic’s team, using Claude, had found a way for someone to crack the most advanced form of cryptography there is (called lattice-based cryptography)—but it would require a quantum computer larger than anyone could fathom, let alone build.",
+        "keywords": [
+          "exceedingly difficult",
+          "Cryptography",
+          "Anthropic"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "2ac538ac6958",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Analogue’s gorgeous DAC finally puts Game Boy on your CRT",
+      "excerpt": "Analogue is typically known for bringing old video games to the modern era, giving you an incredible HDMI signal to play, say, Nintendo 64 on your 4K OLED TV.",
+      "url": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video",
+      "publishedAt": "2026-12-07T18:27:31.000Z",
+      "firstSeen": "2026-12-08T02:12:55.205Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_wQH9PcoXd5.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Analogue is typically known for bringing old video games to the modern era, giving you an incredible HDMI signal to play, say, Nintendo 64 on your 4K OLED TV. If you’ve got an Analogue Pocket but not a Dock, the black Dock will be restocking for $99 alongside the DAC and its cables. The Analogue Pocket Adapter Set is out of stock, but the Game Gear adapter is still available for $30 as I type this.",
+        "keywords": [
+          "Analogue Pocket",
+          "DAC",
+          "cables",
+          "Dock"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "c76414c9d569",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "notre-dame’s new stained-glass windows bring contemporary twist to the gothic cathedral",
+      "excerpt": "six vivid interpretations of pentecost bring together contemporary painting and the centuries-old craftsmanship of atelier simon-marq.",
+      "url": "https://www.designboom.com/art/claire-tabouret-notre-dame-new-stained-glass-windows-paris/",
+      "publishedAt": "2026-12-07T16:19:08.000Z",
+      "firstSeen": "2026-12-08T02:20:57.718Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/claire-tabouret-notre-dame-new-stained-glass-windows-paris-designboom-14-500x400-22b08q85r274.jpeg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Nearly nine centuries after its first stones were laid, Notre-Dame de Paris is making room for a different kind of artistic expression. Unveiled on December 7th, 2026, six new stained-glass windows by French artist Claire Tabouret, developed in collaboration with master glassmakers Atelier Simon-Marq, introduce a distinctly contemporary visual language into the Gothic cathedral.",
+        "keywords": [
+          "stained-glass windows",
+          "Gothic cathedral",
+          "Claire Tabouret",
+          "nine centuries"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "a3b5de2167ec",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/technology/feed/",
+      "mode": "inspiration",
+      "title": "Meta's Muse Charm goes on sale as design team seeks to \"build trust in the model\"",
+      "excerpt": "To build a design around its AI platform, Muse, Meta recruited two former Apple design execs. Here, they detail the device's design and the importance of hardware in making AI mainstream.",
+      "url": "https://www.dezeen.com/2026/12/07/metas-muse-charm-design-team-interview/",
+      "publishedAt": "2026-12-07T15:30:00.000Z",
+      "firstSeen": "2026-12-08T02:22:56.138Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/muse-charm-_dezeen_2364_sq-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product",
+        "Tech Industry",
+        "AI"
+      ],
+      "digest": {
+        "brief": "To build a design around its AI platform, Muse, Meta recruited two former Apple design executives. After announcing its AI agent, Muse, in September 2026, Meta has officially put its wearable AI-integrated device, called Muse Charm, on the market. The work on Muse Charm has been carried out mostly from Meta's newly formed Future Design Studio.",
+        "keywords": [
+          "Muse Charm",
+          "design executives",
+          "Meta",
+          "former Apple"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "c9bec826510e",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.",
+      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "publishedAt": "2026-12-07T13:10:00.000Z",
+      "firstSeen": "2026-12-08T02:22:38.598Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2024/06/MIT_Gamification_Badges-thumb.png?w=840",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. 2 The NSA is weighing curbs on AI labs’ encryption researchGoogle, OpenAI, and Anthropic have already paused their work. (MIT Technology Review)6 OpenAI has claimed another maths breakthroughIts AI model overturned the Poincaré conjecture.",
+        "keywords": [
+          "MIT Technology",
+          "OpenAI",
+          "chief",
+          "scientist"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "de19231f0161",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "these vintage illustrations from pirelli advertisements show the art of making tires",
+      "excerpt": "a look at the artists, advertisements, and engineering drawings that helped shape the history of tires, from the factory floor to the racetrack.",
+      "url": "https://www.designboom.com/design/these-vintage-illustrations-from-pirelli-advertisements-show-the-art-of-making-tires/",
+      "publishedAt": "2026-12-07T11:50:55.000Z",
+      "firstSeen": "2026-12-08T02:19:57.718Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/pirelli-tire-book-designboom-700-01-500x400-22b08q85r178.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "In the book, Pirelli: Know Your Tires, published by ERG Media, hundreds of visualizations of the iconic Pirelli tire come to life on the page. Behind the elegant blue silhouette of a bike, complete with a slender Pirelli tire, was the name Bob Noorda. Pirelli: Know Your Tires is a monograph that shows the nitty-gritty behind how this tire has made history.",
+        "keywords": [
+          "Pirelli tire",
+          "name",
+          "bike",
+          "Behind"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "c3e2f9fc7676",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "excerpt": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before.",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "publishedAt": "2026-12-07T11:21:08.000Z",
+      "firstSeen": "2026-12-08T02:21:38.598Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/241107_OAI_ExecPortraits_JakubPachocki_2422.jpg?w=840",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Speculative",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "AI building itself: Recursive self-improvement, where AI helps design future versions of itself, is accelerating fast. Rivals are listening, cautiously: Anthropic has welcomed Pachocki's perplexity proposal and shared its own scores — but warns setting limits based on a single metric may push labs toward riskier post-training shortcuts instead.",
+        "keywords": [
+          "Recursive self-improvement",
+          "future versions",
+          "single metric",
+          "Pachocki"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "86c99531c43d",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://aeon.co/feed.rss",
+      "mode": "deep",
+      "title": "The roots weaver",
+      "excerpt": "Ordinary blades of grass are transformed into works of art in the patient and skilled hands of this Indigenous artist - by Aeon Video Watch on Aeon.",
+      "url": "https://aeon.co/videos/dexterity-yields-beauty-in-the-ancient-indigenous-art-of-grass-weaving",
+      "publishedAt": "2026-12-07T11:01:00.000Z",
+      "firstSeen": "2026-12-08T02:23:13.790Z",
+      "thumbnail": "https://images.aeonmedia.co/images/2ed816b8-087e-4c3c-ab9d-337b893aca8d/the-roots-weaver-landscape-1.jpg?width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "tags": [
+        "Health",
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "The observational short film The Roots Weaver documents Julia González Calderón’s artistic process as she practises the craft of grass weaving. However, since the late 19th century, colonisation and disease have devastated the Yaghan, and the last known native speaker of their language died in 2022. González Calderón, who died the following year, dedicated her life to keeping their culture alive through her weaving.",
+        "keywords": [
+          "lez Calder",
+          "Gonz",
+          "Weaver",
+          "film"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "ff2bc00fcb78",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://aeon.co/feed.rss",
+      "mode": "deep",
+      "title": "Permission to belong",
+      "excerpt": "From Mullaitivu to Vancouver Island, refugees are welcomed by people and detained by states. Who should get to decide? - by Ambihai Akilan Read on Aeon.",
+      "url": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
+      "publishedAt": "2026-12-07T11:00:00.000Z",
+      "firstSeen": "2026-12-08T02:22:13.790Z",
+      "thumbnail": "https://images.aeonmedia.co/images/ef6b054d-0058-4b98-81b8-073a1c2a5a2e/essay-panos_00236737.jpg?width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "My own family arrived in Canada as Eelam Tamil refugees, fleeing the same war and genocide in Sri Lanka. Refugees are welcomed into a political order built upon the dispossession of Indigenous peoples, on terms that leave the state’s claims to land, sovereignty and the power to regulate belonging largely unquestioned.",
+        "keywords": [
+          "political order",
+          "Sri Lanka",
+          "Eelam Tamil",
+          "Indigenous peoples"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "fc4afd85aacd",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "The neuroscience of how gaslighting makes you doubt your own mind",
+      "excerpt": "Freudian theories are rich but unscientific. A new explanation hints at a way for victims to recover their sense of reality - by Willis Klein Read on Psyche.",
+      "url": "https://psyche.co/ideas/the-neuroscience-of-how-gaslighting-makes-you-doubt-your-own-mind",
+      "publishedAt": "2026-12-07T11:00:00.000Z",
+      "firstSeen": "2026-12-08T02:23:14.944Z",
+      "thumbnail": "https://images.aeonmedia.co/images/5c0e5a98-ef85-4e1b-b66a-93ade11ff056/sz-alamy-hcd82w.jpg?top=109&left=0&cropWidth=2080&cropHeight=1170&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "tags": [
+        "Health"
+      ],
+      "digest": {
+        "brief": "Most people appropriately use the term ‘gaslighting’ to describe situations where there has been a manipulative attempt to influence a target to doubt their sense of reality. The broadening of the term’s meaning was spearheaded by psychodynamic researchers in the 1980s, who provided detailed descriptions of scenarios where one person attempted to get another to doubt their own ability to perceive reality.",
+        "keywords": [
+          "perceive reality",
+          "gaslighting",
+          "doubt",
+          "target"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "8e3250f3fe89",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "In the spotlight: The winners of Readymag Websites of the Year",
+      "excerpt": "The winners are in.",
+      "url": "https://bit.ly/side-mag6",
+      "publishedAt": "2026-12-07T09:13:00.000Z",
+      "firstSeen": "2026-12-08T02:22:02.780Z",
+      "thumbnail": "https://c-p.rmcdn.net/50dad5df6b52d70000000006/Image-adc2122c-1117-453f-a83e-2797554fa0e4.png",
+      "extractionStatus": "failed",
+      "tags": [
+        "UX"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "35949d79f903",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Product design in an AI world",
+      "excerpt": "Mass production still leaves room for taste, why I won’t miss the busywork, and how AI moves designers up a level.",
+      "url": "https://hcokim.com/ai-design",
+      "publishedAt": "2026-12-07T09:12:01.000Z",
+      "firstSeen": "2026-12-08T02:21:02.780Z",
+      "thumbnail": null,
+      "extractionStatus": null,
+      "tags": [
+        "AI",
+        "Product",
+        "UX"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "87a5ce7fb3cd",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Polykatamari",
+      "excerpt": "Roll up the world. Every pickup adds a vertex to your polyhedron until you’re a perfect sphere. Roll over things smaller than you. Each one becomes a new vertex. Bigger things are walls, for now.",
+      "url": "https://polykatamari.bisks.net/",
+      "publishedAt": "2026-12-07T09:11:24.000Z",
+      "firstSeen": "2026-12-08T02:20:02.781Z",
+      "thumbnail": "https://polykatamari.bisks.net/og.png",
+      "extractionStatus": "no-digest",
+      "tags": [
+        "UX"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "05f3a1ef9967",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Designing Google for the AI era",
+      "excerpt": "How Google crafted a unified visual language for the AI era, blending hue-shifted colors, dynamic icons, and refined typography. Software used to be purely reactive, a static surface waiting for a human command.",
+      "url": "https://design.google/library/google-ai-era-visual-identity",
+      "publishedAt": "2026-12-07T09:10:52.000Z",
+      "firstSeen": "2026-12-02T03:11:12.281Z",
+      "thumbnail": "https://storage.googleapis.com/gd-prod/images/b389daa7-97f3-43cc-8f24-e9eb4a447456.0db06b6b53a87fb0.png",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "Across Google, intelligence now extends far beyond Search, shaping daily interactions spanning Gmail, Home, Maps, Pixel, and, of course, Gemini. In utility-first apps like Search or Workspace products, it was important to only signal intelligent assistance when it’s actively useful — illuminating hands-free drafting in Docs and Gmail or signaling expanded capabilities in the Search bar.",
+        "keywords": [
+          "Across Google",
+          "Search bar",
+          "capabilities",
+          "signal"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "AI",
+        "Tech Industry",
+        "UX"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "7ac4e27a9ea1",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Every AI word of 2026",
+      "excerpt": "Words on Hacker News, GitHub and AI Engineer talks since 2023, and which ones are still growing. 19 AI engineering words on Hacker News, GitHub and AI Engineer talks since 2023, and which ones are still growing.",
+      "url": "https://armanckeser.com/writing/ai-words-2026",
+      "publishedAt": "2026-12-07T09:10:17.000Z",
+      "firstSeen": "2026-12-08T02:18:02.781Z",
+      "thumbnail": "https://armanckeser.com/og/writing/ai-words-2026.png",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "UX"
+      ],
+      "digest": {
+        "brief": "Every few months the AI crowd gets a new word, prompt engineering, RAG, MCP, vibe coding, skills, and in 2026 there has been a new one every couple of weeks, harnesses, loops, personal agents, autoresearch, tokenmaxxing, software factories. Hacker News mentions and new GitHub repos with 10+ stars per month, each line scaled to its own peak.",
+        "keywords": [
+          "Hacker News",
+          "personal agents",
+          "software factories",
+          "word"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "eaf37b6e32d0",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "giant face of a total stranger floats above tokyo, and it could belong to anyone",
+      "excerpt": "目[mé] turns a childhood dream into masayume, a public art project that invites people around the world to see an ordinary stranger’s face take over tokyo’s sky.",
+      "url": "https://www.designboom.com/art/giant-face-total-stranger-tokyo-anyone-masayume-me-mouthplustwo-haruka-kojin/",
+      "publishedAt": "2026-12-07T08:45:21.000Z",
+      "firstSeen": "2026-12-08T02:18:57.718Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/giant-face-total-stranger-tokyo-anyone-masayume-me-mouthplustwo-haruka-kojin-designboom-700-500x400-22b08q85r113.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "A giant human face floats above Tokyo in masayume, a public art project by 目[mé] (mé), returning to the city with presentations in Okutama and Yoyogi Park. By bringing the same giant face to both a mountain setting and a busy urban park, 目[mé] explores different sides of Tokyo and how its landscapes shape the city’s identity.",
+        "keywords": [
+          "giant face",
+          "Yoyogi Park",
+          "Tokyo",
+          "floats"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "c1adf6c27c36",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
       "feedUrl": "https://www.dezeen.com/design/feed/",
       "mode": "inspiration",
       "title": "Pressures of AI will \"make those who are truly creative more valuable\" says Norman Foster",
-      "excerpt": "As artificial intelligence (AI) leads us toward an evermore homogenous creative output, designers who are truly creative will become mre valuable and capable of challenging the status quo, says British architect Norman Foster.",
+      "excerpt": "As artificial intelligence (AI) leads us toward an evermore homogenous creative output, designers who are truly creative will become more valuable and capable of challenging the status quo, says British architect Norman Foster.",
       "url": "https://www.dezeen.com/2026/12/07/norman-foster-ai-artificial-intelligence-dezeen-awards/",
       "publishedAt": "2026-12-07T07:00:00.000Z",
       "firstSeen": "2026-12-07T08:40:12.609Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/norman-foster-artificial-intelligence-creative-conformity-speech_dezeen_2364_col_3-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "AI"
-      ],
       "digest": {
         "brief": "As artificial intelligence (AI) leads us toward an evermore homogenous creative output, designers who are truly creative will become mre valuable and capable of challenging the status quo, says British architect Norman Foster. \"So, the pressure of artificial intelligence towards conformity will paradoxically make those who are truly creative more valuable,\" he added.",
         "keywords": [
@@ -498,34 +1313,10 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "86c09723bdea",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
-      "excerpt": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom.",
-      "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
-      "publishedAt": "2026-12-07T01:05:21.000Z",
-      "firstSeen": "2026-12-07T08:39:09.732Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/gettyimages-2242326163.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
-        "Tech Industry"
+        "Product",
+        "AI"
       ],
-      "digest": {
-        "brief": "The $400 million settlement over accusations of violating childrens’ privacy was used to fund Trump’s DC makeover. The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom.",
-        "keywords": [
-          "fund Trump",
-          "million settlement",
-          "violating childrens",
-          "TikTok"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -541,9 +1332,6 @@
       "firstSeen": "2026-12-07T08:40:15.377Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/stone-embedded-glass-michal-ben-david-designboom-700-500x400-22b08q85r998.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Stone Embedded Glass is a series of glass vessels by industrial designer Michal Ben David in which a piece of raw natural stone becomes part of the object. The series includes drinking glasses and a slender drop vase for a single stem, which rests on a natural stone base that Ben David drills and shapes herself. CREATIONS, Ben David’s studio for lighting, tableware, and objects in glass, natural stone, and metal.",
         "keywords": [
@@ -554,92 +1342,38 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "de9e873ad996",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Apple could build an App Store for AI agents",
-      "excerpt": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "publishedAt": "2026-12-06T19:11:59.000Z",
-      "firstSeen": "2026-12-06T20:45:01.190Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Bloomberg’s Mark Gurman says Apple is embracing a ‘legacy approach to software’ But the latest from Bloomberg’s Mark Gurman suggests the company might go further, essentially bundling an app with its own AI agent that Siri could hook into. This would let Apple update its model for the AI age without fully abandoning the App Store model that has been so successful for it.",
-        "keywords": [
-          "App Store",
-          "Mark Gurman",
-          "legacy approach",
-          "Apple"
-        ],
-        "by": "extract"
-      },
       "tags": [
-        "AI",
-        "Tech Industry"
+        "Product"
       ],
       "contentHtml": null
     },
     {
-      "id": "356d99c3a25b",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The uncredited father of the CD has died",
-      "excerpt": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964.",
-      "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
-      "publishedAt": "2026-12-06T18:25:27.000Z",
-      "firstSeen": "2026-12-06T20:44:01.191Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/DSCF1155-EDIT.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "id": "17a1ea30e4c4",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "Consciousness Calling: How the Telephone Changed the Modern Mind and Rewired the Nervous System of the Social Organism",
+      "excerpt": "Every great book is a kaleidoscope through which the author shines the spotlight of their subject to reveal the spectrum of what it means to be human.",
+      "url": "https://www.themarginalian.org/2026/12/06/telephone-james-gleick/",
+      "publishedAt": "2026-12-06T21:35:29.000Z",
+      "firstSeen": "2026-12-08T02:23:30.263Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/telephone_gleick.jpg?fit=320%2C464&ssl=1",
       "extractionStatus": "full",
+      "tags": [
+        "Speculative",
+        "Tech Industry"
+      ],
       "digest": {
-        "brief": "Unlike CDs, his version of optical music storage would have used a transparent card rather than a spinning disc, because he reportedly deemed it too unstable. According to The New York Times, a number of companies, including Sony and Philips, visited Russell, but declined to license his technology. Eventually, Sony and Philips collaborated on the standard that would become the compact disc in 1982.",
+        "brief": "The Telephone: A New History (public library) by James Gleick is one such book — the story of the technology that, long before the computer it made possible, changed the übermind of the world and human consciousness itself. The paradox of the telephone was its plainness, its tendency to hide in the background while changing everything around it.",
         "keywords": [
-          "Philips",
-          "Russell",
-          "Sony",
-          "music"
+          "Telephone",
+          "story",
+          "everything",
+          "History"
         ],
         "by": "extract"
       },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "59c6f2f7c7df",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "YouTube is demonetizing AI music",
-      "excerpt": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "publishedAt": "2026-12-06T16:21:15.000Z",
-      "firstSeen": "2026-12-06T20:43:01.192Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Google is also launching an AI likeness detection tool for singing voices. YouTube is demonetizing AI-generated music across its platforms. In a blog post announcing the move, Universal Music Group’s Chief Digital Officer Michael Nash, said that “YouTube is taking a very meaningful step by excluding fully AI-generated tracks from subscription payouts.",
-        "keywords": [
-          "singing voices",
-          "likeness detection",
-          "AI-generated music",
-          "subscription payouts"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "contentHtml": null
     },
     {
@@ -653,7 +1387,7 @@
       "url": "https://www.designboom.com/art/cyprien-gaillard-tutti-zitti-public-space-35mm-film/",
       "publishedAt": "2026-12-06T15:45:54.000Z",
       "firstSeen": "2026-12-06T20:46:03.762Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/cyprien-gaillard-tutti-zitti-designboom-700-02-500x400-22b08q85r686.jpg",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/cyprien-gaillard-tutti-zitti-public-space-35mm-film1-500x400-22b08q85r561.jpg",
       "extractionStatus": "full",
       "digest": {
         "brief": "Above one of Milan’s most famous commercial destinations, the ornate glass palace of Galleria Vittorio Emanuele II, Cyprien Gaillard recreates an almost opposite experience to the hustle, bustle, and opulence just below for his exhibition Tutti zitti, at Osservatorio Fondazione Prada. This exhibition began when Gaillard heard the sounds of an opera while passing through California’s San Fernando Valley.",
@@ -667,91 +1401,6 @@
       },
       "tags": [
         "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "b68409c2c496",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
-      "excerpt": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11.",
-      "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
-      "publishedAt": "2026-12-06T14:00:00.000Z",
-      "firstSeen": "2026-12-06T20:42:01.192Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268894_Framework_Laptop_12_2026_Fedora_Linux_ADiBenedetto_0026.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. In addition to new Intel Wildcat Lake chips offering better battery life, and options for a backlit keyboard and fingerprint reader, the Laptop 12 now comes standard with Fedora Linux.",
-        "keywords": [
-          "Framework laptop",
-          "Fedora Linux",
-          "Wildcat Lake",
-          "backlit keyboard"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "43fd9c9978f8",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "There are too many yearly app recaps",
-      "excerpt": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here.",
-      "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
-      "publishedAt": "2026-12-06T13:00:00.000Z",
-      "firstSeen": "2026-12-06T20:41:01.192Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268890_The_Stepback-_Year_in_reviews_are_getting_out_of_control_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Although many people associate year-end app recaps with Spotify, the trend didn’t exactly start there. In 2016, Spotify rebranded your yearly listening stats as “Wrapped.” Although it initially fell short of Spotify Wrapped by presenting your stats in a less shareable web view, Apple began offering the feature natively in its Music app in 2025.",
-        "keywords": [
-          "app recaps",
-          "Spotify Wrapped",
-          "listening stats",
-          "yearly"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "f9c8f6bb2c9b",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "excerpt": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "publishedAt": "2026-12-05T22:46:47.000Z",
-      "firstSeen": "2026-12-06T07:52:19.264Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Pioneer Works apologized for hosting Palantir ‘whose mission is misaligned with ours.’ Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir’s holiday party. According to reports, most staff only found out who was renting the space as Palantir began loadout for its party, prompting the resignation of at least one employee.",
-        "keywords": [
-          "hosting Palantir",
-          "party",
-          "space",
-          "Pioneer"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
       ],
       "contentHtml": null
     },
@@ -780,86 +1429,6 @@
       },
       "tags": [
         "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "69cd96645768",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Yo, one of the most pointless apps ever, is back",
-      "excerpt": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back.",
-      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
-      "publishedAt": "2026-12-05T20:55:57.000Z",
-      "firstSeen": "2026-12-06T07:51:19.266Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-05-at-3.52.37-PM.png?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "At the time, Yo was often derided as dumb and annoying, but in 2026, its minimal to the point of absurdity feature set feels appealingly quaint. Yo was a product of a more innocent time, when the internet in general seemed less like a mistake and could, at times, actually be fun. The new version of Yo even adds some modern features like support for Apple Watch, CarPlay, and widgets.",
-        "keywords": [],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "522bd8ee1c33",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Fortnite launches its ‘next era’ with a new way to play",
-      "excerpt": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one.",
-      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
-      "publishedAt": "2026-12-05T20:33:04.000Z",
-      "firstSeen": "2026-12-05T20:44:03.547Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_67633.png?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Epic Games is rebooting Fortnite once again, and the game’s “next era,” called Fortnite Infinite, comes with a major change. Epic isn’t afraid to drastically change Fortnite, which is part of why it has remained popular after nearly a decade. Epic describes this new first-person battle royale as a “limited-time” mode, so it may not stick around for long.",
-        "keywords": [
-          "Fortnite Infinite",
-          "battle royale",
-          "Epic",
-          "first-person"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "aa094c677227",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "excerpt": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "publishedAt": "2026-12-05T19:49:32.000Z",
-      "firstSeen": "2026-12-05T20:43:03.548Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Two of the biggest AI firms back US government’s call to speed up the adoption of post-quantum cryptography. OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. The weaknesses are in the underlying mathematics and have always existed.",
-        "keywords": [
-          "post-quantum cryptography",
-          "weaknesses",
-          "Anthropic",
-          "OpenAI"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
       ],
       "contentHtml": null
     },
@@ -972,35 +1541,6 @@
       },
       "tags": [
         "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "5e55ff9edc4a",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "natalia triantafylli fuses ceramics with 3D printing to create folkloric objects in miami",
-      "excerpt": "the future perfect’s ‘under the libra sun’ fills the century-old interiors of miami's former cuban consulate with botanical ornament.",
-      "url": "https://www.designboom.com/design/natalia-triantafylli-ceramic-3d-printing-miami-future-perfect-under-libra-sun/",
-      "publishedAt": "2026-12-05T00:28:51.000Z",
-      "firstSeen": "2026-12-05T08:06:33.058Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/natalia-triantafylli-under-libra-sun-future-perfect-miami-designboom-700-500x400-22b08q85r207.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Greek designer Natalia Triantafylli fills the historic rooms of Villa Paula in Miami’s Little Haiti with Under the Libra Sun, a solo ceramic exhibition with The Future Perfect during Miami Art Week 2026. During designboom’s visit, we find Natalia Triantafylli’s glossy ceramic flowers among patterned floor tiles, colored glass windows, and beautifully weathered yellow walls.",
-        "keywords": [
-          "Natalia Triantafylli",
-          "Villa Paula",
-          "Future Perfect",
-          "Libra Sun"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product",
-        "Speculative"
       ],
       "contentHtml": null
     },
@@ -1188,34 +1728,6 @@
       "contentHtml": null
     },
     {
-      "id": "9ce333282800",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "sumakshi singh builds architecture from thread and lace for art basel miami beach",
-      "excerpt": "the indian artist transforms brickwork, ornamental staircases, and even beams of sunlight into translucent sculptures of embroidered thread.",
-      "url": "https://www.designboom.com/art/sumakshi-singh-architecture-thread-lace-art-basel-miami-beach/",
-      "publishedAt": "2026-12-04T16:03:32.000Z",
-      "firstSeen": "2026-12-04T21:02:58.863Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/subodh-kerkar-lace-weaving-art-basel-miami-beach-2026-designboom-700-500x400-22b08q85r093.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "At Art Basel Miami Beach 2026, Indian artist Sumakshi Singh reconstructs fragments of demolished architecture with little more than thread and lace. Much of Sumakshi Singh’s work traces the architecture of her ancestral home at 33 Link Road in New Delhi. At Art Basel Miami Beach, a spiral staircase curls through the air without its steps, its ornamental railing articulated entirely in thread.",
-        "keywords": [
-          "Miami Beach",
-          "Sumakshi Singh",
-          "Art Basel",
-          "architecture"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "8b1e7a7a2f3c",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -1235,34 +1747,6 @@
           "Maison Perrier-Jou",
           "phytoplankton blooms",
           "sculpture"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "6a687286a25e",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "bjarke ingels group wins competition to design new sant’anselmo church in rome",
-      "excerpt": "the 980-square-meter proposal brings together a central octagonal worship space, a parish center, and a public park in southern rome.",
-      "url": "https://www.designboom.com/architecture/bjarke-ingels-group-big-competition-new-santanselmo-church-rome-b15a-architettura/",
-      "publishedAt": "2026-12-04T15:00:54.000Z",
-      "firstSeen": "2026-12-04T21:01:58.863Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/bjarke-ingels-group-big-competition-new-santanselmo-church-rome-b15a-architettura-designboom-700-500x400-22b08q85r450.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "BIG (Bjarke Ingels Group) and b15a architettura win the competition to design Sant’Anselmo Church and Parish Center in Cecchignola, southern Rome, Italy. Developed with artist Andrea Mastrovito and engineering firm Manens, the 980-square-meter proposal reinterprets the traditional cross-shaped church through a timber roof structure that generates both the building’s geometry and its central octagonal worship space.",
-        "keywords": [
-          "Bjarke Ingels",
-          "worship space",
-          "Parish Center",
-          "central octagonal"
         ],
         "by": "extract"
       },
@@ -1324,65 +1808,6 @@
       "tags": [
         "AI",
         "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "c7742bbc73e7",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "when a rolls-royce becomes a canvas: gumball 3000 foundation’s vehicles for change 2026",
-      "excerpt": "thirty-four artists including felipe pantone, kelly anna, and pascal möhlmann transform salvaged car parts into artworks for this charity auction in london.",
-      "url": "https://www.designboom.com/art/rolls-royce-becomes-canvas-gumball-3000-foundation-vehicles-for-change-2026/",
-      "publishedAt": "2026-12-04T11:50:00.000Z",
-      "firstSeen": "2026-12-04T21:00:58.863Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/vehicles-for-change-26-designboom-700-GIF-500x400-22b08q85r858.gif",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "At Vehicles for Change 2026, canvases take a back seat to exhaust pipes, hoods, and carburetors. With artists such as Pascal Möhlmann, Kelly Anna, and Felipe Pantone participating, the profits from the sales, facilitated by the auction platform 4bysix, will go toward the Gumball 3000 Foundation’s youth outreach initiatives.",
-        "keywords": [
-          "Kelly Anna",
-          "Vehicles",
-          "Change",
-          "Gumball"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "HMI / Mobility",
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "dcf381d262ac",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "robotics, mobility, and spatial design find common ground at hongik university’s graduation exhibition",
-      "excerpt": "the 2026 industrial design graduation exhibition at seoul’s hongik university puts coexistence in reach, featuring everyday objects, vehicles, and living environments built on shared understanding between humans, society, and nature.",
-      "url": "https://www.designboom.com/design/hongik-university-design-graduation-exhibition/",
-      "publishedAt": "2026-12-04T11:00:20.000Z",
-      "firstSeen": "2026-12-04T20:59:58.863Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/hongik-university_designboom_700--500x400-22b08q85r917.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The Department of Industrial Design at Seoul-based Hongik University grounds its annual Graduation Exhibition under the theme COEXIST. Translating these evolving connections into tangible objects and systems across robotics, mobility, AR, and spatial design, the graduating students point toward a future where industrial design measures success not by visual spectacle, but by how well things live alongside us.",
-        "keywords": [
-          "spatial design",
-          "Graduation Exhibition",
-          "Hongik University",
-          "robotics"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product",
-        "AI",
-        "HMI / Mobility"
       ],
       "contentHtml": null
     },
@@ -1770,34 +2195,6 @@
       "extractionStatus": "excerpt-only",
       "tags": [
         "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "baaa7814894e",
-      "sourceId": "claude",
-      "sourceName": "Claude",
-      "feedUrl": "https://claude.com/resources/articles/rss.xml",
-      "mode": "practice",
-      "title": "Understanding the business value of Claude Code",
-      "excerpt": "Learn how four organizations measure the value of Claude Code across the software development lifecycle, with findings on time savings, delivery, and code modernization.",
-      "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
-      "publishedAt": "2026-12-03T18:16:29.000Z",
-      "firstSeen": "2026-12-04T08:06:38.704Z",
-      "thumbnail": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code/opengraph-image/og",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "As software engineering organizations increasingly adopt coding agents like Claude Code to accelerate and modernize the software development life cycle, leaders need to understand where these tools add value and how to measure it. According to an IDC study, software engineering teams using Claude Code reported an average time saving of 46.",
-        "keywords": [
-          "Claude Code",
-          "IDC study",
-          "software engineering",
-          "life cycle"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI"
       ],
       "contentHtml": null
     },
@@ -2278,72 +2675,6 @@
       "contentHtml": null
     },
     {
-      "id": "47cc7ef21b0f",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "The discipline of deletion",
-      "excerpt": "AI can make dozens of interfaces in seconds. The craft now lives in knowing which ones to take away. A few weeks ago, I attended a design critique where a few experienced designers reviewed the work of five finalist teams in a student competition.",
-      "url": "https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion",
-      "publishedAt": "2026-12-03T07:07:56.000Z",
-      "firstSeen": "2026-12-03T07:52:55.281Z",
-      "thumbnail": "https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion/og?v=2026-12-01T14%3A24%3A04.038Z&design=centered-name-v2",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "A few weeks ago, I attended a design critique where a few experienced designers reviewed the work of five finalist teams in a student competition. The student projects were like Johnson’s dog walking on its hind legs: impressive (and perhaps a little threatening) because a few students had built a polished app in a timeline that would have seemed impossible only a few months ago.",
-        "keywords": [
-          "experienced designers",
-          "hind legs",
-          "dog walking",
-          "polished"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "b8a0bdd2313b",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Allo: your friendly neighborhood font",
-      "excerpt": "A free, open source font family with variable weights, roundness axis, optical size, real obliques, icons, and more. It’s variable in weight and roundness, with proportions and curves designed to feel warm without being too cute and clear without being too cold.",
-      "url": "https://allo.joshpuckett.me/",
-      "publishedAt": "2026-12-03T07:06:53.000Z",
-      "firstSeen": "2026-12-03T07:51:55.281Z",
-      "thumbnail": "https://allo.joshpuckett.me/og.png",
-      "extractionStatus": "no-digest",
-      "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "9b8ffb980edd",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Declare: a UI language for you and your AI",
-      "excerpt": "A domain-specific language for user interfaces—built to take that custom, fluid UX you have in mind past the prototype stage. Just as SQL is a domain-specific language for database queries, Declare is a DSL for user interfaces — built to take that custom, fluid UX you have in mind past the prototype stage, into a real app, in verifiable code that stays true to your design.",
-      "url": "https://davidtemkin.github.io/declarelang/",
-      "publishedAt": "2026-12-03T07:05:44.000Z",
-      "firstSeen": "2026-12-03T07:50:55.281Z",
-      "thumbnail": "https://davidtemkin.github.io/declarelang/assets/og-card.png?v=2",
-      "extractionStatus": "failed",
-      "tags": [
-        "AI",
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "81642ee2c065",
       "sourceId": "ideo",
       "sourceName": "IDEO",
@@ -2623,35 +2954,6 @@
       "contentHtml": null
     },
     {
-      "id": "b3051b6e7630",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
-      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.",
-      "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
-      "publishedAt": "2026-12-02T13:10:00.000Z",
-      "firstSeen": "2026-12-03T07:55:34.368Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/04/North_Pole_Expedition_MIT_Tech_Rev_TimK_002top.jpg?w=840",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "After repeatedly dismissing claims that Nvidia’s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that smuggling had occurred. Huang’s admission comes as Nvidia seeks to reassure lawmakers that it can keep its chips out of China’s hands. (Reuters $)+ But restricted Nvidia chips have turned up at firms linked to her.",
-        "keywords": [
-          "Nvidia chips",
-          "Jensen Huang",
-          "smuggling",
-          "China"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry",
-        "AI"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "5bfa42b4c369",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -2731,30 +3033,6 @@
       "contentHtml": null
     },
     {
-      "id": "22c7385d541d",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-      "excerpt": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027?",
-      "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-      "publishedAt": "2026-12-02T10:00:00.000Z",
-      "firstSeen": "2026-12-03T07:54:34.368Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2024/01/Niall-Firth.png",
-      "extractionStatus": "excerpt-only",
-      "digest": {
-        "brief": "As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what happened and look ahead. Discover special offers, top stories, upcoming events, and more.",
-        "keywords": [],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "5ff64df92c2f",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -2779,54 +3057,6 @@
       },
       "tags": [
         "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "c258257bfb9e",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Your model is a dependency",
-      "excerpt": "An LLM is the strangest dependency we have adopted: no source code, no versioning, and a retirement date. In December 2021, a critical flaw in Log4j , a small Java logging library used almost everywhere, sent organizations and financial institutions scrambling to answer one question: where do we use it?",
-      "url": "https://www.cesarsotovalero.net/blog/your-model-is-a-dependency.html",
-      "publishedAt": "2026-12-02T05:18:07.000Z",
-      "firstSeen": "2026-12-03T07:49:55.281Z",
-      "thumbnail": "https://www.cesarsotovalero.net/img/posts/2026/2026-11-26/rail-network-map_squared.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "On paper, the covenant pipeline has one dependency: “the model.” 6 The weights never changed, and Anthropic’s evaluations did not catch the degradation at first: a transitive dependency failed behind a model ID that stayed the same. The catalog is your own registry metadata (snapshot or alias, and the retirement date), built from the providers’ model and deprecation pages.",
-        "keywords": [
-          "covenant pipeline",
-          "retirement date",
-          "dependency",
-          "model"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "b0970f6fcc6e",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Agenti-quette",
-      "excerpt": "Learn better etiquette for working with your agents. A beginner’s guide to learning good agentic etiquette; practices that help you achieve great results when working alongside AI.",
-      "url": "https://www.agentiquette.dev/",
-      "publishedAt": "2026-12-02T05:16:48.000Z",
-      "firstSeen": "2026-12-03T07:48:55.281Z",
-      "thumbnail": "https://www.agentiquette.dev/opengraph-image.png",
-      "extractionStatus": "excerpt-only",
-      "tags": [
-        "AI",
-        "UX"
       ],
       "contentHtml": null
     },
@@ -2858,89 +3088,6 @@
       "contentHtml": null
     },
     {
-      "id": "a35e6b906b6f",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "Miniature Dock Cleats for Screws?",
-      "excerpt": "These bizarre little doodads are called Screw Studs . They're like a miniature version of the dock cleats that people use to tie boats up, and they're sold with either screws or bolts.",
-      "url": "https://www.core77.com/posts/146049/Miniature-Dock-Cleats-for-Screws",
-      "publishedAt": null,
-      "firstSeen": "2026-12-02T03:09:51.246Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858710_lead_400_146049_.png",
-      "extractionStatus": "excerpt-only",
-      "digest": {
-        "brief": "These bizarre little doodads are called Screw Studs. They're like a miniature version of the dock cleats that people use to tie boats up, and they're sold with either screws or bolts. Manufacturer Modl is hawking them as an attachment point for the silicone loop-filled bands they sell.",
-        "keywords": [
-          "miniature",
-          "dock",
-          "cleats",
-          "screws"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "b4cce6554115",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "Industrial Designer Duncan Crosse Rethinks the Coffee Mug",
-      "excerpt": "Does the coffee mug need re-thinking? British industrial designer Duncan Crosse thought so. Crosse reasoned that the handle is there to prevent you from touching the hot body of the mug, but that this arrangement makes it awkward to hand a full mug to someone.",
-      "url": "https://www.core77.com/posts/146048/Industrial-Designer-Duncan-Crosse-Rethinks-the-Coffee-Mug",
-      "publishedAt": null,
-      "firstSeen": "2026-12-02T03:08:51.247Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858694_lead_400_146048_.jpg",
-      "extractionStatus": "excerpt-only",
-      "digest": {
-        "brief": "British industrial designer Duncan Crosse thought so. Crosse reasoned that the handle is there to prevent you from touching the hot body of the mug, but that this arrangement makes it awkward to hand a full mug to someone. The flared sidewall provides enough of an air gap from the fluid-holding part to dissipate the heat, and provides stackability.",
-        "keywords": [
-          "mug",
-          "Crosse",
-          "Duncan",
-          "handle"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "9a2c7ba28861",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "Vintage Portable Projection Screens had Better UX Than Modern Ones",
-      "excerpt": "Compared to today, television screens in the 1960s were tiny—not much bigger than your laptop, and probably not as large as today's average external monitor.",
-      "url": "https://www.core77.com/posts/146046/Vintage-Portable-Projection-Screens-had-Better-UX-Than-Modern-Ones",
-      "publishedAt": null,
-      "firstSeen": "2026-12-02T03:07:51.247Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858672_lead_400_146046_.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Compared to today, television screens in the 1960s were tiny—not much bigger than your laptop, and probably not as large as today's average external monitor. A wall might suit, if you had the space, but a dedicated portable projection screens also existed. Today portable projection screens still exist, but surprisingly, their design is less refined than the Stella.",
-        "keywords": [
-          "projection screens",
-          "portable"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "UX",
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "0e3db4c9a5d7",
       "sourceId": "marginalian",
       "sourceName": "The Marginalian",
@@ -2965,35 +3112,6 @@
       },
       "tags": [
         "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "a3190c09669c",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "Building the next cognitive network",
-      "excerpt": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management.",
-      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "publishedAt": "2026-12-01T15:00:00.000Z",
-      "firstSeen": "2026-12-02T03:11:42.600Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?w=840",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "For decades, classical binary computing has formed the foundation of modern digital technology. To better suit the infinite variables, constant adaptation, and massive data loads of these probabilistic workloads, quantum and physics-based computing—including oscillator and thermodynamic systems—are emerging as a means of overcoming many of the shortcomings of modern silicon.",
-        "keywords": [
-          "thermodynamic systems",
-          "probabilistic",
-          "workloads",
-          "quantum"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
       ],
       "contentHtml": null
     },
@@ -3051,36 +3169,6 @@
       },
       "tags": [
         "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "05f3a1ef9967",
-      "sourceId": "google",
-      "sourceName": "Google Design",
-      "feedUrl": "https://design.google/library",
-      "mode": "inspiration",
-      "title": "Google in the AI era",
-      "excerpt": "The craft and strategy behind the brand’s new visual language. Software used to be purely reactive, a static surface waiting for a human command.",
-      "url": "https://design.google/library/google-ai-era-visual-identity",
-      "publishedAt": "2026-12-01T07:19:00.000Z",
-      "firstSeen": "2026-12-02T03:11:12.281Z",
-      "thumbnail": "https://storage.googleapis.com/gd-prod/images/b389daa7-97f3-43cc-8f24-e9eb4a447456.8494d1c6917c203f.webp",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Across Google, intelligence now extends far beyond Search, shaping daily interactions spanning Gmail, Home, Maps, Pixel, and, of course, Gemini. In utility-first apps like Search or Workspace products, it was important to only signal intelligent assistance when it’s actively useful — illuminating hands-free drafting in Docs and Gmail or signaling expanded capabilities in the Search bar.",
-        "keywords": [
-          "Across Google",
-          "Search bar",
-          "capabilities",
-          "signal"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "UX",
-        "Tech Industry"
       ],
       "contentHtml": null
     },
@@ -3582,34 +3670,6 @@
       "contentHtml": null
     },
     {
-      "id": "f8a07293d488",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "Vladimir Nabokov on What Makes a Good Reader",
-      "excerpt": "\"A good reader, a major reader, an active and creative reader is a rereader.\" Every month, I spend hundreds of hours and thousands of dollars keeping The Marginalian going.",
-      "url": "https://www.themarginalian.org/2026/11/26/nabokov-on-what-makes-a-good-reader/",
-      "publishedAt": "2026-11-27T04:31:33.000Z",
-      "firstSeen": "2026-11-27T08:52:36.921Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2013/01/lecturesonliterature.jpg?w=680&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "“All attempts at gaining literary polish must begin with judicious reading,” H. Vladimir Nabokov (April 22, 1899–July 2, 1977) was a man of wonderfully opinionated insights on literature and life. The reader should prefer a story with action and dialogue to one with none.",
-        "keywords": [
-          "reader",
-          "Nabokov",
-          "reading",
-          "Vladimir"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "854de6bb1c4c",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3716,60 +3776,6 @@
       "contentHtml": null
     },
     {
-      "id": "0d990107490e",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://aeon.co/feed.rss",
-      "mode": "deep",
-      "title": "The passing",
-      "excerpt": "With compassion and care, a veterinarian helps Cindy say a tender final goodbye to her beloved elderly dog, Fiona - by Aeon Video Watch on Aeon.",
-      "url": "https://aeon.co/videos/a-veterinarian-helps-cindy-say-goodbye-to-fiona-her-17-year-old-dog",
-      "publishedAt": "2026-11-25T11:01:00.000Z",
-      "firstSeen": "2026-11-25T13:46:40.401Z",
-      "thumbnail": "https://images.aeonmedia.co/images/385ed371-546c-49fb-ae83-20783d17e0c3/the-passing-landscape-1.jpg?width=1200&quality=75&format=auto",
-      "extractionStatus": "excerpt-only",
-      "digest": {
-        "brief": "The Passing captures the veterinarian Michael Mullen as he provides pet care with deep empathy, at owners’ homes in Austin, Texas. In their portrait, the local filmmakers Ivete Lucas and Patrick Bresnan mirror Mullen’s gentle manner, documenting this process with an unobtrusive observational approach that allows the emotions at hand to unfold with a quiet subtlety and power.",
-        "keywords": [
-          "Passing"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health",
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "e4828c4fc469",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Alone-together in Karachi",
-      "excerpt": "Here, women pass from father to husband, like property. My friend and I rented our own apartment instead - by Sadia Khatri Read on Psyche.",
-      "url": "https://psyche.co/turning-points/the-streets-of-karachi-scared-me-less-than-home-did",
-      "publishedAt": "2026-11-25T11:00:00.000Z",
-      "firstSeen": "2026-11-25T13:46:43.648Z",
-      "thumbnail": "https://images.aeonmedia.co/images/2c93b1cd-a5bf-4097-8468-9c953c8367c7/v4-badarcommercial4.jpg?top=138&left=0&cropWidth=2624&cropHeight=1476&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "With bloodshot eyes, my father watched me drive away – to another part of the city, where my childhood best friend Aesha and I had found an apartment for ourselves. Salute to the girls who do this here, in Karachi: live outside of blood, family, marriage or whatever patriarchal bargain most women in my city use to seek their freedom.",
-        "keywords": [
-          "Karachi",
-          "city",
-          "women",
-          "family"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "44f76c8bfa0f",
       "sourceId": "claude",
       "sourceName": "Claude",
@@ -3824,34 +3830,6 @@
         "Product",
         "Tech Industry",
         "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "7afaa8128bf8",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://aeon.co/feed.rss",
-      "mode": "deep",
-      "title": "Is mental illness universal?",
-      "excerpt": "Do all cultures experience the same mental disorders? Or are our experiences of mental distress culturally specific? - by Alexander Pereira Read on Aeon.",
-      "url": "https://aeon.co/essays/are-mental-illnesses-universal-or-are-they-culturally-specific",
-      "publishedAt": "2026-11-24T11:00:00.000Z",
-      "firstSeen": "2026-11-24T13:12:13.212Z",
-      "thumbnail": "https://images.aeonmedia.co/images/52cd7554-7970-47c1-b2e1-b1f2609d4c56/essay-2011-04-26t120000z_177609120_gm1e74q1iax01_rtrmadp_3_china.jpg?width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Anorexia is just one example from a compendium of curious cases in which culture seemingly shapes mental disorders. The suggestion that cultural variables can significantly shape the internal mechanisms of mental disorders, including brute neurobiological hardware, may seem counterintuitive, even radical.",
-        "keywords": [
-          "mental disorders",
-          "internal mechanisms",
-          "cultural variables",
-          "Anorexia"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
       ],
       "contentHtml": null
     },
@@ -4245,6 +4223,34 @@
         "Tech Industry",
         "Speculative"
       ],
+      "contentHtml": null
+    },
+    {
+      "id": "3574711074a4",
+      "sourceId": "claude",
+      "sourceName": "Claude",
+      "feedUrl": "https://claude.com/resources/articles/rss.xml",
+      "mode": "practice",
+      "title": "Linked billing on the Claude Platform",
+      "excerpt": "Linked billing is now in beta on the Claude Platform. Third-party platforms can let customers pay for Claude API usage without sharing an API key. Today we're introducing linked billing on the Claude Platform in beta.",
+      "url": "https://claude.com/resources/articles/linked-billing-on-claude-platform",
+      "publishedAt": "2026-11-17T00:00:00.000Z",
+      "firstSeen": "2026-12-08T02:12:55.446Z",
+      "thumbnail": "https://claude.com/resources/articles/linked-billing-on-claude-platform/opengraph-image/og",
+      "extractionStatus": "full",
+      "tags": [
+        "AI"
+      ],
+      "digest": {
+        "brief": "Today we're introducing linked billing on the Claude Platform in beta. Third-party platforms, such as coding agents and workflow automation tools, can let their end customers pay for Claude API usage without sharing an API key. End customers keep their existing Anthropic billing and set their own spend limits, and platforms get a simpler, more secure way to offer Claude.",
+        "keywords": [
+          "linked billing",
+          "Claude Platform",
+          "API key",
+          "end customers"
+        ],
+        "by": "extract"
+      },
       "contentHtml": null
     },
     {
@@ -4736,34 +4742,6 @@
       },
       "tags": [
         "Product",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "fef6bfb8093d",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/technology/feed/",
-      "mode": "inspiration",
-      "title": "Apple takes \"monumental step forward\" with first touchscreen MacBook",
-      "excerpt": "Apple has revealed its latest MacBook Pro model, which features the technology brand's first laptop touchscreen and what it claims is \"the world’s best laptop display\".",
-      "url": "https://www.dezeen.com/2026/10/30/macbook-pro-touchscreen-apple/",
-      "publishedAt": "2026-10-30T10:50:00.000Z",
-      "firstSeen": "2026-11-24T13:02:48.949Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/10/Apple-MacBook-Pro-with-PROLED-XDR-Display-Touch-261028.mp4",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Apple has revealed its latest MacBook Pro model, which features the technology brand's first laptop touchscreen and what it claims is \"the world’s best laptop display\". “The new MacBook Pro with PROLED XDR display is a monumental step forward for the Mac,” said Apple chief hardware officer Johny Srouji.",
-        "keywords": [
-          "MacBook Pro",
-          "PROLED XDR",
-          "laptop display",
-          "monumental step"
-        ],
-        "by": "extract"
-      },
-      "tags": [
         "Tech Industry"
       ],
       "contentHtml": null
