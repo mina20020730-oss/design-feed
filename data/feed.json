@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:47:22.128Z",
+  "updated": "2026-12-10T03:26:05.931Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,769 @@
   "public": true,
   "items": [
     {
+      "id": "936b09391546",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "A forklift to pick a daisy",
+      "excerpt": "Many AI features are replacing small tools that worked. The software worth building gets out of the way and lets the work get done.",
+      "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204",
+      "publishedAt": "2026-12-10T05:05:00.000Z",
+      "firstSeen": "2026-12-10T03:23:48.620Z",
+      "thumbnail": null,
+      "extractionStatus": null,
+      "tags": [
+        "AI",
+        "UX"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "5dbd80e2ec7a",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "A (short) love letter to running",
+      "excerpt": "We all run from something. Until running itself becomes the destination.",
+      "url": "https://fabs.run/",
+      "publishedAt": "2026-12-10T05:04:00.000Z",
+      "firstSeen": "2026-12-10T03:22:48.621Z",
+      "thumbnail": "https://fabricio.run/og.png?v=3",
+      "extractionStatus": "excerpt-only",
+      "tags": [
+        "UX"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "d5fff6c17820",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "CSS Wrapped 2026",
+      "excerpt": "From CSS components and animations to streaming and rendering HTML, give a big hand to these 33 new web UI features that landed in Chrome this year.",
+      "url": "https://chrome.dev/css-wrapped-2026/",
+      "publishedAt": "2026-12-10T05:03:00.000Z",
+      "firstSeen": "2026-12-10T03:21:48.621Z",
+      "thumbnail": "https://chrome.dev/css-wrapped-2026/social.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "UX"
+      ],
+      "digest": {
+        "brief": "From CSS components and animations, to new ways of streaming and rendering HTML, the web keeps leveling up. By default, the header bar is visible, but when you’ve scrolled down it gets placed out of view using the @container scroll-state(scrolled: bottom) query, with a regular CSS transition handling the animation.",
+        "keywords": [
+          "container scroll-state",
+          "CSS",
+          "scroll",
+          "HTML"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "236158631903",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "What the data center boom looks like from the sky",
+      "excerpt": "The data center boom is sweeping across America in many forms. New projects are transforming large areas of unused land.",
+      "url": "https://www.nytimes.com/interactive/2026/10/05/upshot/data-center-scale.html?unlocked_article_code=1.VVE.ewUB.ZOAuawC9sohN&smid=url-share",
+      "publishedAt": "2026-12-10T05:02:00.000Z",
+      "firstSeen": "2026-12-10T03:20:48.621Z",
+      "thumbnail": null,
+      "extractionStatus": null,
+      "tags": [
+        "UX"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "bb3d53942d34",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "State of AI 2026",
+      "excerpt": "What 3.1 quadrillion tokens say about how the world used AI this year. It's trite to say there are decades where nothing happens and weeks where decades happen. In the week of December 1, 2025, OpenRouter processed 5.",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "publishedAt": "2026-12-10T05:01:00.000Z",
+      "firstSeen": "2026-12-10T03:19:48.621Z",
+      "thumbnail": "https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png?v=2",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "UX"
+      ],
+      "digest": {
+        "brief": "In October, the average agentic request carried 86,200 tokens, compared with about 3,500 for API keys we classify as human, a gap of about 24×. Agentic share of traffic by tokens, spend, API keys, and generations. At blended effective rates, agentic keys paid more per million tokens than human keys in the week of January 5, at $1.",
+        "keywords": [
+          "million tokens",
+          "agentic keys",
+          "blended effective",
+          "request carried"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "1b037ef13179",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "Crash Testing a Personal Flying Vehicle",
+      "excerpt": "By now we've seen lots of footage of personal flying vehicles. What we haven't seen, until now, are companies discussing safety measures should the thing fall out of the sky.",
+      "url": "https://www.core77.com/posts/146335/Crash-Testing-a-Personal-Flying-Vehicle",
+      "publishedAt": null,
+      "firstSeen": "2026-12-10T03:23:41.968Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1865905_lead_400_146335_.jpg",
+      "extractionStatus": "excerpt-only",
+      "tags": [
+        "HMI / Mobility",
+        "Product"
+      ],
+      "digest": {
+        "brief": "By now we've seen lots of footage of personal flying vehicles. What we haven't seen, until now, are companies discussing safety measures should the thing fall out of the sky. Chinese company YIVTOL is tackling this with their S-Zero, a single-seater electric VTOL craft.",
+        "keywords": [
+          "personal",
+          "flying"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "9d2a85212cdb",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "A Smartphone Concept with Three Rotating Camera Lenses, One Sensor",
+      "excerpt": "Smartphones with different camera lenses sport separate sensors for each lens. The best sensor is reserved for the main lens, while the ultrawide and telephoto lenses are given cheaper, lower-quality sensors.",
+      "url": "https://www.core77.com/posts/146330/A-Smartphone-Concept-with-Three-Rotating-Camera-Lenses-One-Sensor",
+      "publishedAt": null,
+      "firstSeen": "2026-12-10T03:22:41.968Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1865877_lead_400_146330_.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Smartphones with different camera lenses sport separate sensors for each lens. The best sensor is reserved for the main lens, while the ultrawide and telephoto lenses are given cheaper, lower-quality sensors. \"The shared flagship-grade sensor helps capture fine detail at all three focal lengths,\" the company writes.",
+        "keywords": [
+          "lenses",
+          "sensor",
+          "camera",
+          "three"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "8629b682b51e",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "Nocs' Strange-Looking Portal AFN7 Camera is Form Follows Function (and Ugly)",
+      "excerpt": "Earlier we wrote about this beautifully-surfaced Zoom Tube Monocular , by Californian company Nocs Provisions. Now the company has applied similar surfacing to the handle of their new action camera, called the Portal AFN7 .",
+      "url": "https://www.core77.com/posts/146329/Nocs-Strange-Looking-Portal-AFN7-Camera-is-Form-Follows-Function-and-Ugly",
+      "publishedAt": null,
+      "firstSeen": "2026-12-10T03:21:41.968Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1865846_lead_400_146329_.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Earlier we wrote about this beautifully-surfaced Zoom Tube Monocular, by Californian company Nocs Provisions. Now the company has applied similar surfacing to the handle of their new action camera, called the Portal AFN7. Curiously, though it's billed as an action camera, it's not fully waterproof and cannot be submerged.",
+        "keywords": [
+          "action camera",
+          "Nocs",
+          "Portal",
+          "AFN7"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "f3103e017903",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "SHAWADS anchors shanghai wine bar with raw metallic textures and rhizome-like metal signage",
+      "excerpt": "shaw architecture & design studio (s.",
+      "url": "https://www.designboom.com/architecture/shawads-shanghai-wine-bar-raw-metallic-textures-rhizome-like-metal-signage-bar-bleue/",
+      "publishedAt": "2026-12-10T03:10:39.000Z",
+      "firstSeen": "2026-12-10T03:24:49.695Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/shaw-shawads-interior-renovation-bar-bleue-wine-bar-restaurant-shanghai-designboom-700-500x400-22b08q85r038.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Guided by a design methodology termed the ‘atlas of ambient technology,’ the studio pairs raw metallic finishes with organic, nature-referenced forms while retaining the weathered character of the existing structure. The post SHAWADS anchors shanghai wine bar with raw metallic textures and rhizome-like metal signage appeared first on designboom | architecture & design magazine.",
+        "keywords": [
+          "rhizome-like metal",
+          "raw metallic",
+          "bar",
+          "signage"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "a7fc7b42fdb5",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "LEGO recreates ferrari F80 supercar with 2,689 pieces and a working miniature V6 engine",
+      "excerpt": "developed with ferrari, the 1:10-scale LEGO F80 features independent drivetrains, spring-loaded butterfly doors and an adjustable rear wing.",
+      "url": "https://www.designboom.com/design/lego-ferrari-f80-supercar-technic/",
+      "publishedAt": "2026-12-10T00:55:39.000Z",
+      "firstSeen": "2026-12-10T03:23:49.695Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/lego-ferrari-f80-kit-designboom-700-500x400-22b08q85r006.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "The LEGO Group introduces a miniature version of Ferrari’s F80 supercar, developed in collaboration with the Italian automaker’s design team and set for release in January 2027. Built from 2,689 pieces at a 1:10 scale, the latest LEGO Technic model even features a moving V6 engine and a mechanical interpretation of Ferrari’s hybrid powertrain.",
+        "keywords": [
+          "LEGO Technic",
+          "F80 supercar",
+          "Ferrari",
+          "miniature"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "200589bae3fe",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "House House confirms it pulled Untitled Goose Game from Xbox",
+      "excerpt": "Untitled Goose Game developer House House has delisted the game from the Xbox Store in line with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement, it confirms to The Verge.",
+      "url": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
+      "publishedAt": "2026-12-10T00:45:02.000Z",
+      "firstSeen": "2026-12-10T03:23:40.799Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_7576323f465966792d0fb021acf5a8a81a16e9f9.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Untitled Goose Game developer House House has delisted the game from the Xbox Store in line with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement, it confirms to The Verge. The BDS movement designated Microsoft a “priority” target in 2025 because of the company’s connections with Israel and the Israeli military, and House House this year skipped releasing Big Walk on Xbox because of the boycott.",
+        "keywords": [
+          "House House",
+          "Goose Game",
+          "Xbox Store",
+          "BDS movement"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "ec8b3cc9d965",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "excerpt": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "publishedAt": "2026-12-09T23:19:04.000Z",
+      "firstSeen": "2026-12-10T03:22:40.800Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that “show persistent and concerning interest in violence,” including automated in-chat warnings, ending conversations, and pausing users’ account access. The news arrives a day after reports of updated filings in lawsuits against OpenAI concerning the Tumbler Ridge mass shooting in Canada that killed eight people and injured at least 25.",
+        "keywords": [
+          "account access",
+          "OpenAI",
+          "ChatGPT",
+          "conversations"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "4d84c35cc4ae",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Dune: Part Three ends the trilogy in breathtaking form",
+      "excerpt": "With each of his previous Dune films, Denis Villeneuve managed to realize Frank Herbert's fantastical world of spice-fueled palace intrigue with a beauty and narrative clarity that felt almost supernatural.",
+      "url": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
+      "publishedAt": "2026-12-09T22:00:00.000Z",
+      "firstSeen": "2026-12-10T03:21:40.800Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rev-1-DUN3-FP-0447_High_Res_JPEG.jpeg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "With each of his previous Dune films, Denis Villeneuve managed to realize Frank Herbert’s fantastical world of spice-fueled palace intrigue with a beauty and narrative clarity that felt almost supernatural. Set almost 20 years after Paul Atreides’ (Timothée Chalamet) ascension to the Known Universe’s throne, Dune: Part Three zooms in on the Padishah Emperor’s life at a time when the balance of power is in flux.",
+        "keywords": [
+          "Paul Atreides",
+          "Dune",
+          "Three",
+          "Villeneuve"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "9a3a3fb8dc61",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "a floating ceramic-lined roof crowns JKMM’s national museum of finland extension",
+      "excerpt": "the national museum of finland will reopen on april 3rd, 2027, with a subterranean extension by JKMM crowned by a ceramic-lined pavilion.",
+      "url": "https://www.designboom.com/architecture/floating-ceramic-roof-jkmm-national-museum-finland-extension-helsinki/",
+      "publishedAt": "2026-12-09T21:35:48.000Z",
+      "firstSeen": "2026-12-10T03:22:49.695Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/national-museum-finland-JKMM-helsinki-designboom-700-500x400-22b08q85r363.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "The National Museum of Finland in Helsinki is set to reopen on April 3rd, 2027, following a three-year renovation and expansion that introduces a circular glass pavilion by JKMM Architects. First designed in 1902 by Herman Gesellius, Armas Lindgren, and Eliel Saarinen, the original museum is among Finland’s most prominent examples of National Romantic architecture.",
+        "keywords": [
+          "JKMM Architects",
+          "National Museum",
+          "Finland",
+          "pavilion"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "dfabe622bb0a",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Just how shady is Trump’s Nvidia stock?",
+      "excerpt": "In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia - and so, likely, did President Donald Trump's portfolio.",
+      "url": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
+      "publishedAt": "2026-12-09T21:00:00.000Z",
+      "firstSeen": "2026-12-10T03:20:40.800Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK466_ELECTION_2024_CVirginia_F.webp?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia — and so, likely, did President Donald Trump’s portfolio. Whether or not Trump was trading Nvidia stock, numerous reports indicate that he and his orbit have set a pattern of benefiting from privileged information.",
+        "keywords": [
+          "Donald Trump",
+          "Nvidia",
+          "late November",
+          "stock"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "b8d97a97ed48",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The Verge’s 2026 gift guide for dads",
+      "excerpt": "Gone are the days when you could just buy your father a random tie or some leather-clad alcohol vessel or a shaving kit. Dads want - nay, deserve - something memorable.",
+      "url": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
+      "publishedAt": "2026-12-09T20:30:00.000Z",
+      "firstSeen": "2026-12-10T03:19:40.800Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_CVirginia_DADS.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "NotNeutral’s hand-pressed, timeless tumbler offers ’70s vibes with a modern twist, making it the perfect vessel for whatever Dad twists into his favorite drink. The retro-inspired digital camera serves up 16-megapixel stills and offers four filters accessible from its tactile dial, plus USB-C charging, a high-quality Xenon flash, and a 4GB SD card for plenty of vintage photo fun.",
+        "keywords": [
+          "USB-C charging",
+          "Dad",
+          "offers",
+          "favorite"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "888e87bc4a0a",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Here are the shipping deadlines to send your holiday gifts on time",
+      "excerpt": "Let’s face it, the same thing happens year after year. Things get busy with work, school, and life in general until you’re suddenly up against the clock, racing your gifts to your local post office, FedEx store, or UPS location.",
+      "url": "https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex",
+      "publishedAt": "2026-12-09T20:00:00.000Z",
+      "firstSeen": "2026-12-10T03:18:40.800Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2023/12/Amazon-Rivian.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "If you plan to send your gifts by traditional mail this year, we’ve compiled domestic shipping deadlines for various carriers and major retailers so you can plan ahead and ensure your packages arrive before the holidays. FedEx says the cutoff for SameDay delivery is Thursday, December 24th, but shipping that late is risky, as even a slight delay could mean your package arrives after Christmas.",
+        "keywords": [
+          "shipping deadlines",
+          "send",
+          "Christmas",
+          "December"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "2ddb9ed1a0f0",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "YouTube now shows different thumbnails to different people",
+      "excerpt": "The YouTube thumbnail you see might now be different than what the platform shows to somebody else thanks to dynamic thumbnails, which are rolling out now.",
+      "url": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails",
+      "publishedAt": "2026-12-09T19:47:51.000Z",
+      "firstSeen": "2026-12-10T03:17:40.801Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23986639/acastro_STK092_03.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Creators can now upload up to three thumbnails for one video, and YouTube will pick the one that resonates best. The dynamic thumbnails are one of several updates over the past couple years to give creators multiple ways to present the same video, though the changes increasingly mean that what you see on YouTube might differ from your friends.",
+        "keywords": [
+          "three thumbnails",
+          "YouTube",
+          "Creators",
+          "upload"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "dbf496854ff1",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Anker’s 140W charger can power four gadgets at once, and it’s down to $60",
+      "excerpt": "If you’re traveling for the holidays and want to pack light, Anker’s 140W four-port charger can save you from having to lug around multiple power adapters.",
+      "url": "https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale",
+      "publishedAt": "2026-12-09T19:30:00.000Z",
+      "firstSeen": "2026-12-10T03:16:40.801Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/anker140wcharger.png?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "If you’re traveling for the holidays and want to pack light, Anker’s 140W four-port charger can save you from having to lug around multiple power adapters. With three USB-C ports and a single USB-A port, Anker’s wall charger lets you top off your laptop, smartphone, Nintendo Switch, and a pair of wireless earbuds without having to hunt for multiple outlets at the airport.",
+        "keywords": [
+          "USB-C ports",
+          "Anker",
+          "charger",
+          "power"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "e5cd6710ff05",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "sculptural chef hats and checkered aprons turn restaurant into runway at dutch design week",
+      "excerpt": "before serving looks, what's your tea order? presented at dutch design week 2026, afternoon-tea reality by reality psd reimagines hospitality through experimental uniforms, playful gastronomy and collective performance, questioning the invisible hierarchies of labour within the restaurant.",
+      "url": "https://www.designboom.com/art/sculptural-chef-hats-checkered-aprons-restaurant-runway-dutch-design-week-afternoon-tea-reality-reality-psd/",
+      "publishedAt": "2026-12-09T19:10:20.000Z",
+      "firstSeen": "2026-12-10T03:21:49.695Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/afternoon-tea-reality-reality-psd-fashion-gastronomy-performance-restaurant-designboom-700-500x400-22b08q85r768.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Presented at Radio Royaal during Dutch Design Week 2026 in Eindhoven, Afternoon-Tea Reality by Reality PSD explores the intersection of fashion, gastronomy, and performance through the everyday performances of a functioning restaurant. Rather than staging a conventional runway show, independent fashion collective Reality PSD presents the collection through the actual operations of a restaurant.",
+        "keywords": [
+          "Reality PSD",
+          "Dutch Design",
+          "Radio Royaal",
+          "restaurant"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "4ae42f4a3a90",
+      "sourceId": "figma",
+      "sourceName": "Figma",
+      "feedUrl": "https://www.figma.com/blog/ai/",
+      "mode": "practice",
+      "title": "How Leaders Are Approaching AI Adoption That Endures",
+      "excerpt": "Figma’s Director of AI Model Design Emily Campbell joins Head of Insights Andrew Hogan in a conversation about how teams at Figma drive AI adoption that lasts.",
+      "url": "https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/",
+      "publishedAt": "2026-12-09T19:00:00.000Z",
+      "firstSeen": "2026-12-10T03:24:16.734Z",
+      "thumbnail": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Product",
+        "UX"
+      ],
+      "digest": {
+        "brief": "Encouraging lasting AI adoption means more than getting tools into product builders’ hands. In this excerpt from our recent webinar, Figma’s Director of AI Model Design Emily Campbell and Head of Insights Andrew Hogan discuss why adoption alone shouldn’t be the goal, what matters when speed is table stakes, and how working with AI can bring designers closer to their craft.",
+        "keywords": [
+          "adoption",
+          "Model Design",
+          "webinar",
+          "goal"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "82601bf9e3ce",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time",
+      "excerpt": "If heavy gaming headsets are giving you neck pain, the lightweight SteelSeries Arctis Nova 3 Wireless is on sale at Best Buy for an all-time low of $69.99 ($40 off) until 1AM ET tomorrow, December 10th.",
+      "url": "https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale",
+      "publishedAt": "2026-12-09T18:31:46.000Z",
+      "firstSeen": "2026-12-10T03:15:40.801Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/steelseries-arctis-nova-3-roundup.png?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "If heavy gaming headsets are giving you neck pain, the lightweight SteelSeries Arctis Nova 3 Wireless is on sale at Best Buy for an all-time low of $69. If you’re taking your Switch 2 on an upcoming trip, you can save $10 on Belkin’s Charging Grip at Amazon, which brings the starting price down to an all-time low of $89.",
+        "keywords": [
+          "all-time low",
+          "Arctis Nova",
+          "SteelSeries",
+          "Buy"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "f7dad23ebb3d",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+      "excerpt": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi.",
+      "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "publishedAt": "2026-12-09T18:20:18.000Z",
+      "firstSeen": "2026-12-10T03:14:40.801Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK428_CRYPTO_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. Prince chimed in to add, “And it won’t even require a quantum computer it turns out…”, which some have read as an allusion to the recent announcement by OpenAI and Anthropic that they had found “weaknesses” in the cryptography underlying much of the internet.",
+        "keywords": [
+          "crypto community",
+          "Prince",
+          "Cloudflare",
+          "Bitcoin"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "b098f669c844",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "excerpt": "The technical forecasts in “AI 2027” are mostly accurate. But we’ll see if its wilder predictions are prescient or science fiction.",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "publishedAt": "2026-12-09T14:54:05.000Z",
+      "firstSeen": "2026-12-10T03:25:36.937Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/predictions1b.jpg?resize=1200,600",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Speculative",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The scary part is ahead of schedule: AI-assisted research is accelerating faster than predicted, with Anthropic improving its models roughly twice as fast as in prior years — putting the report's most consequential prediction, self-improving AI, about five months ahead of schedule. Core AI capabilities are running ahead of schedule, he says.",
+        "keywords": [
+          "months ahead",
+          "report",
+          "Anthropic",
+          "models"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "967ee173229c",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "Fraud prevention as a catalyst for growth",
+      "excerpt": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however.",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "publishedAt": "2026-12-09T14:22:13.000Z",
+      "firstSeen": "2026-12-10T03:24:36.937Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MIT_Plaid_V10_111826_COVER.png?w=840",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. Organizations require earlier prevention as the scale of fraud increases, while smoothly onboarding legitimate customers is the path to success.",
+        "keywords": [
+          "fraud",
+          "prevention",
+          "Fundwell",
+          "customers"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "9be78f15c55b",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "The Download: AI maps the world, and reverse game theory",
+      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.",
+      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+      "publishedAt": "2026-12-09T13:10:00.000Z",
+      "firstSeen": "2026-12-10T03:23:36.937Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/08/gettyimages-1289357458-top.webp?w=840",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. A new approach called “reverse game theory” aims to control powerful AI models by designing systems that incentivise them to follow the rules.",
+        "keywords": [
+          "game theory",
+          "reverse",
+          "rules",
+          "aims"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "fcabf2b8ccd5",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "from underground movements to global culture: the influence of street culture",
+      "excerpt": "from new york subway graffiti and british sound systems to feminist printmaking and political imagery, creative movements travel across borders and generations, transforming the way communities express themselves and occupy public space.",
+      "url": "https://www.designboom.com/art/underground-movements-global-culture-influence-street-culture-saatchi-gallery-london/",
+      "publishedAt": "2026-12-09T11:50:31.000Z",
+      "firstSeen": "2026-12-10T03:20:49.695Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/street-culture-art-music-activism-t-london-saatchi-gallery-designboom-700-500x400-22b08q85r736.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "BEYOND THE STREETS, an exhibition exploring six decades of international street culture at London’s Saatchi Gallery, brings together more than 100 artists, photographers, musicians and cultural figures whose practices span graffiti, hip-hop, music, fashion and activism. Shepard Fairey also uses a visual style that moves between street art, political campaigns and popular culture.",
+        "keywords": [
+          "street culture",
+          "visual style",
+          "Shepard Fairey",
+          "graffiti"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "49973577263c",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Who is Ibby Njoya? Introducing Es Devlin’s pick for the most influential designer of the next 20 years",
+      "excerpt": "Responsible for three Olivier Award-winning theatre productions, a couple of Olympic ceremonies and two Beyoncé tours, Es Devlin is probably the world's most important set designer.",
+      "url": "https://www.dezeen.com/2026/12/09/libby-njoya-interview-20x20-es-devlin/",
+      "publishedAt": "2026-12-09T11:25:00.000Z",
+      "firstSeen": "2026-12-10T03:24:44.875Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/ibby-njoya-20x20-interview_dezeen_2364_col_0-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Responsible for three Olivier Award-winning theatre productions, a couple of Olympic ceremonies and two Beyoncé tours, Es Devlin is probably the world's most significant set designer. Following the patronage of an influential 17th-century sultan, who coincidentally bears the same name as Njoya, the city still has a thrieving craft industry – bronze casting, wood carving, weaving and beadwork.",
+        "keywords": [
+          "Njoya",
+          "Devlin",
+          "designer",
+          "influential"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "89d4ec53a88a",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -484,9 +1247,6 @@
       "firstSeen": "2026-12-09T11:46:24.398Z",
       "thumbnail": "https://images.aeonmedia.co/images/406323d8-dcc0-4c48-b949-beac5d98b70a/the-mystery-of-green-arabia-landscape-1.jpg?width=1200&quality=75&format=auto",
       "extractionStatus": "excerpt-only",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "In this video from Nature, Jeff Rose, an archaeologist at the University of the Algarve in Portugal who studies early humanity’s migration beyond Africa and Arabia, discusses a 2023 expedition across the Empty Quarter’s interior that showed ample evidence of lakes and wildlife but no human presence.",
         "keywords": [
@@ -496,6 +1256,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -511,9 +1274,6 @@
       "firstSeen": "2026-12-09T11:46:26.621Z",
       "thumbnail": "https://images.aeonmedia.co/images/c27861c2-441e-4000-b58b-13342aff0a68/karl-ove-knausgard-writing-for-myself-landscape-1-v2.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
       "extractionStatus": "full",
-      "tags": [
-        "Health"
-      ],
       "digest": {
         "brief": "What separates the autobiographical work of the Norwegian author Karl Ove Knausgård from that of other writers is his ability to capture the minutiae of his lived reality with intense honesty and extraordinary artistry. Indeed, as he reveals in the short documentary Writing for Myself, he spent five years sitting at his desk coming up empty-handed before he started to write with true freedom.",
         "keywords": [
@@ -524,6 +1284,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Health"
+      ],
       "contentHtml": null
     },
     {
@@ -539,9 +1302,6 @@
       "firstSeen": "2026-12-09T11:46:07.922Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/built99-coffee-table-book-designboom-700-1-500x400-22b08q85r876.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Opening with a clear declaration printed onto its first page, the inaugural Built99 hardcover positions itself not as a decorative coffee table book, but as a permanent global archive of contemporary Indian architecture. Founded by Disha Shah and organized by Candid Communications, Built99 documents architecture across India and the Global South on its own contextual terms.",
         "keywords": [
@@ -552,6 +1312,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -567,9 +1330,6 @@
       "firstSeen": "2026-12-09T11:45:26.621Z",
       "thumbnail": "https://images.aeonmedia.co/images/19c6891e-beda-4af6-96d2-74ebcae6544a/final-dp-16225-003.jpg?top=134&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
       "extractionStatus": "full",
-      "tags": [
-        "Health"
-      ],
       "digest": {
         "brief": "My clumsy attempts to understand my children sent me back to a story in the ancient Chinese text Zhuangzi, a compilation of Daoist writings, the oldest of which date to the 4th century BCE. Trying in the marquis’s sense is what alienates, because it narrows one’s perceptual field – the bird’s downcast eyes are not even noticed – and it deepens the projection of one creature’s needs on to another.",
         "keywords": [
@@ -580,6 +1340,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Health"
+      ],
       "contentHtml": null
     },
     {
@@ -595,11 +1358,6 @@
       "firstSeen": "2026-12-09T11:46:04.520Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/nothing-ear-note-headphones-design_dezeen_2364_sq-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "Tech Industry",
-        "AI"
-      ],
       "digest": {
         "brief": "British tech company Nothing has launched its first AI-led product: an upgraded version of its Ear headphones and microphone-equipped case made for recording, transcribing and parsing conversations. A key selling point for the Nothing Ear (note) is the Super Mic case, which doubles as a dictaphone-like standalone tabletop recorder that works without the user having to get out their phone or insert the earbuds.",
         "keywords": [
@@ -610,6 +1368,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product",
+        "Tech Industry",
+        "AI"
+      ],
       "contentHtml": null
     },
     {
@@ -625,9 +1388,6 @@
       "firstSeen": "2026-12-09T11:45:07.922Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/designboom-listens-celeste-boursier-mougenot-art-listening-interview-designboom-700-500x400-22b08q85r425.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "For Céleste Boursier-Mougenot, music does not have to begin with a musician or a traditional instrument. For the latest edition of designboom listens, the artist shares the tracks that accompany his creative process, the music that takes him back to particular memories, and the recordings currently filling his studio.",
         "keywords": [
@@ -637,34 +1397,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "a536c7410d38",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Spotify is cutting 5 percent of its global workforce",
-      "excerpt": "Spotify has announced that it's laying off roughly 400 employees, which it says make up around 5 percent of its global workforce. Posts from this topic will be added to your daily email digest and your homepage feed.",
-      "url": "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce",
-      "publishedAt": "2026-12-09T09:03:19.000Z",
-      "firstSeen": "2026-12-09T11:44:59.855Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK088_VRG_Illo_N_Barclay_6_spotify.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
-        "Tech Industry"
+        "Product"
       ],
-      "digest": {
-        "brief": "Spotify has announced that it’s laying off roughly 400 employees, which it says make up around 5 percent of its global workforce. A further 250 employees could lose their jobs next year, with those cuts subject to workers council consultation. Spotify co-CEOs Alex Norström and Gustav Söderström announced the layoffs in a blog post today, explaining why the cuts are coming even though “the business is strong.”",
-        "keywords": [
-          "Spotify",
-          "cuts",
-          "employees",
-          "percent"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -680,11 +1415,6 @@
       "firstSeen": "2026-12-09T11:44:07.922Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/Main-thumb-700×560@1x-500x400-22b08q85r496.png",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "HMI / Mobility",
-        "Product"
-      ],
       "digest": {
         "brief": "The designboom brand has been growing its reputation for 27 years, spreading utopian optimism through the architecture, design, art and technology that make a better future feel within reach. Several years selling media, branded content, sponsorship, or partnerships to technology or automotive brands, ideally both.",
         "keywords": [
@@ -695,6 +1425,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry",
+        "HMI / Mobility",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -710,10 +1445,6 @@
       "firstSeen": "2026-12-09T11:43:07.922Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/blase-01-bluetooth-loudspeaker-timber-textile-led-designboom-700-500x400-22b08q85r894.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "Product"
-      ],
       "digest": {
         "brief": "Concealed behind a Kvadrat textile grille, two LED eyes remain invisible until the enclosure is touched, slowly illuminating to animate the speaker’s upward-tilted head. In Blasé mode, the LED eyes emit a low, steady glow that mimics a half-closed gaze during playback; in Party mode, the illumination pulses and shifts expression in sync with the audio beat.",
         "keywords": [
@@ -724,6 +1455,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -739,9 +1474,6 @@
       "firstSeen": "2026-12-09T11:45:04.521Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/why-an-exhibition-of-saws-spazio-leone-gallery_dezeen_2364_col_sq-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "The exhibition was first shown in the Giorgio Mastinu Gallery in Venice in February of this year and presents 11 antique saws. Together with designer Jasper Morrison Studio and Venetian creative practice Lorenzo Mason Studio, Spazio Leone founder Gennaro Leone brought Giorgio Mastinu Gallery's exhibition to London.",
         "keywords": [
@@ -752,6 +1484,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -823,9 +1558,6 @@
       "firstSeen": "2026-12-09T11:42:08.913Z",
       "thumbnail": null,
       "extractionStatus": "full",
-      "tags": [
-        "UX"
-      ],
       "digest": {
         "brief": "“software is dead, software is dead, software is dead” they keep saying (or at least, I keep saying that). Software as we know it is certainly dead, but it seems to me like we are heading toward a world where there is dramatically more software, not less. The maybe more specific and correct way to put it is: “selling boxed software as a business is dead”.",
         "keywords": [
@@ -836,6 +1568,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -870,9 +1605,6 @@
       "firstSeen": "2026-12-09T11:42:07.922Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/simon-berger-glass-portrait-ataturk-krombera-paramparca-shattered-designboom-700-1-500x400-22b08q85r637.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Created by Istanbul-based agency Krombera for Turkish glass manufacturer Şişecam, Paramparça (Shattered) documents Swiss visual artist Simon Berger forming a portrait of Mustafa Kemal Atatürk across a single sheet of glass. Following its initial installation at Şişecam’s headquarters, the completed glass portrait was relocated to the Rahmi M.",
         "keywords": [
@@ -883,201 +1615,34 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "286e7ffca8c2",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "andaz miami beach reimagines a 1940s art deco hotel through the movement of the ocean",
-      "excerpt": "EoA group takes cues from coastal erosion, rippling water, and sunlight to transform a historic miami beach hotel. The post andaz miami beach reimagines a 1940s art deco hotel through the movement of the ocean appeared first on designboom | architecture & design magazine .",
-      "url": "https://www.designboom.com/architecture/andaz-miami-beach-art-deco-hotel-eoa-group/",
-      "publishedAt": "2026-12-09T00:55:00.000Z",
-      "firstSeen": "2026-12-09T11:41:07.922Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/andaz-miami-beach-resort-spa-designboom-700-500x400-22b08q85r047.jpg",
-      "extractionStatus": "full",
       "tags": [
         "Product"
       ],
-      "digest": {
-        "brief": "During Miami Art Week 2026, designboom called Andaz Miami Beach Resort & Spa home. EoA Group explored this question through its design concept for Andaz Miami Beach, titled Aqueous World. The guest rooms bring a more understated interpretation of the same palette, with rounded furnishings and touches of color that recall Miami Beach’s Art Deco heritage.",
-        "keywords": [
-          "Miami Beach",
-          "Art Deco",
-          "EoA Group",
-          "Andaz"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
-      "id": "797e3e7eedfd",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Skydance’s co-CEO thinks it could be as big as YouTube",
-      "excerpt": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, \"We believe we can compete with YouTube in terms of eyeballs,\" as reported earlier by The Hollywood Reporter.",
-      "url": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
-      "publishedAt": "2026-12-08T22:37:20.000Z",
-      "firstSeen": "2026-12-09T11:43:59.856Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2278635657.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "id": "3218823c9bcd",
+      "sourceId": "claude",
+      "sourceName": "Claude",
+      "feedUrl": "https://claude.com/resources/articles/rss.xml",
+      "mode": "practice",
+      "title": "Claude Tag is now generally available in Slack",
+      "excerpt": "Claude Tag is now generally available in Slack, so teams can hand Claude work in a thread while admins control access, oversight, and spend.",
+      "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+      "publishedAt": "2026-12-09T01:11:32.000Z",
+      "firstSeen": "2026-12-10T03:25:54.579Z",
+      "thumbnail": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack/opengraph-image/og",
       "extractionStatus": "full",
       "tags": [
-        "Tech Industry"
+        "AI"
       ],
       "digest": {
-        "brief": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube’s viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, “We believe we can compete with YouTube in terms of eyeballs,” as reported earlier by The Hollywood Reporter.",
+        "brief": "Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats. Today, more than 20,000 organizations in over 100 countries use Claude Tag each week, and they have new capabilities and admin controls we've added since its initial beta (opens in new tab) release in June. Admins can now turn Claude Tag on in Slack Connect channels (opens in new tab).",
         "keywords": [
-          "Skydance",
-          "YouTube",
-          "Kreiz",
-          "co-CEO"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "709b2abce4ea",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "sweeping limestone facades weave 3XN GXN’s congress center into the old city of nîmes",
-      "excerpt": "double-curved facades use limestone sourced from the same quarry used to construct nîmes' roman temple 2,000 years ago. The post sweeping limestone facades weave 3XN GXN’s congress center into the old city of nîmes appeared first on designboom | architecture & design magazine .",
-      "url": "https://www.designboom.com/architecture/limestone-facades-3xn-gxn-congress-center-nimes-france-chabanne/",
-      "publishedAt": "2026-12-08T21:35:58.000Z",
-      "firstSeen": "2026-12-09T11:40:07.922Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/3xn-gxn-nimes-congress-centre-nimes-france-designboom-700-500x400-22b08q85r850.jpg",
-      "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
-      "digest": {
-        "brief": "In the historic center of Nîmes, southern France, Danish architecture studio 3XN GXN and French practice Chabanne Architecte have completed a congress center whose sweeping facades of stone weave through the city’s centuries-old streets. The architects divide the congress center into two buildings so that Rue Jean-Reboul, an existing pedestrian street, passes directly through the complex.",
-        "keywords": [
-          "congress center",
-          "Rue Jean-Reboul",
-          "Chabanne Architecte",
-          "city"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "e94cbfe69674",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "excerpt": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. Posts from this topic will be added to your daily email digest and your homepage feed.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "publishedAt": "2026-12-08T21:31:00.000Z",
-      "firstSeen": "2026-12-09T11:42:59.856Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography — the backbone of internet security. The safeguards will prevent users from using Claude to research “new ways to break widely used cryptography, such as attacks on today’s standard algorithms, their post-quantum replacements, or the design of secure communication protocols,” according to Anthropic.",
-        "keywords": [
-          "prevent users",
-          "Anthropic",
-          "cryptography",
-          "Claude"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "0ddbb4ba87da",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Apple’s robot HomeView may launch next year",
-      "excerpt": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports.",
-      "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
-      "publishedAt": "2026-12-08T21:25:51.000Z",
-      "firstSeen": "2026-12-09T11:41:59.856Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268864_Smart_home_photos_HMCRAE99.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "Product"
-      ],
-      "digest": {
-        "brief": "Apple may follow up the HomeView smart display with a robotic version that has a screen on a moveable arm. The rumored robot version will share “design elements” with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate.",
-        "keywords": [
-          "HomeView smart",
-          "robotic version",
-          "moveable arm",
-          "Apple"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "be4c144508ab",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Brand-new PS5 games can ship on disc in 2028",
-      "excerpt": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, Game File reports.",
-      "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
-      "publishedAt": "2026-12-08T20:34:50.000Z",
-      "firstSeen": "2026-12-09T11:40:59.856Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25214654/DSCF6066_3.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "Publishers have to submit disc orders for new PlayStation games by December 1st, 2027, but they can still launch those games next year. Developers will also be able to re-order discs for games released before the deadline. Sony’s July announcement received swift backlash, with players, preservationists, boutique publishers, and independent retail stores lamenting the news.",
-        "keywords": [
-          "disc orders",
-          "PlayStation games",
-          "Publishers",
-          "news"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "f496d4dac334",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
-      "excerpt": "When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day.",
-      "url": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
-      "publishedAt": "2026-12-08T20:31:25.000Z",
-      "firstSeen": "2026-12-09T11:39:59.856Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/juice-pack-extreme-nav-image.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "When Mophie’s famous Juice Pack returned in 2024, it had barely changed — still a boring black bumper with a big battery bump to extend your iPhone’s day. Now, it’s finally evolving with the new Juice Pack Extreme, a version with a built-in kickstand, better lens protection, an even larger battery, and a magnetic ring so you can attach MagSafe chargers and all kinds of other magnet ring accessories.",
-        "keywords": [
-          "Juice Pack",
-          "battery",
-          "iPhone",
-          "Extreme"
+          "Claude Tag",
+          "Slack Connect",
+          "tab",
+          "opens"
         ],
         "by": "extract"
       },
@@ -1096,11 +1661,6 @@
       "firstSeen": "2026-12-09T11:45:06.101Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/sandbar-stream-wearable-ring_dezeen_2364_sq-2-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "Tech Industry",
-        "AI"
-      ],
       "digest": {
         "brief": "New York start-up Sandbar has released a lightweight smart ring integrated with artificial intelligence that acts as a voice-to-text note-taking device for those on the go. The Stream ring and its accompanying phone app were developed by Sandbar founders Mina Fahmi and Kirak Hong, who met while working on wearable technology and human-computer interaction at Meta.",
         "keywords": [
@@ -1111,91 +1671,11 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "a2c35f269a2e",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-      "excerpt": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times.",
-      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-      "publishedAt": "2026-12-08T19:40:46.000Z",
-      "firstSeen": "2026-12-09T11:38:59.856Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
-        "AI",
-        "Tech Industry"
+        "Product",
+        "Tech Industry",
+        "AI"
       ],
-      "digest": {
-        "brief": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia’s powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. Federal prosecutors allege Shuwei “Sam” Shao helped Megaspeed procure servers with Nvidia GPUs while coordinating their shipments to China.",
-        "keywords": [
-          "divert Nvidia",
-          "Megaspeed",
-          "China",
-          "chips"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "6f4cdc2f5053",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Vampire Survivors is joining Netflix’s TV games lineup",
-      "excerpt": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller.",
-      "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
-      "publishedAt": "2026-12-08T19:23:46.000Z",
-      "firstSeen": "2026-12-09T11:37:59.856Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24617780/ss_054159adc52856d066d48bda02866da524c43439.jpg?quality=90&strip=all&crop=0,10.5,100,89.5",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. The company’s streaming games lineup has largely focused on party titles like Boggle, Overcooked, and a collection of Jackbox games, so Vampire Survivors represents something a little bit different in Netflix’s catalog.",
-        "keywords": [
-          "Vampire Survivors",
-          "Netflix",
-          "games",
-          "lineup"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "dbe92ac317f1",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "hand-split guajará shingles clad timber ring pavilion raised on stilts among trees in brazil",
-      "excerpt": "alan chu completes mirante de são jorge, a 57-meter-diameter circular timber viewpoint, bar, and restaurant raised on stilts without earthworks around a 1,256-sqm central courtyard.",
-      "url": "https://www.designboom.com/architecture/hand-split-guajara-shingles-timber-ring-pavilion-stilts-trees-brazil-alan-chu-mirante-de-sao-jorge/",
-      "publishedAt": "2026-12-08T19:10:30.000Z",
-      "firstSeen": "2026-12-09T11:39:07.922Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/alan-chu-mirante-de-sao-jorge-circular-timber-restaurant-ring-courtyard-brazil-designboom-700-500x400-22b08q85r945.jpg",
-      "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
-      "digest": {
-        "brief": "Constructed with regional timber and vernacular building techniques, the deck pairs cumaru wood planks with an angelim vermelho substructure, supporting treated eucalyptus columns and a tall curved roof clad in hand-split guajará shingles. The post hand-split guajará shingles clad timber ring pavilion raised on stilts among trees in brazil appeared first on designboom | architecture & design magazine.",
-        "keywords": [
-          "hand-split guajar",
-          "timber",
-          "brazil",
-          "stilts"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -1211,9 +1691,6 @@
       "firstSeen": "2026-12-09T11:44:04.521Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/groove-aeropick-showroom_dezeen_2364_col_0-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "A pedestal shaped like an outsized pick for displaying guitars is among six products recently published on our Showroom section. French company Aeropick's inaugural product is a pedestal shaped like a giant guitar pick, aptly designed to store and display bass, electric and acoustic guitars. The post Groove pedestal by Aeropick among six products on Dezeen Showroom appeared first on Dezeen.",
         "keywords": [
@@ -1224,6 +1701,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1308,63 +1788,6 @@
       "contentHtml": null
     },
     {
-      "id": "21e46bc44c89",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "A data center trade group set new standards for companies",
-      "excerpt": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US.",
-      "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
-      "publishedAt": "2026-12-08T18:46:52.000Z",
-      "firstSeen": "2026-12-08T18:51:17.772Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/STKS528_DATA_CENTERS2_B.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now committed to limiting the impact their data centers have on energy and water systems, in part by being more transparent about their operations. Spikes in demand from new hyperscale data centers can put stress on power grids and local water systems.",
-        "keywords": [
-          "data centers",
-          "water systems",
-          "companies",
-          "coalition"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "4904b6c2b0b1",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-      "excerpt": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\"",
-      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-      "publishedAt": "2026-12-08T18:21:20.000Z",
-      "firstSeen": "2026-12-08T18:50:17.774Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: “Humanity has lost control, collectively, over the AI we have created.” Alongside Smith’s appearance, Microsoft proposed a five-step plan for stronger, legally binding AI guardrails. Smith waved off the idea that Microsoft has a self-interested angle beyond a belief in “building economic value that lasts.”",
-        "keywords": [
-          "Smith waved",
-          "legally binding",
-          "self-interested angle",
-          "building economic"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "6a3f06860746",
       "sourceId": "claude",
       "sourceName": "Claude",
@@ -1377,9 +1800,6 @@
       "firstSeen": "2026-12-09T11:47:11.476Z",
       "thumbnail": "https://claude.com/resources/articles/intuit-quickbooks-in-claude/opengraph-image/og",
       "extractionStatus": "full",
-      "tags": [
-        "AI"
-      ],
       "digest": {
         "brief": "With the QuickBooks plugin, business owners can ask Claude to categorize transactions, reconcile accounts, manage bills, and draft reminders for overdue invoices, then review and approve changes before they're saved. Among customers new to QuickBooks who start in Claude, 62% connect a bank account in their first week.",
         "keywords": [
@@ -1390,6 +1810,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI"
+      ],
       "contentHtml": null
     },
     {
@@ -1405,9 +1828,6 @@
       "firstSeen": "2026-12-09T11:46:11.476Z",
       "thumbnail": "https://claude.com/resources/articles/workload-authorization-grant/opengraph-image/og",
       "extractionStatus": "full",
-      "tags": [
-        "AI"
-      ],
       "digest": {
         "brief": "Today we're introducing support for Workload Authorization Grant (WAG), an open standard built on OAuth that lets agents access tools and systems with a traceable identity and scoped access. The agent presents it to a system's authorization server, which checks that it came from a trusted platform and returns an access token.",
         "keywords": [
@@ -1418,6 +1838,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI"
+      ],
       "contentHtml": null
     },
     {
@@ -1580,64 +2003,6 @@
       "tags": [
         "AI",
         "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "67ede41df11e",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "rolls-royce black badge spectre airspeed honors supersonic flight record",
-      "excerpt": "previewed in goodwood, the rolls-royce black badge spectre airspeed is a 24-car tribute to peter twiss’s 1956 supersonic flight record.",
-      "url": "https://www.designboom.com/technology/rolls-royce-black-badge-spectre-airspeed-preview/",
-      "publishedAt": "2026-12-08T13:00:38.000Z",
-      "firstSeen": "2026-12-08T18:52:25.131Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/rolls-royce-black-badge-spectre-airspeed-designboom700-500x400-22b08q85r134.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Seventy years later, designboom traveled to Goodwood for an exclusive preview of the Black Badge Spectre Airspeed, a rare Private Collection born from that exact sonic boom. Averaging 1,132 mph in the Rolls-Royce Avon turbojet-powered Fairey Delta 2, Twiss flew a nine-mile course between Chichester and Ford directly overhead Goodwood.",
-        "keywords": [
-          "Badge Spectre",
-          "Fairey Delta",
-          "Rolls-Royce Avon",
-          "Black"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry",
-        "HMI / Mobility",
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "b55761803598",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "artists redraw the world to reveal what maps cannot show",
-      "excerpt": "artists turn maps into personal, political, and imagined territories, challenging how we understand and experience the places around us.",
-      "url": "https://www.designboom.com/art/maps-artists-cartography-navigation-geography-identity-memory-borders/",
-      "publishedAt": "2026-12-08T11:50:02.000Z",
-      "firstSeen": "2026-12-08T18:51:25.131Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/maps-artists-cartography-navigation-geography-identity-memory-borders-designboom-700-500x400-22b08q85r301.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "For artists, these limitations offer an opportunity to reconsider cartography across painting, textile, photography and installation, artists, transforming maps into personal narratives, political statements and imagined territories. If Boetti’s maps register the changing political composition of the world, other artists use cartography to question the stability of geographical boundaries altogether.",
-        "keywords": [
-          "maps",
-          "artists",
-          "cartography",
-          "political"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -1918,83 +2283,6 @@
         "by": "extract"
       },
       "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "421395f4da59",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "AI and the future of journalism",
-      "excerpt": "How will AI reshape the future of journalism? Charlie Beckett explores the risks and opportunities of artificial intelligence and what its rise means for trust, accountability and society.",
-      "url": "https://www.lse.ac.uk/research/research-for-the-world/society/journalism-in-the-age-of-ai",
-      "publishedAt": "2026-12-08T05:23:25.000Z",
-      "firstSeen": "2026-12-08T18:49:26.812Z",
-      "thumbnail": "https://www.lse.ac.uk/all-images/26-0511-charlie-beckett-november3-opengraph-1200x630px.x86b5c1e2.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Charlie Beckett’s new book explores what that means not only for journalism, but for society itself. Professor Beckett’s new book, Reimagining Journalism in the AI Era, draws on nearly a decade of research into the relationship between journalism and artificial intelligence. While AI creates new difficulties, these must be understood as part of a much wider challenge facing journalism, argues Professor Beckett.",
-        "keywords": [
-          "Professor Beckett",
-          "Reimagining Journalism",
-          "artificial intelligence",
-          "book"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Speculative",
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "181d3b18eb11",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Mantras",
-      "excerpt": "Some things you perhaps needed to hear.",
-      "url": "https://devouringdetails.com/mantras",
-      "publishedAt": "2026-12-08T05:22:52.000Z",
-      "firstSeen": "2026-12-08T18:48:26.812Z",
-      "thumbnail": "https://devouringdetails.com/og/mantras.png",
-      "extractionStatus": "no-digest",
-      "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "1b6fb9b375af",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "CSS migration using AI",
-      "excerpt": "An investigation into using AI to migrate CSS from CSS Modules to StyleX.",
-      "url": "https://garden.bradwoods.io/notes/ai/css-migration-using-ai",
-      "publishedAt": "2026-12-08T05:22:18.000Z",
-      "firstSeen": "2026-12-08T18:47:26.812Z",
-      "thumbnail": "https://garden.bradwoods.io/ogImage.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "An analysis of using AI to migrate CSS from CSS Modules to StyleX. The spec detailed v1, v2 and a shared directory will be affected by the migration because of imported components. A list of CSS rules that don't easily translate to StyleX and details about how the migration will handle each one.",
-        "keywords": [
-          "CSS Modules",
-          "shared directory",
-          "migration",
-          "spec"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
         "UX"
       ],
       "contentHtml": null
@@ -2368,44 +2656,6 @@
       "contentHtml": null
     },
     {
-      "id": "8e3250f3fe89",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "In the spotlight: The winners of Readymag Websites of the Year",
-      "excerpt": "The winners are in.",
-      "url": "https://bit.ly/side-mag6",
-      "publishedAt": "2026-12-07T09:13:00.000Z",
-      "firstSeen": "2026-12-08T02:22:02.780Z",
-      "thumbnail": "https://c-p.rmcdn.net/50dad5df6b52d70000000006/Image-adc2122c-1117-453f-a83e-2797554fa0e4.png",
-      "extractionStatus": "failed",
-      "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "35949d79f903",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Product design in an AI world",
-      "excerpt": "Mass production still leaves room for taste, why I won’t miss the busywork, and how AI moves designers up a level.",
-      "url": "https://hcokim.com/ai-design",
-      "publishedAt": "2026-12-07T09:12:01.000Z",
-      "firstSeen": "2026-12-08T02:21:02.780Z",
-      "thumbnail": null,
-      "extractionStatus": null,
-      "tags": [
-        "AI",
-        "Product",
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "c1adf6c27c36",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -2447,10 +2697,6 @@
       "firstSeen": "2026-12-09T11:45:11.476Z",
       "thumbnail": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents/opengraph-image/og",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Phase 1: Prioritize the use case: decide whether the work is agent-shaped, whether it is worth building, and whether the organization is ready to build it. Set up production and run the agent in production shadow mode alongside the team that does the work today. This lets the team build evals from snapshots of live systems rather than hand-picked historical cases, and reach production shadow mode sooner.",
         "keywords": [
@@ -2461,6 +2707,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -2760,62 +3010,6 @@
       "contentHtml": null
     },
     {
-      "id": "e4ba90862f68",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Nine illuminating lighting designs on Dezeen Showroom",
-      "excerpt": "From Christmas tree lights to lamps with removable elements, the following lighting designs have recently been covered on our Showroom section.",
-      "url": "https://www.dezeen.com/2026/12/04/illuminating-lighting-designs-dezeen-showroom/",
-      "publishedAt": "2026-12-04T14:00:00.000Z",
-      "firstSeen": "2026-12-04T21:00:55.040Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/11/marset-fragile-lighting-showroom_dezeen_2364_col_0-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "From Christmas tree lights to lamps with removable elements, the following lighting designs have recently been covered on our Showroom section. Dezeen Showroom publishes many different varieties of lighting, including table, wall, pendant, and rechargeable lights, as well as broader lighting systems.",
-        "keywords": [
-          "lighting designs",
-          "Dezeen Showroom",
-          "Christmas tree",
-          "lights"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "991c0bb33808",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
-      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.",
-      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
-      "publishedAt": "2026-12-04T13:10:00.000Z",
-      "firstSeen": "2026-12-04T21:03:40.242Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/04/FD3C0ADB-581A-4E96-8A81-E339F9F312B5.jpg?w=840",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. A DARPA program aims to solve it with an air-breathing electric engine, which would use the thin air around it as propellant. Lately, Anthropic seems to be making a similar statement to the drug industry.",
-        "keywords": [
-          "air-breathing",
-          "drug",
-          "industry"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "a0daaa8b0a63",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -2868,148 +3062,6 @@
       },
       "tags": [
         "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "81df4b47cf7a",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "Here’s how AI is hijacking the drug industry from the inside",
-      "excerpt": "Pfizer says AI is already affecting \"every\" part of the drug development process. In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.”",
-      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-      "publishedAt": "2026-12-04T10:00:00.000Z",
-      "firstSeen": "2026-12-04T21:02:40.242Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg?resize=1200,600",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry.",
-        "keywords": [
-          "drug",
-          "cargo ship",
-          "industry"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "1d0781313883",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-      "excerpt": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. To combat drag from Earth’s wispy atmosphere, companies are working on ways to collect that air as a perpetual propellant.",
-      "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-      "publishedAt": "2026-12-04T10:00:00.000Z",
-      "firstSeen": "2026-12-04T21:01:40.242Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Redwires-SabreSat.jpg?resize=1200,600",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Most satellites occupy low Earth orbit, or LEO, which extends from 100 to 2,000 kilometers. Air-breathing electric propulsion could remove this limitation by scooping up the thin air in very low Earth orbit and using the nitrogen and oxygen there as propellant.",
-        "keywords": [
-          "Earth orbit",
-          "Air-breathing electric",
-          "thin air",
-          "propulsion"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "39508a7e14a1",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "A Soft-Bodied Twist-to-Deploy Gel Pen",
-      "excerpt": "Up until now, fanatically-designed stationery goods have been the domain of Japanese companies. But now Chinese brand Shanghai KACO throws their hat into the ring, with this Twist Gel Pen .",
-      "url": "https://www.core77.com/posts/146077/A-Soft-Bodied-Twist-to-Deploy-Gel-Pen",
-      "publishedAt": null,
-      "firstSeen": "2026-12-04T08:04:36.264Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1859093_lead_400_146077_.jpg",
-      "extractionStatus": "excerpt-only",
-      "digest": {
-        "brief": "While conventional pens rely on clicks and buttons, KACO takes a different approach to writing: less, but better. A simple twist, and the tip glides out—turning an everyday writing moment into a small ritual. The experience invites you to slow down, clear your mind, and immerse yourself in the simple pleasure of putting pen to paper.",
-        "keywords": [
-          "pen",
-          "twist",
-          "writing"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "8f368a0843fd",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "Researchers Train AI to Predict Mortality Based on a Headshot",
-      "excerpt": "If you've ever had the flu, and looked at your face in the bathroom mirror, you can see that you look like hell. We all know what sick looks like.",
-      "url": "https://www.core77.com/posts/146074/Researchers-Train-AI-to-Predict-Mortality-Based-on-a-Headshot",
-      "publishedAt": null,
-      "firstSeen": "2026-12-04T08:03:36.264Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1859031_lead_400_146074_.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The researchers used another interesting set of data points: They fed the AI celebrity photos from Wikipedia, in instances where both the date of the photo and the date of the celebrity's death was known. The Early Warning Score is a system used by doctors in the UK and Scandinavia to predict a patient's early death.",
-        "keywords": [
-          "Warning Score",
-          "early death",
-          "researchers",
-          "predict"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "e3b751fc0cd2",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "Another Attempt at Designing a Dog-Friendly Vehicle",
-      "excerpt": "Germany might not seem particularly dog friendly; just 21% of German households own a dog, versus 25% for Europe overall, 36% in the UK and 53% in the US. But one thing Germans love is traveling with their dogs.",
-      "url": "https://www.core77.com/posts/146070/Another-Attempt-at-Designing-a-Dog-Friendly-Vehicle",
-      "publishedAt": null,
-      "firstSeen": "2026-12-04T08:02:36.264Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858961_lead_400_146070_.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Germany might not seem particularly dog friendly; just 21% of German households own a dog, versus 25% for Europe overall, 36% in the UK and 53% in the US. A survey by Dogorama, an app for dog owners in Germany, says a whopping 93. \"According to the German Animal Welfare Federation, the best way to travel for a dog is by car.\"",
-        "keywords": [
-          "dog owners",
-          "travel",
-          "German",
-          "car"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "HMI / Mobility",
-        "Product"
       ],
       "contentHtml": null
     },
@@ -3988,6 +4040,34 @@
       "contentHtml": null
     },
     {
+      "id": "3d409542028f",
+      "sourceId": "claude",
+      "sourceName": "Claude",
+      "feedUrl": "https://claude.com/resources/articles/rss.xml",
+      "mode": "practice",
+      "title": "Claude projects are now in beta on Team and Enterprise plans",
+      "excerpt": "Claude projects are in beta on Team and Enterprise plans, so members can run bigger projects with Claude, from research and documents to code.",
+      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "firstSeen": "2026-12-10T03:16:54.579Z",
+      "thumbnail": "https://assets.claude.com/b949699a9f8d65c228fce157ea6d88a7d954c297.png?rect=6%2C0%2C2388%2C1254&w=2388&h=1254&fit=crop",
+      "extractionStatus": "full",
+      "tags": [
+        "AI"
+      ],
+      "digest": {
+        "brief": "Send Claude every ask and fix as it comes to you, and it sorts each one into its own thread (opens in new tab) and runs them in parallel. Upgrading a classic project is optional and only the member who created it can do so, though shared projects and some others can't be upgraded, and organizations with custom data retention can't upgrade at launch.",
+        "keywords": [
+          "data retention",
+          "projects",
+          "Claude",
+          "tab"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "7318d3e20ca1",
       "sourceId": "nngroup",
       "sourceName": "NN/g",
@@ -4153,62 +4233,6 @@
       },
       "tags": [
         "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "ac09a7197caa",
-      "sourceId": "claude",
-      "sourceName": "Claude",
-      "feedUrl": "https://claude.com/resources/articles/rss.xml",
-      "mode": "practice",
-      "title": "KPMG's Todd Lohr on AI when your data is also your clients' data",
-      "excerpt": "Adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.",
-      "url": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
-      "publishedAt": "2026-11-23T00:00:00.000Z",
-      "firstSeen": "2026-11-25T10:29:00.108Z",
-      "thumbnail": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data/opengraph-image/og",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "KPMG is one of the world's largest professional services firms, with more than 276,000 employees providing audit, tax, and advisory services across 138 countries and territories. Todd Lohr, KPMG US Vice Chair and Head of Client Technology & Innovation, focuses on bringing AI to clients through products and platforms. Much of the data KPMG handles belongs to its clients, often in highly regulated industries.",
-        "keywords": [
-          "professional services",
-          "highly regulated",
-          "clients",
-          "KPMG"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "7f47a4932182",
-      "sourceId": "claude",
-      "sourceName": "Claude",
-      "feedUrl": "https://claude.com/resources/articles/rss.xml",
-      "mode": "practice",
-      "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
-      "excerpt": "Enterprise Frontier Safeguards is now in public beta, providing detection of sophisticated misuse while remaining compatible with zero data retention.",
-      "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
-      "publishedAt": "2026-11-23T00:00:00.000Z",
-      "firstSeen": "2026-12-02T03:07:59.140Z",
-      "thumbnail": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards/opengraph-image/og",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Over the past few months, we've been developing Enterprise Frontier Safeguards (EFS) for our business customers. EFS provides state-of-the-art detection of sophisticated misuse, while remaining compatible with zero data retention (ZDR): neither Anthropic nor any cloud providers retain enterprises' data.",
-        "keywords": [
-          "neither Anthropic",
-          "data",
-          "EFS",
-          "cloud"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI"
       ],
       "contentHtml": null
     },
@@ -5337,36 +5361,6 @@
           "personal productivity",
           "wanted",
           "Figma"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Product",
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "19ab236bd4f8",
-      "sourceId": "figma",
-      "sourceName": "Figma",
-      "feedUrl": "https://www.figma.com/blog/ai/",
-      "mode": "practice",
-      "title": "Workflow Lab: Moving Between Design and Code With Agents",
-      "excerpt": "Coding agents are reshaping how developers build, but they’re only as good as the input they’re given. This workflow explores how context keeps code and canvas in sync.",
-      "url": "https://www.figma.com/blog/workflow-lab-moving-between-design-and-code-with-agents/",
-      "publishedAt": "2026-08-26T22:00:00.000Z",
-      "firstSeen": "2026-11-24T13:03:23.573Z",
-      "thumbnail": "https://cdn.sanity.io/images/599r6htc/regionalized/356af9d26d468eaf36ed3ae4d372a1cb95182137-1056x704.jpg?w=1200&q=70&fit=max&auto=format",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Given more design context to work from—like approved components and tokens documented in Figma—a coding agent can match your intent in fewer prompts. In this example workflow, a developer at Radicle uses Figma dev tools to give their coding agent better context so it can generate better code. , which gives the agent access to the components, tokens, and layouts in Radicle’s design system.",
-        "keywords": [
-          "coding agent",
-          "design context",
-          "Figma dev",
-          "code"
         ],
         "by": "extract"
       },
