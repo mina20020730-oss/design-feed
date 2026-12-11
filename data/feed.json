@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T23:14:29.463Z",
+  "updated": "2026-12-11T15:29:52.477Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,821 @@
   "public": true,
   "items": [
     {
+      "id": "c911f9b26cc3",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "A Furniture Design Classic: This Stunning C-115 Armchair",
+      "excerpt": "You could be forgiven for assuming this chair was designed by Santiago Calatrava after a vacation in Asia. In fact this C-115 Armchair was designed over 60 years ago, by Japanese industrial designer Katsuhei Toyoguchi.",
+      "url": "https://www.core77.com/posts/146372/A-Furniture-Design-Classic-This-Stunning-C-115-Armchair",
+      "publishedAt": null,
+      "firstSeen": "2026-12-11T15:27:33.648Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866095_lead_400_146372_.jpg",
+      "extractionStatus": "excerpt-only",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "In fact this C-115 Armchair was designed over 60 years ago, by Japanese industrial designer Katsuhei Toyoguchi. The groundbreaking design consists of thicker, steam-bent rattan frame members that support a radiating network of thinner rattan pieces. The low-slung height presumably made it more palatable to the Japanese market, where flooring was the most common seating surface.",
+        "keywords": [
+          "C-115",
+          "Armchair",
+          "design"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "c22192a0625e",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Marvel’s Wolverine for PS5 is half off for the next several hours",
+      "excerpt": "Amazon is offering a limited time deal for Prime members looking to score the best price yet on Marvel’s Wolverine, the third-person slash-em-up by Insomniac Games. Originally $69.99, but recently knocked down to $49.",
+      "url": "https://www.theverge.com/gadgets/1054737/marvel-wolverine-playstation-5-deal-sale",
+      "publishedAt": "2026-12-11T15:03:52.000Z",
+      "firstSeen": "2026-12-11T15:27:32.464Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/10652b392b136411f6fd67ba07c681d6669b7b44-scaled-1.jpg?quality=90&strip=all&crop=12.8,0,87.2,87.768912760417",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Amazon is offering a limited time deal for Prime members looking to score the best price yet on Marvel’s Wolverine, the third-person slash-em-up by Insomniac Games. My colleague Andrew Webster thought it was a good game with satisfyingly visceral combat, though it’s story and collectibles-heavy structure might only satisfy the biggest X-Men (or Insomniac Games) fans.",
+        "keywords": [
+          "Insomniac Games",
+          "Wolverine",
+          "Marvel",
+          "price"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "b73a859f7e5a",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Nintendo game cartridges just joined the vibe-coding party thanks to Epilogue",
+      "excerpt": "I've been listening to amazing Game Boy chiptunes for hours - by playing them off my actual Nintendo cartridges as if they were CDs.",
+      "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+      "publishedAt": "2026-12-11T15:00:00.000Z",
+      "firstSeen": "2026-12-11T15:26:32.465Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DJI_20260327180743_0236_D.webp?quality=90&strip=all&crop=12.4,0,74.8,96.44582662298",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Epilogue is opening up its amazing USB-C gadgets that play old Nintendo cartridges to coders and vibe-coders who want to see them reach full potential. Epilogue’s upcoming Nintendo 64 Operator will support the SDK too, and one piece of code can address all three Operators, since they all use the same wire protocol.",
+        "keywords": [
+          "Nintendo cartridges",
+          "Epilogue",
+          "Operator",
+          "SDK"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "34b91454b0bc",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The minimalist phones are starting to figure it out",
+      "excerpt": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in.",
+      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+      "publishedAt": "2026-12-11T15:00:00.000Z",
+      "firstSeen": "2026-12-11T15:25:32.466Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/Light-Phone-III-hero.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. Commodore preinstalled a bunch of apps it thinks are worthwhile, like WhatsApp and Spotify, and also has a curated app store with some other Sailfish-optimized stuff to download: Signal, Lyft, that sort of thing.",
+        "keywords": [
+          "Light Phone",
+          "app store",
+          "WhatsApp",
+          "Commodore"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "c425a2ab4d95",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Android Auto’s big redesign is starting to roll out",
+      "excerpt": "It’s Android Auto’s biggest update in years. Posts from this topic will be added to your daily email digest and your homepage feed. Posts from this topic will be added to your daily email digest and your homepage feed.",
+      "url": "https://www.theverge.com/tech/1054724/android-auto-redesign-beta",
+      "publishedAt": "2026-12-11T14:52:05.000Z",
+      "firstSeen": "2026-12-11T15:24:32.466Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/android-auto-redesign.jpeg?quality=90&strip=all&crop=0%2C15.095986038394%2C100%2C69.808027923211&w=1200",
+      "extractionStatus": "full",
+      "tags": [
+        "HMI / Mobility",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The big Android Auto redesign that Google first teased in May is finally starting to roll out. It's an upgrade from Android Auto's current design, which displays apps side-by-side in their own windows, resulting in less screen real estate for navigation.",
+        "keywords": [
+          "Android Auto",
+          "redesign",
+          "roll",
+          "starting"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "96671689cfbe",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Everything looks like GTA VI now",
+      "excerpt": "Play too much Grand Theft Auto VI and you might experience some strange symptoms. Maybe you find yourself frustrated in real-world traffic because you can't zip around like in the game.",
+      "url": "https://www.theverge.com/entertainment/1054067/gta-6-real-world",
+      "publishedAt": "2026-12-11T14:00:00.000Z",
+      "firstSeen": "2026-12-11T15:23:32.466Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/1a261d1144e0-screenshotUrl.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "“In contrast, games such as GTA offer opportunities for more embodied experiences, in which players feel part of the virtual environment.” All of these minutiae, combined with the large number of things you can interact with in the game, mean that GTA VI has more opportunities to ingratiate itself into your day-to-day life and possibly alter your actions.",
+        "keywords": [
+          "virtual environment",
+          "GTA",
+          "large number",
+          "day-to-day life"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "31c74951dd08",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+      "publishedAt": "2026-12-11T13:10:00.000Z",
+      "firstSeen": "2026-12-11T15:29:23.669Z",
+      "thumbnail": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f609.png",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Babies “conceived via robot” have already been born, and one company is attempting to automate almost the entire IVF process. 1 Nvidia has unveiled a sweeping plan to combat chip diversionIt will retain ownership of its AI systems and track them. (Gizmodo)+ Nvidia privately said it can track chips to China.",
+        "keywords": [
+          "Nvidia",
+          "IVF",
+          "plan",
+          "China"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "2e75e39e5d59",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Meta’s Muse Charm is a little too cute",
+      "excerpt": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for.",
+      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+      "publishedAt": "2026-12-11T13:00:00.000Z",
+      "firstSeen": "2026-12-11T15:22:32.466Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04428_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The Muse Charm lives up to its name: It is charming. The Muse Charm looks like an oversized smartwatch without a strap, but it doesn’t do many of the things I use my smartwatch for, like relaying my notifications when my phone is somewhere else. The thing is, I already have a highly portable gadget with cameras that can run the Muse app: my phone.",
+        "keywords": [
+          "Muse Charm",
+          "app",
+          "phone",
+          "smartwatch"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "54204154201b",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "excerpt": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison.",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "publishedAt": "2026-12-11T13:00:00.000Z",
+      "firstSeen": "2026-12-11T15:21:32.466Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307446050.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry",
+        "Product"
+      ],
+      "digest": {
+        "brief": "Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI — even if it means threatening executives with prison. Fresh off of last week’s high-profile grilling of Nvidia CEO Jensen Huang in the Banking Committee, Warren laid out her top priorities for regulating AI once Democrats are sworn in to the majority on January 3rd.",
+        "keywords": [
+          "Jensen Huang",
+          "Banking Committee",
+          "Warren",
+          "Nvidia"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "d596ce3491b8",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "2026 was a year for the film nerds",
+      "excerpt": "Times are strange in Hollywood. Consolidation is threatening the established order, new formats are destroying attention spans, and the murky shadow of AI looms large.",
+      "url": "https://www.theverge.com/entertainment/1048359/film-2026",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "firstSeen": "2026-12-11T15:20:32.466Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/MOVIES.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "In a year in which the top-grossing movies list is mostly filled with typical uninspiring fare — Marvel blockbusters, animated sequels, and questionable biopics — the second most popular movie worldwide was an adaptation of an ancient Greek poem. The Odyssey is a film that continued to prove that director Christopher Nolan’s name alone is a box office draw comparable to any major franchise.",
+        "keywords": [
+          "Christopher Nolan",
+          "box office",
+          "film",
+          "movies"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "f12b99bead2f",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "the architecture of moving without moving: constance guisset’s cinema interiors in paris",
+      "excerpt": "the designer uses chromatic gradients and bands of light to explore the relationship between motion and stillness at mk2 bibliothèque.",
+      "url": "https://www.designboom.com/architecture/constance-guisset-cinema-paris-mk2-bibliotheque-france/",
+      "publishedAt": "2026-12-11T11:50:29.000Z",
+      "firstSeen": "2026-12-11T15:28:37.035Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/constance-guisset-mk2-bibliotheque-cinema-paris-france-designboom-700-500x400-22b08q85r049.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "French designer Constance Guisset brings the atmosphere of a spaceship to the mk2 Bibliothèque cinema in Paris, where she is reimagining the interiors of 16 auditoriums. For Guisset, this journey begins somewhere between the entrance to the cinema and the first frame of the film. Across the sixteen screening rooms, designer Constance Guisset works with the two colors of mk2’s graphic identity.",
+        "keywords": [
+          "Constance Guisset",
+          "cinema",
+          "interiors",
+          "Paris"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "d665dbe13010",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "toyota landrunner concept looks equally prepared for the wilderness and the apocalypse",
+      "excerpt": "a silver passenger capsule sits above a high-visibility red belt and a matte black base, while branch-deflecting cables and a faceted roof module hint at life beyond the asphalt.",
+      "url": "https://www.designboom.com/technology/toyota-landrunner-electric-off-road-suv-concept-edu-klarmann/",
+      "publishedAt": "2026-12-11T11:43:55.000Z",
+      "firstSeen": "2026-12-11T15:27:37.035Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/toyota-landrunner-electric-off-road-suv-concept-edu-klarmann-designboom-3-copy-500x400-22b08q85r504.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry",
+        "Product"
+      ],
+      "digest": {
+        "brief": "Automotive designer Edu Klarmann explores this encounter with Toyota LandRunner, an independent electric SUV concept that brings together two seemingly opposing directions in the Japanese manufacturer’s design language. The result is a vehicle that looks equally at home navigating an imagined lunar landscape or disappearing into the wilderness.",
+        "keywords": [
+          "Toyota LandRunner",
+          "equally",
+          "wilderness",
+          "concept"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "dc07ed168366",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Matrescence",
+      "excerpt": "A meditation on ‘matrescence’, the profound biological, psychological and social transformations of motherhood - Directed by Elizabeth Laferrière Watch on Psyche.",
+      "url": "https://psyche.co/videos/matrescence-in-a-word-the-profound-ways-motherhood-reshapes-the-self",
+      "publishedAt": "2026-12-11T11:01:00.000Z",
+      "firstSeen": "2026-12-11T15:28:55.696Z",
+      "thumbnail": "https://images.aeonmedia.co/images/fc4f4ac9-9585-442c-9464-833ebcd2d369/matrescence-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "tags": [
+        "Health"
+      ],
+      "digest": {
+        "brief": "That motherhood transforms a person is widely acknowledged, yet the full scale of that transformation is only beginning to be understood. In it, Laferrière discusses her personal experience and a word she discovered that captures what becoming a mother had done to her: ‘matrescence’, a term the American anthropologist Dana Raphael introduced in the 1970s for the sweeping shift that motherhood sets in motion.",
+        "keywords": [
+          "matrescence",
+          "motherhood",
+          "Laferri"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "e5dac4b4819b",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://aeon.co/feed.rss",
+      "mode": "deep",
+      "title": "The vindication of Ernst Mach?",
+      "excerpt": "Is physics meant to describe reality – or only what we observe? His explosive quarrel with Max Planck may finally be settled - by Katharine Mullen Read on Aeon.",
+      "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+      "publishedAt": "2026-12-11T11:00:00.000Z",
+      "firstSeen": "2026-12-11T15:28:53.448Z",
+      "thumbnail": "https://images.aeonmedia.co/images/00c6631c-525e-4c54-a014-98da6b217e46/essay-nn11553628.jpg?width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "Two of the era’s leading physicists, Ernst Mach and Max Planck, clashed over whether science describes an objective reality separable from the perceiving mind. All the while, Mach developed his core idea that physics should describe observation and not some hypothetical ‘real’ world that is separable from experience. Mach’s idea that physics ultimately describes the observer’s information became widely influential.",
+        "keywords": [
+          "Ernst Mach",
+          "describe observation",
+          "physics ultimately",
+          "objective reality"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "375e212187cd",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "The ride of his life",
+      "excerpt": "The big wave surfer Andrew Cotton says you get one good ride and then it’s gone. You come up to the surface, catch your breath, and paddle back out - by M M Owen Read on Psyche.",
+      "url": "https://psyche.co/portraits/big-wave-surfer-andrew-cotton-on-chasing-the-perfect-ride",
+      "publishedAt": "2026-12-11T11:00:00.000Z",
+      "firstSeen": "2026-12-11T15:27:55.696Z",
+      "thumbnail": "https://images.aeonmedia.co/images/c74235f9-f64f-446b-8b3d-30bb730712ed/main-cotty_psych-1-2.jpg?top=128&left=0&cropWidth=2448&cropHeight=1377&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "tags": [
+        "Health"
+      ],
+      "digest": {
+        "brief": "‘Hold-downs’, in surfing vernacular, are when the downward pressure of a breaking wave holds you underwater. The rocks Andrew talks about form a deep, jagged corner underneath the Nazaré cliffs. The owners – ‘big kids in their 30s who just wanted to surf’ – would work enough to pay the bills, close the factory in winter, and then the whole group would go surfing.",
+        "keywords": [
+          "breaking wave",
+          "surfing",
+          "Andrew",
+          "surf"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "a99b3d79cc7d",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Who will shape architecture and design over the next 20 years?",
+      "excerpt": "Were there any surprises when we asked big-name architects and designers to select people to watch in the coming years? The post Who will shape architecture and design over the next 20 years? appeared first on Dezeen .",
+      "url": "https://www.dezeen.com/2026/12/11/20x20-dezeen-weekly/",
+      "publishedAt": "2026-12-11T10:40:00.000Z",
+      "firstSeen": "2026-12-11T15:28:34.107Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/dezeen-weekly-11-december-2026-sq-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "In the latest episode of Dezeen Weekly, we consider the takeaways from Dezeen's 20x20 project. Nat Barker, Jennifer Hahn and Tom Ravenscroft sat down to discuss what stood out, including the important themes in the way the selectees approach their work. Dezeen Weekly is an original Dezeen podcast in which our journalists talk about the key design and architecture stories of the week.",
+        "keywords": [
+          "Dezeen Weekly",
+          "latest episode",
+          "architecture",
+          "design"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "007852f6bdfe",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "Four not-quite-breakthroughs that will shape 2027",
+      "excerpt": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention.",
+      "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+      "publishedAt": "2026-12-11T10:00:00.000Z",
+      "firstSeen": "2026-12-11T15:28:23.669Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/2-kidneys.png?w=840",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative",
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "In recent months, researchers have announced a series of incredible results from experiments that aim to find better ways to preserve organs outside the human body. In another case, a human liver was kept alive outside a donor’s body for seven weeks by a perfusion device that pumped blood and nutrients through it.",
+        "keywords": [
+          "organs outside",
+          "body",
+          "human"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "2c1b12bc3e93",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "excerpt": "It could make things worse, partly because of a phenomenon known as “biocreep.” Artificial intelligence is rapidly infiltrating medicine.",
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "publishedAt": "2026-12-11T10:00:00.000Z",
+      "firstSeen": "2026-12-11T15:27:23.669Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ivf-stepb.jpg?resize=1200,600",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Health",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Even enthusiasts are urging caution: The chief science officer of a company trying to automate nearly the entire IVF process cautioned that improved outcomes from AI \"have not been proven yet\" Babies “conceived via robot” have already been born, and one company is attempting to automate almost the entire IVF process.",
+        "keywords": [
+          "entire IVF",
+          "automate almost",
+          "chief science",
+          "process"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "330e1633055e",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Watching users is how you make products better",
+      "excerpt": "Someone recently reached out to me for product feedback, and along with my comments I said:. That’s always been a fairly safe claim to make, because very few companies have ever invested enough in observing users.",
+      "url": "https://jan.miksovsky.com/posts/2026/11-23-observing-users.html",
+      "publishedAt": "2026-12-11T09:48:11.000Z",
+      "firstSeen": "2026-12-11T15:27:39.538Z",
+      "thumbnail": "https://jan.miksovsky.com/previews/2026/11-23-observing-users.png",
+      "extractionStatus": "full",
+      "tags": [
+        "Product",
+        "UX"
+      ],
+      "digest": {
+        "brief": "Someone recently reached out to me for product feedback, and along with my comments I said: “One thing you’re probably not doing enough is watching real people use your product.” Most sites and apps today are riddled with such glaring, frustrating problems that their creators must take great care to avoid ever watching real users.",
+        "keywords": [
+          "watching real",
+          "users",
+          "product",
+          "Someone"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "3e7c5611a372",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "The human-centered approach designers bring to AI evals",
+      "excerpt": "If we know users best, shouldn’t we have a say in how we assess AI systems’ reliability?",
+      "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265",
+      "publishedAt": "2026-12-11T09:47:11.000Z",
+      "firstSeen": "2026-12-11T15:26:39.538Z",
+      "thumbnail": null,
+      "extractionStatus": null,
+      "tags": [
+        "AI",
+        "UX"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "1431546ca00e",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "So all software is free as in money now?",
+      "excerpt": "AI can already clone Lightroom, but not the trust of the people who use it. A few weeks ago I was up late in my kitchen. I've always been a bad sleeper, starting from when I was 10 and would spend whole nights reading books and watching the clock slowly wind it way to when I had to get up and go to school.",
+      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "publishedAt": "2026-12-11T09:46:32.000Z",
+      "firstSeen": "2026-12-11T15:25:39.538Z",
+      "thumbnail": null,
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "UX"
+      ],
+      "digest": {
+        "brief": "Obviously I hadn't yet actually tried the software before I uttered this confident proclamation to my picture of a corgi as a dictator that I keep hanging on my kitchen wall. This was kind of Adobe at the height of their powers, where it was cheaper to buy the whole rather than get the two parts you needed so then their file formats and patterns became just the default.",
+        "keywords": [
+          "file formats",
+          "software",
+          "Adobe",
+          "needed"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "8c04e74136fe",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Slop Sans",
+      "excerpt": "AI’s favorite font is now available to humans. Slop Sans is a free, downloadable font that looks like it was AI-generated. Slop Sans is a font that lets you design like an AI, instead of an AI designing like you.",
+      "url": "https://www.mixfont.com/experiments/slop-sans",
+      "publishedAt": "2026-12-11T09:43:56.000Z",
+      "firstSeen": "2026-12-11T15:24:39.538Z",
+      "thumbnail": "https://static.mixfont.com/assets/20261207-235453-image_v1-22-u9xlt62g.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "UX"
+      ],
+      "digest": {
+        "brief": "Slop Sans is a font that lets you design like an AI, instead of an AI designing like you. Each letter has been manually designed and reviewed, and it's optimized for any screen size. The base font also supports all Latin-core languages with over 320 glyphs in the set.",
+        "keywords": [
+          "Slop Sans",
+          "font"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "3e477091e598",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Do readability scores actually measure readability?",
+      "excerpt": "We say we write for an 11 year old, but can a score prove it? If you’re not a word nerd, I’d suggest you check out now and do something more rewarding, like reorganising your sock drawer.",
+      "url": "https://gerireid.com/blog/do-readability-scores-measure-readability/",
+      "publishedAt": "2026-12-11T09:43:23.000Z",
+      "firstSeen": "2026-12-11T15:23:39.538Z",
+      "thumbnail": "/images/open-graph.png",
+      "extractionStatus": "full",
+      "tags": [
+        "UX"
+      ],
+      "digest": {
+        "brief": "If you poke around the web, you’ll find plenty of readability checkers that let you paste in your writing and get a score. Average sentence length is the total number of words divided by the total number of sentences. Some count letters, others count long words, but they all use word length, sentence length or both to estimate readability.",
+        "keywords": [
+          "sentence length",
+          "readability checkers",
+          "total number",
+          "words"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "c5732a93a8de",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "excerpt": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "publishedAt": "2026-12-11T09:07:13.000Z",
+      "firstSeen": "2026-12-11T15:19:32.466Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. “As between you and CG, you retain all of your ownership rights in your Content,” reads one new sentence in the document.",
+        "keywords": [
+          "ownership rights",
+          "Chamberlain",
+          "garage door",
+          "data"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "a76aa334e450",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Solar textiles charge up visitor buggies at Guggenheim Abu Dhabi",
+      "excerpt": "Dutch designer Hella Jongerius has wrapped golf carts in colourful textiles fitted with solar cells for the Frank Gehry-designed Guggenheim Abu Dhabi, which opens today.",
+      "url": "https://www.dezeen.com/2026/12/11/hella-jongerius-golf-buggies-guggenheim-abu-dhabi/",
+      "publishedAt": "2026-12-11T09:00:00.000Z",
+      "firstSeen": "2026-12-11T15:27:34.107Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/orbit-loom-guggenheim-abu-dhabi-hella-jongerius-sq-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product",
+        "HMI / Mobility"
+      ],
+      "digest": {
+        "brief": "Dutch designer Hella Jongerius has wrapped golf carts in colourful textiles fitted with solar cells for the Frank Gehry-designed Guggenheim Abu Dhabi, which opens today. \"The commission from the Guggenheim Abu Dhabi was a wonderful opportunity to demonstrate that weaving can take on a monumental scale and that a loom can become a moving sculpture by incorporating solar cells into its surface.\"",
+        "keywords": [
+          "Abu Dhabi",
+          "solar cells",
+          "Guggenheim",
+          "textiles"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "ef08978c8796",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "monopod wooden stool replaces four-legged frame with one point of ground contact",
+      "excerpt": "crafted from solid ash wood, the one-legged stool reduces seating to a single slender vertical post and an asymmetrical contoured seat, pairing structural balance with portability.",
+      "url": "https://www.designboom.com/design/monopod-wooden-stool-four-legged-frame-one-point-ground-contact-standard-design-thodung/",
+      "publishedAt": "2026-12-11T07:15:14.000Z",
+      "firstSeen": "2026-12-11T15:26:37.035Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/monopod-wooden-stool-standard-design-thodung-designboom-700-500x400-22b08q85r427.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Designed by Standard Design – Thodung, the Monopod stool strips conventional seating down to a two-part timber construction consisting of a single vertical leg and an elongated horizontal seat. Replacing the standard multi-legged frame with a single point of ground contact, the piece examines balance, structural reduction, and active engagement between the sitter’s body and the furniture’s geometry.",
+        "keywords": [
+          "Monopod stool",
+          "ground contact",
+          "horizontal seat",
+          "Standard Design"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "ae514bc13ebf",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "V&A Biocolour exhibition celebrates natural alternatives to toxic industrial colourants",
+      "excerpt": "Mycelium tiles grown from fungus and a bold pink textile coloured by dye extracted from red seaweed are amongst the naturally dyed objects on display as part of the V&A's Biocolour exhibition in London.",
+      "url": "https://www.dezeen.com/2026/12/11/va-biocolour-exhibition-natural-alternatives-toxic-industrial-colourants/",
+      "publishedAt": "2026-12-11T06:00:00.000Z",
+      "firstSeen": "2026-12-11T15:26:34.107Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/VA_dezeen_2364_col_10-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Mycelium tiles grown from fungus and a bold pink textile coloured by dye extracted from red seaweed are amongst the naturally dyed objects on display as part of the V&A's Biocolour exhibition in London. On show is Dulsea, a screen-printed textile dyed with a vivid pink ink extracted from red seaweed species, which was developed by designer Nienke Hoogvliet with Dutch dye company Zeefier.",
+        "keywords": [
+          "Biocolour exhibition",
+          "red seaweed",
+          "Mycelium tiles",
+          "ink"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "821bb1c0fb36",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
+      "excerpt": "Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received 25 seconds of applause: \"Free Palestine.\"",
+      "url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
+      "publishedAt": "2026-12-11T02:57:18.000Z",
+      "firstSeen": "2026-12-11T15:18:32.466Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_V1kBCc0VT6.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received 25 seconds of applause: “Free Palestine.” 6 million live viewers on the primary YouTube broadcast alone, to boycott Microsoft’s gaming products. Cancel your Game Pass subscription, boycott Xbox games, free Palestine,” he said.",
+        "keywords": [
+          "Game Awards",
+          "Free Palestine",
+          "House House",
+          "live viewers"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "d6e67eb7da10",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "steel-and-timber roof marks rural rest station tucked between rice terraces in yunnan",
+      "excerpt": "yangtianwa terraced paddy field station pairs 300-millimeter board-formed concrete retaining walls with a floating steel-and-timber roof to shelter farmers and travelers.",
+      "url": "https://www.designboom.com/architecture/steel-timber-roof-rural-rest-station-rice-terraces-yunnan-yangtianwa-terraced-paddy-field-station-xiang-architects/",
+      "publishedAt": "2026-12-11T00:55:34.000Z",
+      "firstSeen": "2026-12-11T15:25:37.036Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/yangtianwa-terraced-paddy-field-station-xiang-architects-designboom-700-500x400-22b08q85r683.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Located in Yangtianwa, a Han Chinese village in Mayu Valley in Tengchong, Yunnan, the Yangtianwa Terraced Paddy Field Station by Xiang Architects reinterprets the traditional Tea Horse Road relay station as a rest stop for local farmers and visitors. From the road above, only the slender roof rises roughly one meter above the upper terrace, preserving sightlines across the treetops toward the Gaoligong Mountains.",
+        "keywords": [
+          "Xiang Architects",
+          "roof",
+          "Station",
+          "Yunnan"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "4e6ba330a1dd",
       "sourceId": "core77",
       "sourceName": "Core77",
@@ -484,9 +1299,6 @@
       "firstSeen": "2026-12-10T23:12:06.675Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866075_lead_400_146369_.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "From the 1930s to the 1960s, it was sold in glass bottles that were collected and reused; this was possible because they were sold only in Japan, using a milkman-style system where local representatives delivered and collected the bottles in each community. In 1968 Yakult hired Isamu Kenmochi, a pioneering Japanese industrial designer, to design a plastic bottle for their product.",
         "keywords": [
@@ -497,6 +1309,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -512,9 +1327,6 @@
       "firstSeen": "2026-12-10T23:11:06.676Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866054_lead_400_146366_.jpg",
       "extractionStatus": "excerpt-only",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "This Benjamin Armchair (perhaps a translation issue, as it has no arms) is by Brazilian industrial designer Gustavo Bittencourt. The solid wood frame supports a handwoven cane surface, and the legs are steel. \"The Benjamim Armchair is named in honor of my firstborn son.",
         "keywords": [
@@ -523,6 +1335,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -538,10 +1353,6 @@
       "firstSeen": "2026-12-10T23:10:06.676Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866037_lead_400_146365_.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "HMI / Mobility",
-        "Product"
-      ],
       "digest": {
         "brief": "Though Chinese manufacturers have long been dogged by piracy, the country's automakers continue to show true innovation. A recent trend revealed by Car News China has been to offer a wheel-raising feature, which allows you to change a tire without using a jack. Furthermore these vehicles, all SUVS, can continue to drive on three wheels; this allows you to potentially free the vehicle from being bogged down.",
         "keywords": [
@@ -552,91 +1363,10 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "e3e3166ee736",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The Odyssey 4K Blu-ray is supposed to look that way",
-      "excerpt": "Christopher Nolan isn't a stranger to criticism when it comes to the choices made for the disc releases of his films. Even some theatrical decisions have sent the internet into rage: Tenet's dialogue was criticized for being low in the mix, and I remember missing most of what Tom Hardy said behind Bane's mask in […].",
-      "url": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
-      "publishedAt": "2026-12-10T22:01:48.000Z",
-      "firstSeen": "2026-12-10T23:12:05.272Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/odyssey_boat.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
-        "Tech Industry"
+        "HMI / Mobility",
+        "Product"
       ],
-      "digest": {
-        "brief": "Christopher Nolan isn’t a stranger to criticism when it comes to the choices made for the disc releases of his films. Most movies with 4K HDR releases take advantage of the high dynamic range and extended color gamut compared to standard definition, but The Odyssey’s HDR version doesn’t. Vincent Teoh of the HDTVTest YouTube channel tested the brightness and color gamut of the 4K Blu-ray disc.",
-        "keywords": [
-          "Christopher Nolan",
-          "HDR version",
-          "color gamut",
-          "Vincent Teoh"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "fdcb2aed703a",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "excerpt": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "publishedAt": "2026-12-10T21:59:56.000Z",
-      "firstSeen": "2026-12-10T23:11:05.274Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "3, you can talk with third-party AI chatbots and listen to ‘soothing’ sounds with the Soundscapes app. Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27. As part of the update, “Supported third-party voice-based conversation apps automatically appear on HomeView when connected to an iPhone running iOS 27.",
-        "keywords": [
-          "Soundscapes app",
-          "HomeView",
-          "update",
-          "third-party"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "205dce08a4ed",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The PlayStation 5 is back in stock, likely for a very limited time",
-      "excerpt": "Sony’s PlayStation 5 has been very difficult to find in stock this season. You can blame RAMageddon, which was a factor in the consoles’ March price increases, or the continued hype surrounding Grand Theft Auto VI, a game that delivered beyond players’ wildest expectations.",
-      "url": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
-      "publishedAt": "2026-12-10T21:57:50.000Z",
-      "firstSeen": "2026-12-10T23:10:05.274Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25072864/110923_new_Playstation_5_Slim_ADiBenedetto_0001.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "Sony’s PlayStation 5 has been very difficult to find in stock this season. Despite the early 2026 price increases and a general lack of exclusive games this year, Sony’s PlayStation 5 is a sought-after gaming console because, well, it’s one of the most affordable devices that can run Grand Theft Auto VI.",
-        "keywords": [
-          "price increases",
-          "Grand Theft",
-          "PlayStation",
-          "stock"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -652,11 +1382,6 @@
       "firstSeen": "2026-12-10T23:13:14.777Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/maserati-tridente-concept-car-world-debut-designboom-700-500x400-22b08q85r053.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "HMI / Mobility",
-        "Product"
-      ],
       "digest": {
         "brief": "Maserati unveils its Tridente concept car in Modena, Italy, on December 10th, 2026, with a pair of sweeping gull-wing doors and an unexpectedly analog approach to automotive design. A thin band of indirect lighting extends across the nose of the car, while the rear lights revisit Maserati’s historic boomerang motif. The enormous gull-wing doors transform the silhouette of the Maserati Tridente when open.",
         "keywords": [
@@ -667,6 +1392,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry",
+        "HMI / Mobility",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -682,9 +1412,6 @@
       "firstSeen": "2026-12-10T23:12:14.778Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/guggenheim-abu-dhabi-designboom-700-01-500x400-22b08q85r111.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "On December 11, 2026, the fourth Guggenheim museum opens on Saadiyat Island, bordering the shores of Abu Dhabi in the United Arab Emirates. In reflecting on the building, Meaghan Lloyd, a partner at Gehry Partners who was present at the opening of the institution, said the late architect ‘conceived of [the Guggenheim Abu Dhabi] as a living artwork.’",
         "keywords": [
@@ -695,92 +1422,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "2428f0133924",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "excerpt": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg.",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "publishedAt": "2026-12-10T21:28:16.000Z",
-      "firstSeen": "2026-12-10T23:09:05.275Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
-        "AI",
-        "Tech Industry"
+        "Product"
       ],
-      "digest": {
-        "brief": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will “retain ownership” of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg.",
-        "keywords": [
-          "cloud providers",
-          "retain ownership",
-          "computer systems",
-          "Nvidia"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "fde97acae376",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The FCC has failed to whack DJI’s latest mole",
-      "excerpt": "This summer, it seemed like Xtra - the company that barely disguises DJI cameras - was about to get smacked down by the US government.",
-      "url": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
-      "publishedAt": "2026-12-10T20:00:01.000Z",
-      "firstSeen": "2026-12-10T23:08:05.275Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/xtra-muse-2-pro.webp?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "This summer, it seemed like Xtra — the company that barely disguises DJI cameras — was about to get smacked down by the US government. In July, it abruptly canceled all preorders for its modified DJI Pocket 4P after the FCC launched an investigation, partly based on our reporting that the Xtra doesn’t just clone DJI products, it uses the same tech.",
-        "keywords": [
-          "FCC",
-          "DJI",
-          "Xtra",
-          "cameras"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "d02666a7309a",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "excerpt": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says.",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "publishedAt": "2026-12-10T19:29:32.000Z",
-      "firstSeen": "2026-12-10T23:07:05.275Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "Gemini Transcribe 1 can tackle audio transcriptions that are as long as eight hours. Google is launching two new AI models for audio transcription, and they’ll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, “deliver higher accuracy” and let users add as many as 1,000 custom terms, according to Google.",
-        "keywords": [
-          "Gemini Transcribe",
-          "audio transcriptions",
-          "eight hours",
-          "models"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -796,9 +1440,6 @@
       "firstSeen": "2026-12-10T23:11:14.778Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/modular-3d-printed-bones-organs-shifting-sculpture-ottone-radavi-rebone-organismos-designboom-700-500x400-22b08q85r477.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Developed by Paris-based artist Ottone Radavi, Rebone Organism’os is an ongoing participatory sculpture and modular construction system built from digitally sculpted bones, organs, and mutated anatomical fragments. The post modular 3D printed bones and organs connect via spherical joints in shifting participatory sculpture appeared first on designboom | architecture & design magazine.",
         "keywords": [
@@ -806,6 +1447,37 @@
           "bones",
           "organs",
           "spherical"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Product"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "27b9934cc103",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Narbutas' Dezeen Showroom products aim to enhance workplaces",
+      "excerpt": "Lithuanian office furniture brand Narbutas has listed four of its products on Dezeen Showroom throughout 2026, including seating and acoustic panels for workplaces.",
+      "url": "https://www.dezeen.com/2026/12/10/narbutas-office-workplace-furniture-seating-tables-dezeen-showroom/",
+      "publishedAt": "2026-12-10T19:00:00.000Z",
+      "firstSeen": "2026-12-11T15:25:34.107Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/03/kopa-collection-orlandini-design-narbutas_dezeen_2364_sq-411x411.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Lithuanian office furniture brand Narbutas has listed four of its products on Dezeen Showroom throughout 2026, including seating and acoustic panels for workplaces. ITO Design's task chair for Narbutas was designed for ergonomic support as well as to imbue offices with a sense of cosiness, in contrast with more formal and traditional workplaces.",
+        "keywords": [
+          "Dezeen Showroom",
+          "task chair",
+          "workplaces",
+          "acoustic panels"
         ],
         "by": "extract"
       },
@@ -830,110 +1502,28 @@
       "contentHtml": null
     },
     {
-      "id": "897edcb402e0",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The Verge’s 2026 holiday gift guide for moms",
-      "excerpt": "Given everything moms do for us, it feels good to give back during the holidays. But where to start? How do you come up with a physical representation of how you feel about such a key and influential figure in your life?",
-      "url": "https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026",
-      "publishedAt": "2026-12-10T18:00:00.000Z",
-      "firstSeen": "2026-12-10T23:06:05.275Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MOMS.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "id": "84b41e3b58a6",
+      "sourceId": "claude",
+      "sourceName": "Claude",
+      "feedUrl": "https://claude.com/resources/articles/rss.xml",
+      "mode": "practice",
+      "title": "Work has a new rhythm with Claude Duet",
+      "excerpt": "Claude Duet, a proactive agent for work, is out of research preview with no waitlist. It's available in 150+ countries on Pro, Max, Ultra, and Team plans.",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "publishedAt": "2026-12-10T18:15:03.000Z",
+      "firstSeen": "2026-12-11T15:29:39.747Z",
+      "thumbnail": "https://claude.com/resources/articles/claude-duet-waitlist-lifted/opengraph-image/og",
       "extractionStatus": "full",
       "tags": [
-        "Tech Industry"
+        "AI"
       ],
       "digest": {
-        "brief": "To help you make the mother figure in your life feel truly appreciated, we’ve created a sprawling list of intriguing, lovingly curated gift ideas. From a ring watch and luxe portable gaming deck to a better robovac and an AI-powered bird feeder that brings nature to her doorstep, our list has something to fit all of your mom’s many facets, at a wide range of price points.",
+        "brief": "Claude Duet (opens in new tab) is a proactive agent for work, available as a standalone app. Claude Duet has its own computer and browser in the cloud, so it can keep working while you're away. To help take work further, Claude Duet connects with the tools your business runs on, with over 15,000 connectors and plugins in the Claude Marketplace (opens in new tab).",
         "keywords": [
-          "gift",
-          "mom",
-          "feeder",
-          "feel"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "dc210b68b614",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Microsoft’s 25th anniversary Xbox Series X is available by invite again",
-      "excerpt": "Microsoft is celebrating 25 years of Xbox with translucent green gaming gear that harkens back to the original Xbox, but the most sought-after item is arguably the special edition Xbox Series X.",
-      "url": "https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability",
-      "publishedAt": "2026-12-10T17:55:08.000Z",
-      "firstSeen": "2026-12-10T23:05:05.275Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/XBOX-Series-X25-Limited-Edition_2-1bfdd2858ad74a2180ff-1900x1080-1.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "Microsoft is celebrating 25 years of Xbox with translucent green gaming gear that harkens back to the original Xbox, but the most sought-after item is arguably the special edition Xbox Series X. 99 with a matching Xbox Wireless Controller and a copy of Halo: Campaign Evolved to complete the nostalgia.",
-        "keywords": [
-          "Xbox Series",
-          "Controller",
-          "Microsoft"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "59b6da046898",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Cryptography for normies",
-      "excerpt": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty.",
-      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "publishedAt": "2026-12-10T17:37:01.000Z",
-      "firstSeen": "2026-12-10T23:04:05.275Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_C.png?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "In symmetric cryptography, the same secret key is used to encrypt and decrypt data. Elliptic curve cryptography is also asymmetric, using a private and public key pair, mostly to agree on shared keys or to create and verify digital signatures. NIST standards for elliptic curve cryptography include digital signatures (ECDSA and EdDSA) and key agreement (ECDH).",
-        "keywords": [
-          "curve cryptography",
-          "secret key",
-          "digital signatures",
-          "decrypt data"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "d42bd93a5a2a",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Sony’s XM4C headphones are cheaper now than they were on Black Friday",
-      "excerpt": "If you missed out on Sony’s excellent headphone deals during Black Friday, you’re in luck. The recently released WH-1000XM4C are now available at Amazon in all three colors for an all-time low of $168 ($130 off) for Prime members (at checkout), while Best Buy and Sony are selling them for $10 more.",
-      "url": "https://www.theverge.com/gadgets/1053471/sony-wh-1000xm4c-noise-canceling-headphones-deal-sale",
-      "publishedAt": "2026-12-10T17:30:00.000Z",
-      "firstSeen": "2026-12-10T23:03:05.275Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268823_Sony_XM4C_JHiggins_0006.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "If you missed out on Sony’s excellent headphone deals during Black Friday, you’re in luck. The recently released WH-1000XM4C are now available at Amazon in all three colors for an all-time low of $168 ($130 off) for Prime members (at checkout), while Best Buy and Sony are selling them for $10 more. 30 hours, with ANC enabled), though it’s still more than enough juice to get you through any flight.",
-        "keywords": [
-          "Black Friday",
-          "Sony"
+          "Claude Duet",
+          "tab",
+          "opens",
+          "browser"
         ],
         "by": "extract"
       },
@@ -952,10 +1542,6 @@
       "firstSeen": "2026-12-10T23:12:48.568Z",
       "thumbnail": "https://microsoft.design/wp-content/uploads/2026/10/Box2.webp",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "UX"
-      ],
       "digest": {
         "brief": "In the world of fonts and typography, we are proud to announce that OpenType, the font format standard, is moving under the umbrella of the Unicode Consortium. OpenType and the Unicode Standard are complementary technology standards that together are the foundation for support of text today on billions of digital devices of every kind.",
         "keywords": [
@@ -966,6 +1552,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry",
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -981,10 +1571,6 @@
       "firstSeen": "2026-12-10T23:14:02.081Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2025/03/mittechreview_scamcompounds_final_opener2.jpg?w=840",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "The report makes specific predictions about AI capabilities in coding, bioweapons, and robotics and ends, “choose your own adventure” style, with a choice between two scenarios: a carefully managed utopia or an uncontrolled race in which a misaligned superintelligence ends all human life. In cities across Alberta, Canada, you could essentially get rid of 94% of gas stations.",
         "keywords": [
@@ -992,6 +1578,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -1007,9 +1597,6 @@
       "firstSeen": "2026-12-10T23:10:14.778Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/time-material-artists-duration-light-movement-designboom-500-500x400-22b08q85r035.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "A year-long performance, a series of paintings recording consecutive days, a sculpture that moves according to natural rhythms, or an installation that changes with the presence of its visitors all approach time as something that can be actively worked with. If duration makes time visible through its passage, repetition reveals it through accumulation.",
         "keywords": [
@@ -1020,6 +1607,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1035,10 +1625,6 @@
       "firstSeen": "2026-12-10T23:09:14.778Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/Zyva-Studio_Flotte-Bordeaux_03_Photo-Yohann-Fontaine-500x400-22b08q85r013.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "HMI / Mobility",
-        "Product"
-      ],
       "digest": {
         "brief": "At Flotte’s new Bordeaux address, Paris-based architecture practice Zyva Studio takes precisely the opposite approach. Zyva Studio lines the walls with light oak veneer, introducing warmth to an otherwise mineral environment. The post zyva studio makes bad weather look good inside a boutique inspired by cloudy skies appeared first on designboom | architecture & design magazine.",
         "keywords": [
@@ -1049,6 +1635,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "HMI / Mobility",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1064,9 +1654,6 @@
       "firstSeen": "2026-12-10T23:13:31.263Z",
       "thumbnail": "https://images.aeonmedia.co/images/aae7acb0-afc9-420b-94c8-71b1228e0fc8/ani-landscape-1-v2.jpg?width=1200&quality=75&format=auto",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "In Tibetan Buddhism, nuns are known as ani, a word that also means ‘aunt’. For her observational short Ani, the US filmmaker Olivia Gorham visited Thupten Choling, a Tibetan Buddhist monastery high in the Himalayas of Nepal, home to hundreds of ani. Gorham documents how the ani devote their days to prayer, including rites for the dead, a practice handed down from one generation of nuns to the next.",
         "keywords": [
@@ -1076,6 +1663,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -1091,9 +1681,6 @@
       "firstSeen": "2026-12-10T23:12:31.263Z",
       "thumbnail": "https://images.aeonmedia.co/images/be13b049-9b42-4189-8f6c-32194a98245d/essay-panos_00292351.jpg?width=1200&quality=75&format=auto",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "Almost a century later, in the midst of a formidable environmental crisis underpinned by climate change, biodiversity loss and land degradation, Tansley’s ecosystems have been recognised as fundamental entities supporting our livelihoods and wellbeing. Three years later, the International Union for Conservation of Nature (IUCN) began its ledger of threatened species, which would become known as the ‘Red List’.",
         "keywords": [
@@ -1104,6 +1691,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -1119,9 +1709,6 @@
       "firstSeen": "2026-12-10T23:13:33.492Z",
       "thumbnail": "https://images.aeonmedia.co/images/7fc9adc0-c71c-4a7e-9bc9-6c4970adf753/sz-compagnons-rnmrwtby_nu-unsplash.jpg?top=100&left=0&cropWidth=1920&cropHeight=1080&width=1200&quality=75&format=auto",
       "extractionStatus": "full",
-      "tags": [
-        "Health"
-      ],
       "digest": {
         "brief": "The US psychologist Ronnie Janoff-Bulman coined the term ‘shattered assumptions ’ for when a traumatic event, such as a diagnosis of cancer, upends everything we thought we understood about ourselves and the world. In the early stages after a cancer diagnosis, there can be a lot of uncertainty while you undergo further tests to determine your treatment plan.",
         "keywords": [
@@ -1132,6 +1719,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Health"
+      ],
       "contentHtml": null
     },
     {
@@ -1147,11 +1737,6 @@
       "firstSeen": "2026-12-10T23:13:02.081Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AdobeStock_123354546.jpg?resize=1200,600",
       "extractionStatus": "full",
-      "tags": [
-        "HMI / Mobility",
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "As researchers found in a new study, we’ll probably be able to close a lot of these stations before drivers of gas cars are truly inconvenienced. This future is still pretty far away, as only about 3% of cars currently on the roads forgo gas tanks, and EVs make up just 20% of new vehicle sales globally. The researchers looked at the average convenience distance as they simulated removing gas stations.",
         "keywords": [
@@ -1162,6 +1747,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "HMI / Mobility",
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -1177,15 +1767,15 @@
       "firstSeen": "2026-12-10T23:12:02.081Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2024/01/MIT-TR-Roundtables_12.7-Thumbnail-With-border-2.png?resize=1200,600",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what happened and look ahead. Watch more past Rountables events in our on-demand video library.",
         "keywords": [],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -1201,9 +1791,6 @@
       "firstSeen": "2026-12-10T23:08:14.778Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/iacopo-capone-doumas-summer-winter-together-immersive-world-childhood-designboom-700-500x400-22b08q85r177.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Artist Iacopo Capone-Doumas creates an imaginary landscape where summer meets winter in The World of Filos: Surf’s Up / Slopes Down, In Between Seasons in Athens’ Kolonaki neighborhood. Conceived by the artist as a symbol of friendship and care, the figure recalls the spontaneity and curiosity associated with childhood.",
         "keywords": [
@@ -1214,34 +1801,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "fae42a062f35",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "salvaged concrete fragments and exposed steel mesh reincarnate as functional design objects by OFF_RAW",
-      "excerpt": "developed by off_raw in kaunas, lithuania, reincarnation repurposes salvaged concrete balcony fragments into functional objects by moving steel reinforcement mesh to the exterior to support the unaltered slabs.",
-      "url": "https://www.designboom.com/design/salvaged-concrete-fragments-exposed-steel-mesh-functional-design-objects-off-raw-lithuania-reincarnation/",
-      "publishedAt": "2026-12-10T07:15:42.000Z",
-      "firstSeen": "2026-12-10T23:07:14.778Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/off-raw-lithuania-reincarnation-salvaged-concrete-balcony-fragments-objects-steel-exterior-designboom-700-500x400-22b08q85r499.jpg",
-      "extractionStatus": "full",
       "tags": [
         "Product"
       ],
-      "digest": {
-        "brief": "Developed by OFF_RAW design studio, REINCARNATION transforms salvaged concrete balcony fragments from a renovated apartment building in Kaunas, Lithuania, into standalone functional objects. To construct the pieces, the design reverses conventional reinforced concrete assembly: steel reinforcement mesh, typically embedded within the pour, is relocated to the exterior.",
-        "keywords": [
-          "salvaged concrete",
-          "RAW",
-          "fragments",
-          "objects"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -1257,11 +1819,6 @@
       "firstSeen": "2026-12-10T23:13:10.085Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/sans-ai-font_dezeen_2364_col_2-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "Tech Industry",
-        "AI"
-      ],
       "digest": {
         "brief": "Type design studio Public Letters, in collaboration with the Royal Melbourne Institute of Technology, has developed Sans AI, a font that was purposely designed to be indecipherable to artificial intelligence. Korkala and co-founder Daniel Coull designed Sans AI to have the same width as Courier, the industry-standard typeface for screenwriters.",
         "keywords": [
@@ -1272,6 +1829,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product",
+        "Tech Industry",
+        "AI"
+      ],
       "contentHtml": null
     },
     {
@@ -1399,9 +1961,6 @@
       "firstSeen": "2026-12-10T23:13:51.910Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2017/02/laurariding_fourunpostedletters.jpg?fit=320%2C431&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "In 1926, having just divorced her first husband at the age of twenty-five, the American poet, critic, essayist, and short story writer Laura Riding (January 16, 1901–September 2, 1991) moved to England and founded, together with her friend the poet Robert Graves, a small independent press. All this extra doing interferes, in fact, with comfort and fun and makes a bad kind of laziness instead of a good kind.",
         "keywords": [
@@ -1412,6 +1971,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -1498,34 +2060,6 @@
       "contentHtml": null
     },
     {
-      "id": "f3103e017903",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "SHAWADS anchors shanghai wine bar with raw metallic textures and rhizome-like metal signage",
-      "excerpt": "shaw architecture & design studio (s.",
-      "url": "https://www.designboom.com/architecture/shawads-shanghai-wine-bar-raw-metallic-textures-rhizome-like-metal-signage-bar-bleue/",
-      "publishedAt": "2026-12-10T03:10:39.000Z",
-      "firstSeen": "2026-12-10T03:24:49.695Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/shaw-shawads-interior-renovation-bar-bleue-wine-bar-restaurant-shanghai-designboom-700-500x400-22b08q85r038.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Guided by a design methodology termed the ‘atlas of ambient technology,’ the studio pairs raw metallic finishes with organic, nature-referenced forms while retaining the weathered character of the existing structure. The post SHAWADS anchors shanghai wine bar with raw metallic textures and rhizome-like metal signage appeared first on designboom | architecture & design magazine.",
-        "keywords": [
-          "rhizome-like metal",
-          "raw metallic",
-          "bar",
-          "signage"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "266bcd39d04b",
       "sourceId": "marginalian",
       "sourceName": "The Marginalian",
@@ -1538,9 +2072,6 @@
       "firstSeen": "2026-12-10T23:12:51.910Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2025/10/hawthorne_notebooks.jpg?fit=320%2C480&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "Between story ideas (one of which became The Scarlet Letter), tender records of raising his young son, and lyrical accounts of his rambles in nature, he keeps reckoning with how to live in order not to look back with “a lament for life’s wasted sunshine.” Because the mind is the crucible of experience and perception, there is no greater waste of life than the waste of mind.",
         "keywords": [
@@ -1551,33 +2082,8 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "a7fc7b42fdb5",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "LEGO recreates ferrari F80 supercar with 2,689 pieces and a working miniature V6 engine",
-      "excerpt": "developed with ferrari, the 1:10-scale LEGO F80 features independent drivetrains, spring-loaded butterfly doors and an adjustable rear wing.",
-      "url": "https://www.designboom.com/design/lego-ferrari-f80-supercar-technic/",
-      "publishedAt": "2026-12-10T00:55:39.000Z",
-      "firstSeen": "2026-12-10T03:23:49.695Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/lego-ferrari-f80-kit-designboom-700-500x400-22b08q85r527.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The LEGO Group introduces a miniature version of Ferrari’s F80 supercar, developed in collaboration with the Italian automaker’s design team and set for release in January 2027. Built from 2,689 pieces at a 1:10 scale, the latest LEGO Technic model even features a moving V6 engine and a mechanical interpretation of Ferrari’s hybrid powertrain.",
-        "keywords": [
-          "LEGO Technic",
-          "F80 supercar",
-          "Ferrari",
-          "miniature"
-        ],
-        "by": "extract"
-      },
       "tags": [
-        "Product"
+        "Speculative"
       ],
       "contentHtml": null
     },
@@ -1594,9 +2100,6 @@
       "firstSeen": "2026-12-10T23:14:18.396Z",
       "thumbnail": "https://claude.com/resources/articles/async-tools/opengraph-image/og",
       "extractionStatus": "full",
-      "tags": [
-        "AI"
-      ],
       "digest": {
         "brief": "Today we're launching async tools, generally available in the Messages API. Async tools are also available in Claude Managed Agents, which is in public beta. With async tools, waiting for one tool no longer holds up the rest of the task, so Claude can keep working while a build or test run finishes.",
         "keywords": [
@@ -1607,33 +2110,8 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "9a3a3fb8dc61",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "a floating ceramic-lined roof crowns JKMM’s national museum of finland extension",
-      "excerpt": "the national museum of finland will reopen on april 3rd, 2027, with a subterranean extension by JKMM crowned by a ceramic-lined pavilion.",
-      "url": "https://www.designboom.com/architecture/floating-ceramic-roof-jkmm-national-museum-finland-extension-helsinki/",
-      "publishedAt": "2026-12-09T21:35:48.000Z",
-      "firstSeen": "2026-12-10T03:22:49.695Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/national-museum-finland-JKMM-helsinki-designboom-700-500x400-22b08q85r363.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The National Museum of Finland in Helsinki is set to reopen on April 3rd, 2027, following a three-year renovation and expansion that introduces a circular glass pavilion by JKMM Architects. First designed in 1902 by Herman Gesellius, Armas Lindgren, and Eliel Saarinen, the original museum is among Finland’s most prominent examples of National Romantic architecture.",
-        "keywords": [
-          "JKMM Architects",
-          "National Museum",
-          "Finland",
-          "pavilion"
-        ],
-        "by": "extract"
-      },
       "tags": [
-        "Product"
+        "AI"
       ],
       "contentHtml": null
     },
@@ -1680,9 +2158,6 @@
       "firstSeen": "2026-12-10T23:13:18.397Z",
       "thumbnail": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
       "extractionStatus": "full",
-      "tags": [
-        "AI"
-      ],
       "digest": {
         "brief": "Starting today, when a coworker makes something useful with Claude and shares it on the Explore page (opens in new tab), you can use it or make your own version instead of starting from scratch. Artifacts can use live data, you can ask Claude questions in them, and you can install artifacts as apps on Mac or Windows (opens in new tab).",
         "keywords": [
@@ -1693,6 +2168,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI"
+      ],
       "contentHtml": null
     },
     {
@@ -1708,9 +2186,6 @@
       "firstSeen": "2026-12-10T23:11:51.910Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2019/03/migration_merwin.jpg?fit=320%2C478&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "My recent love affair with artist and poet Rachel Hébert’s almost unbearably beautiful Book of Thanks reminded me of a poem by W. Merwin (September 30, 1927–March 15, 2019), found in his collection Migration: New & Selected Poems (public library) — a book that lodges itself in the deepest recesses of your soul and stays with you for life.",
         "keywords": [
@@ -1720,6 +2195,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -1735,10 +2213,6 @@
       "firstSeen": "2026-12-10T23:12:18.397Z",
       "thumbnail": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels/opengraph-image/og",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Claude Enterprise now supports Microsoft Purview sensitivity labels (MIP), so you can apply the classification your company already uses for files and email to how your employees use Claude. The security center is also now generally available for Claude Enterprise, and admins can view their organization's connectors through the Admin API and Compliance API in beta.",
         "keywords": [
@@ -1749,6 +2223,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -2041,72 +2519,6 @@
       "thumbnail": null,
       "extractionStatus": null,
       "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "2dec73285590",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Book of Shapes",
-      "excerpt": "Generative SVG patterns for designers. Tune every pattern live, download it as SVG or paste it into Figma. Free to use, commercial work included. A collection of minimal, generative and customizable SVG-patterns.",
-      "url": "https://bookofshapes.com/",
-      "publishedAt": "2026-12-09T05:03:00.000Z",
-      "firstSeen": "2026-12-09T11:43:08.913Z",
-      "thumbnail": "https://bookofshapes.com/og-default.png",
-      "extractionStatus": "failed",
-      "tags": [
-        "AI",
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "8290997a6264",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Software is dead, personalized software is not",
-      "excerpt": "Stay Caffeinated. Be kind, solve hard problems. “software is dead, software is dead, software is dead” they keep saying (or at least, I keep saying that).",
-      "url": "https://www.staycaffeinated.com/2026/12/02/software-is-dead-personalized-software-is-not.html",
-      "publishedAt": "2026-12-09T05:02:00.000Z",
-      "firstSeen": "2026-12-09T11:42:08.913Z",
-      "thumbnail": null,
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "“software is dead, software is dead, software is dead” they keep saying (or at least, I keep saying that). Software as we know it is certainly dead, but it seems to me like we are heading toward a world where there is dramatically more software, not less. The maybe more specific and correct way to put it is: “selling boxed software as a business is dead”.",
-        "keywords": [
-          "keep saying",
-          "software",
-          "dead",
-          "maybe"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "91485148d618",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Playgrnd",
-      "excerpt": "52 free, single-purpose generative design tools. No accounts, no uploads, everything runs in your browser. Every tool runs in the browser. Nothing is uploaded and nothing is stored. Exports are yours.",
-      "url": "https://www.playgrnd.tools/",
-      "publishedAt": "2026-12-09T05:01:00.000Z",
-      "firstSeen": "2026-12-09T11:41:08.914Z",
-      "thumbnail": "https://playgrnd.tools/og.jpg",
-      "extractionStatus": "no-digest",
-      "tags": [
-        "AI",
         "UX"
       ],
       "contentHtml": null
@@ -2417,31 +2829,6 @@
       "contentHtml": null
     },
     {
-      "id": "da3a9388c809",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "Energy Systems for the Future",
-      "excerpt": "Explore the convergence of energy, climate, computing, and infrastructure and why those intersections matter for leaders preparing for a more resource-intensive and technologically interconnected world.",
-      "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
-      "publishedAt": "2026-12-08T15:54:39.000Z",
-      "firstSeen": "2026-12-08T18:52:13.846Z",
-      "thumbnail": null,
-      "extractionStatus": "excerpt-only",
-      "digest": {
-        "brief": "Founded at the Massachusetts Institute of Technology in 1899, MIT Technology Review is a world-renowned, independent media company whose insight, analysis, reviews, interviews and live events explain the newest technologies and their commercial, social and political impact. Elevate your brand to the forefront of conversation around emerging technologies that are radically transforming business.",
-        "keywords": [],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative",
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "cf847e54ec91",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -2466,34 +2853,6 @@
       },
       "tags": [
         "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "4b27d7573cfc",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "The Download: The retro tech revival and AI’s communication problem",
-      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.",
-      "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
-      "publishedAt": "2026-12-08T13:10:00.000Z",
-      "firstSeen": "2026-12-08T18:51:13.846Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2024/04/Users_Glass-thumb.jpg?w=840",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, but over the past year, it’s everywhere. Graying consumers are naturally looking back, while nearly half of Gen Zers say they would prefer to live in the past, a time before constant connectivity. Explore the retro tech going mainstream, from cassette players to mechanical keyboards, and what’s driving the revival.",
-        "keywords": [
-          "tech",
-          "revival",
-          "retro"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
       ],
       "contentHtml": null
     },
@@ -2610,35 +2969,6 @@
       "contentHtml": null
     },
     {
-      "id": "fdeace86b777",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "Why nostalgia and retro tech went mainstream this year",
-      "excerpt": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up.",
-      "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
-      "publishedAt": "2026-12-08T09:40:15.000Z",
-      "firstSeen": "2026-12-08T18:50:13.846Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/tamagochi.png?w=840",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Tech tribalism is coming: Experts predict a split by 2030 between people who go all-in on AI-first living and those who deliberately retreat to older devices. Videos like this, she says, introduce younger generations to tech they’ve never seen before and engage them not just as consumers but as budding gearheads who see gadgets as artifacts—and portals to the past.",
-        "keywords": [
-          "Tech tribalism",
-          "older devices",
-          "AI-first living",
-          "consumers"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "3978d895df97",
       "sourceId": "nngroup",
       "sourceName": "NN/g",
@@ -2691,90 +3021,6 @@
       },
       "tags": [
         "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "e5ff0522b066",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Christopher Joshua Benton calls Miami disco ball \"mission accomplished\"",
-      "excerpt": "Artist Christopher Joshua Benton collaborated with architecture studio Cutwork to create the now-viral Lore Supreme disco ball installation during Miami art week, informed by the global migration of Black club music.",
-      "url": "https://www.dezeen.com/2026/12/08/christopher-joshua-benton-miami-art-week-2026-lore-supreme-disco-ball/",
-      "publishedAt": "2026-12-08T06:00:00.000Z",
-      "firstSeen": "2026-12-08T18:49:21.834Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/lore-supreme-christopher-benton-cutwork-miami-2026_dezeen_2364_sq-1-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Artist Christopher Joshua Benton worked with architecture studio Cutwork to create the viral Lore Supreme disco ball installation during Miami art week, informed by the global migration of Black club music. The installation was the result of Benton's month-long immersion into Miami's music scene, including storytelling sessions, taking Afro-Cuban dance classes, and researching the city's music history.",
-        "keywords": [
-          "disco ball",
-          "Joshua Benton",
-          "Miami art",
-          "Lore Supreme"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "89a8e249a196",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Design systems as infrastructure",
-      "excerpt": "As output increases, design systems become the infrastructure that controls the quality and flow. If you've been following me for a while, you know that I've been a big proponent of treating design systems like products used to build products - with their own product teams, roadmaps, goals, and KPIs.",
-      "url": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
-      "publishedAt": "2026-12-08T05:24:17.000Z",
-      "firstSeen": "2026-12-08T18:51:26.811Z",
-      "thumbnail": "https://images.unsplash.com/photo-1606340670695-ec5b4f47f521?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDM3fHxwbHVtYmluZ3xlbnwwfHx8fDE3OTY1NzczOTN8MA&ixlib=rb-4.1.0&q=80&w=2000",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "As output increases, design systems become the infrastructure that controls the quality and flow. The advent of the AI coding agents and software factories brings a couple of interesting twist to this line of thinking, turning the design system into an even more complex solution - your design system is now infrastructure responsible for your interface quality and the time to market.",
-        "keywords": [
-          "design system",
-          "infrastructure",
-          "quality"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product",
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "91486475ad60",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "GTA.js",
-      "excerpt": "A reimplementation of the original 1997 Grand Theft Auto engine in JavaScript and WebGL.",
-      "url": "https://gtajs.wtf/",
-      "publishedAt": "2026-12-08T05:23:45.000Z",
-      "firstSeen": "2026-12-08T18:50:26.812Z",
-      "thumbnail": "https://gtajs.wtf/img/og.png",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "3D City & Map Rendering: Stacked block city geometry, 40 slope types, animated water, traffic lights, and 24-bit palette-remapped sprites. G24 rigid-body handling, 4-corner collisions, directional dent and door deltas, skidmarks, horns & emergency sirens, car explosions, working Fire Truck water cannons, and Tanks with rotating missile turrets and car crushing.",
-        "keywords": [
-          "Fire Truck",
-          "animated water",
-          "traffic lights",
-          "Map Rendering"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "UX"
       ],
       "contentHtml": null
     },
@@ -2881,34 +3127,6 @@
           "Modern Furniture",
           "book",
           "Midcentury"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "47829abcdbe8",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "These Tacit Headphones Can Read Your Lips",
-      "excerpt": "These Tacit headphones capture words that you speak, even though you haven't made a sound. A transmitter in the earcups sends radio waves directly through your head (yuck), from ear to ear.",
-      "url": "https://www.core77.com/posts/146309/These-Tacit-Headphones-Can-Read-Your-Lips",
-      "publishedAt": null,
-      "firstSeen": "2026-12-08T02:19:56.352Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1865476_lead_400_146309_.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "These Tacit headphones capture words that you speak, even though you haven't made a sound. A transmitter in the earcups sends radio waves directly through your head (yuck), from ear to ear. The headphones, developed by a company of the same name, were invented by Tacit founder Tyler Benster.",
-        "keywords": [
-          "radio waves",
-          "headphones",
-          "Tacit",
-          "Benster"
         ],
         "by": "extract"
       },
@@ -3061,35 +3279,6 @@
       "contentHtml": null
     },
     {
-      "id": "c1adf6c27c36",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Pressures of AI will \"make those who are truly creative more valuable\" says Norman Foster",
-      "excerpt": "As artificial intelligence (AI) leads us toward an evermore homogenous creative output, designers who are truly creative will become more valuable and capable of challenging the status quo, says British architect Norman Foster.",
-      "url": "https://www.dezeen.com/2026/12/07/norman-foster-ai-artificial-intelligence-dezeen-awards/",
-      "publishedAt": "2026-12-07T07:00:00.000Z",
-      "firstSeen": "2026-12-07T08:40:12.609Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/norman-foster-artificial-intelligence-creative-conformity-speech_dezeen_2364_col_3-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "As artificial intelligence (AI) leads us toward an evermore homogenous creative output, designers who are truly creative will become mre valuable and capable of challenging the status quo, says British architect Norman Foster. \"So, the pressure of artificial intelligence towards conformity will paradoxically make those who are truly creative more valuable,\" he added.",
-        "keywords": [
-          "truly creative",
-          "Norman Foster",
-          "artificial intelligence",
-          "status quo"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product",
-        "AI"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "411c59930323",
       "sourceId": "claude",
       "sourceName": "Claude",
@@ -3144,34 +3333,6 @@
       "tags": [
         "Speculative",
         "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "182b9f920830",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "This week Pantone revealed its Colour of the Year",
-      "excerpt": "This week on Dezeen, we revealed Pantone's Colour of the Year for 2027 – a watery turqoise called Aqua Splash. The post This week Pantone revealed its Colour of the Year appeared first on Dezeen .",
-      "url": "https://www.dezeen.com/2026/12/05/pantone-colour-of-the-year-aqua-this-week/",
-      "publishedAt": "2026-12-05T06:00:00.000Z",
-      "firstSeen": "2026-12-05T08:07:30.400Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/b-aqua-splash-colour-of-the-year-pantone-2027-1643x2048-1-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "This week on Dezeen, we revealed Pantone's Colour of the Year for 2027 – a watery turqoise called Aqua Splash. The Pantone Colour Institute, which has selected a Colour of the Year since 2000, told Dezeen it chose the colour because it offers an antidote to the \"alienation and spiritual emptiness\" brought on by AI and our constant attachment to screens.",
-        "keywords": [
-          "Pantone Colour",
-          "week",
-          "revealed",
-          "Dezeen"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -3255,34 +3416,6 @@
       },
       "tags": [
         "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "3e70e1b89d61",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Objects of Common Interest places sculptural \"phenomena\" in Miami Design District",
-      "excerpt": "Objects of Common Interest has created a series of resin-and-stone public works for the yearly Miami Design District commission for the city's art week.",
-      "url": "https://www.dezeen.com/2026/12/04/objects-of-common-interest-miami-design-district-sculptures/",
-      "publishedAt": "2026-12-04T18:00:00.000Z",
-      "firstSeen": "2026-12-04T21:02:55.040Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/objects-of-common-interest-miami-design-district_dezeen_2364_sq-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Design studio Objects of Common Interest has created a series of resin-and-stone public works for the yearly Miami Design District commission during the city's art week. Called Out of This World – A Field of Conditions, the installation features six sculptures spread along the pedestrianised zone of the district, which is lined with numerous luxury shops, trees and plazas.",
-        "keywords": [
-          "Design District",
-          "Common Interest",
-          "Miami",
-          "art week"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -4014,34 +4147,6 @@
       "contentHtml": null
     },
     {
-      "id": "455862db66ce",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "How to appreciate the night sky",
-      "excerpt": "Don’t overlook this ageless source of wonder: wherever you live, an astronomer’s tips can help you soak it all in - by Peter Allan Read on Psyche.",
-      "url": "https://psyche.co/guides/how-to-appreciate-the-night-sky",
-      "publishedAt": "2026-12-01T11:00:00.000Z",
-      "firstSeen": "2026-12-02T03:11:15.790Z",
-      "thumbnail": "https://images.aeonmedia.co/images/6c96d9e4-85c2-48c6-b280-70e3c58ffb27/nathan-jennings-cgrnilod0eu-unsplash.jpg?top=100&left=0&cropWidth=1920&cropHeight=1080&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "When you stare up at a starry night sky, you join in the activity of countless generations, from those who first used the stars to guide long ocean voyages, or built structures like Stonehenge that aligned with celestial events, to fellow stargazers around the world today. In this Guide, I want to help you look more closely and appreciate the night sky more deeply.",
-        "keywords": [
-          "night sky",
-          "stars",
-          "appreciate",
-          "guide"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "05f3a1ef9967",
       "sourceId": "google",
       "sourceName": "Google Design",
@@ -4096,85 +4201,6 @@
       },
       "tags": [
         "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "74bd35bb1a96",
-      "sourceId": "claude",
-      "sourceName": "Claude",
-      "feedUrl": "https://claude.com/resources/articles/rss.xml",
-      "mode": "practice",
-      "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
-      "excerpt": "Verified public sector security teams can now use Claude Mythos 5.",
-      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-      "publishedAt": "2026-11-30T14:03:58.000Z",
-      "firstSeen": "2026-12-01T02:46:54.530Z",
-      "thumbnail": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud/opengraph-image/og",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "5 for cyber defense through Amazon Bedrock in AWS GovCloud (US). 2 in AWS GovCloud (US), verified defenders can find and fix vulnerabilities faster, on infrastructure built for ITAR workloads and operated by U. 2 in AWS GovCloud (US) is limited to verified organizations through the Cyber Verification Program (“CVP”) and additional eligibility requirements.",
-        "keywords": [
-          "AWS GovCloud",
-          "verified organizations",
-          "Cyber Verification",
-          "Amazon Bedrock"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "8914e4a98587",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://aeon.co/feed.rss",
-      "mode": "deep",
-      "title": "Cricket, grasshopper and beetle jumps",
-      "excerpt": "Slowed down and zoomed in, the dazzling legwork of grasshoppers and crickets makes for a beautifully efficient exit - by Aeon Video Watch on Aeon.",
-      "url": "https://aeon.co/videos/in-slo-mo-grasshopper-leaps-are-a-thing-of-rare-biological-beauty",
-      "publishedAt": "2026-11-30T11:01:00.000Z",
-      "firstSeen": "2026-12-01T02:46:07.296Z",
-      "thumbnail": "https://images.aeonmedia.co/images/e023e0de-c5ec-4219-8149-7996ae890eb0/cricket_-grasshopper-and-beetle-jumps-landscape-1.jpg?width=1200&quality=75&format=auto",
-      "extractionStatus": "excerpt-only",
-      "digest": {
-        "brief": "Insects of the order Orthoptera, which includes grasshoppers and crickets, are known for their loud chirps and jumping abilities. Capturing several species of Orthoptera, as well as flea beetles, which spring similarly from their hind legs, Smith details how these jumps offer the creatures mobility and a rapid defence against would-be predators.",
-        "keywords": [
-          "jumps"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "95f3f58bbb00",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Paper trail",
-      "excerpt": "From a toddler’s first scribbles to love letters and paperwork, watch a life unfold one fleeting page at a time - Directed by Don Hertzfeldt Watch on Psyche.",
-      "url": "https://psyche.co/videos/the-story-of-a-life-emerges-from-lines-on-paper-in-this-acclaimed-short",
-      "publishedAt": "2026-11-30T11:01:00.000Z",
-      "firstSeen": "2026-12-01T02:46:09.440Z",
-      "thumbnail": "https://images.aeonmedia.co/images/993b7f3b-4680-4e25-8962-af6550f3c5f9/paper-trail-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
-      "extractionStatus": "excerpt-only",
-      "digest": {
-        "brief": "The latest work from the celebrated US animator Don Hertzfeldt, the acclaimed short Paper Trail traces a lifetime via marks made on pieces of paper. From a toddler’s inscrutable scribbles that begin to form primordial shapes to the love letters of adolescence and the office paperwork of adulthood, Hertzfeldt builds an immersive, poignant and intimate portrait of a life without a single spoken word.",
-        "keywords": [
-          "Paper",
-          "Trail"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
       ],
       "contentHtml": null
     },
