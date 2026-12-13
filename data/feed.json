@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T09:50:38.939Z",
+  "updated": "2026-12-13T04:46:00.256Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,20 +472,388 @@
   "public": true,
   "items": [
     {
+      "id": "1221b6ac4231",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "excerpt": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. Posts from this topic will be added to your daily email digest and your homepage feed.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "publishedAt": "2026-12-12T19:13:02.000Z",
+      "firstSeen": "2026-12-13T04:43:40.185Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. While some of the more advanced models seemed able to quickly identify the distractions and move past them, overall the games reduced the number of objectives achieved by the agents by 21 percent and more than doubled the time needed to complete those objectives.",
+        "keywords": [
+          "games",
+          "cyberattacks",
+          "Security",
+          "agents"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "7ac86432cd77",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "5 Uncommon Gifts to Bring Unabashed Delight",
+      "excerpt": "Last night I sat on the floor with my two-year-old goddaughter for an hour, rolling a jar of face cream back and forth, back and forth, as she signed for one more time and one more time and more time. The activity had no purpose.",
+      "url": "https://www.themarginalian.org/2026/12/12/uncommon-gifts/",
+      "publishedAt": "2026-12-12T18:59:31.000Z",
+      "firstSeen": "2026-12-13T04:45:25.594Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2024/11/EulersDisk.jpg?resize=680%2C325&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "Bendik realized that if he toyed with a few variables — the smoothness of the surface, the mass of the spinning disk, the width of its edge — he could magnify the delight and make the science border on magic. Coupled with resistance from the air — the same air drag central to the physics of how birds fly — it eventually causes the whirring disk to sigh to a sudden stop: the sound of the singularity.",
+        "keywords": [
+          "delight",
+          "disk",
+          "spinning"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "5b9300184c5d",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+      "excerpt": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches.",
+      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "publishedAt": "2026-12-12T18:00:00.000Z",
+      "firstSeen": "2026-12-13T04:42:40.186Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/glossyRAWshowcase.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. Of the options below, I recommend amFilm’s three-pack of glossy screen protectors.",
+        "keywords": [
+          "screen protectors",
+          "Switch",
+          "glossy"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "07f63662df94",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "The Six Steps to Cosmic Consciousness: A Pioneering Theory of Transcendence by the 19th-Century Psychiatrist and Adventurer Maurice Bucke",
+      "excerpt": "We are not \"patches of life scattered through an infinite sea of non-living substance\" but \"specks of relative death in an infinite ocean of life.\"",
+      "url": "https://www.themarginalian.org/2026/12/12/cosmic-consciousness-maurice-bucke/",
+      "publishedAt": "2026-12-12T17:55:13.000Z",
+      "firstSeen": "2026-12-13T04:44:25.594Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2019/04/bucke_cosmicconsciousness.jpg?fit=320%2C472&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "A year earlier, the Canadian psychiatrist and adventurer Maurice Bucke (March 18, 1837–February 19, 1902) published a stunning personal account and psychological study of a dazzling form of consciousness that lies just on the other side of that filmiest of screens, accessible to all. “The instantaneousness of the illumination,” Bucke writes, “is one of its most striking features.",
+        "keywords": [
+          "Bucke writes",
+          "consciousness",
+          "illumination",
+          "study"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "be3cd8a1227f",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "excerpt": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities.",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "publishedAt": "2026-12-12T17:24:57.000Z",
+      "firstSeen": "2026-12-13T04:41:40.187Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. 002 milliliters of water, a drop the size of a sesame seed. “This study doesn’t show our total footprint, or how any particular data center affects a community’s water supply or grid.”",
+        "keywords": [
+          "data centers",
+          "environmental impact",
+          "water",
+          "sesame seed"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "b23c4543da30",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Ledger tells Taproot users to move funds",
+      "excerpt": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable.",
+      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "publishedAt": "2026-12-12T17:20:14.000Z",
+      "firstSeen": "2026-12-13T04:40:40.187Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK428_CRYPTO_3_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "A flaw in older versions of Ledger’s Bitcoin app left Taproot users exposed. Galaxy Research identified the flaw and estimated that around 1,200 BTC was potentially left vulnerable. Galaxy said that it had identified 22 Taproot addresses that had been emptied in early December that fit the profile of the flaw.",
+        "keywords": [
+          "Taproot users",
+          "Bitcoin app",
+          "older versions",
+          "Ledger"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "94aa63593550",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Boys Noize on his tech obsessions and investing in yourself",
+      "excerpt": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion.",
+      "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+      "publishedAt": "2026-12-12T16:00:00.000Z",
+      "firstSeen": "2026-12-13T04:39:40.187Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Boys-Noize-pls-cr-Ian-Buosi.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. My friend Dave Sitek gave it to me and it’s just the best thing in my studio because I need it all the time for my modular system, for racks, for everything.",
+        "keywords": [
+          "Nine Inch",
+          "Noize",
+          "Alex",
+          "Boys"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "82c32f63a513",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "what if we designed transportation around the journey, not the destination?",
+      "excerpt": "night trains, bicycle bridges and long-distance cycling routes suggest a different approach to mobility, one that considers the experience of moving through the world as important as reaching a destination.",
+      "url": "https://www.designboom.com/design/transportation-design-journey-destination-trains-airplanes/",
+      "publishedAt": "2026-12-12T15:15:22.000Z",
+      "firstSeen": "2026-12-13T04:44:47.187Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/transportation-design-journey-not-destination-designboom-700-500x400-22b08q85r516.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product",
+        "HMI / Mobility"
+      ],
+      "digest": {
+        "brief": "For more than a century, transportation has focused on one main goal, getting people from one place to another as quickly as possible. Across Europe, night trains are returning, cities are investing in cycling infrastructure, and long-distance bicycle routes are creating new ways to explore different regions.",
+        "keywords": [
+          "cycling infrastructure",
+          "transportation",
+          "cities",
+          "routes"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "95b05a0442b9",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Why the SpaceX-Tesla merger fell apart",
+      "excerpt": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the proposed merger between SpaceX and Tesla, which was abruptly called off just as people thought a deal […].",
+      "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+      "publishedAt": "2026-12-12T15:00:00.000Z",
+      "firstSeen": "2026-12-13T04:38:40.187Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268913_Tesla_Reporter_Sean_OKane_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry",
+        "HMI / Mobility"
+      ],
+      "digest": {
+        "brief": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. The car business that used to fund everything is struggling, and Tesla is basically eating itself from the inside out to build robotaxis and Optimus robots, all while trying to figure out how to pay for some very expensive AI ambitions.",
+        "keywords": [
+          "car business",
+          "reporter Sean",
+          "Wall Street",
+          "build robotaxis"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "b489da9f9aa8",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Teenage Engineering’s KO-Amp is almost a knockout",
+      "excerpt": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be.",
+      "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+      "publishedAt": "2026-12-12T14:00:00.000Z",
+      "firstSeen": "2026-12-13T04:37:40.187Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSCF1479.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Product",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The KO-Amp 35 is your typical Teenage Engineering product. The smartest thing TE did, though, was avoid pitching the KO-Amp purely as a guitar amp. The $399 KO-Amp (EP-35) is, as you might have guessed from the name, a 35-watt amp.",
+        "keywords": [
+          "Teenage Engineering",
+          "KO-Amp",
+          "Amp",
+          "guitar"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "4429d9be47df",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Time to get back into Fortnite",
+      "excerpt": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.)",
+      "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+      "publishedAt": "2026-12-12T13:00:00.000Z",
+      "firstSeen": "2026-12-13T04:36:40.187Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-155.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Next week we’re going to blow out the last Installer of the year with the stuff we loved watching, reading, listening to, playing, hacking, and everything else. The subscription setup here is very confusing, but here’s the rub: If you pay for Audiobooks Plus, which is already a pretty good deal for audiobooks, you also now get access to a big library of books for unlimited listening.",
+        "keywords": [
+          "everything else",
+          "stuff",
+          "week",
+          "Installer"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "c4d283eb6713",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "excerpt": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "publishedAt": "2026-12-12T12:00:00.000Z",
+      "firstSeen": "2026-12-13T04:35:40.187Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=0,0,92.466247558594,94.906056078174",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "A few weeks back, 23-year-old Sujal Jaiswar began posting a series of AI-generated videos inspired by DC Comics’ Batman. Rather than focusing on Bruce Wayne gallivanting across Gotham City in his Batmobile, Jaiswar’s Desi Batman series centers a masked, Indian man protecting his rural village while riding on the back of a massive bull.",
+        "keywords": [
+          "Desi Batman",
+          "Jaiswar",
+          "series",
+          "inspired"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "5441b1599995",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Six Bluetooth speakers aimed at design lovers",
+      "excerpt": "Bluetooth and WiFi-enabled speakers have become ubiquitous in modern homes, but not all are created equal. Here, we round up six that really earn their place on the shelf.",
+      "url": "https://www.dezeen.com/2026/12/12/bluetooth-speakers-designer-roundup/",
+      "publishedAt": "2026-12-12T10:00:00.000Z",
+      "firstSeen": "2026-12-13T04:44:44.315Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/bluetooth-speakers-sq-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Bluetooth and WiFi-enabled speakers have become ubiquitous in modern homes, but not all are created equal. IKEA began selling speakers in 2018, but recently launched its first one that masquerades as a decorative sculpture. For the Beosound Balance, Benjamin Hubert's studio Layer decided to move away from the single-volume form of most speakers.",
+        "keywords": [
+          "speakers",
+          "Bluetooth"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "1baea762b488",
       "sourceId": "core77",
       "sourceName": "Core77",
       "feedUrl": "http://feeds.feedburner.com/core77/blog",
       "mode": "pulse",
       "title": "Core77 Weekly Roundup (12-7-26 to 12-11-26)",
-      "excerpt": "Here's what we looked at this week: D. Established in 2009, studioFAR is a softgoods design firm based in the Mission district of San Franc...",
+      "excerpt": "Here's what we looked at this week: D. We are a multidisciplinary product innovation and development firm that brings bold ideas to market....",
       "url": "https://www.core77.com/posts/146308/Core77-Weekly-Roundup-12-7-26-to-12-11-26",
       "publishedAt": null,
       "firstSeen": "2026-12-12T09:48:22.875Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1865580_lead_400_146308_.jpg",
       "extractionStatus": "no-digest",
       "tags": [
-        "Product"
+        "Product",
+        "Tech Industry"
       ],
       "contentHtml": null
     },
@@ -502,15 +870,97 @@
       "firstSeen": "2026-12-12T09:47:22.875Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866246_lead_400_146385_.jpeg",
       "extractionStatus": "full",
-      "tags": [
-        "HMI / Mobility",
-        "Product"
-      ],
       "digest": {
         "brief": "Three years ago, Jeff Rice received terrible news: His nephew, Matt, had been paralyzed in a motorcycle accident. Spending time with his nephew following the accident, Rice observed that modern wheelchairs have not kept pace with recent strides in the mobility products space. \"Look at the incredible mobility products available today: Cars, motorcycles, scooters, e-bikes and even motorized skateboards,\" writes Rice.",
         "keywords": [
           "mobility products",
           "Rice"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "HMI / Mobility",
+        "Product"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "a6dc7c3edb48",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "17-meter-tall LED neon diving tower by atelier haute cuisine rises on amsterdam’s amstel river",
+      "excerpt": "the leap is a 17-meter-tall illuminated diving tower on the amstel river that captures the moment of hesitation before jumping. The post 17-meter-tall LED neon diving tower by atelier haute cuisine rises on amsterdam’s amstel river appeared first on designboom | architecture & design magazine .",
+      "url": "https://www.designboom.com/art/17-meter-tall-led-neon-diving-tower-atelier-haute-cuisine-amsterdam-amstel-river-leap/",
+      "publishedAt": "2026-12-12T08:45:58.000Z",
+      "firstSeen": "2026-12-13T04:43:47.188Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/17-meter-tall-LED-neon-diving-tower-atelier-haute-cuisine-amsterdam-river-leap-designboom-700-500x400-22b08q85r751.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Created by Atelier Haute Cuisine for the 15th edition of the Amsterdam Light Festival, The Leap is a 17-meter-tall illuminated sculpture installed on the landing stage in front of the H’ART Museum along the Amstel River. Conceived by designers Bernd Tyskens and Benny Conings from a study of historic diving towers, the installation uses 380 meters of LED neon to outline an open-frame tower against the night sky.",
+        "keywords": [
+          "Atelier Haute",
+          "Amstel River",
+          "LED neon",
+          "Cuisine"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "f697bc98a2b7",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "The Science of Immortality and the Fundamental Law of Finding Meaning in Our Mortal Lives",
+      "excerpt": "We are proteins lit up with purpose that live suspended between the improbable and the inconsequential — here we are, the wildest bet that won against the cosmic odds of otherwise, perishable miracles of chemistry and chance only here for a little while: We live and die and the universe goes on.",
+      "url": "https://www.themarginalian.org/2026/12/11/alan-lightman-preparing-for-nothingness-immortality/",
+      "publishedAt": "2026-12-12T03:14:28.000Z",
+      "firstSeen": "2026-12-13T04:43:25.595Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/nothingness_lightman.jpg?fit=320%2C467&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "Moment by moment, if we’re paying attention, we create meaning, we experience meaning. If I could label each of my atoms at this moment, imprint each with my name and date of birth, someone could follow them for the next thousand years as they floated in air, mixed with the soil, became parts of particular plants and trees, dissolved in the ocean and then floated again to the air.",
+        "keywords": [
+          "meaning",
+          "atoms",
+          "Moment",
+          "particular"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "071061175f62",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "Darwin on the Power of Delight",
+      "excerpt": "\"No one can stand in these solitudes unmoved, and not feel that there is more in man than the mere breath of his body.\" Every month, I spend hundreds of hours and thousands of dollars keeping The Marginalian going.",
+      "url": "https://www.themarginalian.org/2026/12/11/darwin-chaos-of-delight/",
+      "publishedAt": "2026-12-12T02:57:13.000Z",
+      "firstSeen": "2026-12-13T04:42:25.595Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2022/08/darwin_anaturalistsvoyage.jpg?fit=320%2C537&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "Rachel Carson knew this when she beheld the meaning of life in the rising tide and Emily Dickinson knew this when she saw the web of life in a single flower. Among the scenes which are deeply impressed on my mind, none exceed in sublimity the primeval forests undefaced by the hand of man; whether those of Brazil, where the powers of Life are predominant, or those of Tierra del Fuego, where Death and Decay prevail.",
+        "keywords": [
+          "man",
+          "life"
         ],
         "by": "extract"
       },
@@ -529,9 +979,6 @@
       "firstSeen": "2026-12-12T09:49:28.057Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/architectural-ornament-wooden-unsecretary-desk-historic-latvian-homes-Andrejs-Sosenko-designboom-700-500x400-22b08q85r534.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Developed by University of Gothenburg furniture design student Andrejs Sosenko, the Unsecretary desk reexamines the role of architectural ornamentation in contemporary wooden furniture. Fabricated primarily from locally sourced timber inside the University of Gothenburg workshops, the Unsecretary desk embeds references to Latvia’s threatened vernacular architecture into its structure and detailing.",
         "keywords": [
@@ -539,6 +986,37 @@
           "Andrejs Sosenko",
           "architectural",
           "wooden"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Product"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "9a7938eddd1b",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "Kierkegaard on Boredom, Why Clickbait Fails to Answer the Soul’s Cry, and the Only True Cure for Existential Emptiness",
+      "excerpt": "\"The more a person limits himself, the more resourceful he becomes.\" Every month, I spend hundreds of hours and thousands of dollars keeping The Marginalian going.",
+      "url": "https://www.themarginalian.org/2026/12/11/kierkegaard-boredom-idleness-either-or/",
+      "publishedAt": "2026-12-12T00:17:22.000Z",
+      "firstSeen": "2026-12-13T04:41:25.595Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2014/04/kierkegaard_eitheror.jpg?w=680&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "Boredom has a long cultural history and an adaptive function in human life — it serves a vital creative purpose and protects us by helping us tolerate open-endedness; in childhood, it becomes the wellspring of imaginative play. In this conception, boredom becomes indeed an emptiness of meaning rather than a lack of diversion.",
+        "keywords": [
+          "Boredom",
+          "emptiness",
+          "diversion",
+          "becomes"
         ],
         "by": "extract"
       },
@@ -557,10 +1035,6 @@
       "firstSeen": "2026-12-12T09:48:20.318Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Now Google’s SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. Verify AI checks image pixels for generative AI characteristics and checks for C2PA metadata, including “cryptographic digital signatures, certified signing entity, model name, and recorded edit history.”",
         "keywords": [
@@ -571,6 +1045,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -586,9 +1064,6 @@
       "firstSeen": "2026-12-12T09:48:28.057Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/baobab-ism-agence-darchitecture-bechu-associes-senegal-designboom-700-500x400-22b08q85r748.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "A bright red-orange structure rises above the streets of Dakar, Senegal, where architecture studio Bechu & Associés has completed the Baobab campus for the Institut Supérieur de Management (ISM). Wrapped in a porous skin of terracotta, the nine-level building is conceived as a vertical village with a network of outdoor social spaces suspended above the city.",
         "keywords": [
@@ -599,61 +1074,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "4eba47cd0864",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
-      "excerpt": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD Express cards are significantly faster.",
-      "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
-      "publishedAt": "2026-12-11T21:30:00.000Z",
-      "firstSeen": "2026-12-12T09:47:20.320Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/microsdexpress.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
-        "Tech Industry"
+        "Product"
       ],
-      "digest": {
-        "brief": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. 4x increase in transfer speeds over regular microSD cards. If you want a microSD Express card, you have many options to choose from, all of which offer the same speed and performance.",
-        "keywords": [
-          "microSD Express",
-          "Switch",
-          "card",
-          "games"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "2df6e0fdd6d4",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Matic is making a robot with arms",
-      "excerpt": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\"",
-      "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
-      "publishedAt": "2026-12-11T20:46:00.000Z",
-      "firstSeen": "2026-12-12T09:46:20.320Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\" Codenamed Droid, a full reveal, along with a new name, is promised in spring 2027.",
-        "keywords": [
-          "robot",
-          "Matic",
-          "making"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -669,9 +1092,6 @@
       "firstSeen": "2026-12-12T09:49:25.160Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/reefline-miami-art-week-2026_dezeen_2364_sq-1-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Miami's underwater sculpture park Reefline has showcased marine-grade concrete pouring for its next underwater installation, a giant whale heart, as the project begins to show signs of life. Dezeen dived with the team to find out more during Miami art week. As part of the project, Reefline also grows a handful of \"baby\" corals at Miami Native Coral Lab.",
         "keywords": [
@@ -682,89 +1102,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "89d2a35976f4",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The Verge’s 2026 holiday gift guide",
-      "excerpt": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though.",
-      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "publishedAt": "2026-12-11T20:00:00.000Z",
-      "firstSeen": "2026-12-12T09:45:20.320Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
-        "Tech Industry"
+        "Product"
       ],
-      "digest": {
-        "brief": "Existentialism aside, the Cricut StickerPix offers a new way to play with photos, providing you with everything you need to turn any picture into a pro-quality print or sticker. The cordless, adjustable iron makes the perfect gift for your favorite DIYer, especially since it features customizable presets for virtually any job.",
-        "keywords": [
-          "perfect gift",
-          "offers",
-          "pro",
-          "everything"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "e764a43777df",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Resident Evil Requiem is half off for the first time for a few more hours",
-      "excerpt": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.",
-      "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
-      "publishedAt": "2026-12-11T20:00:00.000Z",
-      "firstSeen": "2026-12-12T09:44:20.320Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/RE9_SS_02.png?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Requiem has an interesting dual protagonist structure that makes it different from previous mainline Resident Evil games, and their respective sections vary up the gameplay and camera perspective, too.",
-        "keywords": [
-          "Resident Evil",
-          "Requiem"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "c47ddd36405c",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
-      "excerpt": "Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was \"substantial doubt\" it could continue.",
-      "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
-      "publishedAt": "2026-12-11T19:55:45.000Z",
-      "firstSeen": "2026-12-12T09:43:20.321Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/13411783/50056_115th_BC2_181485.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "HMI / Mobility",
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was “substantial doubt” it could continue. The filing also says Harley-Davidson is committing $10 million “to provide certain warranty, recall and repair services for LiveWire electric motorcycles previously sold to customers.”",
-        "keywords": [
-          "LiveWire",
-          "Harley-Davidson",
-          "Electric",
-          "million"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -780,9 +1120,6 @@
       "firstSeen": "2026-12-12T09:47:28.057Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/laura-ortin-arquitectura-murcia-spain-casa-vereda-catalan-brick-vaults-cork-aluminum-designboom-700-500x400-22b08q85r533.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Located in the agricultural landscape of Murcia, Spain, Casa Vereda (Vereda House) by L’AURA ORTÍN Arquitectura integrates traditional construction methods, handcrafted materials, and passive bioclimatic strategies to merge with its rural surroundings. The facade and curved roof are coated in sprayed cork with a calibrated grain size to improve thermal and hygrothermal insulation across the exterior shell.",
         "keywords": [
@@ -793,62 +1130,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "f929f8dd4b7c",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Amazon’s newest Kindles just received their first big discount",
-      "excerpt": "Multiple versions of Amazon’s newest Kindle, which launched in October, are $30 off right now. The standard Kindle, with 16GB of storage and lockscreen ads, is down to an all-time low of $119.99 at Amazon and Best Buy.",
-      "url": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
-      "publishedAt": "2026-12-11T19:05:53.000Z",
-      "firstSeen": "2026-12-12T09:42:20.321Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0094.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
-        "Tech Industry"
+        "Product"
       ],
-      "digest": {
-        "brief": "Multiple versions of Amazon’s newest Kindle, which launched in October, are $30 off right now. The standard Kindle, with 16GB of storage and lockscreen ads, is down to an all-time low of $119. We prefer the latter, especially at the lower price point, but if you want to splurge, you can also grab the latest Kindle Paperwhite for $30 off at Amazon, Target, and Best Buy, bringing the starting price down to $169.",
-        "keywords": [
-          "Kindle Paperwhite",
-          "Amazon",
-          "newest"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "b981da76d36a",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "excerpt": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "publishedAt": "2026-12-11T19:00:00.000Z",
-      "firstSeen": "2026-12-12T09:41:20.321Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. In a video shared by OpenAI, the company shows how GPT-6. The model’s improvements in performance and efficiency extend across coding, 3D modeling, and engineering, as well, with OpenAI saying GPT-6.",
-        "keywords": [
-          "Astra",
-          "OpenAI",
-          "GPT-6",
-          "video"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -864,10 +1148,6 @@
       "firstSeen": "2026-12-12T09:50:14.094Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?w=840",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "In what’s known as a light factory, people stay in the loop and review the work, which slows everything down and doesn’t hold up at agent volume. Most of those teams will end up building what I call a “dim” factory: people are involved at the key stages, where they can make a difference, and quality is engineered into everything else.",
         "keywords": [
@@ -878,62 +1158,10 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "cb2696ac5fa0",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "This is Microsoft’s new Windows 11 wallpaper",
-      "excerpt": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted.",
-      "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
-      "publishedAt": "2026-12-11T18:10:38.000Z",
-      "firstSeen": "2026-12-12T09:40:20.321Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/windows11prowallpaper.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
+        "AI",
         "Tech Industry"
       ],
-      "digest": {
-        "brief": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows 11 wallpapers, with a series of designs replacing Bloom, the current default. Each direction would feel connected to Windows without asking every device to look the same.”",
-        "keywords": [
-          "Windows",
-          "wallpaper",
-          "Microsoft",
-          "Bloom"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "dadb383070af",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
-      "excerpt": "Over the past two days the Logitech Harmony subreddit has filled with reports from users suddenly finding their universal remotes functioning slowly, or not at all, including smart home integrations through Alexa and Google Home that no longer work.",
-      "url": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
-      "publishedAt": "2026-12-11T18:09:24.000Z",
-      "firstSeen": "2026-12-12T09:39:20.321Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/4119046/logitech-harmony-elite-9741.0.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "Over the past two days the Logitech Harmony subreddit has filled with reports from users suddenly finding their universal remotes functioning slowly, or not at all, including smart home integrations through Alexa and Google Home that no longer work. The problem appears to be issues with servers that Logitech’s Harmony Hub relies on.",
-        "keywords": [
-          "Logitech Harmony",
-          "smart home",
-          "remotes",
-          "integrations"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -949,10 +1177,6 @@
       "firstSeen": "2026-12-12T09:49:23.993Z",
       "thumbnail": "https://media.nngroup.com/media/articles/opengraph_images/Ai-for-UX_Social.png",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "UX"
-      ],
       "digest": {
         "brief": "An essential element in getting full value from AI is to include a heavy dose of human judgment in the workflow for three reasons. Picking the winner from a bunch of ideas requires judgment and knowledge. The primary way you interact with AI tools like ChatGPT and Midjourney is through prompts — written questions or commands that help the tool understand what you want.",
         "keywords": [
@@ -963,6 +1187,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -978,9 +1206,6 @@
       "firstSeen": "2026-12-12T09:48:23.993Z",
       "thumbnail": "https://media.nngroup.com/media/articles/opengraph_images/Glossaries_2026_sfPaCy6.png",
       "extractionStatus": "excerpt-only",
-      "tags": [
-        "UX"
-      ],
       "digest": {
         "brief": "Study guides and glossaries are meant to help readers get acquainted with a particular area of UX: The study guide is a content format that collects our articles and videos about a certain topic, while the glossary includes definitions for vocabulary terms specific to an area. For last year’s list, see Top 10 UX Study Guides and Glossaries: 2025 Edition.",
         "keywords": [
@@ -991,6 +1216,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -1006,10 +1234,6 @@
       "firstSeen": "2026-12-12T09:50:29.603Z",
       "thumbnail": "https://assets.claude.com/82dd60222408c011206142a9cde8015608e4407e.png?w=2400&h=1260&fit=crop",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "AI is proving to be an accelerant for attackers and defenders alike. Defenders are currently finding vulnerabilities faster than they can verify, prioritize, and fix them. Security professionals can apply for fewer blocks and increased access to our most cyber-capable models, and we’re working with partners to safely ship protections and products powered by Claude Mythos.",
         "keywords": [
@@ -1020,6 +1244,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -1535,9 +1763,6 @@
       "firstSeen": "2026-12-12T09:50:05.309Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2022/04/irismurdoch_theseathesea.jpg?fit=320%2C496&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "In literature, when a storyline involves victim and a persecutor, we call it a drama. In life, most acts of aggression or complaint (which are two sides of the same coin: the emotional currency of existential malcontentment), most tantrums thrown by otherwise reasonable adults, most blamethirsty fingers pointed at some impartial reality, involve the self-victimization of drama.",
         "keywords": [
@@ -1547,6 +1772,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -1686,62 +1914,6 @@
       "tags": [
         "Tech Industry",
         "HMI / Mobility",
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "498483a981b9",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "inside the guggenheim abu dhabi, created by late architect frank gehry",
-      "excerpt": "this cultural landmark in the UAE brings together ten sculptural cones, expansive galleries, and icons of contemporary art. The post inside the guggenheim abu dhabi, created by late architect frank gehry appeared first on designboom | architecture & design magazine .",
-      "url": "https://www.designboom.com/architecture/inside-the-guggenheim-abu-dhabi-created-by-late-architect-frank-gehry/",
-      "publishedAt": "2026-12-10T21:30:37.000Z",
-      "firstSeen": "2026-12-10T23:12:14.778Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/guggenheim-abu-dhabi-designboom-700-01-500x400-22b08q85r111.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "On December 11, 2026, the fourth Guggenheim museum opens on Saadiyat Island, bordering the shores of Abu Dhabi in the United Arab Emirates. In reflecting on the building, Meaghan Lloyd, a partner at Gehry Partners who was present at the opening of the institution, said the late architect ‘conceived of [the Guggenheim Abu Dhabi] as a living artwork.’",
-        "keywords": [
-          "Abu Dhabi",
-          "Gehry Partners",
-          "late architect",
-          "Guggenheim"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "152783a2f803",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "modular 3D printed bones and organs connect via spherical joints in shifting participatory sculpture",
-      "excerpt": "paris-based artist ottone radavi develops rebone organism’os, a modular construction system that allows exhibition visitors to assemble and dismantle anatomical fragments into shifting sculptures.",
-      "url": "https://www.designboom.com/art/modular-3d-printed-bones-organs-spherical-joints-shifting-participatory-sculpture-ottone-radavi-rebone-organismos/",
-      "publishedAt": "2026-12-10T19:10:54.000Z",
-      "firstSeen": "2026-12-10T23:11:14.778Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/modular-3d-printed-bones-organs-shifting-sculpture-ottone-radavi-rebone-organismos-designboom-700-500x400-22b08q85r477.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Developed by Paris-based artist Ottone Radavi, Rebone Organism’os is an ongoing participatory sculpture and modular construction system built from digitally sculpted bones, organs, and mutated anatomical fragments. The post modular 3D printed bones and organs connect via spherical joints in shifting participatory sculpture appeared first on designboom | architecture & design magazine.",
-        "keywords": [
-          "participatory sculpture",
-          "bones",
-          "organs",
-          "spherical"
-        ],
-        "by": "extract"
-      },
-      "tags": [
         "Product"
       ],
       "contentHtml": null
@@ -3006,34 +3178,6 @@
       "contentHtml": null
     },
     {
-      "id": "cf847e54ec91",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Stone surfaces and products among Antolini's designs on Dezeen Showroom",
-      "excerpt": "Stone surfaces and audio products can be found in the catalogue of Italian brand Antolini. Read on for a more detailed look into five pieces it has published on our Showroom section in 2026.",
-      "url": "https://www.dezeen.com/2026/12/08/antolini-stone-surfaces-speakers-products-dezeen-showroom/",
-      "publishedAt": "2026-12-08T14:00:00.000Z",
-      "firstSeen": "2026-12-08T18:51:21.834Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/04/beosound-haven-speaker-bang-and-olufsen-antolini_dezeen_2364_col_0-1-411x411.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Stone surfaces and audio products can be found in the catalogue of Italian brand Antolini. Danish high-end audio brand Bang and Olufsen worked with Antolini on the Beosound Haven speaker, which debuted at Milan design week earlier this year as part of a garden-inspired installation. The post Stone surfaces and products among Antolini's designs on Dezeen Showroom appeared first on Dezeen.",
-        "keywords": [
-          "Stone surfaces",
-          "Antolini",
-          "products",
-          "among"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "105e2c2c6267",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3402,63 +3546,6 @@
       "contentHtml": null
     },
     {
-      "id": "17a1ea30e4c4",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "Consciousness Calling: How the Telephone Changed the Modern Mind and Rewired the Nervous System of the Social Organism",
-      "excerpt": "Every great book is a kaleidoscope through which the author shines the spotlight of their subject to reveal the spectrum of what it means to be human.",
-      "url": "https://www.themarginalian.org/2026/12/06/telephone-james-gleick/",
-      "publishedAt": "2026-12-06T21:35:29.000Z",
-      "firstSeen": "2026-12-08T02:23:30.263Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/telephone_gleick.jpg?fit=320%2C464&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The Telephone: A New History (public library) by James Gleick is one such book — the story of the technology that, long before the computer it made possible, changed the übermind of the world and human consciousness itself. The paradox of the telephone was its plainness, its tendency to hide in the background while changing everything around it.",
-        "keywords": [
-          "Telephone",
-          "story",
-          "everything",
-          "History"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "5bf593e767dd",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "How to Be Kinder: Two Thousand Years of Wisdom, from Marcus Aurelius to Einstein",
-      "excerpt": "From Marcus Aurelius to Einstein, poets and philosophers on the deepest wellspring of our humanity. Every month, I spend hundreds of hours and thousands of dollars keeping The Marginalian going.",
-      "url": "https://www.themarginalian.org/2026/12/04/kindness/",
-      "publishedAt": "2026-12-05T03:16:32.000Z",
-      "firstSeen": "2026-12-05T20:45:42.773Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2008/10/treebrain.jpg?w=680&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "“Practice kindness all day to everybody and you will realize you’re already in heaven now,” Jack Kerouac wrote in a beautiful 1957 letter to his first wife turned lifelong friend. For each day of the year, Tolstoy had selected several quotes by great thinkers around a particular theme, then contributed his own thoughts on the subject, with kindness as the pillar of the book’s moral sensibility.",
-        "keywords": [
-          "kindness",
-          "everybody",
-          "Tolstoy",
-          "book"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "24ab2e786b40",
       "sourceId": "nngroup",
       "sourceName": "NN/g",
@@ -3687,34 +3774,6 @@
       "contentHtml": null
     },
     {
-      "id": "dfdc0e1cf7bb",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "What It’s Like to Be an Owl",
-      "excerpt": "“We need another and a wiser and perhaps a more mystical concept of animals,” the great nature writer Henry Beston wrote in his lovely century-old meditation on otherness and the web of life.",
-      "url": "https://www.themarginalian.org/2026/12/03/owls-auditory-map/",
-      "publishedAt": "2026-12-03T14:51:42.000Z",
-      "firstSeen": "2026-12-04T21:03:32.536Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2023/12/whatanowlknows_ackerman.jpg?fit=320%2C486&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Observing the neural response, they discovered something never before seen in nature — particular auditory neurons in the owl’s brain were responding only when a sound was coming from a particular direction: geolocation not by satellite but by sound, doing overground what cetaceans do underwater. The resulting auditory map allows owls to “see” the world in two dimensions with their ears.",
-        "keywords": [
-          "allows owls",
-          "sound",
-          "brain",
-          "auditory"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "31294d3d1345",
       "sourceId": "noema",
       "sourceName": "Noema",
@@ -3879,31 +3938,6 @@
       },
       "tags": [
         "AI"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "5f7d3113b7c9",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "So You Want to Change Your Life",
-      "excerpt": "SO YOU WANT TO CHANGE YOUR LIFE by Maria Popova Yes, you could put a continent between you and all you have ever been or done and part it to become an ocean.",
-      "url": "https://www.themarginalian.org/2026/12/02/so-you-want-to-change-your-life/",
-      "publishedAt": "2026-12-02T20:54:18.000Z",
-      "firstSeen": "2026-12-04T08:06:16.095Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/mountains_mariapopova_0.jpg?resize=680%2C613&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "For seventeen years, I have been spending hundreds of hours and thousands of dollars each month composing The Marginalian (which bore the outgrown name Brain Pickings for its first fifteen years). If this labor makes your own life more livable in any way, please consider lending a helping hand with a donation.",
-        "keywords": [
-          "life"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
       ],
       "contentHtml": null
     },
@@ -4124,33 +4158,6 @@
       },
       "tags": [
         "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "1ab32e4dffc3",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "The Art of Solitude: Buddhist Scholar and Teacher Stephen Batchelor on Contemplative Practice and Creativity",
-      "excerpt": "\"Here lies the paradox of solitude. Look long and hard enough at yourself in isolation and suddenly you will see the rest of humanity staring back.\"",
-      "url": "https://www.themarginalian.org/2026/12/01/the-art-of-solitude-stephen-batchelor/",
-      "publishedAt": "2026-12-02T04:11:30.000Z",
-      "firstSeen": "2026-12-03T07:56:25.933Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2021/10/theartofsolitude_batchelor.jpg?fit=320%2C496&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "“Give me solitude,” Whitman demanded in his ode to the eternal tension between city and soul, “give me again O Nature your primal sanities!” Solitude, so conceived, is not merely the state of being alone but the art of becoming fully ourselves — an art acquired, like every art, by apprenticeship and painstaking devotion to dwelling in the often lonesome inner light of our singular and sovereign being.",
-        "keywords": [
-          "solitude",
-          "art",
-          "alone"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
       ],
       "contentHtml": null
     },
@@ -4754,35 +4761,6 @@
         "Tech Industry",
         "AI",
         "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "50abf9b68cc0",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/technology/feed/",
-      "mode": "inspiration",
-      "title": "Sony revives classic Walkman headphones as MDR-3R",
-      "excerpt": "Japanese electronics company Sony has leaned into 1980s nostalgia with its remake of the original Walkman headphones, complete with colourful, interchangeable foam pads.",
-      "url": "https://www.dezeen.com/2026/11/09/sony-walkman-headphones-mdr-3r/",
-      "publishedAt": "2026-11-09T10:45:00.000Z",
-      "firstSeen": "2026-11-24T13:07:48.949Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/11/sq-sony-mdr-3r-headphones_dezeen_2364_col_0-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Japanese electronics company Sony has leaned into 1980s nostalgia with its remake of the original Walkman headphones, complete with colourful, interchangeable foam pads. The MDR-3R, with its slim headband and sliding metal arms, looks almost exactly like the model that debuted with the first portable Walkman cassette player in 1979.",
-        "keywords": [
-          "Walkman headphones",
-          "foam pads",
-          "Sony",
-          "MDR-3R"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product",
-        "Tech Industry"
       ],
       "contentHtml": null
     },
