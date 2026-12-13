@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T04:46:00.256Z",
+  "updated": "2026-12-13T22:01:23.030Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,287 @@
   "public": true,
   "items": [
     {
+      "id": "cb10b0b1be81",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "cars that breathe, bend and change color: the evolution of a living automotive skin",
+      "excerpt": "from BMW's textile GINA to esther mahlangu's color-changing art car, we trace the evolution of the automotive exterior as a living surface.",
+      "url": "https://www.designboom.com/technology/car-breathe-bend-change-color-evolution-living-automotive-skin/",
+      "publishedAt": "2026-12-13T21:35:26.000Z",
+      "firstSeen": "2026-12-13T22:00:12.423Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/car-living-skin-automotive-designboom-700-500x400-22b08q85r310.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry",
+        "HMI / Mobility",
+        "Product"
+      ],
+      "digest": {
+        "brief": "When the BMW GINA Light Visionary Model opens its headlights, the gesture seems almost human. Presented in 2008, the concept roadster wears a silvery fabric skin stretched across a movable skeleton. Fabric stretched across a wooden framework, and specially-designed joints gave the structure enough flexibility to accommodate the movement of the car over uneven roads.",
+        "keywords": [
+          "BMW GINA",
+          "stretched across",
+          "skin",
+          "car"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "708375277e8f",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Justice made more music for GTA VI than the rest of their albums combined",
+      "excerpt": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume.",
+      "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+      "publishedAt": "2026-12-13T19:43:13.000Z",
+      "firstSeen": "2026-12-13T21:59:01.602Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Justice-X-Grand-Theft-Auto-6-art.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk about it. The process of recording the score took about two years, and Justice joked that they recorded more music for the game than they have throughout the rest of their 25-year career.",
+        "keywords": [
+          "biggest hit",
+          "Justice",
+          "career",
+          "score"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "afc9bbeb56b5",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
+      "excerpt": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) […].",
+      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+      "publishedAt": "2026-12-13T15:34:23.000Z",
+      "firstSeen": "2026-12-13T21:58:01.603Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/NS2_NintendoSwitchSportsResort_scrn_17.png?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) from Amazon, Walmart, Best Buy, and Nintendo.",
+        "keywords": [
+          "Switch Sports",
+          "Nintendo",
+          "Resort",
+          "holidays"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "d2e283d4eb74",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "My favorite albums of 2026",
+      "excerpt": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list).",
+      "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
+      "publishedAt": "2026-12-13T15:30:00.000Z",
+      "firstSeen": "2026-12-13T21:57:01.604Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Albums-2026.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Every year I sit down and put together a list of my personal favorite albums. The year was definitely dominated by more electronic-leaning and dancier albums for me. Tracks like “Music”, “Do It”, and “The Peace” are basically the ideal for what meticulously chopped-up and arranged laptop music can be.",
+        "keywords": [
+          "favorite albums",
+          "Music",
+          "list"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "c1fcc616b306",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Sega wants players to vote on what franchise to bring back in 2027",
+      "excerpt": "Alex Kidd? Posts from this topic will be added to your daily email digest and your homepage feed. Posts from this topic will be added to your daily email digest and your homepage feed.",
+      "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
+      "publishedAt": "2026-12-13T15:28:44.000Z",
+      "firstSeen": "2026-12-13T21:56:01.604Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-13-at-10.22.08-AM.png?quality=90&strip=all&crop=0%2C12.806946390384%2C100%2C74.386107219232&w=1200",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "We’re probably not getting a Comix Zone reboot, but Sega is bringing fan-chosen classics “back into the spotlight.” The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites. SEGA Universe brings these games back into the spotlight, leveraging them into new forms of entertainment beyond the realm of gaming.",
+        "keywords": [
+          "Sega Universe",
+          "Comix Zone",
+          "fan-chosen classics",
+          "entertainment beyond"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "63ec124573c0",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "how the guggenheim abu dhabi rises to meet the scale of contemporary art",
+      "excerpt": "as museums grow increasingly cavernous, artists face new questions about scale, reproducibility, and the relationship between art and architecture.",
+      "url": "https://www.designboom.com/art/iguggenheim-abu-dhabi-rises-scale-contemporary-art/",
+      "publishedAt": "2026-12-13T15:15:21.000Z",
+      "firstSeen": "2026-12-13T21:59:12.423Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/guggenheim-scale-designboom-700-01-500x400-22b08q85r287.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "One of the first things that’s evident about the Guggenheim in Abu Dhabi is its massive size. Located on the island of Saadiyat in Abu Dhabi, the museum can be seen from miles away when standing on the blue-water shores that surround the landmass it sits on. In the Guggenheim in Abu Dhabi, behind a white wall that almost completely occludes the structure from view, is Anish Kapoor’s sculpture My Red Homeland (2003).",
+        "keywords": [
+          "Abu Dhabi",
+          "Red Homeland",
+          "Guggenheim",
+          "massive"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "87c00182cc98",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Boox’s Picco takes the tiny e-reader crown",
+      "excerpt": "Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper.",
+      "url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "firstSeen": "2026-12-13T21:55:01.604Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/booxpicco1.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper. 99 the Picco is more expensive than Xteink’s $99 touchscreen X4 Pro, but Boox’s device feels more premium, uses a standard USB-C port for charging, and arrives with software that doesn’t feel deliberately developed to frustrate you.",
+        "keywords": [
+          "Picco",
+          "Boox",
+          "USB-C port",
+          "Xteink"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "027d9323e266",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Why I’m returning the hottest cameras of the year",
+      "excerpt": "Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of tutu-wearing 6-year-olds in a poorly lit auditorium?",
+      "url": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
+      "publishedAt": "2026-12-13T14:00:00.000Z",
+      "firstSeen": "2026-12-13T21:54:01.604Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/dji-osmo-pocket-4-3-insta360-luna-ultra-331A2705-10.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Last weekend, I put 2026’s hottest new cameras to the ultimate test — a kids’ ballet recital. The winner, again and again, wasn’t the Osmo Pocket 4P or the Insta360 Luna Ultra. Lots of content creators love baby steadycams like the Pocket 4P and Luna Ultra because they want a small, light, stabilized camera to fit inside a larger rig and workflow.",
+        "keywords": [
+          "Osmo Pocket",
+          "Luna Ultra",
+          "ballet recital",
+          "baby steadycams"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "a85062ee8b9b",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
+      "excerpt": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster.",
+      "url": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
+      "publishedAt": "2026-12-13T13:00:00.000Z",
+      "firstSeen": "2026-12-13T21:53:01.604Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/dune-3-promo-image.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Once again you have two gigantic films releasing on the exact same day; this time it’s Avengers: Doomsday and Dune: Part Three, which both hit theaters on December 18th. The first film made a relatively modest $400 million at the box office, and the sequel topped that with $714 million, suggesting that interest in the films has grown as audiences have come to understand Villeneuve’s vision.",
+        "keywords": [
+          "box office",
+          "Dune",
+          "Avengers",
+          "vision"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "008b4ef6a8e1",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "160 water-filled terracotta vessels on steel frames passively cool historic doha courtyard",
+      "excerpt": "installed in doha’s historic fereej al asmakh neighborhood for the design doha biennial 2026, cool-ing pots by cruz.atelier forms a passive evaporative cooling pavilion.",
+      "url": "https://www.designboom.com/design/160-water-filled-terracotta-vessels-steel-frames-historic-doha-courtyard-cool-ing-pots-cruz-atelier/",
+      "publishedAt": "2026-12-13T08:45:39.000Z",
+      "firstSeen": "2026-12-13T21:58:12.423Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/doha-biennial-cool-ing-pots-cruz-atelier-passive-evaporative-cooling-pavilion-designboom-700-500x400-22b08q85r388.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Installed in a courtyard in Doha’s historic Fereej Al Asmakh neighborhood for the Public Design Commission of the Design Doha Biennial 2026, Cool-ing Pots by cruz. Drawing from regional vernacular strategies, such as the mashrabiya fitted with a porous water jar, the installation scales up terracotta water vessels into an architectural canopy of 160 unglazed pots suspended on a lightweight steel framework.",
+        "keywords": [
+          "courtyard",
+          "Doha",
+          "steel",
+          "historic"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "1221b6ac4231",
       "sourceId": "verge",
       "sourceName": "The Verge",
@@ -484,10 +765,6 @@
       "firstSeen": "2026-12-13T04:43:40.185Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. While some of the more advanced models seemed able to quickly identify the distractions and move past them, overall the games reduced the number of objectives achieved by the agents by 21 percent and more than doubled the time needed to complete those objectives.",
         "keywords": [
@@ -498,6 +775,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -513,9 +794,6 @@
       "firstSeen": "2026-12-13T04:45:25.594Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2024/11/EulersDisk.jpg?resize=680%2C325&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "Bendik realized that if he toyed with a few variables — the smoothness of the surface, the mass of the spinning disk, the width of its edge — he could magnify the delight and make the science border on magic. Coupled with resistance from the air — the same air drag central to the physics of how birds fly — it eventually causes the whirring disk to sigh to a sudden stop: the sound of the singularity.",
         "keywords": [
@@ -525,6 +803,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -540,9 +821,6 @@
       "firstSeen": "2026-12-13T04:42:40.186Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/glossyRAWshowcase.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. Of the options below, I recommend amFilm’s three-pack of glossy screen protectors.",
         "keywords": [
@@ -552,6 +830,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -567,9 +848,6 @@
       "firstSeen": "2026-12-13T04:44:25.594Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2019/04/bucke_cosmicconsciousness.jpg?fit=320%2C472&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "A year earlier, the Canadian psychiatrist and adventurer Maurice Bucke (March 18, 1837–February 19, 1902) published a stunning personal account and psychological study of a dazzling form of consciousness that lies just on the other side of that filmiest of screens, accessible to all. “The instantaneousness of the illumination,” Bucke writes, “is one of its most striking features.",
         "keywords": [
@@ -580,6 +858,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -595,10 +876,6 @@
       "firstSeen": "2026-12-13T04:41:40.187Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. 002 milliliters of water, a drop the size of a sesame seed. “This study doesn’t show our total footprint, or how any particular data center affects a community’s water supply or grid.”",
         "keywords": [
@@ -609,62 +886,10 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "b23c4543da30",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Ledger tells Taproot users to move funds",
-      "excerpt": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable.",
-      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
-      "publishedAt": "2026-12-12T17:20:14.000Z",
-      "firstSeen": "2026-12-13T04:40:40.187Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK428_CRYPTO_3_D.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
+        "AI",
         "Tech Industry"
       ],
-      "digest": {
-        "brief": "A flaw in older versions of Ledger’s Bitcoin app left Taproot users exposed. Galaxy Research identified the flaw and estimated that around 1,200 BTC was potentially left vulnerable. Galaxy said that it had identified 22 Taproot addresses that had been emptied in early December that fit the profile of the flaw.",
-        "keywords": [
-          "Taproot users",
-          "Bitcoin app",
-          "older versions",
-          "Ledger"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "94aa63593550",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Boys Noize on his tech obsessions and investing in yourself",
-      "excerpt": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion.",
-      "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
-      "publishedAt": "2026-12-12T16:00:00.000Z",
-      "firstSeen": "2026-12-13T04:39:40.187Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Boys-Noize-pls-cr-Ian-Buosi.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. My friend Dave Sitek gave it to me and it’s just the best thing in my studio because I need it all the time for my modular system, for racks, for everything.",
-        "keywords": [
-          "Nine Inch",
-          "Noize",
-          "Alex",
-          "Boys"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -680,10 +905,6 @@
       "firstSeen": "2026-12-13T04:44:47.187Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/transportation-design-journey-not-destination-designboom-700-500x400-22b08q85r516.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "HMI / Mobility"
-      ],
       "digest": {
         "brief": "For more than a century, transportation has focused on one main goal, getting people from one place to another as quickly as possible. Across Europe, night trains are returning, cities are investing in cycling infrastructure, and long-distance bicycle routes are creating new ways to explore different regions.",
         "keywords": [
@@ -694,121 +915,10 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "95b05a0442b9",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Why the SpaceX-Tesla merger fell apart",
-      "excerpt": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the proposed merger between SpaceX and Tesla, which was abruptly called off just as people thought a deal […].",
-      "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
-      "publishedAt": "2026-12-12T15:00:00.000Z",
-      "firstSeen": "2026-12-13T04:38:40.187Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268913_Tesla_Reporter_Sean_OKane_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "HMI / Mobility"
-      ],
-      "digest": {
-        "brief": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. The car business that used to fund everything is struggling, and Tesla is basically eating itself from the inside out to build robotaxis and Optimus robots, all while trying to figure out how to pay for some very expensive AI ambitions.",
-        "keywords": [
-          "car business",
-          "reporter Sean",
-          "Wall Street",
-          "build robotaxis"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "b489da9f9aa8",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Teenage Engineering’s KO-Amp is almost a knockout",
-      "excerpt": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be.",
-      "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
-      "publishedAt": "2026-12-12T14:00:00.000Z",
-      "firstSeen": "2026-12-13T04:37:40.187Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSCF1479.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
         "Product",
-        "Tech Industry"
+        "HMI / Mobility"
       ],
-      "digest": {
-        "brief": "The KO-Amp 35 is your typical Teenage Engineering product. The smartest thing TE did, though, was avoid pitching the KO-Amp purely as a guitar amp. The $399 KO-Amp (EP-35) is, as you might have guessed from the name, a 35-watt amp.",
-        "keywords": [
-          "Teenage Engineering",
-          "KO-Amp",
-          "Amp",
-          "guitar"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "4429d9be47df",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Time to get back into Fortnite",
-      "excerpt": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.)",
-      "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
-      "publishedAt": "2026-12-12T13:00:00.000Z",
-      "firstSeen": "2026-12-13T04:36:40.187Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-155.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "Next week we’re going to blow out the last Installer of the year with the stuff we loved watching, reading, listening to, playing, hacking, and everything else. The subscription setup here is very confusing, but here’s the rub: If you pay for Audiobooks Plus, which is already a pretty good deal for audiobooks, you also now get access to a big library of books for unlimited listening.",
-        "keywords": [
-          "everything else",
-          "stuff",
-          "week",
-          "Installer"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "c4d283eb6713",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "excerpt": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "publishedAt": "2026-12-12T12:00:00.000Z",
-      "firstSeen": "2026-12-13T04:35:40.187Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=0,0,92.466247558594,94.906056078174",
-      "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "A few weeks back, 23-year-old Sujal Jaiswar began posting a series of AI-generated videos inspired by DC Comics’ Batman. Rather than focusing on Bruce Wayne gallivanting across Gotham City in his Batmobile, Jaiswar’s Desi Batman series centers a masked, Indian man protecting his rural village while riding on the back of a massive bull.",
-        "keywords": [
-          "Desi Batman",
-          "Jaiswar",
-          "series",
-          "inspired"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -824,10 +934,6 @@
       "firstSeen": "2026-12-13T04:44:44.315Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/bluetooth-speakers-sq-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Bluetooth and WiFi-enabled speakers have become ubiquitous in modern homes, but not all are created equal. IKEA began selling speakers in 2018, but recently launched its first one that masquerades as a decorative sculpture. For the Beosound Balance, Benjamin Hubert's studio Layer decided to move away from the single-volume form of most speakers.",
         "keywords": [
@@ -836,6 +942,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -845,15 +955,14 @@
       "feedUrl": "http://feeds.feedburner.com/core77/blog",
       "mode": "pulse",
       "title": "Core77 Weekly Roundup (12-7-26 to 12-11-26)",
-      "excerpt": "Here's what we looked at this week: D. We are a multidisciplinary product innovation and development firm that brings bold ideas to market....",
+      "excerpt": "Here's what we looked at this week: D. Y Studios is an award-winning Industrial Design and Research consultancy in San Francisco with exten...",
       "url": "https://www.core77.com/posts/146308/Core77-Weekly-Roundup-12-7-26-to-12-11-26",
       "publishedAt": null,
       "firstSeen": "2026-12-12T09:48:22.875Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1865580_lead_400_146308_.jpg",
       "extractionStatus": "no-digest",
       "tags": [
-        "Product",
-        "Tech Industry"
+        "Product"
       ],
       "contentHtml": null
     },
@@ -897,9 +1006,6 @@
       "firstSeen": "2026-12-13T04:43:47.188Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/17-meter-tall-LED-neon-diving-tower-atelier-haute-cuisine-amsterdam-river-leap-designboom-700-500x400-22b08q85r751.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Created by Atelier Haute Cuisine for the 15th edition of the Amsterdam Light Festival, The Leap is a 17-meter-tall illuminated sculpture installed on the landing stage in front of the H’ART Museum along the Amstel River. Conceived by designers Bernd Tyskens and Benny Conings from a study of historic diving towers, the installation uses 380 meters of LED neon to outline an open-frame tower against the night sky.",
         "keywords": [
@@ -910,6 +1016,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -925,9 +1034,6 @@
       "firstSeen": "2026-12-13T04:43:25.595Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/nothingness_lightman.jpg?fit=320%2C467&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "Moment by moment, if we’re paying attention, we create meaning, we experience meaning. If I could label each of my atoms at this moment, imprint each with my name and date of birth, someone could follow them for the next thousand years as they floated in air, mixed with the soil, became parts of particular plants and trees, dissolved in the ocean and then floated again to the air.",
         "keywords": [
@@ -938,6 +1044,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -953,9 +1062,6 @@
       "firstSeen": "2026-12-13T04:42:25.595Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2022/08/darwin_anaturalistsvoyage.jpg?fit=320%2C537&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "Rachel Carson knew this when she beheld the meaning of life in the rising tide and Emily Dickinson knew this when she saw the web of life in a single flower. Among the scenes which are deeply impressed on my mind, none exceed in sublimity the primeval forests undefaced by the hand of man; whether those of Brazil, where the powers of Life are predominant, or those of Tierra del Fuego, where Death and Decay prevail.",
         "keywords": [
@@ -964,6 +1070,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -1007,9 +1116,6 @@
       "firstSeen": "2026-12-13T04:41:25.595Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2014/04/kierkegaard_eitheror.jpg?w=680&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "Boredom has a long cultural history and an adaptive function in human life — it serves a vital creative purpose and protects us by helping us tolerate open-endedness; in childhood, it becomes the wellspring of imaginative play. In this conception, boredom becomes indeed an emptiness of meaning rather than a lack of diversion.",
         "keywords": [
@@ -1020,34 +1126,8 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "1c8aad50fffc",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "excerpt": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "publishedAt": "2026-12-11T23:13:05.000Z",
-      "firstSeen": "2026-12-12T09:48:20.318Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Now Google’s SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. Verify AI checks image pixels for generative AI characteristics and checks for C2PA metadata, including “cryptographic digital signatures, certified signing entity, model name, and recorded edit history.”",
-        "keywords": [
-          "C2PA content",
-          "SynthID",
-          "Google",
-          "Detector"
-        ],
-        "by": "extract"
-      },
       "tags": [
-        "AI",
-        "Tech Industry"
+        "Speculative"
       ],
       "contentHtml": null
     },
@@ -1695,34 +1775,6 @@
       "contentHtml": null
     },
     {
-      "id": "ef08978c8796",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "monopod wooden stool replaces four-legged frame with one point of ground contact",
-      "excerpt": "crafted from solid ash wood, the one-legged stool reduces seating to a single slender vertical post and an asymmetrical contoured seat, pairing structural balance with portability.",
-      "url": "https://www.designboom.com/design/monopod-wooden-stool-four-legged-frame-one-point-ground-contact-standard-design-thodung/",
-      "publishedAt": "2026-12-11T07:15:14.000Z",
-      "firstSeen": "2026-12-11T15:26:37.035Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/monopod-wooden-stool-standard-design-thodung-designboom-700-500x400-22b08q85r427.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Designed by Standard Design – Thodung, the Monopod stool strips conventional seating down to a two-part timber construction consisting of a single vertical leg and an elongated horizontal seat. Replacing the standard multi-legged frame with a single point of ground contact, the piece examines balance, structural reduction, and active engagement between the sitter’s body and the furniture’s geometry.",
-        "keywords": [
-          "Monopod stool",
-          "ground contact",
-          "horizontal seat",
-          "Standard Design"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "ae514bc13ebf",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -1774,34 +1826,6 @@
       },
       "tags": [
         "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "d6e67eb7da10",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "steel-and-timber roof marks rural rest station tucked between rice terraces in yunnan",
-      "excerpt": "yangtianwa terraced paddy field station pairs 300-millimeter board-formed concrete retaining walls with a floating steel-and-timber roof to shelter farmers and travelers.",
-      "url": "https://www.designboom.com/architecture/steel-timber-roof-rural-rest-station-rice-terraces-yunnan-yangtianwa-terraced-paddy-field-station-xiang-architects/",
-      "publishedAt": "2026-12-11T00:55:34.000Z",
-      "firstSeen": "2026-12-11T15:25:37.036Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/yangtianwa-terraced-paddy-field-station-xiang-architects-designboom-700-500x400-22b08q85r683.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Located in Yangtianwa, a Han Chinese village in Mayu Valley in Tengchong, Yunnan, the Yangtianwa Terraced Paddy Field Station by Xiang Architects reinterprets the traditional Tea Horse Road relay station as a rest stop for local farmers and visitors. From the road above, only the slender roof rises roughly one meter above the upper terrace, preserving sightlines across the treetops toward the Gaoligong Mountains.",
-        "keywords": [
-          "Xiang Architects",
-          "roof",
-          "Station",
-          "Yunnan"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -1883,36 +1907,6 @@
         "by": "extract"
       },
       "tags": [
-        "HMI / Mobility",
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "610e95fe10e2",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "maserati’s tridente concept car pairs gull-wing doors with an analog-inspired cockpit",
-      "excerpt": "maserati's color-shifting tridente concept car debuts with a four-seat leather interior and technology that reveals itself on demand.",
-      "url": "https://www.designboom.com/technology/maserati-tridente-concept-car-gull-wing-analog-cockpit-debut/",
-      "publishedAt": "2026-12-10T21:35:43.000Z",
-      "firstSeen": "2026-12-10T23:13:14.777Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/maserati-tridente-concept-car-world-debut-designboom-700-500x400-22b08q85r053.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Maserati unveils its Tridente concept car in Modena, Italy, on December 10th, 2026, with a pair of sweeping gull-wing doors and an unexpectedly analog approach to automotive design. A thin band of indirect lighting extends across the nose of the car, while the rear lights revisit Maserati’s historic boomerang motif. The enormous gull-wing doors transform the silhouette of the Maserati Tridente when open.",
-        "keywords": [
-          "gull-wing doors",
-          "Maserati Tridente",
-          "concept car",
-          "historic"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry",
         "HMI / Mobility",
         "Product"
       ],
