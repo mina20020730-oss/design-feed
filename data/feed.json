@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T22:01:23.030Z",
+  "updated": "2026-12-14T14:37:35.336Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,30 +472,485 @@
   "public": true,
   "items": [
     {
-      "id": "cb10b0b1be81",
+      "id": "f3044d45cd4b",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.",
+      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+      "publishedAt": "2026-12-14T13:10:00.000Z",
+      "firstSeen": "2026-12-14T14:37:13.424Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/06/Modular-System_Full.jpg?w=840",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Drug companies pay doctors billions of dollars each year for market research. The clones are trained on interviews with real doctors. The question is whether the clones capture the individual people’s views faithfully enough to predict how they would respond to entirely new questions.",
+        "keywords": [
+          "Drug companies",
+          "clones",
+          "doctors"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "a6b872f1c0e7",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The best games of 2026",
+      "excerpt": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture.",
+      "url": "https://www.theverge.com/entertainment/1048609/best-games-2026",
+      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "firstSeen": "2026-12-14T14:35:19.543Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/VIDEO-GAMES.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it’s been nearly impossible to talk about games without also talking about GTA, which was not only the most anticipated game in recent memory, but also the rare experience that lived up to all of that hype.",
+        "keywords": [
+          "games",
+          "Grand Theft",
+          "completely",
+          "GTA"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "e34ae01c5a76",
       "sourceId": "designboom",
       "sourceName": "designboom",
       "feedUrl": "https://www.designboom.com/feed/",
       "mode": "inspiration",
-      "title": "cars that breathe, bend and change color: the evolution of a living automotive skin",
-      "excerpt": "from BMW's textile GINA to esther mahlangu's color-changing art car, we trace the evolution of the automotive exterior as a living surface.",
-      "url": "https://www.designboom.com/technology/car-breathe-bend-change-color-evolution-living-automotive-skin/",
-      "publishedAt": "2026-12-13T21:35:26.000Z",
-      "firstSeen": "2026-12-13T22:00:12.423Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/car-living-skin-automotive-designboom-700-500x400-22b08q85r310.jpg",
+      "title": "what we learned: states of motion",
+      "excerpt": "from buildings that resist relocation to rooms that move, unconventional automobiles and stations designed for lingering, we explored how movement shapes the way we understand and inhabit the world.",
+      "url": "https://www.designboom.com/art/what-we-learned-states-of-motion/",
+      "publishedAt": "2026-12-14T11:50:15.000Z",
+      "firstSeen": "2026-12-14T14:36:25.045Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/mschf-lexus-twisted-circle-cars-designboom-06a-500x400-22b08q85r091.jpg",
       "extractionStatus": "full",
       "tags": [
-        "Tech Industry",
-        "HMI / Mobility",
         "Product"
       ],
       "digest": {
-        "brief": "When the BMW GINA Light Visionary Model opens its headlights, the gesture seems almost human. Presented in 2008, the concept roadster wears a silvery fabric skin stretched across a movable skeleton. Fabric stretched across a wooden framework, and specially-designed joints gave the structure enough flexibility to accommodate the movement of the car over uneven roads.",
+        "brief": "When Sofia Lekka Angelopoulou introduced STATES OF MOTION, she took us back to one of the earliest representations of movement in art: the contrapposto of ancient Greek sculpture. In her opening editorial, she connected this seemingly simple gesture to Bruce Nauman’s exploration of the human body, the standardization of time brought about by the railway, and Paul Virilio’s reflections on the politics of speed.",
         "keywords": [
-          "BMW GINA",
-          "stretched across",
-          "skin",
-          "car"
+          "STATES",
+          "MOTION",
+          "movement",
+          "railway"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "428fb0ed6f99",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://aeon.co/feed.rss",
+      "mode": "deep",
+      "title": "Do forests feel?",
+      "excerpt": "From family networks to the wisdom of age, the study of plant intelligence is now testing the limits of Western science - by Aeon Video Watch on Aeon.",
+      "url": "https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious",
+      "publishedAt": "2026-12-14T11:01:00.000Z",
+      "firstSeen": "2026-12-14T14:36:41.704Z",
+      "thumbnail": "https://images.aeonmedia.co/images/f5c28046-1ff7-4907-ae9c-ec1897f976b4/do-forests-feel-landscape-1.jpg?width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "Suzanne Simard, a professor of forest ecology at the University of British Columbia, is best known for her pioneering research on how trees use vast underground fungal networks to share nutrients. As the speakers reflect on some of Simard’s contested claims and the backlash she’s faced in her field, the discussion expands to encompass Western science’s inherently cautious nature, as well as its potential limits.",
+        "keywords": [
+          "Simard"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "0ba2d5b15b3e",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "built99 event brings 99 indian architecture practices into global conversation",
+      "excerpt": "the nomination-only registry honors 99 indian practices for spatial clarity, material ethics, and civic impact. The post built99 event brings 99 indian architecture practices into global conversation appeared first on designboom | architecture & design magazine .",
+      "url": "https://www.designboom.com/architecture/built99-event-india-global-conversations-architects/",
+      "publishedAt": "2026-12-14T11:00:13.000Z",
+      "firstSeen": "2026-12-14T14:35:25.045Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/built99-event-india-global-conversations-architects-designboom700-2-500x400-22b08q85r550.gif",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Across India and the wider Global South, contemporary architecture has long been shaped by deep material intelligence, climate responsiveness, and civic necessity. Supported by designboom and ArchDaily, the Built99’s inaugural event, named India, in Global Conversation, took place in New Delhi on November 14, 2026.",
+        "keywords": [
+          "Global Conversation",
+          "Built99",
+          "event",
+          "architecture"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "22578524986a",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Who is Kim Mupangilaï? Meet the designer Faye Toogood says will shape the next 20 years",
+      "excerpt": "Faye Toogood helped usher in the idea that personal storytelling had a place in design. Now, she's picked Kim Mupangilaï to carry the torch. The post Who is Kim Mupangilaï?",
+      "url": "https://www.dezeen.com/2026/12/14/kim-mupangilai-faye-toogood-20x20-interview-series/",
+      "publishedAt": "2026-12-14T11:00:00.000Z",
+      "firstSeen": "2026-12-14T14:36:21.984Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/kim-mupangilai-20x20-series-profile2-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "In 2014, Faye Toogood channelled her experiences of pregnancy and motherhood into the rounded and chunky Roly-Poly chair, helping usher in the idea that personal storytelling had a place in design. \"I am drawn to Kim Mupangilaï’s ability to move so naturally between art, sculpture and design,\" said Toogood.",
+        "keywords": [
+          "Kim Mupangila",
+          "Faye Toogood",
+          "drawn",
+          "art"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "7708b7b53e7f",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://aeon.co/feed.rss",
+      "mode": "deep",
+      "title": "Liberal absolutism",
+      "excerpt": "The great and misunderstood Louis Hartz warned that American liberalism, held as a national faith, leaves no room for dissent - by Harvey Neptune Read on Aeon.",
+      "url": "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
+      "publishedAt": "2026-12-14T11:00:00.000Z",
+      "firstSeen": "2026-12-14T14:35:41.704Z",
+      "thumbnail": "https://images.aeonmedia.co/images/e1f68967-2b8b-4849-8a1c-c867b8b966b1/essay-hup_hartz_louis_no_2.jpg?width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "The book is Louis Hartz’s The Liberal Tradition in America: An Interpretation of American Political Thought Since the Revolution (1955). According to Hartz (1919-86), a young Harvard historian born in Ohio to Russian Jewish immigrants, an irrational attachment to liberal capitalism had become nationalised in the North American Republic and led to a dysfunctional form of politics.",
+        "keywords": [
+          "Liberal Tradition",
+          "North American",
+          "Hartz",
+          "Political"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "ae128cd2c7a7",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Are bedtime sounds actually helpful for getting to sleep?",
+      "excerpt": "From white-noise machines to a sonic ‘pacemaker’, scientists are putting sounds to the test as sleep aids - by Sophia La Banca Read on Psyche.",
+      "url": "https://psyche.co/ideas/are-bedtime-sounds-actually-helpful-for-getting-to-sleep",
+      "publishedAt": "2026-12-14T11:00:00.000Z",
+      "firstSeen": "2026-12-14T14:36:43.917Z",
+      "thumbnail": "https://images.aeonmedia.co/images/0a45820a-f98a-4952-8a41-88f1214fe034/sz-iwin-b_s9am2o4mm-unsplash.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "tags": [
+        "Health"
+      ],
+      "digest": {
+        "brief": "Fortunately, Ana Carolina found a non-pharmacological approach that seemed to help her tame her insomnia: the use of continuous sound during sleep. A quick online search turns up dozens of apps, and YouTube channels with eight-hour-plus videos that have titles like ‘Relaxing White Noise + Ocean Sounds for Deep Sleep’ and ‘Super Deep Smoothed Brown Noise’.",
+        "keywords": [
+          "Deep Sleep",
+          "continuous sound",
+          "White Noise",
+          "Ana Carolina"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "9d8dec01b23c",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "mcintosh realizes virgil abloh’s previously unseen turntable design",
+      "excerpt": "originally conceived in 2020, the bespoke precision turntable becomes the second of six designs envisioned by abloh for the american audio brand to be realized.",
+      "url": "https://www.designboom.com/design/mcintosh-virgil-abloh-archive-turntable-design-codes-shed-new-york-exhibition/",
+      "publishedAt": "2026-12-14T10:40:58.000Z",
+      "firstSeen": "2026-12-14T14:34:25.045Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/mcintosh-virgil-abloh-archive-turntable-design-codes-shed-new-york-exhibition-designboom-700-500x400-22b08q85r261.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "McIntosh and the Virgil Abloh Archive present the MT5 x Virgil Abloh Precision Turntable at Virgil Abloh: The Codes, an exhibition on view at The Shed in New York City. The collaboration began when Abloh approached McIntosh with six original proposals and introduced his own design language to the American audio brand’s established aesthetic.",
+        "keywords": [
+          "Virgil Abloh",
+          "original proposals",
+          "York City",
+          "McIntosh"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "8df85858d7cb",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Xbox lifts bans triggered by profane GTA VI achievement",
+      "excerpt": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily titled achievement in Grand Theft Auto VI.",
+      "url": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
+      "publishedAt": "2026-12-14T10:36:50.000Z",
+      "firstSeen": "2026-12-14T14:34:19.544Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Reaching the third chapter of Grand Theft Auto VI became a problem for Xbox players because of its name. Jess started her career at TechRadar, covering news and hardware reviews. Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily titled achievement in Grand Theft Auto VI.",
+        "keywords": [
+          "Xbox players",
+          "Grand Theft",
+          "third chapter",
+          "accounts"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "8dac99fb3516",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "excerpt": "For drug companies, digital replicas of doctors offer a new way to conduct market research. But how faithfully do they represent the real physicians?",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "firstSeen": "2026-12-14T14:36:13.424Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. Brocklebank says there are about 2,500 such doctors in the US, 42 of whom have created clones with the company.",
+        "keywords": [
+          "market research",
+          "Drug companies",
+          "clones",
+          "doctors"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "742871c4f9a3",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Everything that hasn’t changed",
+      "excerpt": "Each time I log into Twitter X, I am bombarded by the idea that the world has changed. However, when we step away from the memes and the mania, it&rsquo;s true that the tools have changed a tremendous amount, but most of what I have learned and lived over the past twenty years working in startups remains surprisingly intact.",
+      "url": "https://lethain.com/everything-that-hasnt-changed/",
+      "publishedAt": "2026-12-14T09:06:20.000Z",
+      "firstSeen": "2026-12-14T14:35:28.695Z",
+      "thumbnail": "https://lethain.com/static/author.png",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry",
+        "UX"
+      ],
+      "digest": {
+        "brief": "When I think about the fastest pace I’ve worked at, I think of this map of the San Francisco Bay Area, created solely from Uber traffic collected the night of Halloween 2014. (Full credit to Sophia Cui, who was Uber’s data engineering manager at the time, created this diagram, and gave out beautiful prints of it, one of which I still keep in my office at home.)",
+        "keywords": [
+          "San Francisco",
+          "Uber",
+          "gave",
+          "created"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "73138747d746",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Look harder",
+      "excerpt": "Tokyo-based designer Anton Sokolov on keeping a journal in 3D, building his own tools, and rebuilding the places he can no longer walk back into.",
+      "url": "https://tympanus.net/codrops/2026/12/06/anton-sokolov-look-harder/",
+      "publishedAt": "2026-12-14T09:05:16.000Z",
+      "firstSeen": "2026-12-14T14:34:28.695Z",
+      "thumbnail": null,
+      "extractionStatus": null,
+      "tags": [
+        "UX"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "0fb51feae6db",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Visualizing code helps a lot",
+      "excerpt": "I’m extremely fatigued by the Text Dumps LLMs throw at me whenever I ask it to explain code. Claude artifacts only work well when I steer the LLM toward something concise and familiar, like ERDs or UMLs.",
+      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+      "publishedAt": "2026-12-14T09:04:26.000Z",
+      "firstSeen": "2026-12-14T14:33:28.695Z",
+      "thumbnail": "https://www.robimoller.com/blog/images/20261210-8629d0fb047048d9b9b5b74510ee2b5d.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "UX"
+      ],
+      "digest": {
+        "brief": "Even then, they tend to pack in so much that I'm left choosing between spending what's left of my parsing energy or giving up on understanding the code. Every time I've run it on a repo, Atlas builds the same basic layout: containers for the personas that access the system, one or more containers for the main repo or app, and one container for any outside services or vendors.",
+        "keywords": [
+          "code",
+          "containers",
+          "main",
+          "Atlas"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "833385e03ceb",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Lost Memories",
+      "excerpt": "A collection of photos and film I found traveling the world. What are the stories these photos tell?",
+      "url": "https://www.lostmemories.space/",
+      "publishedAt": "2026-12-14T09:03:54.000Z",
+      "firstSeen": "2026-12-14T14:32:28.695Z",
+      "thumbnail": "https://cdn.sanity.io/images/6iz6jtq2/production/040fe7ea08ba372d079cf3d0213d8303ac9308f2-3600x1942.png?w=1200&fit=max&auto=format",
+      "extractionStatus": "excerpt-only",
+      "tags": [
+        "UX"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "f1112cff8726",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "AI design process",
+      "excerpt": "My design process, step by step: from a scribble on paper to a coded prototype with comments on it. The process varies a little depending on where the work comes from: a client request, a fix based on a user report, me being proactive and improving something, or making something from zero.",
+      "url": "https://vanjek.co/bits/design-process",
+      "publishedAt": "2026-12-14T09:03:13.000Z",
+      "firstSeen": "2026-12-14T14:31:28.695Z",
+      "thumbnail": "https://vanjek.co/images/og.png",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "UX"
+      ],
+      "digest": {
+        "brief": "The process varies a little depending on where the work comes from: a client request, a fix based on a user report, me being proactive and improving something, or making something from zero. Depending on the task, I might bring in visual-riffs, a little utility I made that lets me stack several versions of the same prototype, each with a description and the reasoning behind its concept.",
+        "keywords": [
+          "process",
+          "prototype",
+          "utility",
+          "depending"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "05bc1a49a8f2",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Make Room exhibition stresses \"scale and realities of youth homelessness\" in London",
+      "excerpt": "Local charity New Horizon Youth Centre and university Central Saint Martins have curated an exhibition of cardboard models of safe spaces, aiming to draw attention to youth homelessness in London.",
+      "url": "https://www.dezeen.com/2026/12/14/make-room-exhibition-new-horizon-youth-centre/",
+      "publishedAt": "2026-12-14T09:00:00.000Z",
+      "firstSeen": "2026-12-14T14:35:21.984Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/make-room-exhibition-london-sq_dezeen_2364_col_0-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Local charity New Horizon Youth Centre and university Central Saint Martins have curated an exhibition of cardboard models of safe spaces, aiming to draw attention to youth homelessness in London. The post Make Room exhibition stresses \"scale and realities of youth homelessness\" in London appeared first on Dezeen.",
+        "keywords": [
+          "youth homelessness",
+          "Central Saint",
+          "safe spaces",
+          "draw attention"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "4ef5ca2c5458",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "alastair philip wiper on photographing the machinery of human life",
+      "excerpt": "the photographer takes us inside factories, laboratories and hidden infrastructures, revealing the unexpected beauty of industrial spaces and the human ingenuity behind the machines we build.",
+      "url": "https://www.designboom.com/architecture/alastair-philip-wiper-photographing-machinery-human-life-guest-essay/",
+      "publishedAt": "2026-12-14T08:32:32.000Z",
+      "firstSeen": "2026-12-14T14:33:25.045Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/alastair-philip-wiper-photographing-machinery-human-life-guest-essay-designboom-700-500x400-22b08q85r904.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "About 20 years ago I discovered the work of a couple of photographers, particularly Wolfgang Sievers and Maurice Broomfield, who were photographing factories and oil refineries for commercial clients in the 50’s and 60’s. The beauty starts in the shapes and graphics and colors, these are the things that I want to draw people into my photos with, but it ends with the stories about what happens in these places.",
+        "keywords": [
+          "photographing",
+          "places",
+          "stories",
+          "beauty"
         ],
         "by": "extract"
       },
@@ -514,9 +969,6 @@
       "firstSeen": "2026-12-13T21:59:01.602Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Justice-X-Grand-Theft-Auto-6-art.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk about it. The process of recording the score took about two years, and Justice joked that they recorded more music for the game than they have throughout the rest of their 25-year career.",
         "keywords": [
@@ -527,6 +979,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -542,9 +997,6 @@
       "firstSeen": "2026-12-13T21:58:01.603Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/NS2_NintendoSwitchSportsResort_scrn_17.png?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) from Amazon, Walmart, Best Buy, and Nintendo.",
         "keywords": [
@@ -555,6 +1007,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -570,9 +1025,6 @@
       "firstSeen": "2026-12-13T21:57:01.604Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Albums-2026.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Every year I sit down and put together a list of my personal favorite albums. The year was definitely dominated by more electronic-leaning and dancier albums for me. Tracks like “Music”, “Do It”, and “The Peace” are basically the ideal for what meticulously chopped-up and arranged laptop music can be.",
         "keywords": [
@@ -582,6 +1034,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -597,9 +1052,6 @@
       "firstSeen": "2026-12-13T21:56:01.604Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-13-at-10.22.08-AM.png?quality=90&strip=all&crop=0%2C12.806946390384%2C100%2C74.386107219232&w=1200",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "We’re probably not getting a Comix Zone reboot, but Sega is bringing fan-chosen classics “back into the spotlight.” The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites. SEGA Universe brings these games back into the spotlight, leveraging them into new forms of entertainment beyond the realm of gaming.",
         "keywords": [
@@ -610,6 +1062,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -623,11 +1078,8 @@
       "url": "https://www.designboom.com/art/iguggenheim-abu-dhabi-rises-scale-contemporary-art/",
       "publishedAt": "2026-12-13T15:15:21.000Z",
       "firstSeen": "2026-12-13T21:59:12.423Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/guggenheim-scale-designboom-700-01-500x400-22b08q85r287.jpg",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/guggenheim-scale-designboom-700-01-500x400-22b08q85r721.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "One of the first things that’s evident about the Guggenheim in Abu Dhabi is its massive size. Located on the island of Saadiyat in Abu Dhabi, the museum can be seen from miles away when standing on the blue-water shores that surround the landmass it sits on. In the Guggenheim in Abu Dhabi, behind a white wall that almost completely occludes the structure from view, is Anish Kapoor’s sculpture My Red Homeland (2003).",
         "keywords": [
@@ -638,6 +1090,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -653,9 +1108,6 @@
       "firstSeen": "2026-12-13T21:55:01.604Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/booxpicco1.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper. 99 the Picco is more expensive than Xteink’s $99 touchscreen X4 Pro, but Boox’s device feels more premium, uses a standard USB-C port for charging, and arrives with software that doesn’t feel deliberately developed to frustrate you.",
         "keywords": [
@@ -666,6 +1118,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -681,9 +1136,6 @@
       "firstSeen": "2026-12-13T21:54:01.604Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/dji-osmo-pocket-4-3-insta360-luna-ultra-331A2705-10.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Last weekend, I put 2026’s hottest new cameras to the ultimate test — a kids’ ballet recital. The winner, again and again, wasn’t the Osmo Pocket 4P or the Insta360 Luna Ultra. Lots of content creators love baby steadycams like the Pocket 4P and Luna Ultra because they want a small, light, stabilized camera to fit inside a larger rig and workflow.",
         "keywords": [
@@ -694,6 +1146,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -709,9 +1164,6 @@
       "firstSeen": "2026-12-13T21:53:01.604Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/dune-3-promo-image.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Once again you have two gigantic films releasing on the exact same day; this time it’s Avengers: Doomsday and Dune: Part Three, which both hit theaters on December 18th. The first film made a relatively modest $400 million at the box office, and the sequel topped that with $714 million, suggesting that interest in the films has grown as audiences have come to understand Villeneuve’s vision.",
         "keywords": [
@@ -722,6 +1174,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -737,9 +1192,6 @@
       "firstSeen": "2026-12-13T21:58:12.423Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/doha-biennial-cool-ing-pots-cruz-atelier-passive-evaporative-cooling-pavilion-designboom-700-500x400-22b08q85r388.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Installed in a courtyard in Doha’s historic Fereej Al Asmakh neighborhood for the Public Design Commission of the Design Doha Biennial 2026, Cool-ing Pots by cruz. Drawing from regional vernacular strategies, such as the mashrabiya fitted with a porous water jar, the installation scales up terracotta water vessels into an architectural canopy of 160 unglazed pots suspended on a lightweight steel framework.",
         "keywords": [
@@ -750,6 +1202,68 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "82c32f63a513",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "what if we designed transportation around the journey, not the destination?",
+      "excerpt": "night trains, bicycle bridges and long-distance cycling routes suggest a different approach to mobility, one that considers the experience of moving through the world as important as reaching a destination.",
+      "url": "https://www.designboom.com/design/transportation-design-journey-destination-trains-airplanes/",
+      "publishedAt": "2026-12-12T22:15:22.000Z",
+      "firstSeen": "2026-12-13T04:44:47.187Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/transportation-design-journey-not-destination-designboom-700-500x400-22b08q85r516.jpg",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "For more than a century, transportation has focused on one main goal, getting people from one place to another as quickly as possible. Across Europe, night trains are returning, cities are investing in cycling infrastructure, and long-distance bicycle routes are creating new ways to explore different regions.",
+        "keywords": [
+          "cycling infrastructure",
+          "transportation",
+          "cities",
+          "routes"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Product",
+        "HMI / Mobility"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "cb10b0b1be81",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "cars that breathe, bend and change color: the evolution of a living automotive skin",
+      "excerpt": "from BMW's textile GINA to esther mahlangu's color-changing art car, we trace the evolution of the automotive exterior as a living surface.",
+      "url": "https://www.designboom.com/technology/car-breathe-bend-change-color-evolution-living-automotive-skin/",
+      "publishedAt": "2026-12-12T20:35:26.000Z",
+      "firstSeen": "2026-12-13T22:00:12.423Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/car-living-skin-automotive-designboom-700-500x400-22b08q85r310.jpg",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "When the BMW GINA Light Visionary Model opens its headlights, the gesture seems almost human. Presented in 2008, the concept roadster wears a silvery fabric skin stretched across a movable skeleton. Fabric stretched across a wooden framework, and specially-designed joints gave the structure enough flexibility to accommodate the movement of the car over uneven roads.",
+        "keywords": [
+          "BMW GINA",
+          "stretched across",
+          "skin",
+          "car"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Tech Industry",
+        "HMI / Mobility",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -809,33 +1323,6 @@
       "contentHtml": null
     },
     {
-      "id": "5b9300184c5d",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
-      "excerpt": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches.",
-      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-      "publishedAt": "2026-12-12T18:00:00.000Z",
-      "firstSeen": "2026-12-13T04:42:40.186Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/glossyRAWshowcase.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. Of the options below, I recommend amFilm’s three-pack of glossy screen protectors.",
-        "keywords": [
-          "screen protectors",
-          "Switch",
-          "glossy"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "07f63662df94",
       "sourceId": "marginalian",
       "sourceName": "The Marginalian",
@@ -860,64 +1347,6 @@
       },
       "tags": [
         "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "be3cd8a1227f",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "excerpt": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities.",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "publishedAt": "2026-12-12T17:24:57.000Z",
-      "firstSeen": "2026-12-13T04:41:40.187Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. 002 milliliters of water, a drop the size of a sesame seed. “This study doesn’t show our total footprint, or how any particular data center affects a community’s water supply or grid.”",
-        "keywords": [
-          "data centers",
-          "environmental impact",
-          "water",
-          "sesame seed"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "82c32f63a513",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "what if we designed transportation around the journey, not the destination?",
-      "excerpt": "night trains, bicycle bridges and long-distance cycling routes suggest a different approach to mobility, one that considers the experience of moving through the world as important as reaching a destination.",
-      "url": "https://www.designboom.com/design/transportation-design-journey-destination-trains-airplanes/",
-      "publishedAt": "2026-12-12T15:15:22.000Z",
-      "firstSeen": "2026-12-13T04:44:47.187Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/transportation-design-journey-not-destination-designboom-700-500x400-22b08q85r516.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "For more than a century, transportation has focused on one main goal, getting people from one place to another as quickly as possible. Across Europe, night trains are returning, cities are investing in cycling infrastructure, and long-distance bicycle routes are creating new ways to explore different regions.",
-        "keywords": [
-          "cycling infrastructure",
-          "transportation",
-          "cities",
-          "routes"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product",
-        "HMI / Mobility"
       ],
       "contentHtml": null
     },
@@ -955,7 +1384,7 @@
       "feedUrl": "http://feeds.feedburner.com/core77/blog",
       "mode": "pulse",
       "title": "Core77 Weekly Roundup (12-7-26 to 12-11-26)",
-      "excerpt": "Here's what we looked at this week: D. Y Studios is an award-winning Industrial Design and Research consultancy in San Francisco with exten...",
+      "excerpt": "Here's what we looked at this week: D.",
       "url": "https://www.core77.com/posts/146308/Core77-Weekly-Roundup-12-7-26-to-12-11-26",
       "publishedAt": null,
       "firstSeen": "2026-12-12T09:48:22.875Z",
@@ -1132,34 +1561,6 @@
       "contentHtml": null
     },
     {
-      "id": "9e3b05bc37e1",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "perforated terracotta wraps bechu & associés’ vertical university campus in senegal",
-      "excerpt": "bechu & associés draws on senegalese village layouts and passive cooling methods for this nine-story baobab university campus in dakar.",
-      "url": "https://www.designboom.com/architecture/perforated-terracotta-bechu-associes-university-campus-senegal-dakar-baobab/",
-      "publishedAt": "2026-12-11T21:35:50.000Z",
-      "firstSeen": "2026-12-12T09:48:28.057Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/baobab-ism-agence-darchitecture-bechu-associes-senegal-designboom-700-500x400-22b08q85r748.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "A bright red-orange structure rises above the streets of Dakar, Senegal, where architecture studio Bechu & Associés has completed the Baobab campus for the Institut Supérieur de Management (ISM). Wrapped in a porous skin of terracotta, the nine-level building is conceived as a vertical village with a network of outdoor social spaces suspended above the city.",
-        "keywords": [
-          "Baobab campus",
-          "terracotta",
-          "Bechu",
-          "Associ"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "c3bbe3de02c1",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -1179,34 +1580,6 @@
           "whale heart",
           "Reefline",
           "underwater"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "f6a885e5c8b9",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "sprayed cork envelope and catalan brick vaults shape rural residence in spain",
-      "excerpt": "designed by l’aura ortín arquitectura in murcia, spain, casa vereda integrates into the rural terrain through vernacular forms and natural finishes.",
-      "url": "https://www.designboom.com/architecture/sprayed-cork-envelope-catalan-brick-vaults-rural-residence-spain-casa-vereda-laura-ortin-arquitectura/",
-      "publishedAt": "2026-12-11T19:10:56.000Z",
-      "firstSeen": "2026-12-12T09:47:28.057Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/laura-ortin-arquitectura-murcia-spain-casa-vereda-catalan-brick-vaults-cork-aluminum-designboom-700-500x400-22b08q85r533.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Located in the agricultural landscape of Murcia, Spain, Casa Vereda (Vereda House) by L’AURA ORTÍN Arquitectura integrates traditional construction methods, handcrafted materials, and passive bioclimatic strategies to merge with its rural surroundings. The facade and curved roof are coated in sprayed cork with a calibrated grain size to improve thermal and hygrothermal insulation across the exterior shell.",
-        "keywords": [
-          "sprayed cork",
-          "Spain",
-          "rural",
-          "traditional"
         ],
         "by": "extract"
       },
@@ -1383,63 +1756,6 @@
       "tags": [
         "AI",
         "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "f12b99bead2f",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "the architecture of moving without moving: constance guisset’s cinema interiors in paris",
-      "excerpt": "the designer uses chromatic gradients and bands of light to explore the relationship between motion and stillness at mk2 bibliothèque.",
-      "url": "https://www.designboom.com/architecture/constance-guisset-cinema-paris-mk2-bibliotheque-france/",
-      "publishedAt": "2026-12-11T11:50:29.000Z",
-      "firstSeen": "2026-12-11T15:28:37.035Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/constance-guisset-mk2-bibliotheque-cinema-paris-france-designboom-700-500x400-22b08q85r049.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "French designer Constance Guisset brings the atmosphere of a spaceship to the mk2 Bibliothèque cinema in Paris, where she is reimagining the interiors of 16 auditoriums. For Guisset, this journey begins somewhere between the entrance to the cinema and the first frame of the film. Across the sixteen screening rooms, designer Constance Guisset works with the two colors of mk2’s graphic identity.",
-        "keywords": [
-          "Constance Guisset",
-          "cinema",
-          "interiors",
-          "Paris"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "d665dbe13010",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "toyota landrunner concept looks equally prepared for the wilderness and the apocalypse",
-      "excerpt": "a silver passenger capsule sits above a high-visibility red belt and a matte black base, while branch-deflecting cables and a faceted roof module hint at life beyond the asphalt.",
-      "url": "https://www.designboom.com/technology/toyota-landrunner-electric-off-road-suv-concept-edu-klarmann/",
-      "publishedAt": "2026-12-11T11:43:55.000Z",
-      "firstSeen": "2026-12-11T15:27:37.035Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/toyota-landrunner-electric-off-road-suv-concept-edu-klarmann-designboom-3-copy-500x400-22b08q85r504.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Automotive designer Edu Klarmann explores this encounter with Toyota LandRunner, an independent electric SUV concept that brings together two seemingly opposing directions in the Japanese manufacturer’s design language. The result is a vehicle that looks equally at home navigating an imagined lunar landscape or disappearing into the wilderness.",
-        "keywords": [
-          "Toyota LandRunner",
-          "equally",
-          "wilderness",
-          "concept"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry",
-        "Product"
       ],
       "contentHtml": null
     },
@@ -2246,81 +2562,6 @@
       "contentHtml": null
     },
     {
-      "id": "d5fff6c17820",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "CSS Wrapped 2026",
-      "excerpt": "From CSS components and animations to streaming and rendering HTML, give a big hand to these 33 new web UI features that landed in Chrome this year.",
-      "url": "https://chrome.dev/css-wrapped-2026/",
-      "publishedAt": "2026-12-10T05:03:00.000Z",
-      "firstSeen": "2026-12-10T03:21:48.621Z",
-      "thumbnail": "https://chrome.dev/css-wrapped-2026/social.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "From CSS components and animations, to new ways of streaming and rendering HTML, the web keeps leveling up. By default, the header bar is visible, but when you’ve scrolled down it gets placed out of view using the @container scroll-state(scrolled: bottom) query, with a regular CSS transition handling the animation.",
-        "keywords": [
-          "container scroll-state",
-          "CSS",
-          "scroll",
-          "HTML"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "236158631903",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "What the data center boom looks like from the sky",
-      "excerpt": "The data center boom is sweeping across America in many forms. New projects are transforming large areas of unused land.",
-      "url": "https://www.nytimes.com/interactive/2026/10/05/upshot/data-center-scale.html?unlocked_article_code=1.VVE.ewUB.ZOAuawC9sohN&smid=url-share",
-      "publishedAt": "2026-12-10T05:02:00.000Z",
-      "firstSeen": "2026-12-10T03:20:48.621Z",
-      "thumbnail": null,
-      "extractionStatus": null,
-      "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "bb3d53942d34",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "State of AI 2026",
-      "excerpt": "What 3.1 quadrillion tokens say about how the world used AI this year. It's trite to say there are decades where nothing happens and weeks where decades happen. In the week of December 1, 2025, OpenRouter processed 5.",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "publishedAt": "2026-12-10T05:01:00.000Z",
-      "firstSeen": "2026-12-10T03:19:48.621Z",
-      "thumbnail": "https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png?v=2",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In October, the average agentic request carried 86,200 tokens, compared with about 3,500 for API keys we classify as human, a gap of about 24×. Agentic share of traffic by tokens, spend, API keys, and generations. At blended effective rates, agentic keys paid more per million tokens than human keys in the week of January 5, at $1.",
-        "keywords": [
-          "million tokens",
-          "agentic keys",
-          "blended effective",
-          "request carried"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "7dd64bfc342b",
       "sourceId": "marginalian",
       "sourceName": "The Marginalian",
@@ -2632,64 +2873,6 @@
       "contentHtml": null
     },
     {
-      "id": "967ee173229c",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "Fraud prevention as a catalyst for growth",
-      "excerpt": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however.",
-      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-      "publishedAt": "2026-12-09T14:22:13.000Z",
-      "firstSeen": "2026-12-10T03:24:36.937Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MIT_Plaid_V10_111826_COVER.png?w=840",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. Organizations require earlier prevention as the scale of fraud increases, while smoothly onboarding legitimate customers is the path to success.",
-        "keywords": [
-          "fraud",
-          "prevention",
-          "Fundwell",
-          "customers"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "9be78f15c55b",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "The Download: AI maps the world, and reverse game theory",
-      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.",
-      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
-      "publishedAt": "2026-12-09T13:10:00.000Z",
-      "firstSeen": "2026-12-10T03:23:36.937Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/08/gettyimages-1289357458-top.webp?w=840",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. A new approach called “reverse game theory” aims to control powerful AI models by designing systems that incentivise them to follow the rules.",
-        "keywords": [
-          "game theory",
-          "reverse",
-          "rules",
-          "aims"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "49973577263c",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -2859,43 +3042,6 @@
       "contentHtml": null
     },
     {
-      "id": "7ae02e4e640e",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "How I use AI as a solo designer",
-      "excerpt": "Things that work well, and things that kind of failed.",
-      "url": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e",
-      "publishedAt": "2026-12-09T05:05:00.000Z",
-      "firstSeen": "2026-12-09T11:45:08.913Z",
-      "thumbnail": null,
-      "extractionStatus": null,
-      "tags": [
-        "AI",
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "a7e56aa3e2e1",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Medium's 2026 in Stories",
-      "excerpt": "A year looks different depending on who’s telling the story. Explore a collection of the writing that stayed with us long after we read it.",
-      "url": "https://medium.com/go/2026-in-stories/",
-      "publishedAt": "2026-12-09T05:04:00.000Z",
-      "firstSeen": "2026-12-09T11:44:08.913Z",
-      "thumbnail": null,
-      "extractionStatus": null,
-      "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "3218823c9bcd",
       "sourceId": "claude",
       "sourceName": "Claude",
@@ -2950,34 +3096,6 @@
         "Product",
         "Tech Industry",
         "AI"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "6714da01f51f",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Groove pedestal by Aeropick among six products on Dezeen Showroom",
-      "excerpt": "A pedestal shaped like an outsized pick for displaying guitars is among six products recently published on our Showroom section. Groove pedestal by Aeropick French company Aeropick's inaugural product is a pedestal shaped like a giant guitar pick, aptly designed to store and display bass, electric and acoustic guitars.",
-      "url": "https://www.dezeen.com/2026/12/08/groove-pedestal-aeropick-furniture-products-lighting-dezeen-showroom/",
-      "publishedAt": "2026-12-08T19:00:00.000Z",
-      "firstSeen": "2026-12-09T11:44:04.521Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/groove-aeropick-showroom_dezeen_2364_col_0-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "A pedestal shaped like an outsized pick for displaying guitars is among six products recently published on our Showroom section. French company Aeropick's inaugural product is a pedestal shaped like a giant guitar pick, aptly designed to store and display bass, electric and acoustic guitars. The post Groove pedestal by Aeropick among six products on Dezeen Showroom appeared first on Dezeen.",
-        "keywords": [
-          "among six",
-          "pedestal shaped",
-          "Aeropick",
-          "products"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -3140,34 +3258,6 @@
       },
       "tags": [
         "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "837d236f770f",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Dezeen selects 12 innovative designs from Design Miami 2026",
-      "excerpt": "From steel structures and wheels affixed to classic plastic chairs to finely crafted sculptural furniture, Design Miami 2026 offered a glimpse of the US's collectible design scene.",
-      "url": "https://www.dezeen.com/2026/12/08/dezeen-selects-12-designs-from-design-miami-2026/",
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "firstSeen": "2026-12-08T18:52:21.834Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/design-miami-selects-2026_dezeen_2364_col_111-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "From steel structures and wheels affixed to classic plastic chairs to finely crafted sculptural furniture, Design Miami 2026 offered a glimpse of the US's collectible design scene. Art collective MSCHF took out a whole booth at the festival to showcase its On Wheels collection of monobloc plastic furniture that has been outfitted with steel frames, wheels and casters.",
-        "keywords": [
-          "Design Miami",
-          "furniture",
-          "collection",
-          "booth"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -4077,32 +4167,6 @@
       "contentHtml": null
     },
     {
-      "id": "5bfa42b4c369",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://aeon.co/feed.rss",
-      "mode": "deep",
-      "title": "Gold man",
-      "excerpt": "A few days in the life of the ‘Gold Man of Bihar’ make for a satirical look at our fascination with opulence and status - by Aeon Video Watch on Aeon.",
-      "url": "https://aeon.co/videos/staying-gold-is-a-blessing-and-a-burden-for-a-local-celebrity-in-india",
-      "publishedAt": "2026-12-02T11:01:00.000Z",
-      "firstSeen": "2026-12-03T07:56:08.091Z",
-      "thumbnail": "https://images.aeonmedia.co/images/aea48030-ae01-49ab-a0a1-6852b2fe1911/gold-man-landscape-v1.jpg?width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Prem Singh, who’s better known as the ‘Gold Man of Bihar’, is an unmissable figure on the streets of Patna, capital of the Indian state of Bihar. Delivered in Chandna’s distinctive deadpan style, Gold Man makes for a deeply entertaining reflection on social status, spectacle and the performance of celebrity.",
-        "keywords": [
-          "Gold Man",
-          "Singh"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "7270c4d97a8e",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -4126,61 +4190,6 @@
       },
       "tags": [
         "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "511b3d4b367a",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "In praise of online gossip",
-      "excerpt": "I used to judge online gossip. Then a move abroad showed me how celebrity rumours and literary scandals can ease stress - by Anandi Mishra Read on Psyche.",
-      "url": "https://psyche.co/notes-to-self/how-celebrity-gossip-and-literary-scandal-eased-my-stress",
-      "publishedAt": "2026-12-02T11:00:00.000Z",
-      "firstSeen": "2026-12-03T07:55:09.265Z",
-      "thumbnail": "https://images.aeonmedia.co/images/814eca32-5e04-4cc0-be6e-42dc9cf1c514/sz-this-gettyimages-2255807396.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "As I scrolled through the recent triumphs and tribulations of Bollywood celebrities and the latest drop about widely (and lesser-) known literary scandals, my mood lifted substantially. Ditto for the juicy literary gossip surrounding Rachel Cusk’s new novel, Life of M (2026), which allegedly trawls through the life of the actor Natalie Portman.",
-        "keywords": [
-          "gossip",
-          "Life"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "8df4568b1171",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://aeon.co/feed.rss",
-      "mode": "deep",
-      "title": "What was coding?",
-      "excerpt": "AI now writes much of our software. Some developers mourn; others rejoice. But coding was just one season of programming - by Samuel Arbesman Read on Aeon.",
-      "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
-      "publishedAt": "2026-12-01T11:00:00.000Z",
-      "firstSeen": "2026-12-02T03:11:13.433Z",
-      "thumbnail": "https://images.aeonmedia.co/images/fb62b09a-2550-435a-8aba-bdf8d3eba274/essay-2026-11-17-at-14_31_27.jpg?width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Expertise in languages like Python or JavaScript could become irrelevant, and having deep knowledge of certain programming frameworks now seems like the equivalent of knowing the arcane details of the 19th-century Linotype machine. Programming for me involved writing text using a keyboard: editing text files on a screen written in sophisticated programming languages, such as Python.",
-        "keywords": [
-          "programming languages",
-          "machine",
-          "text",
-          "details"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Speculative"
       ],
       "contentHtml": null
     },
