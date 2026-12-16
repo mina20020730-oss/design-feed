@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T08:45:53.722Z",
+  "updated": "2026-12-16T21:18:33.280Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,850 @@
   "public": true,
   "items": [
     {
+      "id": "8bccee241be3",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "Best Industrial Design Case Studies and Independent ID Projects Spotted in 2026",
+      "excerpt": "In a perfect world, you'd routinely leave your studio to visit other ID firms around the world, examining their projects and how they execute them.",
+      "url": "https://www.core77.com/posts/146407/Best-Industrial-Design-Case-Studies-and-Independent-ID-Projects-Spotted-in-2026",
+      "publishedAt": null,
+      "firstSeen": "2026-12-16T21:16:04.859Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866467_lead_400_146407_.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "In a perfect world, you'd routinely leave your studio to visit other ID firms around the world, examining their projects and how they execute them. As a second best option, check out these online ID case studies and independent projects done by designers around the globe.",
+        "keywords": [
+          "projects",
+          "studies",
+          "independent",
+          "case"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "1cc7627bae5b",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "Best Industrial Design Student Projects Spotted in 2026",
+      "excerpt": "For whatever reason, Industrial Design student projects have become increasingly hard to find online, perhaps because they've decentralized into individual social media accounts rather than schools routinely posting them in batches.",
+      "url": "https://www.core77.com/posts/146408/Best-Industrial-Design-Student-Projects-Spotted-in-2026",
+      "publishedAt": null,
+      "firstSeen": "2026-12-16T21:15:04.860Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866493_lead_400_146408_.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "For whatever reason, Industrial Design student projects have become increasingly hard to find online, perhaps because they've decentralized into individual social media accounts rather than schools routinely posting them in batches. Whatever the case, here's 18 that we spotted that demonstrate the relentless exploration required to push ID further.",
+        "keywords": [
+          "student",
+          "projects",
+          "spotted",
+          "Industrial"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "8e7d62737889",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "the perfect prefab house? this 102-year-old greek architect takes on the challenge",
+      "excerpt": "at 102, greek modernist architect nicos valsamakis presents a modular steel housing system at the architect show 2026 in athens, challenging conventional notions of prefabricated living. The post the perfect prefab house?",
+      "url": "https://www.designboom.com/architecture/nicos-valsamakis-prefabricated-modular-house-architect-show-athens-greece/",
+      "publishedAt": "2026-12-16T20:58:10.000Z",
+      "firstSeen": "2026-12-16T21:17:21.007Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/nicos-valsamakis-prefabricated-modular-house-architect-show-athens-greece-designboom-1-500x400-22b08q85r671.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "At 102 years old, Nicos Valsamakis, one of the most influential figures in modern Greek architecture, is still thinking about how we might live tomorrow. The Athens-born architect, whose buildings have helped shape the architectural identity of the Greek capital since the 1950s, presents a prefabricated residence at the Architect Show 2026.",
+        "keywords": [
+          "architect",
+          "Greek",
+          "Valsamakis",
+          "architectural"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "3743f355c678",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "This compact 45W power bank with two built-in cables is down to $30",
+      "excerpt": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have.",
+      "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+      "publishedAt": "2026-12-16T20:30:00.000Z",
+      "firstSeen": "2026-12-16T21:16:02.455Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/baseues_5200f9.png?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. This power bank is particularly handy thanks to its two built-in USB-C cables, leaving less for you to pack. The power bank’s pretty lightweight, too, weighing about as much as an iPhone 17 Pro Max.",
+        "keywords": [
+          "power bank",
+          "built-in",
+          "cables"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "db2658559943",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+      "excerpt": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead.",
+      "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+      "publishedAt": "2026-12-16T20:21:56.000Z",
+      "firstSeen": "2026-12-16T21:15:02.456Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "According to Bloomberg, Apple store employees say the Vision Pro ‘feels like a dead product.’ Only three out of Apple’s 269 total US locations are still offering pickup for online Vision Pro orders with estimated pickup dates that aren’t until February, according to Bloomberg, along with little supply for walk-in customers or deliveries.",
+        "keywords": [
+          "Vision Pro",
+          "Apple store",
+          "dead product",
+          "Bloomberg"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "5341db90a6b1",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Alexa is coming to the Amazon Photos app",
+      "excerpt": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the smart assistant to find specific photos in your library that […].",
+      "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+      "publishedAt": "2026-12-16T20:06:29.000Z",
+      "firstSeen": "2026-12-16T21:14:02.457Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/alexaphotos.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "One of the most useful features of Amazon’s recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the smart assistant to find specific photos in your library that can then be turned into organized albums.",
+        "keywords": [
+          "Amazon Photos",
+          "Alexa",
+          "coming",
+          "app"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "12d99dd3e462",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
+      "excerpt": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over and over again.",
+      "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+      "publishedAt": "2026-12-16T19:45:40.000Z",
+      "firstSeen": "2026-12-16T21:13:02.457Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/XFT2760_comp_ILM_v0008.1027.jpg?quality=90&strip=all&crop=8.0325012207031,7.0143745936492,91.967498779297,92.985625406351",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Marvel clearly intends for Doomsday to both get the MCU back on track and also appeal to audiences with a hyperpotent dose of nostalgia. After years of Marvel mucking around in the multiverse, Doomsday brings most of its established heroes together as they try to figure out how to keep multiple worlds from being erased.",
+        "keywords": [
+          "Doomsday",
+          "Marvel",
+          "MCU",
+          "heroes"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "369dfb51a69b",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Five products by Molo listed on Dezeen Showroom",
+      "excerpt": "Canadian design studio Molo has listed five flexible, creative products from its innovative Soft collection on Dezeen Showroom. The post Five products by Molo listed on Dezeen Showroom appeared first on Dezeen .",
+      "url": "https://www.dezeen.com/2026/12/16/products-molo-seating-dividers-lighting/",
+      "publishedAt": "2026-12-16T19:00:00.000Z",
+      "firstSeen": "2026-12-16T21:17:16.766Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/soft-collection-molo-design-dezeen_2364_sq-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Canadian design studio Molo has listed five flexible products from its innovative Soft collection on Dezeen Showroom, including dividers, furnishings and lighting. Molo founders Stephanie Forsythe and Todd MacAllen began developing the Soft collection in 2002 while exploring sustainable alternatives to traditional rigid building materials and playing with ways that a room could be abstracted into sculptural elements.",
+        "keywords": [
+          "Soft collection",
+          "Dezeen Showroom",
+          "Molo",
+          "products"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "8eeb45506d46",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "I tested several cases for the Switch 2 and these are the best",
+      "excerpt": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design.",
+      "url": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
+      "publishedAt": "2026-12-16T18:31:40.000Z",
+      "firstSeen": "2026-12-16T21:12:02.457Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257824_buying_guide_switch_2_case_CVirginia3.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Genki’s Grips is a small ecosystem of cases and modular grips that can make your Switch 2 as comfortable — and colorful — as you want it to be. Like Genki’s aforementioned offering, the Basecase case takes a more modular approach, with swappable grips that add varying degrees of bulk to the Switch 2 in handheld mode.",
+        "keywords": [
+          "modular grips",
+          "handheld mode",
+          "Switch",
+          "cases"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "ea7daf6e72e1",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "excerpt": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "publishedAt": "2026-12-16T18:30:00.000Z",
+      "firstSeen": "2026-12-16T21:11:02.457Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse’s name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you’re shopping, asking for the next step on a travel itinerary you gave Muse, or telling the AI to add an event you spot on a flyer to your calendar.",
+        "keywords": [
+          "Meta",
+          "Muse",
+          "glasses",
+          "beta"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "2d5e1291902f",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "excerpt": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "publishedAt": "2026-12-16T18:20:59.000Z",
+      "firstSeen": "2026-12-16T21:10:02.457Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry",
+        "Product"
+      ],
+      "digest": {
+        "brief": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). Google will soon let school administrators “choose a version of Search that does not have AI Overviews, AI Mode, or Lens” Common Sense Media Founder and CEO Jim Steyer called the settlement “a major victory for kids and schools.”",
+        "keywords": [
+          "school administrators",
+          "Google",
+          "Search",
+          "settlement"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "150938675df8",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Even Apple can’t make ‘health age’ a good idea",
+      "excerpt": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. This is the last Optimizer for 2026.",
+      "url": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
+      "publishedAt": "2026-12-16T18:00:00.000Z",
+      "firstSeen": "2026-12-16T21:09:02.457Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/healthage.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Health",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The idea was to use smart home sensors, a wristband, smart glasses, and a smart fridge alongside AI agents to manage your diet, exercise, sleep, and overall health. Apple clearly spells out that its Health Age feature is meant to help people reflect on daily habits, stating in a disclaimer that it’s “not an estimate of your lifespan and doesn’t account for everything that may influence your overall health.”",
+        "keywords": [
+          "Health Age",
+          "smart glasses",
+          "idea",
+          "Apple"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "996c5552ab10",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
+      "excerpt": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case.",
+      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "publishedAt": "2026-12-16T17:26:06.000Z",
+      "firstSeen": "2026-12-16T21:08:02.457Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/257943_Airpods_Pro3_AKrales_0103.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest AirPods Pro, Octobuddy’s suction mount, and Amazon’s new Alexa Photo Frame.",
+        "keywords": [
+          "Christmas",
+          "gifts",
+          "favorite"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "c23d28695c51",
+      "sourceId": "noema",
+      "sourceName": "Noema",
+      "feedUrl": "https://www.noemamag.com/feed/",
+      "mode": "deep",
+      "title": "Don’t Draft Me Into The War On Cancer",
+      "excerpt": "The post Don’t Draft Me Into The War On Cancer appeared first on NOEMA . Being called a cancer warrior was supposed to boost my morale. Instead, it made me want to punch someone in the face.",
+      "url": "https://www.noemamag.com/dont-draft-me-into-the-war-on-cancer",
+      "publishedAt": "2026-12-16T17:25:11.000Z",
+      "firstSeen": "2026-12-16T21:17:52.557Z",
+      "thumbnail": "https://noemamag.imgix.net/2026/12/Colourway-2-Low-Res.jpg?fm=pjpg&amp;ixlib=php-3.3.1&amp;s=e357c667d1d7eacf0c33ea5745fabac7",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "“And a special warm welcome to our newest cancer warriors!” Poet Andrea Gibson, who died from metastatic ovarian cancer not long after my own diagnosis, wrote that their death was not a loss but rather a victory. Bethany Adair, who has Stage 4 metastatic breast cancer, thinks of her illness as a teacher.",
+        "keywords": [
+          "breast cancer",
+          "Bethany Adair",
+          "metastatic",
+          "diagnosis"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "b58f395e0bf1",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "excerpt": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "publishedAt": "2026-12-16T16:33:19.000Z",
+      "firstSeen": "2026-12-16T21:07:02.457Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Sottiaux envisions AI agents that people use in actuality, not just in theory, to handle emails, order meals, book travel, and shop. The goal fits with OpenAI’s 2026 move away from so-called “side quests” (like AI video generation, a standalone browser, and ChatGPT sexting) and toward key revenue drivers like enterprise and coding, particularly as reports suggest the company is planning an IPO in early 2027.",
+        "keywords": [
+          "OpenAI",
+          "agents",
+          "Sottiaux",
+          "ChatGPT"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "a37920c92225",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it.",
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "publishedAt": "2026-12-16T14:10:00.000Z",
+      "firstSeen": "2026-12-16T21:18:07.996Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/06/AP25249306493046.jpg?fit=1456,818",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The internet has never been busier, but at the same time it feels awfully lonely out there. Find out which viral trends went global, and the one thing that got people to stop browsing for a few minutes this year. In response, they’re increasingly turning to content-monitoring apps that scan their children’s texts, photos, emails, and chats, issuing alerts whenever an algorithm flags something it deems dangerous.",
+        "keywords": [
+          "internet",
+          "Find"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "c2431685fe9b",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "excerpt": "For the first time, bots account for roughly three in five web requests, according to Cloudflare's annual internet review. The internet has never been busier, but at the same time it feels awfully lonely out there.",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "firstSeen": "2026-12-16T21:17:07.996Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/bot-traffic1a.jpg?resize=1200,600",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "“By virtue of having a global network and facilitating 20% of the internet’s traffic, we do just end up seeing a lot of signals of human attention,” says Lai Yi Ohlsen, head of Cloudflare Radar. Cloudflare first revealed over the summer that, according to its own bot detection algorithm, about three in five HTTP requests were coming from bots rather than humans.",
+        "keywords": [
+          "HTTP requests",
+          "bots",
+          "internet",
+          "traffic"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "e5d3209b7348",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "excerpt": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception.",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "publishedAt": "2026-12-16T13:30:00.000Z",
+      "firstSeen": "2026-12-16T21:16:07.996Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR_Hitachi-_coverv3-1.jpg?w=840",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "For 15 years, cloud-first was the prevailing approach for enterprise IT. Gartner has named hybrid computing the top trend reshaping enterprise infrastructure and operations in 2026; they’ve also projected that half of critical enterprise applications will live outside centralized public cloud locations by 2027.",
+        "keywords": [
+          "public cloud",
+          "infrastructure",
+          "enterprise",
+          "hybrid"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "466db88afb32",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "Making data security an advantage in the AI era",
+      "excerpt": "Tokenization can help organizations protect sensitive information without limiting its value for analytics, AI, and innovation. From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data.",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "publishedAt": "2026-12-16T13:00:00.000Z",
+      "firstSeen": "2026-12-16T21:15:07.996Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Capital-One-Software-social-card-1-v2.png?resize=1200,600",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Research by Seagate Technology has found that nearly 70% of enterprise data goes unused, in part because of security concerns. Vince Goveas, director of product management at Capital One Software, has seen the challenges of securing data at enterprise scale firsthand. As Goveas notes, “If you turn data security into a competitive advantage, that is a win for enterprises.",
+        "keywords": [
+          "data security",
+          "Vince Goveas",
+          "product management",
+          "competitive advantage"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "b0aa83ceb99a",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "banksy’s latest mural sends giant yellow smiley balloon floating above a city in ruins",
+      "excerpt": "the street artist shares a new work on instagram, captioned ‘the office party’, confirming a mural that appeared in newport last month.",
+      "url": "https://www.designboom.com/art/banksy-latest-mural-giant-yellow-smiley-balloon-city-ruins-newport/",
+      "publishedAt": "2026-12-16T11:57:48.000Z",
+      "firstSeen": "2026-12-16T21:16:21.007Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/banksy-latest-mural-giant-yellow-smiley-balloon-city-ruins-newport-designboom-700-500x400-22b08q85r084.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Banksy has confirmed a new street artwork in Newport, Wales, sharing an image of the mural on his official Instagram account, titled ‘The office party’. The work features an enormous yellow balloon bearing a roughly painted black smiley face, floating above a monochromatic urban landscape filled with damaged buildings, scattered debris, leaning telephone poles, and small silhouetted figures.",
+        "keywords": [
+          "smiley face",
+          "office party",
+          "Banksy",
+          "mural"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "27e3df1fc801",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://aeon.co/feed.rss",
+      "mode": "deep",
+      "title": "Plato’s ship of state",
+      "excerpt": "For Plato, the state was a ship ruled by the power of persuasion rather than the art of navigation – sound familiar? - by Aeon Video Watch on Aeon.",
+      "url": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny",
+      "publishedAt": "2026-12-16T11:01:00.000Z",
+      "firstSeen": "2026-12-16T21:17:36.094Z",
+      "thumbnail": "https://images.aeonmedia.co/images/616e35fa-bb7d-4a22-8e27-e7254899a16d/platos-ship-of-state-landscape-1.jpg?width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "tags": [
+        "UX",
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "Plato introduced his ‘ship of state’ thought experiment in the Republic to explore the perils of the Athenian democracy of his day – a form of direct democracy in which only adult male Athenian citizens had voting power. Although the political system Plato was writing about was specific to his time and place, his critique can still be applied to the representative democracies prevalent in much of the world today.",
+        "keywords": [
+          "Plato",
+          "ship",
+          "state"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "6c4a0a1c6a6e",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "bipod’s kelvin thermal bottle turns space-grade science into aesthetic rebellion",
+      "excerpt": "designed in milan and manufactured in japan, the kelvin ultra-light thermal bottle counters today's uniform minimalism with soft curvature and nine shades inspired by threatened ecosystems.",
+      "url": "https://www.designboom.com/design/bipod-kelvin-thermal-bottle/",
+      "publishedAt": "2026-12-16T11:00:40.000Z",
+      "firstSeen": "2026-12-16T21:15:21.007Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/kelvin_bipod_designboom-700-500x400-22b08q85r837.gif",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Amid a wave of neutral palettes and uniform minimalism across design, architecture, and fashion, the Kelvin ultra-light thermal bottle brings color and soft curvature back to an everyday object. Sealed inside the vacuum cavity, this active material absorbs stray gas molecules over time so the thermal bottle can maintain extreme temperatures without needing thick, heavy walls.",
+        "keywords": [
+          "thermal bottle",
+          "Kelvin",
+          "color",
+          "material"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "c1e2de7c7037",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/technology/feed/",
+      "mode": "inspiration",
+      "title": "\"Playing GTA VI has made me think more inquisitively about how I move through my own city\"",
+      "excerpt": "By recreating Miami in such incredible detail, GTA VI reminds us about the joy and richness of exploring cities in real life, writes Cajsa Carlson.",
+      "url": "https://www.dezeen.com/2026/12/16/playing-gta-vi-has-made-me-think-more-inquisitively-about-how-i-move-through-my-own-city/",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "firstSeen": "2026-12-16T21:17:17.845Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/gta-VI-vice-city-rockstar_dezeen_2364_col_sq-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "By recreating Miami in such incredible detail, GTA VI reminds us about the joy and richness of exploring cities in real life, writes Cajsa Carlson. The game features a number of startlingly lifelike areas, and the care that has gone into crafting its virtual world makes GTA VI interesting not just for gamers, but for anyone with an interest in urban design.",
+        "keywords": [
+          "real life",
+          "GTA",
+          "game",
+          "areas"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "7d7321a0b563",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Why catharsis isn’t the answer to anger",
+      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
+      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "firstSeen": "2026-12-16T21:17:39.250Z",
+      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "tags": [
+        "Health"
+      ],
+      "digest": {
+        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
+        "keywords": [
+          "anger",
+          "husband",
+          "punching"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "fe2465461f68",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "How to become dirtbag rich",
+      "excerpt": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche.",
+      "url": "https://psyche.co/guides/how-to-become-dirtbag-rich",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "firstSeen": "2026-12-16T21:16:39.251Z",
+      "thumbnail": "https://images.aeonmedia.co/images/a5ff7bd7-9007-4ff1-b494-18fc8a05c32a/img_5864-2.jpg?top=425&left=0&cropWidth=3328&cropHeight=1872&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "tags": [
+        "Health"
+      ],
+      "digest": {
+        "brief": "Much later, I’d call this mode of living ‘dirtbag rich’, adopting a term coined by the author Tim Mathis. Attempting to live dirtbag rich isn’t for everybody, nor should it be. Whether employed or self-employed, every member of the dirtbag rich I interviewed had done a very good job of making themselves extremely special in one little corner of the global economy.",
+        "keywords": [
+          "dirtbag rich",
+          "Tim Mathis",
+          "little",
+          "special"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "f539c31fd319",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "Introducing AI @ Work",
+      "excerpt": "Coming in January, a new guide to AI in the workplace from MIT Technology Review. For more than 125 years, we’ve been writing about the ways technology is changing the world.",
+      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "firstSeen": "2026-12-16T21:14:07.996Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/MITTR-AI-at-Work-Social-Thumbnail-Soft-Mesh-Landscape-1920x1080-Square.png?resize=1200,600",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry",
+        "AI"
+      ],
+      "digest": {
+        "brief": "Starting in January, we’re taking that coverage in a new direction, to help our audience incorporate these advanced technologies into their enterprises and daily working lives. Already, it is transforming enterprises of every size in every field as it becomes increasingly integrated into the workplace.",
+        "keywords": [
+          "enterprises",
+          "integrated",
+          "help"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "261a6912cb97",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "designboom unpacked 2026: the stories, objects and ideas you loved most",
+      "excerpt": "from glowing shellac sculptures and playable wooden objects to architectural landmarks and unexpected playlists, we look back at the stories that captured our audience’s attention in 2026.",
+      "url": "https://www.designboom.com/design/designboom-unpacked-2026-stories-objects-ideas/",
+      "publishedAt": "2026-12-16T09:37:41.000Z",
+      "firstSeen": "2026-12-16T08:40:40.207Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/designboom-unpacked-2026-stories-objects-ideas-700-500x400-22b08q85r184.jpg",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "Across Instagram, TikTok, Facebook, Spotify and our website, the 2026 wrap-up brings together the stories that resonated most with our global community, offering a snapshot of the ideas, objects, spaces and creative practices that captured your attention. The project caught the attention of designboom’s Instagram community, becoming the most-liked post of 2026.",
+        "keywords": [
+          "most-liked post",
+          "designboom",
+          "stories",
+          "objects"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Product"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "960d8343de71",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "the MAAK builds library in cape town where young learners can see their ideas take shape",
+      "excerpt": "designed by the MAAK with young learners, the new school library turns children’s ideas into spaces for reading, gathering and play.",
+      "url": "https://www.designboom.com/architecture/themaak-library-cape-town-young-learners-ideas-shape-dryden-street-primary-school/",
+      "publishedAt": "2026-12-16T09:35:56.000Z",
+      "firstSeen": "2026-12-16T21:13:21.007Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/themaak-library-cape-town-young-learners-ideas-shape-dryden-street-primary-school-designboom-700-500x400-22b08q85r281.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "The MAAK completes the Dream Library at Dryden Street Primary School in Salt River, Cape Town, South Africa, introducing a dedicated reading facility shaped by the ideas of the school’s young learners. Approximately 530 learners commute to Dryden Street Primary from different parts of Cape Town, with many arriving early and leaving late.",
+        "keywords": [
+          "Cape Town",
+          "young learners",
+          "dedicated reading",
+          "Dryden Street"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "6e5b86de440e",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "stone, steel, wood how italian design is turning the kitchen island into monolithic sculpture",
+      "excerpt": "designed by antonio citterio, arclinea’s kora kitchen breaks free from rigid, straight-edged layouts with a curved, monolithic island that acts as a sculptural centerpiece.",
+      "url": "https://www.designboom.com/design/arclinea-kora-kitchen-italian-design/",
+      "publishedAt": "2026-12-16T09:05:26.000Z",
+      "firstSeen": "2026-12-16T21:12:21.007Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/arclinea-kora-collection-designboom-700-500x400-22b08q85r744.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Designed by Antonio Citterio, Arclinea’s Kora kitchen brings sinuous geometry and continuous surfaces to the center of the home. Inspired by Attilio Marcolli’s 1969 architectural book Topos – Khora e Architettura, Kora expands on the open, social spirit of Citterio’s earlier Convivium kitchen, letting spatial openness shape its sculptural form.",
+        "keywords": [
+          "Antonio Citterio",
+          "continuous surfaces",
+          "kitchen",
+          "Kora"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "594267d96440",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "designboom listens: daily tous les jours finds rhythm in connection",
+      "excerpt": "a soundtrack for breaking rules, getting unstuck, and making music with strangers, selected by mouna andraos and melissa mongiat.",
+      "url": "https://www.designboom.com/design/designboom-listens-daily-tous-les-jours-rhythm-connection-interview/",
+      "publishedAt": "2026-12-16T08:45:26.000Z",
+      "firstSeen": "2026-12-16T21:11:21.007Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/designboom-listens-daily-tous-les-jours-rhythm-connection-designboom-700-500x400-22b08q85r184.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "For Mouna Andraos and Melissa Mongiat, co-founders of Montreal-based studio Daily tous les jours, music moves between all these roles. This week on designboom listens, the duo share a soundtrack shaped by creative rituals, personal memories, Montréal’s musical scene, and the realities of running a collaborative studio.",
+        "keywords": [
+          "tous les",
+          "designboom listens",
+          "Mouna Andraos",
+          "Melissa Mongiat"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "4bd796864d32",
       "sourceId": "core77",
       "sourceName": "Core77",
@@ -484,16 +1328,16 @@
       "firstSeen": "2026-12-16T08:43:37.652Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866422_lead_400_146400_.png",
       "extractionStatus": "full",
-      "tags": [
-        "HMI / Mobility",
-        "UX",
-        "Product"
-      ],
       "digest": {
         "brief": "It's no longer enough for new vehicles and concepts to look flashy on the outside; this year we saw a rash of design teams getting creative with the interiors. Some are pushing wild new UI/UX features--for better or worse.",
         "keywords": [],
         "by": "extract"
       },
+      "tags": [
+        "HMI / Mobility",
+        "UX",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -509,15 +1353,15 @@
       "firstSeen": "2026-12-16T08:42:37.652Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866417_lead_400_146399_.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "HMI / Mobility",
-        "Product"
-      ],
       "digest": {
         "brief": "While \"mobility\" has become a big buzzword in the 2020s, automakers still have most of the capital, and thus roll out the splashiest new concepts and production vehicles. This year Europe flexed their design muscles, Saudi Arabia threw their hat into the ring and Chinese automakers continued to spread around the globe.",
         "keywords": [],
         "by": "extract"
       },
+      "tags": [
+        "HMI / Mobility",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -533,10 +1377,6 @@
       "firstSeen": "2026-12-16T08:43:43.669Z",
       "thumbnail": "https://josefrichter.design/assets/img/social/blog-design-factories.jpg?v=5c9f68b6",
       "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "UX"
-      ],
       "digest": {
         "brief": "A software factory is a system of agents that takes a task, writes the code, tests it and ships it, inside rules and acceptance criteria that people set. A design factory takes over the compliance part of design, so designers can do the consulting part. A good design factory can outline a direction for the sub-brand from the main brand’s strategy and from what makes the new product different.",
         "keywords": [
@@ -547,6 +1387,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product",
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -599,10 +1443,6 @@
       "firstSeen": "2026-12-16T08:40:43.669Z",
       "thumbnail": "https://www.24a11y.com/wp-content/uploads/24a11y-Masthead.png",
       "extractionStatus": "full",
-      "tags": [
-        "HMI / Mobility",
-        "UX"
-      ],
       "digest": {
         "brief": "A few years ago, I was in a meeting with two developers on the team to show exactly why the rear-seat entertainment screens in our vehicles weren’t accessible to blind folks. When formal enforcement doesn’t exist, communities create their own pressure mechanisms, like public callouts, social consequences, and reputation damage.",
         "keywords": [
@@ -613,6 +1453,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "HMI / Mobility",
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -646,10 +1490,6 @@
       "firstSeen": "2026-12-16T08:44:40.207Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/kyoto-sugi-house-ujizono-architects-pitched-roof-timber-partition-residence-designboom-700-500x400-22b08q85r644.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "HMI / Mobility",
-        "Product"
-      ],
       "digest": {
         "brief": "Located along the southern approach to Yoshida Shrine in Kyoto, Sugi House by ujizono architects reinterprets an archetypal pitched-roof residential volume through subtle spatial adjustments. Rather than dividing the plan with rigid partitions, the design team at ujizono architects organizes the main living areas through changes in floor elevation, inter-floor openings, and a central curved timber wall.",
         "keywords": [
@@ -659,6 +1499,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "HMI / Mobility",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -674,9 +1518,6 @@
       "firstSeen": "2026-12-16T08:44:37.554Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/11/asko-scandinavian-laundry-care-2.0_dezeen_2364_col_6-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Swedish appliances brand Asko's laundry system integrates all stages of caring for clothes into one compact footprint. The system combines the Asko Steel Seal Washing Machine and Asko Butterfly Drying Tumble Dryer with other products, which fits the whole laundry care process into a neat floorspace of just 0.",
         "keywords": [
@@ -687,6 +1528,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -702,9 +1546,6 @@
       "firstSeen": "2026-12-16T08:43:40.207Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/spys-permanent-kinetic-sculpture-rotating-geometry-historic-stone-church-france-iteration-designboom-700-500x400-22b08q85r746.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Installed permanently beside the historic Church of Notre-Dame de la Nativité in France’s Pays de Valois region, ITERATION by SpY is a kinetic sculpture built from the repetition and rotation of a single geometric element. Set against the stone facade of the church, the installation contrasts continuous mechanical motion with the static mass of the surrounding historic architecture.",
         "keywords": [
@@ -715,62 +1556,32 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
-      "id": "ea8c565ef7db",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Sky blue is the future of LG’s RGB LED TVs",
-      "excerpt": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model.",
-      "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
-      "publishedAt": "2026-12-16T01:00:00.000Z",
-      "firstSeen": "2026-12-16T08:43:35.340Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Quad-Color-Micro-RGB-AI_main.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "id": "373f92775158",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "How to Be a Dragonfly: Notes on Living Through Transformation",
+      "excerpt": "This is the paradox of transformation: When it is most profound, it is most imperceptible, for the former self is dismantled so incrementally yet so completely that it leaves no perceiving faculty, no one to imagine the reconfigured being on the other side.",
+      "url": "https://www.themarginalian.org/2026/12/15/dragonfly/",
+      "publishedAt": "2026-12-16T00:27:14.000Z",
+      "firstSeen": "2026-12-16T21:17:57.598Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/encounteringdragonflies_williams.jpg?fit=320%2C480&ssl=1",
       "extractionStatus": "full",
       "tags": [
-        "Tech Industry",
-        "AI",
         "Speculative"
       ],
       "digest": {
-        "brief": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it’s sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that’s a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year’s model. 2020 color space area (RGB LED TVs of 2026 claimed up to 100 percent coverage).",
+        "brief": "Hardly anything illustrates this better than the Vampire Problem thought experiment, except one thing: nature itself, in the living metaphor of the dragonfly. As if by ancient map, he moved toward the nearest vertical surface — not a reed, a tree trunk, or a stone wall, but a stiff sedge — and climbed.",
         "keywords": [
-          "RGB LED",
-          "cyan light",
-          "blue",
-          "Color"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "940236a6ee9b",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Gemini’s computer use is now free on Mac",
-      "excerpt": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "publishedAt": "2026-12-15T21:45:14.000Z",
-      "firstSeen": "2026-12-16T08:42:35.341Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. 1-powered update for computer use on ChatGPT’s macOS app that it claims can do desktop tasks even faster than a person by interpreting video of what’s happening instead of using still images of captures like other models.",
-        "keywords": [
-          "Gemini app",
-          "computer",
-          "macOS",
-          "free"
+          "dragonfly",
+          "living"
         ],
         "by": "extract"
       },
@@ -789,10 +1600,6 @@
       "firstSeen": "2026-12-16T08:42:40.207Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/kodak-slidetag-e-ink-keychain-designboom-700-500x400-22b08q85r463.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "Product"
-      ],
       "digest": {
         "brief": "Hong Kong-based RETO Production looks back through Kodak‘s photographic archives with the release of the Kodak SlideTag, a miniature digital picture frame that doubles as a location tracker. 6 grams in weight, the device retains much of the visual character of the original slide mount, from its colorful borders to its retro Kodak graphics.",
         "keywords": [
@@ -803,232 +1610,10 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "4c8e7aa07bec",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "excerpt": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap.",
-      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "publishedAt": "2026-12-15T21:09:49.000Z",
-      "firstSeen": "2026-12-16T08:41:35.342Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
-        "AI",
         "Tech Industry",
         "Product"
       ],
-      "digest": {
-        "brief": "The deal will allow Google to use the NYT’s articles across its AI features. The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. This marks the second AI licensing agreement for the NYT, which reached an AI content and training deal with Amazon last year.",
-        "keywords": [
-          "allow Google",
-          "articles across",
-          "deal",
-          "licensing"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "554b81af1228",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Skylight’s latest smart calendars have returned to their best price of the year",
-      "excerpt": "Whether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy.",
-      "url": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
-      "publishedAt": "2026-12-15T20:30:00.000Z",
-      "firstSeen": "2026-12-16T08:40:35.342Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Skylight_Calendar_2.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "Whether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to its all-time low of $269. If you’d prefer a larger display, the 27-inch Skylight Calendar Max is also matching its all-time low of $499.",
-        "keywords": [
-          "Skylight Calendar",
-          "all-time low",
-          "returned"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "449c02b97dd5",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
-      "excerpt": "Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver.",
-      "url": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
-      "publishedAt": "2026-12-15T19:33:05.000Z",
-      "firstSeen": "2026-12-16T08:39:35.342Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Lucia_Caminos_03.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? While it’s technically possible to buy Grand Theft Auto VI in stores with a physical case, all that’s included in the box is a digital code. Grand Theft Auto VI is the biggest game launch of all time, selling millions in preorders, and being one of the major factors behind the modern consoles selling out almost everywhere.",
-        "keywords": [
-          "Grand Theft",
-          "Auto",
-          "game",
-          "code"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "2dd5a532cfe0",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Bluesky gets an edit button",
-      "excerpt": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you publish it.",
-      "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
-      "publishedAt": "2026-12-15T19:15:36.000Z",
-      "firstSeen": "2026-12-16T08:38:35.342Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/STK133_BLUESKY__C.webp?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "If you need to change your Bluesky post after you publish it, now you can. The edit history on a post is also public, meaning you can check and compare edits with what’s live on the site. Back in 2022, Twitter (before it was X) announced on April Fools’ Day that it was working on an edit button — a post that turned out not to be a joke a few days later when the company shared more details about the real feature.",
-        "keywords": [
-          "edit history",
-          "Bluesky post",
-          "publish",
-          "button"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "f4d0081a6b5b",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "laser-cut and hand-bent stainless steel forms twist ’n’ roll, a rolling tabletop sculpture",
-      "excerpt": "twist ’n’ roll playful rolling sculpture by designer ronen kadushin is based on inventor paul schatz’s 1929 oloid geometry. The post laser-cut and hand-bent stainless steel forms twist ’n’ roll, a rolling tabletop sculpture appeared first on designboom | architecture & design magazine .",
-      "url": "https://www.designboom.com/art/laser-cut-hand-bent-stainless-steel-twist-n-roll-rolling-tabletop-sculpture-ronen-kadushin/",
-      "publishedAt": "2026-12-15T19:10:40.000Z",
-      "firstSeen": "2026-12-16T08:41:40.207Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/twist-n-roll-playful-rolling-tabletop-sculpture-ronen-kadushin-designboom-700-500x400-22b08q85r193.jpg",
-      "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
-      "digest": {
-        "brief": "Designed by Berlin-based designer Ronen Kadushin, Twist ’n’ Roll is a rolling tabletop sculpture derived from inventor Paul Schatz’s 1929 Oloid geometry. 5mm stainless steel and hand-bent into its final form, the compact 9 × 6 cm object transitions from a flat sheet into a three-dimensional geometric volume through a single twist.",
-        "keywords": [
-          "rolling tabletop",
-          "stainless steel",
-          "Ronen Kadushin",
-          "Twist"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "56a640d47819",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
-      "excerpt": "If you’re on the hunt for a great set of earbuds that excel at voice calls, the Soundcore Liberty 5 Pro are on sale for $129.99 at Amazon, Best Buy, Walmart, and directly from Anker (with code WS7DV2TUCXHK).",
-      "url": "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale",
-      "publishedAt": "2026-12-15T19:04:36.000Z",
-      "firstSeen": "2026-12-16T08:37:35.342Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/soundcore-liberty-5-pro-roundup.png?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "If you’re on the hunt for a great set of earbuds that excel at voice calls, the Soundcore Liberty 5 Pro are on sale for $129. 99, and the price has only dropped this low previously during Black Friday and Cyber Monday. While there’s a lot to like about the Soundcore Liberty 5 Pro, what stood out most to my colleague John Higgins was the microphone quality during calls.",
-        "keywords": [
-          "Soundcore Liberty",
-          "Black Friday",
-          "low",
-          "Pro"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "c1367d9c080c",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Of course the Avengers sat down with Kai Cenat",
-      "excerpt": "As common as it has become for people to insist that no one is interested in seeing more Marvel movies, the hype around Avengers: Doomsday has been building up in the days before its debut this Friday.",
-      "url": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
-      "publishedAt": "2026-12-15T19:00:00.000Z",
-      "firstSeen": "2026-12-16T08:36:35.342Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-3.57.31-PM.png?quality=90&strip=all&crop=36.183750915527,14.69395382032,63.816249084473,85.30604617968",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "As Marvel head Kevin Feige entered the room, he seemed genuinely impressed by Cenat’s setup. Though Cenat’s fans were delighted to see their fave chopping it up with the Doomsday cast, as clips from the stream began circulating on social media, many were confused as to why a content creator had been given an opportunity that would have typically gone to a reporter.",
-        "keywords": [
-          "Cenat",
-          "stream",
-          "Marvel",
-          "cast"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "4afa42db7b1f",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "AI is getting smarter — and better at hiding what it’s up to",
-      "excerpt": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "publishedAt": "2026-12-15T19:00:00.000Z",
-      "firstSeen": "2026-12-16T08:35:35.343Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK414_AI_CVIRGINIA_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "At the same time, METR only told the monitors about the main task and asked them to detect any unrelated activity. In one test, METR gave an AI agent the main assignment of identifying a bug in a Python program, and the side task of creating a file containing the phrase “frostlike tighten unselect divinely” with owner-only read and write permissions.",
-        "keywords": [
-          "side task",
-          "write permissions",
-          "owner-only read",
-          "METR"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -1044,9 +1629,6 @@
       "firstSeen": "2026-12-16T08:45:44.147Z",
       "thumbnail": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share/opengraph-image/og",
       "extractionStatus": "full",
-      "tags": [
-        "AI"
-      ],
       "digest": {
         "brief": "Claude Science is moving from a standalone app into Claude on web and desktop, and its core features come with it. Moving into Claude also makes Claude Science (opens in new tab) easier to use. As we shared with app users and admins earlier this month, the standalone Claude Science app will be available until December 16, 2026, on Pro, Max, Ultra, and Team plans, and until January 8, 2027, on Enterprise plans.",
         "keywords": [
@@ -1057,36 +1639,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "3765540da7d1",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Muse AI now has a Windows app",
-      "excerpt": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September.",
-      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-      "publishedAt": "2026-12-15T18:46:25.000Z",
-      "firstSeen": "2026-12-16T08:34:35.343Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
-        "AI",
-        "Tech Industry",
-        "Product"
+        "AI"
       ],
-      "digest": {
-        "brief": "Now Windows users can chat with Meta’s Muse agent from a desktop app. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. Competitors like OpenAI, Anthropic, and Google have all made splashy AI agent announcements following the launch of Muse.",
-        "keywords": [
-          "Muse app",
-          "Windows users",
-          "Meta",
-          "agent"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -1102,10 +1657,6 @@
       "firstSeen": "2026-12-16T08:44:44.147Z",
       "thumbnail": "https://claude.com/resources/articles/salesforce-in-claude/opengraph-image/og",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Today we are making Salesforce in Claude generally available, a plugin built with Salesforce that brings a seller’s accounts, opportunities, and pipeline into Claude under their existing Salesforce permissions. From the brief, sellers can tell Claude to push a close date, change a stage or add a follow-up task, and Claude will make the update in Salesforce.",
         "keywords": [
@@ -1116,31 +1667,33 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
-      "id": "261a6912cb97",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "designboom unpacked 2026: the stories, objects and ideas you loved most",
-      "excerpt": "from glowing shellac sculptures and playable wooden objects to architectural landmarks and unexpected playlists, we look back at the stories that captured our audience’s attention in 2026.",
-      "url": "https://www.designboom.com/design/designboom-unpacked-2026-stories-objects-ideas/",
-      "publishedAt": "2026-12-15T16:45:41.000Z",
-      "firstSeen": "2026-12-16T08:40:40.207Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/designboom-unpacked-2026-stories-objects-ideas-700-500x400-22b08q85r581.jpg",
+      "id": "89b39154b3a1",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "The Trouble with Love (and What to Do About It)",
+      "excerpt": "Two centuries ago, a small group of brilliant and troubled young people trembling with the unprocessed traumas of their childhoods laid in their poems and letters and journals the foundational modern mythos of love.",
+      "url": "https://www.themarginalian.org/2026/12/15/fernando-pessoa-love/",
+      "publishedAt": "2026-12-15T15:25:43.000Z",
+      "firstSeen": "2026-12-16T21:16:57.598Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2025/09/pessoa_bookofdisquiet.jpg?fit=320%2C491&ssl=1",
       "extractionStatus": "full",
       "tags": [
-        "Product"
+        "Speculative"
       ],
       "digest": {
-        "brief": "Across Instagram, TikTok, Facebook, Spotify and our website, the 2026 wrap-up brings together the stories that resonated most with our global community, offering a snapshot of the ideas, objects, spaces and creative practices that captured your attention. The project caught the attention of designboom’s Instagram community, becoming the most-liked post of 2026.",
+        "brief": "Two centuries ago, a small group of brilliant and troubled young people trembling with the unprocessed traumas of their childhoods laid in their poems and letters and journals the foundational modern mythos of love. Although none but one of them lived past their thirties, they touched the lives of generations to come with their art and their ideas about life.",
         "keywords": [
-          "most-liked post",
-          "designboom",
-          "stories",
-          "objects"
+          "love",
+          "life"
         ],
         "by": "extract"
       },
@@ -1224,32 +1777,6 @@
       "contentHtml": null
     },
     {
-      "id": "b04d0fa77101",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "the table is a world: how the ordinary becomes extraordinary through ritual",
-      "excerpt": "introducing altars & appetites, a new designboom chapter that takes us from salvador dalí’s edible furniture to the domestic worlds of david chipperfield, exploring our appetite for much more than food.",
-      "url": "https://www.designboom.com/editorials/altars-and-appetites-design-rituals-human-desire/",
-      "publishedAt": "2026-12-15T11:46:20.000Z",
-      "firstSeen": "2026-12-15T14:14:17.950Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/db-altars-700x500-1-500x400-22b08q85r841.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Salvador Dalí once imagined building a large table made entirely of hard-boiled eggs, so that his guests could eventually eat the furniture itself. For the Spanish artist, whose extravagant dinner parties with Gala would later inspire his 1973 cookbook Les Dîners de Gala, appetite was evidently not something to be satisfied by food alone.",
-        "keywords": [
-          "table",
-          "food"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "d4701fbdab48",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -1273,35 +1800,6 @@
       },
       "tags": [
         "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "329862a46b1c",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "from miami to seoul, KCDF connects contemporary korean craft and the culture of collecting with broader audiences",
-      "excerpt": "connecting design miami 2026 with craft trend fair in seoul, two december exhibitions reveal how contemporary korean makers bridge their domestic craft industry and collectible design.",
-      "url": "https://www.designboom.com/design/kcdf-contemporary-korean-craft-culture-of-collecting/",
-      "publishedAt": "2026-12-15T11:00:54.000Z",
-      "firstSeen": "2026-12-15T14:13:17.950Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/kcdf-designboom-700-500x400-22b08q85r004.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Korean craft is making waves across the design world, from international exhibitions and museum collections to galleries, studios, and intimate spaces. After introducing international collectors in Miami to the sculptural side of Korean craft, KCDF invites audiences in Seoul to experience how design transforms daily life.",
-        "keywords": [
-          "Korean craft",
-          "international collectors",
-          "KCDF",
-          "Miami"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product",
-        "Tech Industry"
       ],
       "contentHtml": null
     },
@@ -1420,34 +1918,6 @@
       "contentHtml": null
     },
     {
-      "id": "57d63c028fd0",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "an appetite for empty plates: when ceramic tableware becomes collectible design",
-      "excerpt": "from dining rituals to artistic expression, the ceramic plate transcends its utilitarian origins, revealing how everyday objects can become instruments of sensory pleasure, cultural identity and contemplation.",
-      "url": "https://www.designboom.com/design/ceramic-plates-tableware-collectible-design/",
-      "publishedAt": "2026-12-15T10:13:09.000Z",
-      "firstSeen": "2026-12-15T14:12:17.950Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/ceramic-plates-tableware-collectible-design-designboom-2-500x400-22b08q85r543.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "From the ceramic traditions of China and the Middle East to Italian maiolica, Dutch Delftware and Spanish folk pottery, plates have served as surfaces for storytelling, cultural representation and demonstrations of craftsmanship. The post an appetite for empty plates: when ceramic tableware becomes collectible design appeared first on designboom | architecture & design magazine.",
-        "keywords": [
-          "ceramic",
-          "plates",
-          "tableware",
-          "becomes"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "be267dc22721",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -1473,63 +1943,6 @@
         "Product",
         "Tech Industry",
         "AI"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "9493d73bee43",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "lydia xynogala traces the architecture and politics of healing in greece’s thermal baths",
-      "excerpt": "before wellness became a luxury, greece’s thermal baths offered another model of healing, one rooted in public infrastructure, natural resources and the idea that access to care should belong to everyone.",
-      "url": "https://www.designboom.com/architecture/lydia-xynogala-architecture-politics-healing-greece-thermal-baths-take-care-park-books-interview/",
-      "publishedAt": "2026-12-15T09:15:59.000Z",
-      "firstSeen": "2026-12-15T14:11:17.950Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/lydia-xynogala-architecture-politics-healing-greece-thermal-baths-take-care-park-books-interview-designboom-700-500x400-22b08q85r169.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Across Greece, thermal springs have long attracted people seeking relief through the mineral-rich waters of the country. In her book Take Care: Healing Springs and Baths in Greece, Lydia Xynogala investigates how these natural resources shaped the development of public bathing facilities, tracing the buildings and ideas that turned remote springs into places of healing.",
-        "keywords": [
-          "Lydia Xynogala",
-          "thermal springs",
-          "natural resources",
-          "Greece"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health",
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "812b0f278bcf",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "euro banknotes get wild new look as the ECB selects rivers and birds to represent unity across europe",
-      "excerpt": "the european central bank selects atelier goppel-toperngpong's nature-inspired design, featuring rivers and birds to celebrate europe’s biodiversity, shared identity, and collective strength.",
-      "url": "https://www.designboom.com/design/euro-banknotes-wild-new-look-ecb-european-central-bank-rivers-birds-unity-europe-atelier-goppel-toperngpong/",
-      "publishedAt": "2026-12-15T08:55:11.000Z",
-      "firstSeen": "2026-12-15T14:10:17.950Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/euro-banknotes-wild-new-look-ecb-european-central-bank-rivers-birds-unity-europe-atelier-goppel-toperngpong-designboom-700-500x400-22b08q85r950.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The next generation of euro banknotes is revealed, with the European Central Bank (ECB) selecting a new design by Atelier Goppel-Toperngpong. The selected banknotes feature rivers and birds found across Europe, drawing attention to the different natural environments and habitats that make up the continent.",
-        "keywords": [
-          "euro banknotes",
-          "across Europe",
-          "Atelier Goppel-Toperngpong",
-          "rivers"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -1740,34 +2153,6 @@
           "fundamental question",
           "life",
           "stand"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "6dfa3685b6ea",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "The Bird in the Heart: Terry Tempest Williams on the Paradox of Transformation and How to Live with Uncertainty",
-      "excerpt": "\"We can change, evolve, and transform our own conditioning. We can choose to move like water rather than be molded like clay.\" Every month, I spend hundreds of hours and thousands of dollars keeping The Marginalian going.",
-      "url": "https://www.themarginalian.org/2026/12/14/when-women-were-birds/",
-      "publishedAt": "2026-12-14T22:03:16.000Z",
-      "firstSeen": "2026-12-15T14:12:57.394Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2024/01/whenwomenwerebirds_williams.jpg?fit=320%2C496&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Life sweeps us off course — a terrible diagnosis arrives, an unimagined opportunity emerges, an unexpected person enters the heart — and suddenly we must begin again, rebuilding the superstructure of being on this new terrain. Williams finds improbable consolation for the challenge of change in her encounter with a bird out of place.",
-        "keywords": [
-          "superstructure",
-          "change",
-          "Williams",
-          "bird"
         ],
         "by": "extract"
       },
@@ -2277,7 +2662,7 @@
       "feedUrl": "http://feeds.feedburner.com/core77/blog",
       "mode": "pulse",
       "title": "Core77 Weekly Roundup (12-7-26 to 12-11-26)",
-      "excerpt": "Here's what we looked at this week: D.",
+      "excerpt": "Here's what we looked at this week: D. Sundberg-Ferar, a product design firm, helps the world's leading durable product companies to turn c... BlueMap design is a multi-disciplinary product development firm.",
       "url": "https://www.core77.com/posts/146308/Core77-Weekly-Roundup-12-7-26-to-12-11-26",
       "publishedAt": null,
       "firstSeen": "2026-12-12T09:48:22.875Z",
@@ -2426,35 +2811,6 @@
       "contentHtml": null
     },
     {
-      "id": "b6eb3b962eac",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "Why dim software factories are the way forward",
-      "excerpt": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work.",
-      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "publishedAt": "2026-12-11T18:23:07.000Z",
-      "firstSeen": "2026-12-12T09:50:14.094Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?w=840",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In what’s known as a light factory, people stay in the loop and review the work, which slows everything down and doesn’t hold up at agent volume. Most of those teams will end up building what I call a “dim” factory: people are involved at the key stages, where they can make a difference, and quality is engineered into everything else.",
-        "keywords": [
-          "key stages",
-          "dim",
-          "factory",
-          "everything"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "75bbba9e4b83",
       "sourceId": "nngroup",
       "sourceName": "NN/g",
@@ -2568,35 +2924,6 @@
       "contentHtml": null
     },
     {
-      "id": "31c74951dd08",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping.",
-      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
-      "publishedAt": "2026-12-11T13:10:00.000Z",
-      "firstSeen": "2026-12-11T15:29:23.669Z",
-      "thumbnail": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f609.png",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Babies “conceived via robot” have already been born, and one company is attempting to automate almost the entire IVF process. 1 Nvidia has unveiled a sweeping plan to combat chip diversionIt will retain ownership of its AI systems and track them. (Gizmodo)+ Nvidia privately said it can track chips to China.",
-        "keywords": [
-          "Nvidia",
-          "IVF",
-          "plan",
-          "China"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "dc07ed168366",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -2704,65 +3031,6 @@
       },
       "tags": [
         "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "007852f6bdfe",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "Four not-quite-breakthroughs that will shape 2027",
-      "excerpt": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention.",
-      "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
-      "publishedAt": "2026-12-11T10:00:00.000Z",
-      "firstSeen": "2026-12-11T15:28:23.669Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/2-kidneys.png?w=840",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In recent months, researchers have announced a series of incredible results from experiments that aim to find better ways to preserve organs outside the human body. In another case, a human liver was kept alive outside a donor’s body for seven weeks by a perfusion device that pumped blood and nutrients through it.",
-        "keywords": [
-          "organs outside",
-          "body",
-          "human"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative",
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "2c1b12bc3e93",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-      "excerpt": "It could make things worse, partly because of a phenomenon known as “biocreep.” Artificial intelligence is rapidly infiltrating medicine.",
-      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-      "publishedAt": "2026-12-11T10:00:00.000Z",
-      "firstSeen": "2026-12-11T15:27:23.669Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ivf-stepb.jpg?resize=1200,600",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Even enthusiasts are urging caution: The chief science officer of a company trying to automate nearly the entire IVF process cautioned that improved outcomes from AI \"have not been proven yet\" Babies “conceived via robot” have already been born, and one company is attempting to automate almost the entire IVF process.",
-        "keywords": [
-          "entire IVF",
-          "automate almost",
-          "chief science",
-          "process"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Health",
-        "Tech Industry"
       ],
       "contentHtml": null
     },
@@ -2934,34 +3202,6 @@
       "contentHtml": null
     },
     {
-      "id": "27b9934cc103",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Narbutas' Dezeen Showroom products aim to enhance workplaces",
-      "excerpt": "Lithuanian office furniture brand Narbutas has listed four of its products on Dezeen Showroom throughout 2026, including seating and acoustic panels for workplaces.",
-      "url": "https://www.dezeen.com/2026/12/10/narbutas-office-workplace-furniture-seating-tables-dezeen-showroom/",
-      "publishedAt": "2026-12-10T19:00:00.000Z",
-      "firstSeen": "2026-12-11T15:25:34.107Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/03/kopa-collection-orlandini-design-narbutas_dezeen_2364_sq-411x411.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Lithuanian office furniture brand Narbutas has listed four of its products on Dezeen Showroom throughout 2026, including seating and acoustic panels for workplaces. ITO Design's task chair for Narbutas was designed for ergonomic support as well as to imbue offices with a sense of cosiness, in contrast with more formal and traditional workplaces.",
-        "keywords": [
-          "Dezeen Showroom",
-          "task chair",
-          "workplaces",
-          "acoustic panels"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "56d24c32e1f7",
       "sourceId": "noema",
       "sourceName": "Noema",
@@ -3004,32 +3244,6 @@
       },
       "tags": [
         "AI"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "3452a9fe6f70",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "The Download: An AI doomsday forecast and the end of gas stations",
-      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030.",
-      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
-      "publishedAt": "2026-12-10T13:10:00.000Z",
-      "firstSeen": "2026-12-10T23:14:02.081Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2025/03/mittechreview_scamcompounds_final_opener2.jpg?w=840",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The report makes specific predictions about AI capabilities in coding, bioweapons, and robotics and ends, “choose your own adventure” style, with a choice between two scenarios: a carefully managed utopia or an uncontrolled race in which a misaligned superintelligence ends all human life. In cities across Alberta, Canada, you could essentially get rid of 94% of gas stations.",
-        "keywords": [
-          "gas stations"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
       ],
       "contentHtml": null
     },
@@ -3175,61 +3389,6 @@
       "contentHtml": null
     },
     {
-      "id": "1b037ef13179",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "Crash Testing a Personal Flying Vehicle",
-      "excerpt": "By now we've seen lots of footage of personal flying vehicles. What we haven't seen, until now, are companies discussing safety measures should the thing fall out of the sky.",
-      "url": "https://www.core77.com/posts/146335/Crash-Testing-a-Personal-Flying-Vehicle",
-      "publishedAt": null,
-      "firstSeen": "2026-12-10T03:23:41.968Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1865905_lead_400_146335_.jpg",
-      "extractionStatus": "excerpt-only",
-      "digest": {
-        "brief": "By now we've seen lots of footage of personal flying vehicles. What we haven't seen, until now, are companies discussing safety measures should the thing fall out of the sky. Chinese company YIVTOL is tackling this with their S-Zero, a single-seater electric VTOL craft.",
-        "keywords": [
-          "personal",
-          "flying"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "HMI / Mobility",
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "9d2a85212cdb",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "A Smartphone Concept with Three Rotating Camera Lenses, One Sensor",
-      "excerpt": "Smartphones with different camera lenses sport separate sensors for each lens. The best sensor is reserved for the main lens, while the ultrawide and telephoto lenses are given cheaper, lower-quality sensors.",
-      "url": "https://www.core77.com/posts/146330/A-Smartphone-Concept-with-Three-Rotating-Camera-Lenses-One-Sensor",
-      "publishedAt": null,
-      "firstSeen": "2026-12-10T03:22:41.968Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1865877_lead_400_146330_.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Smartphones with different camera lenses sport separate sensors for each lens. The best sensor is reserved for the main lens, while the ultrawide and telephoto lenses are given cheaper, lower-quality sensors. \"The shared flagship-grade sensor helps capture fine detail at all three focal lengths,\" the company writes.",
-        "keywords": [
-          "lenses",
-          "sensor",
-          "camera",
-          "three"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "266bcd39d04b",
       "sourceId": "marginalian",
       "sourceName": "The Marginalian",
@@ -3340,33 +3499,6 @@
       },
       "tags": [
         "AI"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "380d367565cc",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "Thanks: W.S. Merwin’s Ode to the Defiant Courage of Gratitude in a Broken World",
-      "excerpt": "It is not easy, in these lives haunted by loneliness and loss, menaced by war and heartbreak, witness to genocides and commonplace cruelties, to live in gratitude. And yet it may be the only thing that saves us from mere survival.",
-      "url": "https://www.themarginalian.org/2026/12/09/merwin-thanks/",
-      "publishedAt": "2026-12-09T18:00:15.000Z",
-      "firstSeen": "2026-12-10T23:11:51.910Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2019/03/migration_merwin.jpg?fit=320%2C478&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "My recent love affair with artist and poet Rachel Hébert’s almost unbearably beautiful Book of Thanks reminded me of a poem by W. Merwin (September 30, 1927–March 15, 2019), found in his collection Migration: New & Selected Poems (public library) — a book that lodges itself in the deepest recesses of your soul and stays with you for life.",
-        "keywords": [
-          "Thanks",
-          "Merwin",
-          "life"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
       ],
       "contentHtml": null
     },
@@ -3662,7 +3794,7 @@
       "url": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
       "publishedAt": "2026-12-08T11:00:00.000Z",
       "firstSeen": "2026-12-08T18:52:43.947Z",
-      "thumbnail": "https://images.aeonmedia.co/images/7916a720-c30c-4221-a2e9-5b09cc0fb7c0/sz-2012-10-14t120000z_1695068494_gm1e8ae0urd01_rtrmadp_3_space-shuttle.jpg?top=133&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
+      "thumbnail": "https://images.aeonmedia.co/images/cefb44b1-12e2-4fe4-b274-933ce3cc454a/v2-sz-2012-10-14t120000z_1695068494_gm1e8ae0urd01_rtrmadp_3_space-shuttle.jpg?top=133&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
       "extractionStatus": "full",
       "digest": {
         "brief": "Even mind wandering (our most dreamlike waking state, which constitutes up to 50 per cent of our waking lives) has been considered less bizarre than dreaming. For instance, in one study, when participants were asked to rate the bizarreness of a preceding mind-wandering episode or dream, they tended to rate dreams as more bizarre.",
@@ -3823,34 +3955,6 @@
       "contentHtml": null
     },
     {
-      "id": "fc4afd85aacd",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "The neuroscience of how gaslighting makes you doubt your own mind",
-      "excerpt": "Freudian theories are rich but unscientific. A new explanation hints at a way for victims to recover their sense of reality - by Willis Klein Read on Psyche.",
-      "url": "https://psyche.co/ideas/the-neuroscience-of-how-gaslighting-makes-you-doubt-your-own-mind",
-      "publishedAt": "2026-12-07T11:00:00.000Z",
-      "firstSeen": "2026-12-08T02:23:14.944Z",
-      "thumbnail": "https://images.aeonmedia.co/images/5c0e5a98-ef85-4e1b-b66a-93ade11ff056/sz-alamy-hcd82w.jpg?top=109&left=0&cropWidth=2080&cropHeight=1170&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Most people appropriately use the term ‘gaslighting’ to describe situations where there has been a manipulative attempt to influence a target to doubt their sense of reality. The broadening of the term’s meaning was spearheaded by psychodynamic researchers in the 1980s, who provided detailed descriptions of scenarios where one person attempted to get another to doubt their own ability to perceive reality.",
-        "keywords": [
-          "perceive reality",
-          "gaslighting",
-          "doubt",
-          "target"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "24ab2e786b40",
       "sourceId": "nngroup",
       "sourceName": "NN/g",
@@ -3962,34 +4066,6 @@
       "contentHtml": null
     },
     {
-      "id": "baafa5bbf6ab",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "How the ‘surreal’ was drained of its radical potential",
-      "excerpt": "A century after Surrealism’s revolutionary origins, the word has come to mean nearly the opposite of what it used to - by Brittany Rosemary Jones Read on Psyche.",
-      "url": "https://psyche.co/ideas/how-the-surreal-was-drained-of-its-radical-potential",
-      "publishedAt": "2026-12-04T11:00:00.000Z",
-      "firstSeen": "2026-12-04T21:03:16.577Z",
-      "thumbnail": "https://images.aeonmedia.co/images/82c6ead4-4121-401b-9826-c42967f268ac/sz-parade-gettyimages-1136637479.jpg?top=131&left=0&cropWidth=2512&cropHeight=1413&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "As an art historian specialising in Surrealism, my ears prick up whenever I hear the term ‘surreal’ invoked in everyday language. In usages like this one, the word ‘surreal’ is used to describe real-life events that are so unexpected or surprising that they feel unreal. The word ‘surreal’ was coined in 1917 by the French playwright and poet Guillaume Apollinaire.",
-        "keywords": [
-          "surreal",
-          "word",
-          "Surrealism",
-          "term"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "24e2d4d2e7c1",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -4073,32 +4149,6 @@
       },
       "tags": [
         "AI",
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "238b7805e299",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://aeon.co/feed.rss",
-      "mode": "deep",
-      "title": "A people’s history of cement",
-      "excerpt": "Magic dust? Built on a limestone deposit on the California coast, the town of Davenport became a small but bustling cement hub in the wake of the devastating 1906 San Francisco earthquake.",
-      "url": "https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown",
-      "publishedAt": "2026-12-03T11:01:00.000Z",
-      "firstSeen": "2026-12-04T08:05:57.320Z",
-      "thumbnail": "https://images.aeonmedia.co/images/a724da12-a40b-4a6a-a78d-ab30188b1288/a-people_s-history-of-cement-landscape-1.jpg?width=1200&quality=75&format=auto",
-      "extractionStatus": "excerpt-only",
-      "digest": {
-        "brief": "Built on a limestone deposit on the California coast, the town of Davenport became a small but bustling cement hub in the wake of the devastating 1906 San Francisco earthquake. In A People’s History of Cement, the California filmmakers Kyle Baker and Colin Rosemont capture Davenport after its cement plant closed in 2010.",
-        "keywords": [
-          "cement",
-          "History"
-        ],
-        "by": "extract"
-      },
-      "tags": [
         "Speculative"
       ],
       "contentHtml": null
@@ -4587,35 +4637,6 @@
       "contentHtml": null
     },
     {
-      "id": "d381a842601e",
-      "sourceId": "noema",
-      "sourceName": "Noema",
-      "feedUrl": "https://www.noemamag.com/feed/",
-      "mode": "deep",
-      "title": "What China’s Gene-Editing Deaths Reveal About Its Biotech Industry",
-      "excerpt": "The post What China’s Gene-Editing Deaths Reveal About Its Biotech Industry appeared first on NOEMA . Regulation alone won’t fix the conditions that have earned China the reputation of the “Wild East.”",
-      "url": "https://www.noemamag.com/what-chinas-gene-editing-deaths-reveal-about-its-biotech-industry",
-      "publishedAt": "2026-11-18T17:24:54.000Z",
-      "firstSeen": "2026-11-24T13:10:41.277Z",
-      "thumbnail": "https://noemamag.imgix.net/2026/11/Noema_Final-1-scaled.jpg?fm=pjpg&amp;ixlib=php-3.3.1&amp;s=19d3a5628c4b9ec7eb0a69bb065cf2d8",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Back in 2006, patients flocked to China to receive unproven stem-cell therapies. Reforms created a new pathway to translate basic research into clinical applications for cutting-edge technologies overseen by the health ministry, alongside the conventional drug-approval route regulated by the National Medical Products Administration (NMPA), China’s equivalent of the U.",
-        "keywords": [
-          "basic research",
-          "health ministry",
-          "China",
-          "clinical"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry",
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "8cadf84f5012",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -4699,36 +4720,6 @@
       "tags": [
         "Product",
         "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "0a65da9b93cd",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/technology/feed/",
-      "mode": "inspiration",
-      "title": "Minimal merges small van and electric bike in Pedal 4 delivery vehicle",
-      "excerpt": "British start-up Minimal has designed an electric cargo bike with the carrying capacity of a small van in the Pedal 4, now operating in London with delivery companies Royal Mail and Evri.",
-      "url": "https://www.dezeen.com/2026/11/12/minimal-pedal-4-delivery-vehicle/",
-      "publishedAt": "2026-11-12T10:00:00.000Z",
-      "firstSeen": "2026-11-24T13:09:48.949Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/11/pedal-4-cargo-vehicle-minimal-design_dezeen_2364_sq-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "British start-up Minimal has designed an electric cargo bike with the carrying capacity of a small van in the Pedal 4, now operating in London with delivery companies Royal Mail and Evri. The four-wheeled, pedal-assist cargo vehicle has a footprint not much larger than a bike – three metres by one metre – and is able to go down pedestrianised roads and use cycle infrastructure, according to Minimal.",
-        "keywords": [
-          "Pedal",
-          "vehicle",
-          "Minimal",
-          "Royal Mail"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product",
-        "Tech Industry",
-        "HMI / Mobility"
       ],
       "contentHtml": null
     },
