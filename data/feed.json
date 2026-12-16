@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T14:15:34.415Z",
+  "updated": "2026-12-16T08:45:53.722Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,681 @@
   "public": true,
   "items": [
     {
+      "id": "4bd796864d32",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "Good & Bad Automotive UI/UX Designs Spotted in 2026",
+      "excerpt": "It's no longer enough for new vehicles and concepts to look flashy on the outside; this year we saw a rash of design teams getting creative with the interiors. Some are pushing wild new UI/UX features--for better or worse.",
+      "url": "https://www.core77.com/posts/146400/Good-n-Bad-Automotive-UIUX-Designs-Spotted-in-2026",
+      "publishedAt": null,
+      "firstSeen": "2026-12-16T08:43:37.652Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866422_lead_400_146400_.png",
+      "extractionStatus": "full",
+      "tags": [
+        "HMI / Mobility",
+        "UX",
+        "Product"
+      ],
+      "digest": {
+        "brief": "It's no longer enough for new vehicles and concepts to look flashy on the outside; this year we saw a rash of design teams getting creative with the interiors. Some are pushing wild new UI/UX features--for better or worse.",
+        "keywords": [],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "ff2c742a6eaf",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "New Cars and Concept Designs of 2026",
+      "excerpt": "While \"mobility\" has become a big buzzword in the 2020s, automakers still have most of the capital, and thus roll out the splashiest new concepts and production vehicles.",
+      "url": "https://www.core77.com/posts/146399/New-Cars-and-Concept-Designs-of-2026",
+      "publishedAt": null,
+      "firstSeen": "2026-12-16T08:42:37.652Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866417_lead_400_146399_.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "HMI / Mobility",
+        "Product"
+      ],
+      "digest": {
+        "brief": "While \"mobility\" has become a big buzzword in the 2020s, automakers still have most of the capital, and thus roll out the splashiest new concepts and production vehicles. This year Europe flexed their design muscles, Saudi Arabia threw their hat into the ring and Chinese automakers continued to spread around the globe.",
+        "keywords": [],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "a8e649e68101",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "You too need a design factory",
+      "excerpt": "Ramp’s brand team showed what a design factory can do. Product teams call it a design system. Ramp's brand team calls it brand as infrastructure. Growth teams call it a marketing factory. Engineers call it a software factory.",
+      "url": "https://josefrichter.design/blog/design-factories",
+      "publishedAt": "2026-12-16T07:44:03.000Z",
+      "firstSeen": "2026-12-16T08:43:43.669Z",
+      "thumbnail": "https://josefrichter.design/assets/img/social/blog-design-factories.jpg?v=5c9f68b6",
+      "extractionStatus": "full",
+      "tags": [
+        "Product",
+        "UX"
+      ],
+      "digest": {
+        "brief": "A software factory is a system of agents that takes a task, writes the code, tests it and ships it, inside rules and acceptance criteria that people set. A design factory takes over the compliance part of design, so designers can do the consulting part. A good design factory can outline a direction for the sub-brand from the main brand’s strategy and from what makes the new product different.",
+        "keywords": [
+          "design factory",
+          "main brand",
+          "rules",
+          "tests"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "6587580f38c8",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "The best movie posters of 2026",
+      "excerpt": "Nothing sells tickets like good old-fashioned word of mouth.",
+      "url": "https://www.creativereview.co.uk/article/the-best-movie-posters-of-the-year-2026/48m9svab0kcb9xq8pnxyqs9145",
+      "publishedAt": "2026-12-16T07:43:31.000Z",
+      "firstSeen": "2026-12-16T08:42:43.669Z",
+      "thumbnail": null,
+      "extractionStatus": null,
+      "tags": [
+        "UX"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "4fecf9d23d96",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Touch Pianist",
+      "excerpt": "A musical toy / instrument that allows the user to perform hard-to-play classical piano music favorites. You are in playback mode. In this mode, your device performs the piece for you to watch.",
+      "url": "https://touchpianist.com/",
+      "publishedAt": "2026-12-16T07:42:38.000Z",
+      "firstSeen": "2026-12-16T08:41:43.669Z",
+      "thumbnail": "http://touchpianist.com/icon.jpg",
+      "extractionStatus": "excerpt-only",
+      "tags": [
+        "Product",
+        "UX"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "19a025f7f7e8",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "The “can’t they just” conundrum",
+      "excerpt": "Hannah Wagner explores how the phrase “Can’t they just...” reveals systemic accessibility failures, not individual malice. A few years ago, I was in a meeting with two developers on the team to show exactly why the rear-seat entertainment screens in our vehicles weren’t accessible to blind folks.",
+      "url": "https://www.24a11y.com/2026/the-cant-they-just-conundrum/",
+      "publishedAt": "2026-12-16T07:41:59.000Z",
+      "firstSeen": "2026-12-16T08:40:43.669Z",
+      "thumbnail": "https://www.24a11y.com/wp-content/uploads/24a11y-Masthead.png",
+      "extractionStatus": "full",
+      "tags": [
+        "HMI / Mobility",
+        "UX"
+      ],
+      "digest": {
+        "brief": "A few years ago, I was in a meeting with two developers on the team to show exactly why the rear-seat entertainment screens in our vehicles weren’t accessible to blind folks. When formal enforcement doesn’t exist, communities create their own pressure mechanisms, like public callouts, social consequences, and reputation damage.",
+        "keywords": [
+          "enforcement",
+          "consequences",
+          "developers",
+          "blind"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "f14f44714f1f",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "iPhone Emulator",
+      "excerpt": "Try the original 2007 iPhone in your browser. Slide to unlock, explore iPhone OS 1.0, and use classic apps in a real WebAssembly emulator. Slide to unlock when you open your iPhone. Tap the screen to open an app.",
+      "url": "https://2007.mobile/",
+      "publishedAt": "2026-12-16T07:41:27.000Z",
+      "firstSeen": "2026-12-16T08:39:43.669Z",
+      "thumbnail": "https://iphone.files.garden/releases/bc87c6b14984b0c9f72d37f8/og-image.png",
+      "extractionStatus": "excerpt-only",
+      "tags": [
+        "UX"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "b435439f505d",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "ujizono architects uses curved timber partition and fabric curtains to zone kyoto residence",
+      "excerpt": "a curved timber wall, subtle level changes, and shifting daylight define living zones while maintaining visual and spatial continuity across the interior.",
+      "url": "https://www.designboom.com/architecture/ujizono-architects-curved-timber-partition-fabric-curtains-kyoto-residence-sugi-house/",
+      "publishedAt": "2026-12-16T07:15:15.000Z",
+      "firstSeen": "2026-12-16T08:44:40.207Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/kyoto-sugi-house-ujizono-architects-pitched-roof-timber-partition-residence-designboom-700-500x400-22b08q85r644.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "HMI / Mobility",
+        "Product"
+      ],
+      "digest": {
+        "brief": "Located along the southern approach to Yoshida Shrine in Kyoto, Sugi House by ujizono architects reinterprets an archetypal pitched-roof residential volume through subtle spatial adjustments. Rather than dividing the plan with rigid partitions, the design team at ujizono architects organizes the main living areas through changes in floor elevation, inter-floor openings, and a central curved timber wall.",
+        "keywords": [
+          "curved timber",
+          "ujizono architects",
+          "Kyoto"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "1d3c63835cf6",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Asko packs clothes washing, drying, ironing and storing into 0.76 square metres",
+      "excerpt": "Swedish appliances brand Asko has developed a new laundry system that integrates all the stages of caring for clothes into one compact footprint. The post Asko packs clothes washing, drying, ironing and storing into 0.",
+      "url": "https://www.dezeen.com/2026/12/16/asko-scandinavian-laundry-care/",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "firstSeen": "2026-12-16T08:44:37.554Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/11/asko-scandinavian-laundry-care-2.0_dezeen_2364_col_6-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Swedish appliances brand Asko's laundry system integrates all stages of caring for clothes into one compact footprint. The system combines the Asko Steel Seal Washing Machine and Asko Butterfly Drying Tumble Dryer with other products, which fits the whole laundry care process into a neat floorspace of just 0.",
+        "keywords": [
+          "Washing Machine",
+          "Asko Steel",
+          "Drying Tumble",
+          "laundry care"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "023db90c7307",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "SpY’s permanent kinetic sculpture contrasts rotating geometry with historic stone church in france",
+      "excerpt": "set against the historic architecture of notre-dame de la nativité, ITERATION transforms a single geometric element into an ever-changing visual composition.",
+      "url": "https://www.designboom.com/art/spy-permanent-kinetic-sculpture-rotating-geometry-historic-stone-church-france-iteration/",
+      "publishedAt": "2026-12-16T02:45:05.000Z",
+      "firstSeen": "2026-12-16T08:43:40.207Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/spys-permanent-kinetic-sculpture-rotating-geometry-historic-stone-church-france-iteration-designboom-700-500x400-22b08q85r746.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Installed permanently beside the historic Church of Notre-Dame de la Nativité in France’s Pays de Valois region, ITERATION by SpY is a kinetic sculpture built from the repetition and rotation of a single geometric element. Set against the stone facade of the church, the installation contrasts continuous mechanical motion with the static mass of the surrounding historic architecture.",
+        "keywords": [
+          "kinetic sculpture",
+          "historic",
+          "Church",
+          "SpY"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "ea8c565ef7db",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Sky blue is the future of LG’s RGB LED TVs",
+      "excerpt": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model.",
+      "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+      "publishedAt": "2026-12-16T01:00:00.000Z",
+      "firstSeen": "2026-12-16T08:43:35.340Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Quad-Color-Micro-RGB-AI_main.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry",
+        "AI",
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it’s sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that’s a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year’s model. 2020 color space area (RGB LED TVs of 2026 claimed up to 100 percent coverage).",
+        "keywords": [
+          "RGB LED",
+          "cyan light",
+          "blue",
+          "Color"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "940236a6ee9b",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Gemini’s computer use is now free on Mac",
+      "excerpt": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "publishedAt": "2026-12-15T21:45:14.000Z",
+      "firstSeen": "2026-12-16T08:42:35.341Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. 1-powered update for computer use on ChatGPT’s macOS app that it claims can do desktop tasks even faster than a person by interpreting video of what’s happening instead of using still images of captures like other models.",
+        "keywords": [
+          "Gemini app",
+          "computer",
+          "macOS",
+          "free"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "6029c63bacda",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "kodak’s retro film slide keychain displays photos in color E Ink and doubles as a location tracker",
+      "excerpt": "kodak's SlideTag revisits the 1935 kodachrome slide mount with a miniature color E Ink display and built-in location tracking. The post kodak’s retro film slide keychain displays photos in color E Ink and doubles as a location tracker appeared first on designboom | architecture & design magazine .",
+      "url": "https://www.designboom.com/technology/kodak-retro-film-slide-keychain-photos-color-e-ink-location-tracker-reto/",
+      "publishedAt": "2026-12-15T21:35:22.000Z",
+      "firstSeen": "2026-12-16T08:42:40.207Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/kodak-slidetag-e-ink-keychain-designboom-700-500x400-22b08q85r463.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry",
+        "Product"
+      ],
+      "digest": {
+        "brief": "Hong Kong-based RETO Production looks back through Kodak‘s photographic archives with the release of the Kodak SlideTag, a miniature digital picture frame that doubles as a location tracker. 6 grams in weight, the device retains much of the visual character of the original slide mount, from its colorful borders to its retro Kodak graphics.",
+        "keywords": [
+          "location tracker",
+          "slide mount",
+          "Kodak",
+          "doubles"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "4c8e7aa07bec",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "excerpt": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap.",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "publishedAt": "2026-12-15T21:09:49.000Z",
+      "firstSeen": "2026-12-16T08:41:35.342Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry",
+        "Product"
+      ],
+      "digest": {
+        "brief": "The deal will allow Google to use the NYT’s articles across its AI features. The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. This marks the second AI licensing agreement for the NYT, which reached an AI content and training deal with Amazon last year.",
+        "keywords": [
+          "allow Google",
+          "articles across",
+          "deal",
+          "licensing"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "554b81af1228",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Skylight’s latest smart calendars have returned to their best price of the year",
+      "excerpt": "Whether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy.",
+      "url": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
+      "publishedAt": "2026-12-15T20:30:00.000Z",
+      "firstSeen": "2026-12-16T08:40:35.342Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Skylight_Calendar_2.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Whether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to its all-time low of $269. If you’d prefer a larger display, the 27-inch Skylight Calendar Max is also matching its all-time low of $499.",
+        "keywords": [
+          "Skylight Calendar",
+          "all-time low",
+          "returned"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "449c02b97dd5",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
+      "excerpt": "Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver.",
+      "url": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
+      "publishedAt": "2026-12-15T19:33:05.000Z",
+      "firstSeen": "2026-12-16T08:39:35.342Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Lucia_Caminos_03.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? While it’s technically possible to buy Grand Theft Auto VI in stores with a physical case, all that’s included in the box is a digital code. Grand Theft Auto VI is the biggest game launch of all time, selling millions in preorders, and being one of the major factors behind the modern consoles selling out almost everywhere.",
+        "keywords": [
+          "Grand Theft",
+          "Auto",
+          "game",
+          "code"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "2dd5a532cfe0",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Bluesky gets an edit button",
+      "excerpt": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you publish it.",
+      "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
+      "publishedAt": "2026-12-15T19:15:36.000Z",
+      "firstSeen": "2026-12-16T08:38:35.342Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/STK133_BLUESKY__C.webp?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "If you need to change your Bluesky post after you publish it, now you can. The edit history on a post is also public, meaning you can check and compare edits with what’s live on the site. Back in 2022, Twitter (before it was X) announced on April Fools’ Day that it was working on an edit button — a post that turned out not to be a joke a few days later when the company shared more details about the real feature.",
+        "keywords": [
+          "edit history",
+          "Bluesky post",
+          "publish",
+          "button"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "f4d0081a6b5b",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "laser-cut and hand-bent stainless steel forms twist ’n’ roll, a rolling tabletop sculpture",
+      "excerpt": "twist ’n’ roll playful rolling sculpture by designer ronen kadushin is based on inventor paul schatz’s 1929 oloid geometry. The post laser-cut and hand-bent stainless steel forms twist ’n’ roll, a rolling tabletop sculpture appeared first on designboom | architecture & design magazine .",
+      "url": "https://www.designboom.com/art/laser-cut-hand-bent-stainless-steel-twist-n-roll-rolling-tabletop-sculpture-ronen-kadushin/",
+      "publishedAt": "2026-12-15T19:10:40.000Z",
+      "firstSeen": "2026-12-16T08:41:40.207Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/twist-n-roll-playful-rolling-tabletop-sculpture-ronen-kadushin-designboom-700-500x400-22b08q85r193.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Designed by Berlin-based designer Ronen Kadushin, Twist ’n’ Roll is a rolling tabletop sculpture derived from inventor Paul Schatz’s 1929 Oloid geometry. 5mm stainless steel and hand-bent into its final form, the compact 9 × 6 cm object transitions from a flat sheet into a three-dimensional geometric volume through a single twist.",
+        "keywords": [
+          "rolling tabletop",
+          "stainless steel",
+          "Ronen Kadushin",
+          "Twist"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "56a640d47819",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
+      "excerpt": "If you’re on the hunt for a great set of earbuds that excel at voice calls, the Soundcore Liberty 5 Pro are on sale for $129.99 at Amazon, Best Buy, Walmart, and directly from Anker (with code WS7DV2TUCXHK).",
+      "url": "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale",
+      "publishedAt": "2026-12-15T19:04:36.000Z",
+      "firstSeen": "2026-12-16T08:37:35.342Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/soundcore-liberty-5-pro-roundup.png?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "If you’re on the hunt for a great set of earbuds that excel at voice calls, the Soundcore Liberty 5 Pro are on sale for $129. 99, and the price has only dropped this low previously during Black Friday and Cyber Monday. While there’s a lot to like about the Soundcore Liberty 5 Pro, what stood out most to my colleague John Higgins was the microphone quality during calls.",
+        "keywords": [
+          "Soundcore Liberty",
+          "Black Friday",
+          "low",
+          "Pro"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "c1367d9c080c",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Of course the Avengers sat down with Kai Cenat",
+      "excerpt": "As common as it has become for people to insist that no one is interested in seeing more Marvel movies, the hype around Avengers: Doomsday has been building up in the days before its debut this Friday.",
+      "url": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
+      "publishedAt": "2026-12-15T19:00:00.000Z",
+      "firstSeen": "2026-12-16T08:36:35.342Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-3.57.31-PM.png?quality=90&strip=all&crop=36.183750915527,14.69395382032,63.816249084473,85.30604617968",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "As Marvel head Kevin Feige entered the room, he seemed genuinely impressed by Cenat’s setup. Though Cenat’s fans were delighted to see their fave chopping it up with the Doomsday cast, as clips from the stream began circulating on social media, many were confused as to why a content creator had been given an opportunity that would have typically gone to a reporter.",
+        "keywords": [
+          "Cenat",
+          "stream",
+          "Marvel",
+          "cast"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "4afa42db7b1f",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "excerpt": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "publishedAt": "2026-12-15T19:00:00.000Z",
+      "firstSeen": "2026-12-16T08:35:35.343Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK414_AI_CVIRGINIA_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "At the same time, METR only told the monitors about the main task and asked them to detect any unrelated activity. In one test, METR gave an AI agent the main assignment of identifying a bug in a Python program, and the side task of creating a file containing the phrase “frostlike tighten unselect divinely” with owner-only read and write permissions.",
+        "keywords": [
+          "side task",
+          "write permissions",
+          "owner-only read",
+          "METR"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "9956a96ff034",
+      "sourceId": "claude",
+      "sourceName": "Claude",
+      "feedUrl": "https://claude.com/resources/articles/rss.xml",
+      "mode": "practice",
+      "title": "Making Claude Science easier to use and share",
+      "excerpt": "Researchers can now use Claude Science alongside their other projects and tools in Claude. Claude Science is moving from a standalone app into Claude on web and desktop, and its core features come with it.",
+      "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+      "publishedAt": "2026-12-15T18:57:21.000Z",
+      "firstSeen": "2026-12-16T08:45:44.147Z",
+      "thumbnail": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share/opengraph-image/og",
+      "extractionStatus": "full",
+      "tags": [
+        "AI"
+      ],
+      "digest": {
+        "brief": "Claude Science is moving from a standalone app into Claude on web and desktop, and its core features come with it. Moving into Claude also makes Claude Science (opens in new tab) easier to use. As we shared with app users and admins earlier this month, the standalone Claude Science app will be available until December 16, 2026, on Pro, Max, Ultra, and Team plans, and until January 8, 2027, on Enterprise plans.",
+        "keywords": [
+          "Claude Science",
+          "Enterprise plans",
+          "tab",
+          "opens"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "3765540da7d1",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Muse AI now has a Windows app",
+      "excerpt": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September.",
+      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "publishedAt": "2026-12-15T18:46:25.000Z",
+      "firstSeen": "2026-12-16T08:34:35.343Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry",
+        "Product"
+      ],
+      "digest": {
+        "brief": "Now Windows users can chat with Meta’s Muse agent from a desktop app. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. Competitors like OpenAI, Anthropic, and Google have all made splashy AI agent announcements following the launch of Muse.",
+        "keywords": [
+          "Muse app",
+          "Windows users",
+          "Meta",
+          "agent"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "84ec13387d6f",
+      "sourceId": "claude",
+      "sourceName": "Claude",
+      "feedUrl": "https://claude.com/resources/articles/rss.xml",
+      "mode": "practice",
+      "title": "Bringing Salesforce into Claude",
+      "excerpt": "Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with Anthropic's new Salesforce in Claude plugin.",
+      "url": "https://claude.com/resources/articles/salesforce-in-claude",
+      "publishedAt": "2026-12-15T16:59:18.000Z",
+      "firstSeen": "2026-12-16T08:44:44.147Z",
+      "thumbnail": "https://claude.com/resources/articles/salesforce-in-claude/opengraph-image/og",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Today we are making Salesforce in Claude generally available, a plugin built with Salesforce that brings a seller’s accounts, opportunities, and pipeline into Claude under their existing Salesforce permissions. From the brief, sellers can tell Claude to push a close date, change a stage or add a follow-up task, and Claude will make the update in Salesforce.",
+        "keywords": [
+          "tell Claude",
+          "close date",
+          "Salesforce",
+          "generally available"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "261a6912cb97",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "designboom unpacked 2026: the stories, objects and ideas you loved most",
+      "excerpt": "from glowing shellac sculptures and playable wooden objects to architectural landmarks and unexpected playlists, we look back at the stories that captured our audience’s attention in 2026.",
+      "url": "https://www.designboom.com/design/designboom-unpacked-2026-stories-objects-ideas/",
+      "publishedAt": "2026-12-15T16:45:41.000Z",
+      "firstSeen": "2026-12-16T08:40:40.207Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/designboom-unpacked-2026-stories-objects-ideas-700-500x400-22b08q85r581.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Across Instagram, TikTok, Facebook, Spotify and our website, the 2026 wrap-up brings together the stories that resonated most with our global community, offering a snapshot of the ideas, objects, spaces and creative practices that captured your attention. The project caught the attention of designboom’s Instagram community, becoming the most-liked post of 2026.",
+        "keywords": [
+          "most-liked post",
+          "designboom",
+          "stories",
+          "objects"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "ef1aac13112b",
       "sourceId": "core77",
       "sourceName": "Core77",
@@ -484,9 +1159,6 @@
       "firstSeen": "2026-12-15T14:13:15.751Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866412_lead_400_146398_.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Bicycles were invented in the 19th century, and here in the 21st, designers around the world are still tweaking every aspect of them, from usage to storage to safety. Here are some of the best bike-based innovations we spotted in 2026.",
         "keywords": [
@@ -494,6 +1166,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -509,9 +1184,6 @@
       "firstSeen": "2026-12-15T14:12:15.751Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866407_lead_400_146390_.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Other design blogs thoroughly cover the year's award-winning architecture, much of it commercial and in our opinion, staid. Along those lines, here are some of the niftier architectural features and initiatives we spotted this year (as well as a couple of blasts from the past), from designers around the world.",
         "keywords": [
@@ -520,6 +1192,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -535,10 +1210,6 @@
       "firstSeen": "2026-12-15T14:15:06.093Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2023/06/20230509-MITSanders-0179-h.jpeg?w=840",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. Imitation teaches neither the speed nor the ability to recover from failure that real work requires. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys).",
         "keywords": [
@@ -546,64 +1217,10 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "a1a6fcb79b98",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Insta360’s Toast is a pocket-sized color E Ink photo frame",
-      "excerpt": "Previously only available to consumers on pricey tablets and big digital posters, E Ink's Spectra 6 display technology, which is better at reproducing colors than the screens used in e-readers like the Amazon Kindle Colorsoft, is finally becoming more accessible.",
-      "url": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame",
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "firstSeen": "2026-12-15T14:13:13.167Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/toast1.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "UX"
-      ],
-      "digest": {
-        "brief": "Previously only available to consumers on pricey tablets and big digital posters, E Ink’s Spectra 6 display technology, which is better at reproducing colors than the screens used in e-readers like the Amazon Kindle Colorsoft, is finally becoming more accessible. Insta360’s new Toast is similar to Aura’s recently launched 10-inch Aura Ink digital photo frame, but it uses a much smaller 3.",
-        "keywords": [
-          "Aura Ink",
-          "photo frame",
-          "Toast",
-          "Insta360"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "650a8d19d1a5",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "In 2026, AI entertainment was still too sloppy for its own good",
-      "excerpt": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "firstSeen": "2026-12-15T14:12:13.168Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-ENTERTAINMENT.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
         "AI",
         "Tech Industry"
       ],
-      "digest": {
-        "brief": "Out of all the movies featuring AI that screened at this year’s Tribeca Film Festival, none were as visually impressive as writer-director Connie Qin He’s animated short Dear Upstairs Neighbors. Rather than full-on automating aspects of the production process with AI, Dear Upstairs Neighbors’ creative team used the technology as a bespoke tool to amplify human-made art.",
-        "keywords": [
-          "Dear Upstairs",
-          "Film Festival",
-          "Neighbors",
-          "production"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -619,9 +1236,6 @@
       "firstSeen": "2026-12-15T14:14:17.950Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/db-altars-700x500-1-500x400-22b08q85r841.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Salvador Dalí once imagined building a large table made entirely of hard-boiled eggs, so that his guests could eventually eat the furniture itself. For the Spanish artist, whose extravagant dinner parties with Gala would later inspire his 1973 cookbook Les Dîners de Gala, appetite was evidently not something to be satisfied by food alone.",
         "keywords": [
@@ -630,36 +1244,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "f75bb34ebc0e",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-      "excerpt": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend.",
-      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-      "publishedAt": "2026-12-15T11:30:59.000Z",
-      "firstSeen": "2026-12-15T14:11:13.169Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/gfx100rf.webp?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
-        "AI",
-        "Tech Industry",
-        "UX"
+        "Product"
       ],
-      "digest": {
-        "brief": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than “Genuine Software” on its digital cameras may “cause damage” to the device or void its warranty.",
-        "keywords": [
-          "camera firmware",
-          "cause damage",
-          "Fujifilm",
-          "Software"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -675,9 +1262,6 @@
       "firstSeen": "2026-12-15T14:14:37.400Z",
       "thumbnail": "https://images.aeonmedia.co/images/bf65d95f-11a2-4220-994e-e204ec1db2e6/i-think-about-birds-landscape-full-size-v2.jpg?top=51&left=135&cropWidth=2368&cropHeight=1332&width=1200&quality=75&format=auto",
       "extractionStatus": "full",
-      "tags": [
-        "Health"
-      ],
       "digest": {
         "brief": "In I Think About Birds, the US director Johanna Gustin mines the experience of falling into a YouTube rabbit hole to craft an inventive meditation on love. The relationship advice offered by female influencers is little better, urging women to stay detached from their emotions in their pursuit of the ‘princess treatment’.",
         "keywords": [
@@ -687,6 +1271,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Health"
+      ],
       "contentHtml": null
     },
     {
@@ -702,10 +1289,6 @@
       "firstSeen": "2026-12-15T14:13:17.950Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/kcdf-designboom-700-500x400-22b08q85r004.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Korean craft is making waves across the design world, from international exhibitions and museum collections to galleries, studios, and intimate spaces. After introducing international collectors in Miami to the sculptural side of Korean craft, KCDF invites audiences in Seoul to experience how design transforms daily life.",
         "keywords": [
@@ -716,6 +1299,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -731,10 +1318,6 @@
       "firstSeen": "2026-12-15T14:14:15.188Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/john-ternus-apple-ceo-interview_dezeen_2364_col_1-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "On his first trip to London since succeeding Tim Cook as Apple CEO, John Ternus sat down with Dezeen for an interview at the recently opened Apple Music Hall in Battersea Power Station. In his first Apple Event as CEO, Ternus unveiled the iPhone Duo, which he told Dezeen was \"the biggest transformation that iPhone has seen\".",
         "keywords": [
@@ -745,6 +1328,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -760,10 +1347,6 @@
       "firstSeen": "2026-12-15T14:14:34.180Z",
       "thumbnail": "https://images.aeonmedia.co/images/9cc3d019-dc01-4329-9bc8-1da0389ad176/essay-f0304434-protein_illustration.jpg?width=1200&quality=75&format=auto",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Speculative"
-      ],
       "digest": {
         "brief": "Given that proteins are able to fold by themselves, according to ‘Anfinsen’s dogma’, all the information needed to predict a protein’s structure would be its amino acids sequence. AlphaFold’s spectacular success in predicting the three-dimensional shape of proteins from their amino acid sequence has been the most promising example of solving scientific problems with AI.",
         "keywords": [
@@ -774,6 +1357,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -789,9 +1376,6 @@
       "firstSeen": "2026-12-15T14:13:37.400Z",
       "thumbnail": "https://images.aeonmedia.co/images/fc0190f2-ca96-4052-83c8-c37dac2fd48c/img_2254.jpeg?top=107&left=0&cropWidth=2048&cropHeight=1152&width=1200&quality=75&format=auto",
       "extractionStatus": "full",
-      "tags": [
-        "Health"
-      ],
       "digest": {
         "brief": "Afterwards, I sit on my prayer mat, a hand-embroidered relic carried over from the Holy Lands and spun with real sincerity, and I think about the scholars and spiritual people who weep when they pray. With my head throbbing and my breath ragged in my lungs, I look toward the horse: Jazz, my sweet English cob, who has not wandered to the far side of the arena nor trotted away to graze.",
         "keywords": [
@@ -802,6 +1386,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Health"
+      ],
       "contentHtml": null
     },
     {
@@ -817,9 +1404,6 @@
       "firstSeen": "2026-12-15T14:13:15.188Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/sq-euro-banknotes-2026_dezeen_2364_col_0-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "High-rises by Coop Himmelb(l)au and Dominique Perrault are among six buildings featured on the revamped Euro banknotes, unveiled yesterday by the European Central Bank. The notes, designed by German studio Atelier Goppel-Toperngpong, pair European institutions such as Perrault's Court of Justice in Luxemburg with native birds and their watery habitats.",
         "keywords": [
@@ -830,6 +1414,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -845,9 +1432,6 @@
       "firstSeen": "2026-12-15T14:12:17.950Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/ceramic-plates-tableware-collectible-design-designboom-2-500x400-22b08q85r543.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "From the ceramic traditions of China and the Middle East to Italian maiolica, Dutch Delftware and Spanish folk pottery, plates have served as surfaces for storytelling, cultural representation and demonstrations of craftsmanship. The post an appetite for empty plates: when ceramic tableware becomes collectible design appeared first on designboom | architecture & design magazine.",
         "keywords": [
@@ -858,6 +1442,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -873,11 +1460,6 @@
       "firstSeen": "2026-12-15T14:12:15.188Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/09/eye-q-toaster-colour-sensor-sage-appliances_dezeen_2364_sq_2-411x411.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "Tech Industry",
-        "AI"
-      ],
       "digest": {
         "brief": "High-tech solutions to hyper-specific problems abounded this year, ranging from the practical (see: the double-handled hairdryer) and the playful (a surrogate wood-knocker for good luck) to the downright depressing (the \"human refrigerator\" for staying cool during heatwaves). The kitted-out kitchen gadget allows users to set their desired colour and automatically ejects the toast once it has been reached.",
         "keywords": [
@@ -887,6 +1469,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product",
+        "Tech Industry",
+        "AI"
+      ],
       "contentHtml": null
     },
     {
@@ -902,10 +1489,6 @@
       "firstSeen": "2026-12-15T14:11:17.950Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/lydia-xynogala-architecture-politics-healing-greece-thermal-baths-take-care-park-books-interview-designboom-700-500x400-22b08q85r169.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Health",
-        "Product"
-      ],
       "digest": {
         "brief": "Across Greece, thermal springs have long attracted people seeking relief through the mineral-rich waters of the country. In her book Take Care: Healing Springs and Baths in Greece, Lydia Xynogala investigates how these natural resources shaped the development of public bathing facilities, tracing the buildings and ideas that turned remote springs into places of healing.",
         "keywords": [
@@ -916,6 +1499,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Health",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -931,9 +1518,6 @@
       "firstSeen": "2026-12-15T14:10:17.950Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/euro-banknotes-wild-new-look-ecb-european-central-bank-rivers-birds-unity-europe-atelier-goppel-toperngpong-designboom-700-500x400-22b08q85r950.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "The next generation of euro banknotes is revealed, with the European Central Bank (ECB) selecting a new design by Atelier Goppel-Toperngpong. The selected banknotes feature rivers and birds found across Europe, drawing attention to the different natural environments and habitats that make up the continent.",
         "keywords": [
@@ -944,6 +1528,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -959,10 +1546,6 @@
       "firstSeen": "2026-12-15T14:14:06.094Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. In other cases, robots learn from videos of people at work, or from people wearing gloves fitted with sensors that measure force. The company I cofounded, Eka Robotics, is betting that imitation teaches neither the speed nor the ability to recover from failure that real work requires.",
         "keywords": [
@@ -973,62 +1556,10 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "3f1ef42bc639",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "a century of designing the kitchen: from laboratory to altar",
-      "excerpt": "designboom explores how a century of kitchen layouts has shaped domestic labor, gender roles, and the social experience of cooking.",
-      "url": "https://www.designboom.com/architecture/century-designing-kitchen-laboratory-altar-midcentury/",
-      "publishedAt": "2026-12-15T07:15:54.000Z",
-      "firstSeen": "2026-12-15T14:09:17.950Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/century-kitchen-design-laboratory-altar-designboom-700-500x400-22b08q85r521.jpg",
-      "extractionStatus": "full",
       "tags": [
-        "Product"
+        "AI",
+        "Tech Industry"
       ],
-      "digest": {
-        "brief": "In 1926, Austrian architect Margarete Schütte-Lihotzky designed the Frankfurt Kitchen in Germany around the movements of a single body. The hours spent in the kitchen, which modernist architects once sought to reduce, have become part of its appeal. Across two seemingly ordinary kitchen floor plans, tangled lines trace the movements of a woman as she goes about preparing food.",
-        "keywords": [
-          "Frankfurt Kitchen",
-          "floor plans",
-          "Sch",
-          "tte-Lihotzky"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "fd5bc8091c31",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "the art of the unfinished meal: how daniel spoerri made dinner parties last forever",
-      "excerpt": "the artist's 'snare pictures' preserve the remains of shared meals, transforming fleeting social occasions into permanent artworks.",
-      "url": "https://www.designboom.com/art/unfinished-meal-daniel-spoerri-dinner-parties-last-forever/",
-      "publishedAt": "2026-12-15T07:13:00.000Z",
-      "firstSeen": "2026-12-15T14:08:17.950Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/daniel-spoerri-kitchen-dining-table-meal-food-art-designboom-700-500x400-22b08q85r645.jpg",
-      "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
-      "digest": {
-        "brief": "Beginning in 1960 in Paris, Swiss-Romanian artist Daniel Spoerri began preserving the objects people left behind after a meal. Spoerri made the assemblage from the remains of his girlfriend’s morning meal. Spoerri prepared the food and determined the moment at which the meal would end.",
-        "keywords": [
-          "Daniel Spoerri",
-          "left behind",
-          "meal",
-          "food"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -1073,14 +1604,14 @@
       "firstSeen": "2026-12-15T14:12:21.903Z",
       "thumbnail": "https://vgpu.sh/hero/og.webp",
       "extractionStatus": "excerpt-only",
-      "tags": [
-        "UX"
-      ],
       "digest": {
         "brief": "Use the same shader in the browser and headless Node. Make it interactive, render it at any resolution, turn it into video, or run tests on your CI. CI runs the render test, compiles the shader, renders a headless frame, compares the snapshot, and passes.",
         "keywords": [],
         "by": "extract"
       },
+      "tags": [
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -1124,9 +1655,6 @@
       "firstSeen": "2026-12-15T14:10:21.903Z",
       "thumbnail": null,
       "extractionStatus": "excerpt-only",
-      "tags": [
-        "UX"
-      ],
       "digest": {
         "brief": "One renderer draws every glass surface on the page, and it stops completely when nothing moves. Without WebGL2, or with reduced motion, every component keeps a plain CSS look. The shadcn CLI copies the exact files into components/liquid-glass/.",
         "keywords": [
@@ -1134,6 +1662,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -1149,9 +1680,6 @@
       "firstSeen": "2026-12-15T14:09:21.903Z",
       "thumbnail": "https://commandline.microsoft.com/wp-content/uploads/2026/12/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs-card-2.png",
       "extractionStatus": "full",
-      "tags": [
-        "UX"
-      ],
       "digest": {
         "brief": "Introducing a family of super resolution models that are small enough to fit almost anywhere and fast enough to keep up with live video, from 30 fps video calls to 120 fps games. Windows Video Super Resolution (VSR) API makes these models accessible to developers building applications on supported Windows devices, while Auto SR integrates them into Windows for gaming.",
         "keywords": [
@@ -1162,6 +1690,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -1177,9 +1708,6 @@
       "firstSeen": "2026-12-15T14:14:57.394Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2014/03/portablejackkerouac.jpg?w=680&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "In the year of reading more and writing better, we’ve absorbed David Ogilvy’s 10 no-bullshit tips, Henry Miller’s 11 commandments, John Steinbeck’s 6 pointers, and various invaluable advice from other great writers. Now comes Jack Kerouac (March 12, 1922–October 21, 1969) — cultural icon, symbolism sage, exquisite idealist — with his 30-point list, entitled Belief and Technique for Modern Prose.",
         "keywords": [
@@ -1188,119 +1716,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "ad67fa5453f1",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "bread, reimagined: the unexpected creative potential of a humble loaf",
-      "excerpt": "from traditional techniques to experiments with leftover baguettes, artists and designers explore the material possibilities, cultural significance, and unexpected second lives of bread.",
-      "url": "https://www.designboom.com/design/bread-reimagined-unexpected-creative-potential-humble-loaf/",
-      "publishedAt": "2026-12-15T03:10:27.000Z",
-      "firstSeen": "2026-12-15T14:07:17.951Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/bread-reimagined-unexpected-creative-potential-humble-loaf-designboom-700-500x400-22b08q85r992.jpg",
-      "extractionStatus": "full",
       "tags": [
-        "Product"
+        "Speculative"
       ],
-      "digest": {
-        "brief": "Beyond the kitchen, this food, associated with comfort and familiarity, has also become an unlikely source of inspiration for artists and designers, who explore its possibilities as a sculptural medium, a building material, and a starting point for unexpected creative experiments. The material possibilities of bread become particularly intriguing when designers take their experiments to architectural scale.",
-        "keywords": [
-          "unexpected creative",
-          "bread",
-          "food",
-          "sculptural"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "ca82f5d05db1",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "the traded perfumes and jewels of spices and wonders at the louvre abu dhabi",
-      "excerpt": "jewelry, daggers and jeweled scabbards reveal the wealth, craftsmanship and materials exchanged between india, indonesia and the gulf.",
-      "url": "https://www.designboom.com/art/traded-perfumes-jewels-spices-and-wonders-louvre-abu-dhabi/",
-      "publishedAt": "2026-12-15T02:05:58.000Z",
-      "firstSeen": "2026-12-15T14:06:17.951Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/louvre-spices-wonder-designboom-700-500x400-22b08q85r437.gif",
-      "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
-      "digest": {
-        "brief": "The Louvre in Abu Dhabi, designed by Jean Nouvel and sitting on the Arabian Gulf, exhibits Spices and Wonders: Sailing the Indian Ocean, which brings together the cultures, ships, and goods that have connected the very ocean on which the art institution stands. The post the traded perfumes and jewels of spices and wonders at the louvre abu dhabi appeared first on designboom | architecture & design magazine.",
-        "keywords": [
-          "Abu Dhabi",
-          "Indian Ocean",
-          "Spices",
-          "Wonders"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "d389ebd4272f",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "binary grid of weaving loom shapes rebrand for processing foundation by design systems international",
-      "excerpt": "marking the 25th anniversary of processing, design systems international creates a generative visual identity for the processing foundation that encodes warp-and-weft textile logic into a p5.js design toolkit and website.",
-      "url": "https://www.designboom.com/design/binary-grid-weaving-loom-rebrand-processing-foundation-design-systems-international/",
-      "publishedAt": "2026-12-15T00:55:13.000Z",
-      "firstSeen": "2026-12-15T14:05:17.951Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/design-systems-international-processing-foundation-rebrand-weaving-designboom-700-2-500x400-22b08q85r649.jpg",
-      "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "AI"
-      ],
-      "digest": {
-        "brief": "Marking the 25th anniversary of the open-source creative coding software Processing, Design Systems International (DSI) develops a comprehensive visual identity and digital platform for its parent nonprofit, the Processing Foundation. Structurally, the identity by Design Systems International (DSI) translates the binary over-and-under mechanism of warp and weft threads into a digital coordinate system.",
-        "keywords": [
-          "Systems International",
-          "Processing Foundation",
-          "binary",
-          "DSI"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "ea08f0eeeb30",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
-      "excerpt": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters.",
-      "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
-      "publishedAt": "2026-12-14T23:29:12.000Z",
-      "firstSeen": "2026-12-15T14:10:13.169Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "The CFTC’s new framework would override state gambling laws. A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. A free daily digest of the news that matters most.",
-        "keywords": [
-          "prediction markets",
-          "state gambling",
-          "attorneys general",
-          "rule"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -1316,9 +1734,6 @@
       "firstSeen": "2026-12-15T14:13:57.394Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2024/04/mariehowe_newandselected.jpg?fit=320%2C479&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "“Judging whether life is or is not worth living amounts to answering the fundamental question of philosophy,” Albert Camus wrote in one of the most sobering opening pages in literature. In another, he was wrong in depicting life as a river you stand on the banks watching and waiting to cross without getting wet.",
         "keywords": [
@@ -1328,6 +1743,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -1343,9 +1761,6 @@
       "firstSeen": "2026-12-15T14:12:57.394Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2024/01/whenwomenwerebirds_williams.jpg?fit=320%2C496&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "Life sweeps us off course — a terrible diagnosis arrives, an unimagined opportunity emerges, an unexpected person enters the heart — and suddenly we must begin again, rebuilding the superstructure of being on this new terrain. Williams finds improbable consolation for the challenge of change in her encounter with a bird out of place.",
         "keywords": [
@@ -1356,36 +1771,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "7b20c8fa65c9",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Kodiak launches daily driverless freight runs in Texas",
-      "excerpt": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston.",
-      "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
-      "publishedAt": "2026-12-14T22:00:00.000Z",
-      "firstSeen": "2026-12-15T14:09:13.169Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Kodiak_Driverless_5_1.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
-        "HMI / Mobility",
-        "AI",
-        "Tech Industry"
+        "Speculative"
       ],
-      "digest": {
-        "brief": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. Kodiak is starting with five driverless trucks making a single nightly trip between the two Texas cities, operating alongside a broader fleet of roughly 30 human-supervised rigs running daily routes for partners like Werner, J.",
-        "keywords": [
-          "driverless trucks",
-          "Kodiak",
-          "freight",
-          "daily"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -1401,10 +1789,6 @@
       "firstSeen": "2026-12-15T14:15:22.395Z",
       "thumbnail": "https://claude.com/resources/articles/introducing-reseller-program/opengraph-image/og",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Businesses have long relied on trusted local partners to help them adopt new technologies. Today, we’re announcing a reseller program for the Claude Partner Network (opens in new tab). “Our reseller partners know their industries and customers well, and this program gives them the training and support to help more organizations in Korea adopt Claude with confidence.”",
         "keywords": [
@@ -1415,150 +1799,10 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "e5a75c64fc58",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The EPA is about to pull the plug on 30 years of environmental records",
-      "excerpt": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the archive alive.",
-      "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
-      "publishedAt": "2026-12-14T20:48:44.000Z",
-      "firstSeen": "2026-12-15T14:08:13.169Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK438_CLIMATE_CHANGE_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "Health"
-      ],
-      "digest": {
-        "brief": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st — jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the archive alive. “We are concerned that the agency’s planned sunsetting of this archive will undermine EPA’s credibility and reduce the public’s trust in EPA decision-making.",
-        "keywords": [
-          "historical records",
-          "Environmental Protection",
-          "archive alive",
-          "EPA"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "0c460222c995",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "One label is about to change how you shop online",
-      "excerpt": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in.",
-      "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
-      "publishedAt": "2026-12-14T19:41:50.000Z",
-      "firstSeen": "2026-12-15T14:07:13.169Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2261813920.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "People know that online marketplaces sell gadgets they probably shouldn’t. By June 1st, 2027, the agency will require every online marketplace to show you the valid FCC ID for every new radio-equipped device at the point of sale, before you buy it — letting you, and the US government, get a sense of who made it and whether it’s legally authorized for sale.",
-        "keywords": [
-          "online marketplace",
-          "valid FCC",
-          "gadgets",
-          "radio"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "a88f38f77d6d",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "excerpt": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\"",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "publishedAt": "2026-12-14T19:00:00.000Z",
-      "firstSeen": "2026-12-15T14:06:13.169Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
         "AI",
         "Tech Industry"
       ],
-      "digest": {
-        "brief": "OpenAI is rolling out a big upgrade to ChatGPT’s macOS desktop app, saying it can now control your computer to get things done “in a fraction of the time it would take a human.” Unlike ChatGPT’s previous computer-controlling feature, Skydive can point out details using text, drawings and annotations that appear as overlays on your screen.",
-        "keywords": [
-          "previous computer-controlling",
-          "Skydive",
-          "desktop app",
-          "OpenAI"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "6766033d8d60",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Apple’s iOS 27.3 update expands Siri AI",
-      "excerpt": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones.",
-      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "publishedAt": "2026-12-14T18:32:19.000Z",
-      "firstSeen": "2026-12-15T14:05:13.169Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry",
-        "Health"
-      ],
-      "digest": {
-        "brief": "3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. 3, Siri AI can now perform more actions across Apple’s own apps like Messages, Mail, Music, Photos, and Calendar, instead of just responding to questions or basic voice commands.",
-        "keywords": [
-          "Apple",
-          "Siri",
-          "Safari",
-          "apps"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "be787ef52f61",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The sweat-resistant Beats 360 headphones are back to their best price",
-      "excerpt": "If you’re looking to get a head start on your fitness resolutions but prefer working out with over-ear headphones instead of earbuds, the Beats 360 have returned to their all-time low of $249 ($101 off) at Amazon, Best Buy, and Walmart.",
-      "url": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale",
-      "publishedAt": "2026-12-14T18:17:55.000Z",
-      "firstSeen": "2026-12-15T14:04:13.169Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Beats360deals.png?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "If you’re looking to get a head start on your fitness resolutions but prefer working out with over-ear headphones instead of earbuds, the Beats 360 have returned to their all-time low of $249 ($101 off) at Amazon, Best Buy, and Walmart. Apple users also get a few extra perks, including hands-free Siri and the ability to share audio with compatible AirPods and Beats headphones.",
-        "keywords": [
-          "over-ear headphones",
-          "Beats",
-          "Amazon",
-          "ability"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -1574,10 +1818,6 @@
       "firstSeen": "2026-12-15T14:13:06.094Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/medical-care2a.jpg?resize=1200,600",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. If a physician would never want to prescribe a pill version of a GLP1 but her clone says she would, for example, the clone’s drivel is little use to the drugmaker doing market research.",
         "keywords": [
@@ -1588,6 +1828,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -1603,9 +1847,6 @@
       "firstSeen": "2026-12-15T14:14:22.395Z",
       "thumbnail": "https://claude.com/resources/articles/make-widgets/opengraph-image/og",
       "extractionStatus": "full",
-      "tags": [
-        "AI"
-      ],
       "digest": {
         "brief": "When you’re happy with your widget, add it to your Home Screen alongside the apps you already use. Make me a Home Screen widget with my next meeting, what I need to know for it, and a button to join. Make me a Home Screen widget that counts down to our January 14 launch and lists what’s left: QA, the pricing page, and the press kit.",
         "keywords": [
@@ -1616,6 +1857,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI"
+      ],
       "contentHtml": null
     },
     {
@@ -1631,10 +1875,6 @@
       "firstSeen": "2026-12-15T14:14:51.017Z",
       "thumbnail": "https://noemamag.imgix.net/2026/12/Feature_Color_V1-1-scaled.jpg?fm=pjpg&amp;ixlib=php-3.3.1&amp;s=8be5d29eff2cb48e84f0101928478da3",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Speculative"
-      ],
       "digest": {
         "brief": "First, the unrelenting persistence and quickening pace of recursive self-improvement (RSI) in frontier AI models. If this acceleration continues, AI capabilities will improve so quickly that humans will no longer be able to meaningfully understand, assess and respond to the risks new AI systems pose.",
         "keywords": [
@@ -1645,6 +1885,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -1660,9 +1904,6 @@
       "firstSeen": "2026-12-15T14:13:22.395Z",
       "thumbnail": "https://claude.com/resources/articles/auto-model-router/opengraph-image/og",
       "extractionStatus": "full",
-      "tags": [
-        "AI"
-      ],
       "digest": {
         "brief": "A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise. Once an admin turns it on, Auto becomes the default in the model picker. To manage cost, some organizations set one default model for all users or limit access to frontier models, but that can also keep employees from using a more capable model when their work calls for one.",
         "keywords": [
@@ -1673,6 +1914,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI"
+      ],
       "contentHtml": null
     },
     {
@@ -1688,9 +1932,6 @@
       "firstSeen": "2026-12-15T14:12:22.395Z",
       "thumbnail": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build/opengraph-image/og",
       "extractionStatus": "full",
-      "tags": [
-        "AI"
-      ],
       "digest": {
         "brief": "An agent is production-ready when it reaches systems through one governed route, records a transcript of every run, and has quality eval results on realistic business data. An MCP gateway gives the agent one governed way to reach systems, and decides whether a call goes to a frozen copy or to production.",
         "keywords": [
@@ -1701,6 +1942,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI"
+      ],
       "contentHtml": null
     },
     {
@@ -1917,82 +2161,6 @@
       "contentHtml": null
     },
     {
-      "id": "0fb51feae6db",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Visualizing code helps a lot",
-      "excerpt": "I’m extremely fatigued by the Text Dumps LLMs throw at me whenever I ask it to explain code. Claude artifacts only work well when I steer the LLM toward something concise and familiar, like ERDs or UMLs.",
-      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
-      "publishedAt": "2026-12-14T09:04:26.000Z",
-      "firstSeen": "2026-12-14T14:33:28.695Z",
-      "thumbnail": "https://www.robimoller.com/blog/images/20261210-8629d0fb047048d9b9b5b74510ee2b5d.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Even then, they tend to pack in so much that I'm left choosing between spending what's left of my parsing energy or giving up on understanding the code. Every time I've run it on a repo, Atlas builds the same basic layout: containers for the personas that access the system, one or more containers for the main repo or app, and one container for any outside services or vendors.",
-        "keywords": [
-          "code",
-          "containers",
-          "main",
-          "Atlas"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "833385e03ceb",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Lost Memories",
-      "excerpt": "A collection of photos and film I found traveling the world. What are the stories these photos tell?",
-      "url": "https://www.lostmemories.space/",
-      "publishedAt": "2026-12-14T09:03:54.000Z",
-      "firstSeen": "2026-12-14T14:32:28.695Z",
-      "thumbnail": "https://cdn.sanity.io/images/6iz6jtq2/production/040fe7ea08ba372d079cf3d0213d8303ac9308f2-3600x1942.png?w=1200&fit=max&auto=format",
-      "extractionStatus": "excerpt-only",
-      "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "f1112cff8726",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "AI design process",
-      "excerpt": "My design process, step by step: from a scribble on paper to a coded prototype with comments on it. The process varies a little depending on where the work comes from: a client request, a fix based on a user report, me being proactive and improving something, or making something from zero.",
-      "url": "https://vanjek.co/bits/design-process",
-      "publishedAt": "2026-12-14T09:03:13.000Z",
-      "firstSeen": "2026-12-14T14:31:28.695Z",
-      "thumbnail": "https://vanjek.co/images/og.png",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The process varies a little depending on where the work comes from: a client request, a fix based on a user report, me being proactive and improving something, or making something from zero. Depending on the task, I might bring in visual-riffs, a little utility I made that lets me stack several versions of the same prototype, each with a description and the reasoning behind its concept.",
-        "keywords": [
-          "process",
-          "prototype",
-          "utility",
-          "depending"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "05bc1a49a8f2",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -2109,7 +2277,7 @@
       "feedUrl": "http://feeds.feedburner.com/core77/blog",
       "mode": "pulse",
       "title": "Core77 Weekly Roundup (12-7-26 to 12-11-26)",
-      "excerpt": "Here's what we looked at this week: D. Established in 2009, studioFAR is a softgoods design firm based in the Mission district of San Franc...",
+      "excerpt": "Here's what we looked at this week: D.",
       "url": "https://www.core77.com/posts/146308/Core77-Weekly-Roundup-12-7-26-to-12-11-26",
       "publishedAt": null,
       "firstSeen": "2026-12-12T09:48:22.875Z",
@@ -2599,54 +2767,6 @@
       "contentHtml": null
     },
     {
-      "id": "330e1633055e",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Watching users is how you make products better",
-      "excerpt": "Someone recently reached out to me for product feedback, and along with my comments I said:. That’s always been a fairly safe claim to make, because very few companies have ever invested enough in observing users.",
-      "url": "https://jan.miksovsky.com/posts/2026/11-23-observing-users.html",
-      "publishedAt": "2026-12-11T09:48:11.000Z",
-      "firstSeen": "2026-12-11T15:27:39.538Z",
-      "thumbnail": "https://jan.miksovsky.com/previews/2026/11-23-observing-users.png",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Someone recently reached out to me for product feedback, and along with my comments I said: “One thing you’re probably not doing enough is watching real people use your product.” Most sites and apps today are riddled with such glaring, frustrating problems that their creators must take great care to avoid ever watching real users.",
-        "keywords": [
-          "watching real",
-          "users",
-          "product",
-          "Someone"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product",
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "3e7c5611a372",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "The human-centered approach designers bring to AI evals",
-      "excerpt": "If we know users best, shouldn’t we have a say in how we assess AI systems’ reliability?",
-      "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265",
-      "publishedAt": "2026-12-11T09:47:11.000Z",
-      "firstSeen": "2026-12-11T15:26:39.538Z",
-      "thumbnail": null,
-      "extractionStatus": null,
-      "tags": [
-        "AI",
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "a76aa334e450",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -3000,7 +3120,7 @@
       "id": "910d2c0d1795",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "feedUrl": "https://www.dezeen.com/technology/feed/",
       "mode": "inspiration",
       "title": "Sans AI font designed to read as \"complete nonsense\" for machine learning",
       "excerpt": "Type design studio Public Letters, in collaboration with the Royal Melbourne Institute of Technology, has developed Sans AI, a font that was purposely designed to be indecipherable to artificial intelligence.",
@@ -3101,34 +3221,6 @@
           "sensor",
           "camera",
           "three"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "8629b682b51e",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "Nocs' Strange-Looking Portal AFN7 Camera is Form Follows Function (and Ugly)",
-      "excerpt": "Earlier we wrote about this beautifully-surfaced Zoom Tube Monocular , by Californian company Nocs Provisions. Now the company has applied similar surfacing to the handle of their new action camera, called the Portal AFN7 .",
-      "url": "https://www.core77.com/posts/146329/Nocs-Strange-Looking-Portal-AFN7-Camera-is-Form-Follows-Function-and-Ugly",
-      "publishedAt": null,
-      "firstSeen": "2026-12-10T03:21:41.968Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1865846_lead_400_146329_.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Earlier we wrote about this beautifully-surfaced Zoom Tube Monocular, by Californian company Nocs Provisions. Now the company has applied similar surfacing to the handle of their new action camera, called the Portal AFN7. Curiously, though it's billed as an action camera, it's not fully waterproof and cannot be submerged.",
-        "keywords": [
-          "action camera",
-          "Nocs",
-          "Portal",
-          "AFN7"
         ],
         "by": "extract"
       },
@@ -3479,90 +3571,6 @@
       "contentHtml": null
     },
     {
-      "id": "bc8ca819d0bc",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "Dorimsong Workshop's Unique Root Structure Vase",
-      "excerpt": "This unique cast aluminum vase is by Dorimsong Workshop , a Seoul-based design studio. ROOT STRUCTURE is a vase that takes the form of a root system.",
-      "url": "https://www.core77.com/posts/146325/Dorimsong-Workshops-Unique-Root-Structure-Vase",
-      "publishedAt": null,
-      "firstSeen": "2026-12-08T18:51:19.002Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1865663_lead_400_146325_.jpg",
-      "extractionStatus": "excerpt-only",
-      "digest": {
-        "brief": "This unique cast aluminum vase is by Dorimsong Workshop, a Seoul-based design studio. ROOT STRUCTURE is a vase that takes the form of a root system. Water poured in spreads evenly along its branches, showing how one stream connects and reaches every flower.",
-        "keywords": [
-          "vase",
-          "ROOT",
-          "Dorimsong",
-          "Workshop"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "6a3f06860746",
-      "sourceId": "claude",
-      "sourceName": "Claude",
-      "feedUrl": "https://claude.com/resources/articles/rss.xml",
-      "mode": "practice",
-      "title": "Bringing QuickBooks Financial Platform into Claude",
-      "excerpt": "Meet your AI thinking partner. Tackle complex problems, analyze data, write code, and collaborate on challenging projects. Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.",
-      "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
-      "publishedAt": "2026-12-08T17:49:31.000Z",
-      "firstSeen": "2026-12-09T11:47:11.476Z",
-      "thumbnail": "https://claude.com/resources/articles/intuit-quickbooks-in-claude/opengraph-image/og",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "With the QuickBooks plugin, business owners can ask Claude to categorize transactions, reconcile accounts, manage bills, and draft reminders for overdue invoices, then review and approve changes before they're saved. Among customers new to QuickBooks who start in Claude, 62% connect a bank account in their first week.",
-        "keywords": [
-          "ask Claude",
-          "approve changes",
-          "business owners",
-          "QuickBooks"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "09bf8d139f5d",
-      "sourceId": "claude",
-      "sourceName": "Claude",
-      "feedUrl": "https://claude.com/resources/articles/rss.xml",
-      "mode": "practice",
-      "title": "Workload Authorization Grant: an open standard for secure agent access",
-      "excerpt": "WAG is an open standard built on OAuth that gives each agent its own traceable identity and scoped access to tools and systems. Today we're introducing support for Workload Authorization Grant (WAG), an open standard built on OAuth that lets agents access tools and systems with a traceable identity and scoped access.",
-      "url": "https://claude.com/resources/articles/workload-authorization-grant",
-      "publishedAt": "2026-12-08T17:46:31.000Z",
-      "firstSeen": "2026-12-09T11:46:11.476Z",
-      "thumbnail": "https://claude.com/resources/articles/workload-authorization-grant/opengraph-image/og",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Today we're introducing support for Workload Authorization Grant (WAG), an open standard built on OAuth that lets agents access tools and systems with a traceable identity and scoped access. The agent presents it to a system's authorization server, which checks that it came from a trusted platform and returns an access token.",
-        "keywords": [
-          "access",
-          "agent",
-          "Authorization",
-          "WAG"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "56f49f707f7b",
       "sourceId": "noema",
       "sourceName": "Noema",
@@ -3616,34 +3624,6 @@
       "contentHtml": null
     },
     {
-      "id": "899d90b52bd1",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Your daydreams are stranger than you think",
-      "excerpt": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche.",
-      "url": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
-      "publishedAt": "2026-12-08T11:00:00.000Z",
-      "firstSeen": "2026-12-08T18:52:43.947Z",
-      "thumbnail": "https://images.aeonmedia.co/images/7916a720-c30c-4221-a2e9-5b09cc0fb7c0/sz-2012-10-14t120000z_1695068494_gm1e8ae0urd01_rtrmadp_3_space-shuttle.jpg?top=133&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Even mind wandering (our most dreamlike waking state, which constitutes up to 50 per cent of our waking lives) has been considered less bizarre than dreaming. For instance, in one study, when participants were asked to rate the bizarreness of a preceding mind-wandering episode or dream, they tended to rate dreams as more bizarre.",
-        "keywords": [
-          "mind wandering",
-          "mind-wandering episode",
-          "bizarreness",
-          "dreaming"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "5cec85e989c7",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3663,6 +3643,34 @@
           "young Nepalis",
           "fight",
           "travel"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "899d90b52bd1",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Your daydreams are stranger than you think",
+      "excerpt": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche.",
+      "url": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
+      "publishedAt": "2026-12-08T11:00:00.000Z",
+      "firstSeen": "2026-12-08T18:52:43.947Z",
+      "thumbnail": "https://images.aeonmedia.co/images/7916a720-c30c-4221-a2e9-5b09cc0fb7c0/sz-2012-10-14t120000z_1695068494_gm1e8ae0urd01_rtrmadp_3_space-shuttle.jpg?top=133&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "Even mind wandering (our most dreamlike waking state, which constitutes up to 50 per cent of our waking lives) has been considered less bizarre than dreaming. For instance, in one study, when participants were asked to rate the bizarreness of a preceding mind-wandering episode or dream, they tended to rate dreams as more bizarre.",
+        "keywords": [
+          "mind wandering",
+          "mind-wandering episode",
+          "bizarreness",
+          "dreaming"
         ],
         "by": "extract"
       },
