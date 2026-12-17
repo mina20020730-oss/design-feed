@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T06:15:42.680Z",
+  "updated": "2026-12-17T13:34:10.259Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,741 @@
   "public": true,
   "items": [
     {
+      "id": "beea060f0914",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "excerpt": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us.",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "publishedAt": "2026-12-17T13:30:00.000Z",
+      "firstSeen": "2026-12-17T13:31:47.652Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don’t come crying to us. As agents have become more widely used, entities like banks and retailers have developed their own rules around who’s responsible for what actions AI takes, putting the onus on AI companies and/or customers.",
+        "keywords": [
+          "agent",
+          "actions",
+          "banks",
+          "responsible"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "70c82f599921",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI.",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "publishedAt": "2026-12-17T13:10:00.000Z",
+      "firstSeen": "2026-12-17T13:33:46.613Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2024/02/0511013_01.jpg?w=840",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to the US. 3 China says Trump has offered to export it more chipsState media said both sides agreed to cooperate on chips.",
+        "keywords": [
+          "China",
+          "media"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "08f2e8ddc01e",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
+      "excerpt": "TikTok has been fined €1.91 billion (about $1.6 billion) under the European Union's online protection laws for \"neglecting the harmful impact of its addictive design\" on its users.",
+      "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
+      "publishedAt": "2026-12-17T13:07:21.000Z",
+      "firstSeen": "2026-12-17T13:30:47.653Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23951406/STK051_VRG_Illo_N_Barclay_6_tiktok.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The European Commission says it found that TikTok features such as infinite scroll, autoplay, short videos, and personalised feeds lead to “excessive and compulsive use of the app,” and is now requiring the video platform to change its design, which includes disabling addictive features. TikTok’s addictive design poses serious well-being risks to all users,” EU tech chief Henna Virkkunen said in a statement.",
+        "keywords": [
+          "addictive design",
+          "infinite scroll",
+          "TikTok",
+          "well-being"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "81dcdeb12f4e",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Your Govee smart Christmas lights could have given a hacker your home address",
+      "excerpt": "'Tis the season you might be jealous of your neighbor's house, all lit up in festive color. Perhaps it's time to add a string of smart LEDs?",
+      "url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+      "publishedAt": "2026-12-17T13:00:00.000Z",
+      "firstSeen": "2026-12-17T13:29:47.653Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/govee-xmas-lights-render.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "In October, a hacker realized he could spook nearly 15 million Govee customers by remotely controlling their devices from anywhere in the world. When we asked Azdoufal how he’d taken control of our smart home gear, he told us to look closely at our own Govee apps — where, we eventually found, he’d “shared” our devices with his account.",
+        "keywords": [
+          "smart home",
+          "million Govee",
+          "Azdoufal",
+          "devices"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "1c99de99dcf4",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Tesla spent 2026 quietly quitting the car business",
+      "excerpt": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab.",
+      "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "firstSeen": "2026-12-17T13:28:47.653Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TESLA.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry",
+        "HMI / Mobility"
+      ],
+      "digest": {
+        "brief": "When Elon Musk took the stage at Tesla’s annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab. On a January 2025 earnings call, Musk laid out his vision for Tesla’s future, outlining a plan to “go ballistic” on AI and humanoid robots.",
+        "keywords": [
+          "earnings call",
+          "Tesla",
+          "humanoid robots",
+          "shareholder meeting"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "d0bbf181b0ce",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "the decadent art of reclining and the furniture that encourages it",
+      "excerpt": "a history of reclining furniture explores how design gives us permission to indulge, get comfortable, and linger together. The post the decadent art of reclining and the furniture that encourages it appeared first on designboom | architecture & design magazine .",
+      "url": "https://www.designboom.com/design/decadent-art-reclining-furniture-seating-leisure/",
+      "publishedAt": "2026-12-17T11:50:24.000Z",
+      "firstSeen": "2026-12-17T13:32:58.228Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/seating-reclinging-furniture-leisure-designboom-700-500x400-22b08q85r519.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "The seats are deep enough to sit with your legs up, and the seating encourages guests to make themselves at home throughout the evening. Centuries after the Romans had worked out a whole system of social rank around the arrangement of their dining couches, a group of young Italian designers saw some radical potential in the very same furniture typology.",
+        "keywords": [
+          "social rank",
+          "deep enough",
+          "furniture",
+          "encourages"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "9ba577bbd2b0",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Barcelona Pavilion transformed into ghostly glass labyrinth in installation by Ciro Najle and Josep Ferrando",
+      "excerpt": "Architects Ciro Najle and Josep Ferrando have installed 343 panels of laminated glass inside the iconic Barcelona Pavilion by Ludwig Mies van der Rohe and Lilly Reich, turning it into an iridescent maze.",
+      "url": "https://www.dezeen.com/2026/12/17/barcelona-pavilion-labyrinth-ciro-najle-josep-ferrando/",
+      "publishedAt": "2026-12-17T11:30:00.000Z",
+      "firstSeen": "2026-12-17T13:32:55.527Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/pavilion-labyrinth-barcelona_dezeen_2364_sq_0-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Architects Ciro Najle and Josep Ferrando have installed 343 panels of laminated glass inside the iconic Barcelona Pavilion by Ludwig Mies van der Rohe and Lilly Reich, turning it into an iridescent maze. Titled Pavilion-Labyrinth, the installation took over the modernist landmark, also known as the Mies van der Rohe Pavilion, for two weeks, from 12 to 26 November.",
+        "keywords": [
+          "Barcelona Pavilion",
+          "Josep Ferrando",
+          "Ciro Najle",
+          "Mies van"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "45e278bff310",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Google is limiting Search results for users who aren’t signed in",
+      "excerpt": "Google is limiting access to Search for people who aren't signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three pages of results before being prompted to sign in to view more.",
+      "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+      "publishedAt": "2026-12-17T11:26:21.000Z",
+      "firstSeen": "2026-12-17T13:27:47.653Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK093_Google_04.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Google is limiting access to Search for people who aren’t signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three pages of results before being prompted to sign in to view more. Google hasn’t formally announced these Search restrictions, and it isn’t clear if they’re in effect globally.",
+        "keywords": [
+          "Google account",
+          "Search",
+          "results",
+          "signed"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "553a5cbe5634",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "designboom readers mark 2026: meet the technology winners voted by our community",
+      "excerpt": "after two weeks of public voting, the designboom community has chosen the technology winners of the inaugural designboom readers mark 2026.",
+      "url": "https://www.designboom.com/technology/designboom-readers-mark-2026-technology-winners/",
+      "publishedAt": "2026-12-17T11:25:54.000Z",
+      "firstSeen": "2026-12-17T13:31:58.228Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/technology_thumb_700x560-500x400-22b08q85r532.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry",
+        "Product"
+      ],
+      "digest": {
+        "brief": "After two weeks of public voting, the designboom community has chosen the three technology winners of the inaugural designboom readers mark 2026. The three winners span a machine that knocks on wood on your superstitious behalf, a cooling garment powered by a CO₂ cartridge, and a music player built from secondhand computer drives.",
+        "keywords": [
+          "technology winners",
+          "designboom readers",
+          "music player",
+          "mark"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "24fb6edf8f78",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://aeon.co/feed.rss",
+      "mode": "deep",
+      "title": "The search for dark matter",
+      "excerpt": "Something is holding galaxies together, and we know an awful lot about it, but we still don’t know what it actually is - by Aeon Video Watch on Aeon.",
+      "url": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter",
+      "publishedAt": "2026-12-17T11:01:00.000Z",
+      "firstSeen": "2026-12-17T13:33:14.916Z",
+      "thumbnail": "https://images.aeonmedia.co/images/450cde4a-6981-4990-90e4-75438a0a19aa/the-search-for-dark-matter-landscape-1.jpg?width=1200&quality=75&format=auto",
+      "extractionStatus": "excerpt-only",
+      "tags": [
+        "Speculative"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "06e1c24ad317",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Harry Nuriev spray-paints everyday objects to form silvery Christmas tree",
+      "excerpt": "A vacuum cleaner, a plastic bucket and a statue of the Eiffel Tower are among the miscellaneous objects stacked on top of each other to create the Christmas tree of the Hôtel de la Marine in Paris.",
+      "url": "https://www.dezeen.com/2026/12/17/harry-nuriev-transformism-christmas-tree/",
+      "publishedAt": "2026-12-17T11:00:00.000Z",
+      "firstSeen": "2026-12-17T13:31:55.527Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/sq-harry-nuriev-christmas-tree_dezeen_2364_col_0-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "A vacuum cleaner, a plastic bucket and a statue of the Eiffel Tower are among the miscellaneous objects stacked on top of each other to create the Christmas tree of the Hôtel de la Marine in Paris. The assortment, put together by designer Harry Nuriev of Crosby Studios, mixes mass-produced, inexpensive consumer objects with items that are considered more traditionally \"designed\" and desirable.",
+        "keywords": [
+          "Christmas tree",
+          "Harry Nuriev",
+          "objects",
+          "designer"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "2a44c2e8c04d",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://aeon.co/feed.rss",
+      "mode": "deep",
+      "title": "The afterlife of certainty",
+      "excerpt": "In 1997, 39 members of Heaven’s Gate killed themselves to board a spacecraft. Two ex-members still believe they made it. The Heaven’s Gate cult leader known as Do, aka Marshall Herff Applewhite, from a video recruiting film, 27 March 1996.",
+      "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
+      "publishedAt": "2026-12-17T11:00:00.000Z",
+      "firstSeen": "2026-12-17T13:32:14.916Z",
+      "thumbnail": "https://images.aeonmedia.co/images/cbf6e515-7a64-4f56-9979-28e1c3687d92/essay-gettyimages-1321525076.jpg?width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "My friend remembered more: the Hale-Bopp comet, which members believed was trailed by a spaceship that would take them to the Next Level; the goodbye videos, in which members smiled into the camera days before they died; and the mansion in a San Diego suburb where they died by suicide. Media coverage describes the couple as former cult followers who manage the Heaven’s Gate website and estate.",
+        "keywords": [
+          "members believed",
+          "San Diego",
+          "Gate website",
+          "Hale-Bopp comet"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "dfb9ec105f81",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "The popular idea of ‘masked’ autism and ADHD doesn’t add up",
+      "excerpt": "When almost any behaviour can be read as a hidden symptom, diagnosis loses its meaning and people can get mislabelled - by Ben Lovett Read on Psyche.",
+      "url": "https://psyche.co/ideas/the-popular-idea-of-masked-autism-and-adhd-doesnt-add-up",
+      "publishedAt": "2026-12-17T11:00:00.000Z",
+      "firstSeen": "2026-12-17T13:33:17.064Z",
+      "thumbnail": "https://images.aeonmedia.co/images/2c9d531f-354b-4887-9155-3914e12ae8d8/sz-this-marc-andre-paradis-obmzkzeza5c-unsplash.jpg?top=131&left=0&cropWidth=2512&cropHeight=1413&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative",
+        "Health"
+      ],
+      "digest": {
+        "brief": "Chelsea never explains how Kayla manages to avoid these symptoms, but her comments sound similar to a mental health concept that’s become increasingly popular – masking. ADHD and autism are now regularly described as ‘masked’ not only on TikTok videos, but also by advocacy groups such as the Attention Deficit Disorder Association and the National Autistic Society.",
+        "keywords": [
+          "ADHD",
+          "autism",
+          "masked",
+          "mental health"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "024c88b8d64d",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "excerpt": "Materials used in chips and motors are at the center of global politics. Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence.",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "publishedAt": "2026-12-17T11:00:00.000Z",
+      "firstSeen": "2026-12-17T13:32:46.614Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rare-earth-china.jpg?resize=1200,600",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry",
+        "AI"
+      ],
+      "digest": {
+        "brief": "China has built a dominant processing and refining industry, essentially controlling the market for many of these critical minerals. Taking advantage of the materials market isn’t a new piece of the country’s geopolitical strategy—infamously, China unofficially shut down rare earth exports to Japan over a diplomatic standoff in 2010 triggered by the detention of a Chinese fishing captain.",
+        "keywords": [
+          "rare earth",
+          "critical minerals",
+          "China",
+          "materials"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "7c24f37e180e",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "frankfurt rheinmain builds on its world design capital legacy",
+      "excerpt": "five recommendations aim to embed design in public policy, climate adaptation, and everyday life across the region. The post frankfurt rheinmain builds on its world design capital legacy appeared first on designboom | architecture & design magazine .",
+      "url": "https://www.designboom.com/design/world-design-capital-frankfurt-rheinmain-legacy/",
+      "publishedAt": "2026-12-17T10:55:51.000Z",
+      "firstSeen": "2026-12-17T13:30:58.228Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/WDC_CARLO_Credit_BenKuhlmann-copia-2-500x400-22b08q85r868.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Ahead of its year as World Design Capital 2026, Frankfurt RheinMain embraced the ambitious challenge of building a participatory program from the ground up and introducing the initiative to the wider public. The event attracting the largest audience was Open Design Week Frankfurt RheinMain, which recorded around 35,000 visits from six continents attended 200 activities organized by 150 studios and businesses.",
+        "keywords": [
+          "Frankfurt RheinMain",
+          "Design Capital",
+          "program",
+          "wider"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "4a4b4530b00a",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/technology/feed/",
+      "mode": "inspiration",
+      "title": "AI agents could be \"completely transformative\" for architecture and construction",
+      "excerpt": "Agentic AI will dramatically shake up the architecture, engineering and construction industries, according to experts Dezeen spoke to at the Trimble Dimensions 2026 conference in Las Vegas.",
+      "url": "https://www.dezeen.com/2026/12/17/ai-agents-trimble-dimensions/",
+      "publishedAt": "2026-12-17T10:30:00.000Z",
+      "firstSeen": "2026-12-17T13:32:56.592Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/SketchUp-3D-software_dezeen_01sq-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry",
+        "AI"
+      ],
+      "digest": {
+        "brief": "Agentic AI will dramatically shake up the architecture, engineering and construction industries, according to experts Dezeen spoke to at the Trimble Dimensions 2026 conference in Las Vegas. Proponents claim AI agents could carry out time-intensive tasks at every stage of the design and construction process, freeing up time for architects and engineers to focus on more creative and strategic work.",
+        "keywords": [
+          "Trimble Dimensions",
+          "construction industries",
+          "Las Vegas",
+          "Dezeen spoke"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "81f10d7897db",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "The best designs of 2026",
+      "excerpt": "Having already picked our favourite buildings of the year, here the Dezeen editorial team nail their colours to the mast regarding design in 2026. The post The best designs of 2026 appeared first on Dezeen .",
+      "url": "https://www.dezeen.com/2026/12/17/best-designs-2026-review/",
+      "publishedAt": "2026-12-17T10:00:00.000Z",
+      "firstSeen": "2026-12-17T13:30:55.527Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/04/ikea-inflatable-chair-milan-design-week-ps-collection_dezeen_2364_col_4.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Having already picked our favourite buildings of the year, here the Dezeen editorial team each nail their colours to the mast regarding design in 2026, from furniture and lighting to cars and installations. Axelsson found a way to solve the well-known issues with the inflatable IKEA furniture of the 1990s and then spent over a decade convincing the retail giant to give it another try.\"",
+        "keywords": [
+          "furniture",
+          "inflatable",
+          "favourite",
+          "cars"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "ae85e8ca46ca",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "excerpt": "AI is being used to solve the hardest math problems and even to improve itself—but it’s also turbocharging cyberattacks. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself .",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "publishedAt": "2026-12-17T09:40:09.000Z",
+      "firstSeen": "2026-12-17T13:31:46.614Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Product",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "China is closing the gap fast: Chinese AI models are now only three to six months behind American ones in capability, and China already leads in robotics, producing 80% of the world's humanoid robots. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to the US.",
+        "keywords": [
+          "power among",
+          "quickly catching",
+          "months behind",
+          "humanoid robots"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "e9586cd92416",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "stefano boeri wraps 1980s brussels office building in 3,000 plants",
+      "excerpt": "the 1980s office block in sint-lambrechts-woluwe is being converted into 54 apartments, with more than 3,000 plants bringing greenery to its new residential facades.",
+      "url": "https://www.designboom.com/architecture/stefano-boeri-architetti-1980s-brussels-office-building-3000-plants-vertical-forest/",
+      "publishedAt": "2026-12-17T08:45:46.000Z",
+      "firstSeen": "2026-12-17T13:29:58.228Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/stefano-boeri-architetti-1980s-brussels-office-building-3000-plants-vertical-forest-designboom-700-500x400-22b08q85r507.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "In Sint-Lambrechts-Woluwe, Brussels, Stefano Boeri Architetti is transforming an existing 1980s office building into Villa Verde, a residential complex with 54 apartments and a facade planted with 80 trees and more than 3,000 shrubs and perennial plants. The post stefano boeri wraps 1980s brussels office building in 3,000 plants appeared first on designboom | architecture & design magazine.",
+        "keywords": [
+          "Stefano Boeri",
+          "office building",
+          "Villa Verde",
+          "residential complex"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "be73bcb5e733",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "You can have power over AI’s presence in your life",
+      "excerpt": "Big AI wants its presence in your life to feel inevitable. It isn't, and the alternatives are already being built. One of the most insidious, and effective, tactics that the Big AI companies have used in the last several years while advancing their dangerous and destructive vision of technology is to present their relentless intrusions into everyday life as inevitable .",
+      "url": "https://www.anildash.com/2026/12/15/power-over-ai-in-your-life/",
+      "publishedAt": "2026-12-17T08:26:05.000Z",
+      "firstSeen": "2026-12-17T13:31:57.072Z",
+      "thumbnail": "/images/power-over-ai-control-panel.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "UX"
+      ],
+      "digest": {
+        "brief": "One of the most insidious, and effective, tactics that the Big AI companies have used in the last several years while advancing their dangerous and destructive vision of technology is to present their relentless intrusions into everyday life as inevitable. Importantly, I don’t think we can change the trajectory of Big AI’s impact on our lives by simply saying “they’re bad, they should stop”.",
+        "keywords": [
+          "life",
+          "lives",
+          "bad"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "7430cee7df95",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "The most interesting question in the world right now",
+      "excerpt": "Why can’t AI actually just do all knowledge work today? Why are we still hiring humans and not agents? I talked to ~40 companies in the last month about the most interesting question in the world right now:.",
+      "url": "https://michaelrbock.com/most/",
+      "publishedAt": "2026-12-17T08:24:38.000Z",
+      "firstSeen": "2026-12-17T13:30:57.072Z",
+      "thumbnail": "https://bear-images.sfo2.cdn.digitaloceanspaces.com/michaelrbock/most-og-image-1200x628.webp",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "UX"
+      ],
+      "digest": {
+        "brief": "In path 1, the belief is the main bottleneck to automating more knowledge work is diffusion: a) configuring AI to work inside of enterprises and b) getting people to actually adopt it. C) Post-training custom models: Harvesting the unique data of companies to train open-weight models to get better performance on specific domains.",
+        "keywords": [
+          "unique data",
+          "companies",
+          "models",
+          "diffusion"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "ba69678fc758",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Evidence from scaling agents at Anthropic",
+      "excerpt": "Eight months of agents at work at Anthropic, and what larger agent teams add in AI research and beyond. Claude is doing more and more of the work at Anthropic.",
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "publishedAt": "2026-12-17T08:23:52.000Z",
+      "firstSeen": "2026-12-17T13:29:57.072Z",
+      "thumbnail": "https://assets.claude.com/9341cab71ae66992d47c072afcb355570a4ad140.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry",
+        "UX"
+      ],
+      "digest": {
+        "brief": "By October 2026, our most-used internal agent platform had about 43,000 agents running at any one time, compared with about 5,300 employees. From March to October, work that would take a person a workweek or more grew from 4% to about 70% of agents’ output. In October, the median employee on a research team had a daily peak of about 10 agents working at once, up from about three in March.",
+        "keywords": [
+          "agents running",
+          "most-used internal",
+          "daily peak",
+          "October"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "513fef7bb2b8",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Drawably",
+      "excerpt": "Hand-drawn UI controls. Every mount a fresh pen sketch. Zero dependencies. Twenty-five pieces, twelve hands each, six inks. Every one ships in the package. Click one to lock it. Shuffle the rest until the set reads as one hand.",
+      "url": "https://www.drawably.dev/",
+      "publishedAt": "2026-12-17T08:23:16.000Z",
+      "firstSeen": "2026-12-17T13:28:57.072Z",
+      "thumbnail": null,
+      "extractionStatus": "no-digest",
+      "tags": [
+        "UX"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "83dba5ed31d9",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "AI won’t tell you what you need to hear",
+      "excerpt": "Research can confirm what you think, blow it up, or point you somewhere you hadn’t looked. All of that still requires a real person.",
+      "url": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca",
+      "publishedAt": "2026-12-17T08:22:43.000Z",
+      "firstSeen": "2026-12-17T13:27:57.072Z",
+      "thumbnail": null,
+      "extractionStatus": null,
+      "tags": [
+        "AI",
+        "UX"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "8b91b9ad0dd8",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "discarded bottle caps, milk jugs, and industrial pallets become reconfigurable public pavilion in atlanta",
+      "excerpt": "shade commons pairs a blue steel frame and translucent polycarbonate with replaceable shingles made from fused bottle caps, milk jugs, and pallets.",
+      "url": "https://www.designboom.com/architecture/discarded-bottle-caps-milk-jugs-industrial-pallets-reconfigurable-public-pavilion-atlanta-shade-commons-pre-and-post/",
+      "publishedAt": "2026-12-17T07:05:18.000Z",
+      "firstSeen": "2026-12-17T13:28:58.228Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/atlanta-shade-commons-reconfigurable-public-pavilion-waste-pre-and-post-designboom-700-500x400-22b08q85r616.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Completed in September 2026 at LOOP, a cultural hub in Atlanta, Shade Commons is a reconfigurable public pavilion by Pre- and Post-, led by architect and researcher Hyojin Kwon. Blue fragments come from industrial transport pallets, white from milk jugs, and multicolored pieces from bottle caps and everyday items.",
+        "keywords": [
+          "bottle caps",
+          "public pavilion",
+          "milk jugs",
+          "Atlanta"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "3937b7d236da",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "blown glass, beadwork, and embroidery reimagine basketball culture in jorge mañes rubio’s exhibition",
+      "excerpt": "the artist transforms familiar objects associated with performance and competition into new forms that evoke imagination and possibility.",
+      "url": "https://www.designboom.com/art/blown-glass-beadwork-embroidery-basketball-culture-jorge-manes-rubio-exhibition-heat-check/",
+      "publishedAt": "2026-12-17T02:35:27.000Z",
+      "firstSeen": "2026-12-17T13:27:58.228Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/Heat-Check-Jorge-Manes-Rubio-basketball-glassmaking-beadwork-embroidery-blown-glass-designboom-700-500x400-22b08q85r035.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Presented at the National Glass Museum in Leerdam, The Netherlands, Heat Check by Jorge Mañes Rubio bridges basketball culture and glassmaking through beadwork, embroidery, sculpture, and blown glass. Taking its title from the basketball term for a player on a scoring streak attempting a difficult shot to test their momentum, the exhibition marks the artist’s venture into unfamiliar mediums.",
+        "keywords": [
+          "basketball culture",
+          "blown glass",
+          "Jorge",
+          "Rubio"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "be00f3f9a916",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "How to Hold Yourself",
+      "excerpt": "One bleak English winter a long time ago, wandering through London in the wake of a relationship that had just unraveled, I walked into an antiquarian bookstore and chanced upon a rare century-old edition of the Brothers Grimm fairy tales — which I had grown up with — illustrated by Arthur Rackham.",
+      "url": "https://www.themarginalian.org/2026/12/16/wood/",
+      "publishedAt": "2026-12-17T00:00:47.000Z",
+      "firstSeen": "2026-12-17T13:33:35.667Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2016/02/arthurrackham_grimm27.jpg?w=680&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "One bleak English winter a long time ago, wandering through London in the wake of a relationship that had just unraveled, I walked into an antiquarian bookstore and chanced upon a rare century-old edition of the Brothers Grimm fairy tales — which I had grown up with — illustrated by Arthur Rackham. Most relationships fail and falter out of this confusion, whatever its manifestation.",
+        "keywords": [
+          "fairy tales",
+          "Rackham"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "dae15d7288c7",
       "sourceId": "designboom",
       "sourceName": "designboom",
@@ -484,9 +1219,6 @@
       "firstSeen": "2026-12-17T06:14:35.894Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-exhibitions-2026-designboom-700-500x400-22b08q85r131.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "This year, Do Ho Suh brought four decades of work exploring home, memory, and migration to Seoul, while Jenny Holzer presented her first solo exhibition in Portugal at Porto’s Serralves Museum. Dries Van Noten opened a new cultural foundation in Venice, Es Devlin explored the worlds behind her creative practice in London, and Carsten Höller invited visitors in Beijing to experience one of two parallel exhibitions.",
         "keywords": [
@@ -497,6 +1229,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -512,9 +1247,6 @@
       "firstSeen": "2026-12-17T06:13:35.894Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/shigeru-ban-building-better-world-centre-pompidou-metz-exhibition-designboom-700-500x400-22b08q85r420.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Sixteen years after the opening of the Centre Pompidou-Metz in France, Japanese architect Shigeru Ban returns to the building he designed with Jean de Gastines for a retrospective of his own work. Shigeru Ban began experimenting with cardboard tubes in the mid-1980s as an inexpensive alternative to timber for the design of an Alvar Aalto exhibition in Tokyo.",
         "keywords": [
@@ -525,6 +1257,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -639,6 +1374,34 @@
       "contentHtml": null
     },
     {
+      "id": "21ed51708a95",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "The Madman Who Saved Mothers: The Invention of Handwashing and the Bittersweet True Love Story Behind ‘Frankenstein’",
+      "excerpt": "This essay is adapted from Traversal. “Death may snatch me from you, before you can weigh my advice,” Mary Wollstonecraft wrote in the philosophical novel she wouldn’t live to finish, addressing a daughter she was yet to have.",
+      "url": "https://www.themarginalian.org/2026/12/16/wollstonecraft-godwin-semmelweis/",
+      "publishedAt": "2026-12-16T20:26:01.000Z",
+      "firstSeen": "2026-12-17T13:32:35.667Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2025/11/traversal_cover.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "“Death may snatch me from you, before you can weigh my advice,” Mary Wollstonecraft wrote in the philosophical novel she wouldn’t live to finish, addressing a daughter she was yet to have. Baffled, these thoroughly trained scientists fell to superstition — a priest walked through the doctors’ ward ringing a bell for each death and a theory emerged that the haunting sound was terrifying the living mothers into dying.",
+        "keywords": [
+          "Mary Wollstonecraft",
+          "mothers",
+          "Death",
+          "bell"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "db2658559943",
       "sourceId": "verge",
       "sourceName": "The Verge",
@@ -735,10 +1498,6 @@
       "firstSeen": "2026-12-17T06:11:35.894Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/argon-jaehong-jeon-daily-medication-table-ensemble-lamp-stool-designboom-700-500x400-22b08q85r153.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "Health"
-      ],
       "digest": {
         "brief": "Developed as a 2026 industrial design graduation project at Hongik University by Jaehong Jeon, Argon integrates daily medication dispensing and biometric tracking into domestic furniture. Beside it, the Perch stool captures lower-body composition upon sitting and full-body metrics through a pull-out handle concealed beneath the seat.",
         "keywords": [
@@ -749,6 +1508,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product",
+        "Health"
+      ],
       "contentHtml": null
     },
     {
@@ -808,94 +1571,6 @@
       "contentHtml": null
     },
     {
-      "id": "ea7daf6e72e1",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "You can talk to Muse on Meta’s AI smart glasses now",
-      "excerpt": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "publishedAt": "2026-12-16T18:30:00.000Z",
-      "firstSeen": "2026-12-16T21:11:02.457Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse’s name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you’re shopping, asking for the next step on a travel itinerary you gave Muse, or telling the AI to add an event you spot on a flyer to your calendar.",
-        "keywords": [
-          "Meta",
-          "Muse",
-          "glasses",
-          "beta"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "2d5e1291902f",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "excerpt": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).",
-      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "publishedAt": "2026-12-16T18:20:59.000Z",
-      "firstSeen": "2026-12-16T21:10:02.457Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). Google will soon let school administrators “choose a version of Search that does not have AI Overviews, AI Mode, or Lens” Common Sense Media Founder and CEO Jim Steyer called the settlement “a major victory for kids and schools.”",
-        "keywords": [
-          "school administrators",
-          "Google",
-          "Search",
-          "settlement"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry",
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "150938675df8",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Even Apple can’t make ‘health age’ a good idea",
-      "excerpt": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. This is the last Optimizer for 2026.",
-      "url": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
-      "publishedAt": "2026-12-16T18:00:00.000Z",
-      "firstSeen": "2026-12-16T21:09:02.457Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/healthage.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The idea was to use smart home sensors, a wristband, smart glasses, and a smart fridge alongside AI agents to manage your diet, exercise, sleep, and overall health. Apple clearly spells out that its Health Age feature is meant to help people reflect on daily habits, stating in a disclaimer that it’s “not an estimate of your lifespan and doesn’t account for everything that may influence your overall health.”",
-        "keywords": [
-          "Health Age",
-          "smart glasses",
-          "idea",
-          "Apple"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "0523dece6a19",
       "sourceId": "claude",
       "sourceName": "Claude",
@@ -908,9 +1583,6 @@
       "firstSeen": "2026-12-17T06:15:37.954Z",
       "thumbnail": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts/opengraph-image/og",
       "extractionStatus": "full",
-      "tags": [
-        "AI"
-      ],
       "digest": {
         "brief": "In October, the Claude Code team created and shared a \"Project Tracker\" artifact that held the team's overarching goals, milestones, owners, and rules. A living artifact, one a team depends on, needs an owner and upkeep, which we often delegate to Claude through a routine (a task Claude runs on a schedule).",
         "keywords": [
@@ -921,32 +1593,8 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "996c5552ab10",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
-      "excerpt": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case.",
-      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-      "publishedAt": "2026-12-16T17:26:06.000Z",
-      "firstSeen": "2026-12-16T21:08:02.457Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/257943_Airpods_Pro3_AKrales_0103.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest AirPods Pro, Octobuddy’s suction mount, and Amazon’s new Alexa Photo Frame.",
-        "keywords": [
-          "Christmas",
-          "gifts",
-          "favorite"
-        ],
-        "by": "extract"
-      },
       "tags": [
-        "Tech Industry"
+        "AI"
       ],
       "contentHtml": null
     },
@@ -991,10 +1639,6 @@
       "firstSeen": "2026-12-17T06:14:37.954Z",
       "thumbnail": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise/opengraph-image/og",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Claude for Outlook (opens in new tab) is now generally available on all paid plans, joining Claude for Excel, PowerPoint, and Word (opens in new tab). “At PwC, our teams are using Claude for PowerPoint within the Microsoft 365 tools they already rely on every day, raising the bar on how we turn complex analysis into clear, compelling stories for clients.",
         "keywords": [
@@ -1005,6 +1649,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -1020,9 +1668,6 @@
       "firstSeen": "2026-12-17T06:13:37.954Z",
       "thumbnail": "https://claude.com/resources/articles/connect-plugins-with-claude-account/opengraph-image/og",
       "extractionStatus": "full",
-      "tags": [
-        "AI"
-      ],
       "digest": {
         "brief": "When Claude suggests relevant ones in chat, like a research database for citing sources, new users often need an account first. Now, they can use their Claude account to create one, making it easier to add plugins with fewer logins to manage. To make that step simpler, developers can now add Claude as a sign in option from their plugin’s MCP server.",
         "keywords": [
@@ -1033,35 +1678,34 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI"
+      ],
       "contentHtml": null
     },
     {
-      "id": "b58f395e0bf1",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "excerpt": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "publishedAt": "2026-12-16T16:33:19.000Z",
-      "firstSeen": "2026-12-16T21:07:02.457Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "id": "1ec7fc85c717",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "How Love (Finally) Comes to You",
+      "excerpt": "We spend our days making plans, making promises, making predictions about the possible, and yet the most bewildering thing about life is that its imagination is always greater than that of the living — life keeps surprising us, keeps reminding us that all too often the wildest bet is the winning bet.",
+      "url": "https://www.themarginalian.org/2026/12/16/how-love-comes-to-you/",
+      "publishedAt": "2026-12-16T16:43:45.000Z",
+      "firstSeen": "2026-12-17T13:31:35.667Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/08/love_by_mariapopova.jpg?w=680&ssl=1",
       "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
       "digest": {
-        "brief": "Sottiaux envisions AI agents that people use in actuality, not just in theory, to handle emails, order meals, book travel, and shop. The goal fits with OpenAI’s 2026 move away from so-called “side quests” (like AI video generation, a standalone browser, and ChatGPT sexting) and toward key revenue drivers like enterprise and coding, particularly as reports suggest the company is planning an IPO in early 2027.",
+        "brief": "To give up on anything — a dream, a loved one, love itself — is to deny this most irrepressible pulse-beat of being alive. For seventeen years, I have been spending hundreds of hours and thousands of dollars each month composing The Marginalian (which bore the outgrown name Brain Pickings for its first fifteen years).",
         "keywords": [
-          "OpenAI",
-          "agents",
-          "Sottiaux",
-          "ChatGPT"
+          "love"
         ],
         "by": "extract"
       },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "contentHtml": null
     },
     {
@@ -1179,34 +1823,6 @@
       "contentHtml": null
     },
     {
-      "id": "b0aa83ceb99a",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "banksy’s latest mural sends giant yellow smiley balloon floating above a city in ruins",
-      "excerpt": "the street artist shares a new work on instagram, captioned ‘the office party’, confirming a mural that appeared in newport last month.",
-      "url": "https://www.designboom.com/art/banksy-latest-mural-giant-yellow-smiley-balloon-city-ruins-newport/",
-      "publishedAt": "2026-12-16T11:57:48.000Z",
-      "firstSeen": "2026-12-16T21:16:21.007Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/banksy-latest-mural-giant-yellow-smiley-balloon-city-ruins-newport-designboom-700-500x400-22b08q85r084.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Banksy has confirmed a new street artwork in Newport, Wales, sharing an image of the mural on his official Instagram account, titled ‘The office party’. The work features an enormous yellow balloon bearing a roughly painted black smiley face, floating above a monochromatic urban landscape filled with damaged buildings, scattered debris, leaning telephone poles, and small silhouetted figures.",
-        "keywords": [
-          "smiley face",
-          "office party",
-          "Banksy",
-          "mural"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "27e3df1fc801",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -1231,34 +1847,6 @@
       "tags": [
         "UX",
         "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "6c4a0a1c6a6e",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "bipod’s kelvin thermal bottle turns space-grade science into aesthetic rebellion",
-      "excerpt": "designed in milan and manufactured in japan, the kelvin ultra-light thermal bottle counters today's uniform minimalism with soft curvature and nine shades inspired by threatened ecosystems.",
-      "url": "https://www.designboom.com/design/bipod-kelvin-thermal-bottle/",
-      "publishedAt": "2026-12-16T11:00:40.000Z",
-      "firstSeen": "2026-12-16T21:15:21.007Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/kelvin_bipod_designboom-700-500x400-22b08q85r837.gif",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Amid a wave of neutral palettes and uniform minimalism across design, architecture, and fashion, the Kelvin ultra-light thermal bottle brings color and soft curvature back to an everyday object. Sealed inside the vacuum cavity, this active material absorbs stray gas molecules over time so the thermal bottle can maintain extreme temperatures without needing thick, heavy walls.",
-        "keywords": [
-          "thermal bottle",
-          "Kelvin",
-          "color",
-          "material"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -1370,118 +1958,6 @@
       "tags": [
         "Tech Industry",
         "AI"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "261a6912cb97",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "designboom unpacked 2026: the stories, objects and ideas you loved most",
-      "excerpt": "from glowing shellac sculptures and playable wooden objects to architectural landmarks and unexpected playlists, we look back at the stories that captured our audience’s attention in 2026.",
-      "url": "https://www.designboom.com/design/designboom-unpacked-2026-stories-objects-ideas/",
-      "publishedAt": "2026-12-16T09:37:41.000Z",
-      "firstSeen": "2026-12-16T08:40:40.207Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/designboom-unpacked-2026-stories-objects-ideas-700-500x400-22b08q85r184.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Across Instagram, TikTok, Facebook, Spotify and our website, the 2026 wrap-up brings together the stories that resonated most with our global community, offering a snapshot of the ideas, objects, spaces and creative practices that captured your attention. The project caught the attention of designboom’s Instagram community, becoming the most-liked post of 2026.",
-        "keywords": [
-          "most-liked post",
-          "designboom",
-          "stories",
-          "objects"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "960d8343de71",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "the MAAK builds library in cape town where young learners can see their ideas take shape",
-      "excerpt": "designed by the MAAK with young learners, the new school library turns children’s ideas into spaces for reading, gathering and play.",
-      "url": "https://www.designboom.com/architecture/themaak-library-cape-town-young-learners-ideas-shape-dryden-street-primary-school/",
-      "publishedAt": "2026-12-16T09:35:56.000Z",
-      "firstSeen": "2026-12-16T21:13:21.007Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/themaak-library-cape-town-young-learners-ideas-shape-dryden-street-primary-school-designboom-700-500x400-22b08q85r281.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The MAAK completes the Dream Library at Dryden Street Primary School in Salt River, Cape Town, South Africa, introducing a dedicated reading facility shaped by the ideas of the school’s young learners. Approximately 530 learners commute to Dryden Street Primary from different parts of Cape Town, with many arriving early and leaving late.",
-        "keywords": [
-          "Cape Town",
-          "young learners",
-          "dedicated reading",
-          "Dryden Street"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "6e5b86de440e",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "stone, steel, wood how italian design is turning the kitchen island into monolithic sculpture",
-      "excerpt": "designed by antonio citterio, arclinea’s kora kitchen breaks free from rigid, straight-edged layouts with a curved, monolithic island that acts as a sculptural centerpiece.",
-      "url": "https://www.designboom.com/design/arclinea-kora-kitchen-italian-design/",
-      "publishedAt": "2026-12-16T09:05:26.000Z",
-      "firstSeen": "2026-12-16T21:12:21.007Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/arclinea-kora-collection-designboom-700-500x400-22b08q85r744.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Designed by Antonio Citterio, Arclinea’s Kora kitchen brings sinuous geometry and continuous surfaces to the center of the home. Inspired by Attilio Marcolli’s 1969 architectural book Topos – Khora e Architettura, Kora expands on the open, social spirit of Citterio’s earlier Convivium kitchen, letting spatial openness shape its sculptural form.",
-        "keywords": [
-          "Antonio Citterio",
-          "continuous surfaces",
-          "kitchen",
-          "Kora"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "594267d96440",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "designboom listens: daily tous les jours finds rhythm in connection",
-      "excerpt": "a soundtrack for breaking rules, getting unstuck, and making music with strangers, selected by mouna andraos and melissa mongiat.",
-      "url": "https://www.designboom.com/design/designboom-listens-daily-tous-les-jours-rhythm-connection-interview/",
-      "publishedAt": "2026-12-16T08:45:26.000Z",
-      "firstSeen": "2026-12-16T21:11:21.007Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/designboom-listens-daily-tous-les-jours-rhythm-connection-designboom-700-500x400-22b08q85r184.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "For Mouna Andraos and Melissa Mongiat, co-founders of Montreal-based studio Daily tous les jours, music moves between all these roles. This week on designboom listens, the duo share a soundtrack shaped by creative rituals, personal memories, Montréal’s musical scene, and the realities of running a collaborative studio.",
-        "keywords": [
-          "tous les",
-          "designboom listens",
-          "Mouna Andraos",
-          "Melissa Mongiat"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -2113,87 +2589,6 @@
       "contentHtml": null
     },
     {
-      "id": "b243d4af752f",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "OpenType to Unicode",
-      "excerpt": "Expanding typographic support across languages and platforms. In the world of fonts and typography, we are proud to announce that OpenType, the font format standard, is moving under the umbrella of the Unicode Consortium.",
-      "url": "https://microsoft.design/articles/opentype-to-unicode/",
-      "publishedAt": "2026-12-15T05:09:59.000Z",
-      "firstSeen": "2026-12-10T23:12:48.568Z",
-      "thumbnail": "https://microsoft.design/wp-content/uploads/2026/10/THumb.png",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In the world of fonts and typography, we are proud to announce that OpenType, the font format standard, is moving under the umbrella of the Unicode Consortium. OpenType and the Unicode Standard are complementary technology standards that together are the foundation for support of text today on billions of digital devices of every kind.",
-        "keywords": [
-          "Unicode Consortium",
-          "font format",
-          "OpenType",
-          "text"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "dff9b9c5ae27",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Liquid Glass UI",
-      "excerpt": "Open-source liquid glass components for React: buttons, tabs, cards, sliders and menus drawn in WebGL2 with real refraction. The components. Each one does a single thing the others don't.",
-      "url": "https://liquidglass.onemorethink.dev/",
-      "publishedAt": "2026-12-15T05:09:10.000Z",
-      "firstSeen": "2026-12-15T14:10:21.903Z",
-      "thumbnail": null,
-      "extractionStatus": "excerpt-only",
-      "digest": {
-        "brief": "One renderer draws every glass surface on the page, and it stops completely when nothing moves. Without WebGL2, or with reduced motion, every component keeps a plain CSS look. The shadcn CLI copies the exact files into components/liquid-glass/.",
-        "keywords": [
-          "glass"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "f7bdf2bb32b1",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Bringing streaming super resolution to Windows 11 PCs",
-      "excerpt": "Introducing a family of super resolution models that are small enough to fit almost anywhere and fast enough to keep up with live video, from 30 fps video calls to 120 fps games.",
-      "url": "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/",
-      "publishedAt": "2026-12-15T05:08:36.000Z",
-      "firstSeen": "2026-12-15T14:09:21.903Z",
-      "thumbnail": "https://commandline.microsoft.com/wp-content/uploads/2026/12/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs-card-2.png",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Introducing a family of super resolution models that are small enough to fit almost anywhere and fast enough to keep up with live video, from 30 fps video calls to 120 fps games. Windows Video Super Resolution (VSR) API makes these models accessible to developers building applications on supported Windows devices, while Auto SR integrates them into Windows for gaming.",
-        "keywords": [
-          "super resolution",
-          "Windows",
-          "Auto",
-          "fps"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "74bd5cfb14d7",
       "sourceId": "marginalian",
       "sourceName": "The Marginalian",
@@ -2266,35 +2661,6 @@
           "Claude Partner",
           "Network",
           "customers"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "f87c9385f8d3",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "We might be easier to clone than we think",
-      "excerpt": "A wave of AI startups is betting that our views and preferences can be replicated with remarkably little information. What if they’re right?",
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "publishedAt": "2026-12-14T18:07:49.000Z",
-      "firstSeen": "2026-12-15T14:13:06.094Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/medical-care2a.jpg?resize=1200,600",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. If a physician would never want to prescribe a pill version of a GLP1 but her clone says she would, for example, the clone’s drivel is little use to the drugmaker doing market research.",
-        "keywords": [
-          "market research",
-          "clone",
-          "Michel",
-          "doctor"
         ],
         "by": "extract"
       },
@@ -2418,34 +2784,6 @@
       "contentHtml": null
     },
     {
-      "id": "f3044d45cd4b",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.",
-      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
-      "publishedAt": "2026-12-14T13:10:00.000Z",
-      "firstSeen": "2026-12-14T14:37:13.424Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/06/Modular-System_Full.jpg?w=840",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Drug companies pay doctors billions of dollars each year for market research. The clones are trained on interviews with real doctors. The question is whether the clones capture the individual people’s views faithfully enough to predict how they would respond to entirely new questions.",
-        "keywords": [
-          "Drug companies",
-          "clones",
-          "doctors"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "428fb0ed6f99",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -2551,82 +2889,6 @@
       },
       "tags": [
         "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "8dac99fb3516",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "excerpt": "For drug companies, digital replicas of doctors offer a new way to conduct market research. But how faithfully do they represent the real physicians?",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "publishedAt": "2026-12-14T10:00:00.000Z",
-      "firstSeen": "2026-12-14T14:36:13.424Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. Brocklebank says there are about 2,500 such doctors in the US, 42 of whom have created clones with the company.",
-        "keywords": [
-          "market research",
-          "Drug companies",
-          "clones",
-          "doctors"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "742871c4f9a3",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Everything that hasn’t changed",
-      "excerpt": "Each time I log into Twitter X, I am bombarded by the idea that the world has changed. However, when we step away from the memes and the mania, it&rsquo;s true that the tools have changed a tremendous amount, but most of what I have learned and lived over the past twenty years working in startups remains surprisingly intact.",
-      "url": "https://lethain.com/everything-that-hasnt-changed/",
-      "publishedAt": "2026-12-14T09:06:20.000Z",
-      "firstSeen": "2026-12-14T14:35:28.695Z",
-      "thumbnail": "https://lethain.com/static/author.png",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "When I think about the fastest pace I’ve worked at, I think of this map of the San Francisco Bay Area, created solely from Uber traffic collected the night of Halloween 2014. (Full credit to Sophia Cui, who was Uber’s data engineering manager at the time, created this diagram, and gave out beautiful prints of it, one of which I still keep in my office at home.)",
-        "keywords": [
-          "San Francisco",
-          "Uber",
-          "gave",
-          "created"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry",
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "73138747d746",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Look harder",
-      "excerpt": "Tokyo-based designer Anton Sokolov on keeping a journal in 3D, building his own tools, and rebuilding the places he can no longer walk back into.",
-      "url": "https://tympanus.net/codrops/2026/12/06/anton-sokolov-look-harder/",
-      "publishedAt": "2026-12-14T09:05:16.000Z",
-      "firstSeen": "2026-12-14T14:34:28.695Z",
-      "thumbnail": null,
-      "extractionStatus": null,
-      "tags": [
-        "UX"
       ],
       "contentHtml": null
     },
@@ -2747,14 +3009,13 @@
       "feedUrl": "http://feeds.feedburner.com/core77/blog",
       "mode": "pulse",
       "title": "Core77 Weekly Roundup (12-7-26 to 12-11-26)",
-      "excerpt": "Here's what we looked at this week: D. Fresco supports world-class brands with world-class design. Based in the Boston area, we provide est... CARD 79 gives form to future states by converging strategy, brand, and design.",
+      "excerpt": "Here's what we looked at this week: D. Studio RedEye is a Brooklyn-based industrial design studio that helps brands bring bold, manufactura...",
       "url": "https://www.core77.com/posts/146308/Core77-Weekly-Roundup-12-7-26-to-12-11-26",
       "publishedAt": null,
       "firstSeen": "2026-12-12T09:48:22.875Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1865580_lead_400_146308_.jpg",
       "extractionStatus": "no-digest",
       "tags": [
-        "Speculative",
         "Product"
       ],
       "contentHtml": null
@@ -2847,7 +3108,7 @@
       "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
       "mode": "deep",
       "title": "Kierkegaard on Boredom, Why Clickbait Fails to Answer the Soul’s Cry, and the Only True Cure for Existential Emptiness",
-      "excerpt": "\"The more a person limits himself, the more resourceful he becomes.\" Every month, I spend hundreds of hours and thousands of dollars keeping The Marginalian going.",
+      "excerpt": "\"The more a person limits himself, the more resourceful he becomes.\" In 2026 — the 20th year of The Marginalian — I spent thousands of hours and thousands of dollars keeping it going.",
       "url": "https://www.themarginalian.org/2026/12/11/kierkegaard-boredom-idleness-either-or/",
       "publishedAt": "2026-12-12T00:17:22.000Z",
       "firstSeen": "2026-12-13T04:41:25.595Z",
@@ -3093,118 +3354,6 @@
       "contentHtml": null
     },
     {
-      "id": "a99b3d79cc7d",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Who will shape architecture and design over the next 20 years?",
-      "excerpt": "Were there any surprises when we asked big-name architects and designers to select people to watch in the coming years? The post Who will shape architecture and design over the next 20 years? appeared first on Dezeen .",
-      "url": "https://www.dezeen.com/2026/12/11/20x20-dezeen-weekly/",
-      "publishedAt": "2026-12-11T10:40:00.000Z",
-      "firstSeen": "2026-12-11T15:28:34.107Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/dezeen-weekly-11-december-2026-sq-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In the latest episode of Dezeen Weekly, we consider the takeaways from Dezeen's 20x20 project. Nat Barker, Jennifer Hahn and Tom Ravenscroft sat down to discuss what stood out, including the important themes in the way the selectees approach their work. Dezeen Weekly is an original Dezeen podcast in which our journalists talk about the key design and architecture stories of the week.",
-        "keywords": [
-          "Dezeen Weekly",
-          "latest episode",
-          "architecture",
-          "design"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "a76aa334e450",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Solar textiles charge up visitor buggies at Guggenheim Abu Dhabi",
-      "excerpt": "Dutch designer Hella Jongerius has wrapped golf carts in colourful textiles fitted with solar cells for the Frank Gehry-designed Guggenheim Abu Dhabi, which opens today.",
-      "url": "https://www.dezeen.com/2026/12/11/hella-jongerius-golf-buggies-guggenheim-abu-dhabi/",
-      "publishedAt": "2026-12-11T09:00:00.000Z",
-      "firstSeen": "2026-12-11T15:27:34.107Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/orbit-loom-guggenheim-abu-dhabi-hella-jongerius-sq-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Dutch designer Hella Jongerius has wrapped golf carts in colourful textiles fitted with solar cells for the Frank Gehry-designed Guggenheim Abu Dhabi, which opens today. \"The commission from the Guggenheim Abu Dhabi was a wonderful opportunity to demonstrate that weaving can take on a monumental scale and that a loom can become a moving sculpture by incorporating solar cells into its surface.\"",
-        "keywords": [
-          "Abu Dhabi",
-          "solar cells",
-          "Guggenheim",
-          "textiles"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product",
-        "HMI / Mobility"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "ae514bc13ebf",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "V&A Biocolour exhibition celebrates natural alternatives to toxic industrial colourants",
-      "excerpt": "Mycelium tiles grown from fungus and a bold pink textile coloured by dye extracted from red seaweed are amongst the naturally dyed objects on display as part of the V&A's Biocolour exhibition in London.",
-      "url": "https://www.dezeen.com/2026/12/11/va-biocolour-exhibition-natural-alternatives-toxic-industrial-colourants/",
-      "publishedAt": "2026-12-11T06:00:00.000Z",
-      "firstSeen": "2026-12-11T15:26:34.107Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/VA_dezeen_2364_col_10-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Mycelium tiles grown from fungus and a bold pink textile coloured by dye extracted from red seaweed are amongst the naturally dyed objects on display as part of the V&A's Biocolour exhibition in London. On show is Dulsea, a screen-printed textile dyed with a vivid pink ink extracted from red seaweed species, which was developed by designer Nienke Hoogvliet with Dutch dye company Zeefier.",
-        "keywords": [
-          "Biocolour exhibition",
-          "red seaweed",
-          "Mycelium tiles",
-          "ink"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "8380c4f339ce",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "The Myth of Closure",
-      "excerpt": "\"Judgements on people are never final, they emerge from summings up which at once suggest the need of a reconsideration. Human arrangements are nothing but loose ends and hazy reckoning.\"",
-      "url": "https://www.themarginalian.org/2026/12/10/iris-murdoch-the-sea-the-sea/",
-      "publishedAt": "2026-12-11T02:02:06.000Z",
-      "firstSeen": "2026-12-12T09:50:05.309Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2022/04/irismurdoch_theseathesea.jpg?fit=320%2C496&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In literature, when a storyline involves victim and a persecutor, we call it a drama. In life, most acts of aggression or complaint (which are two sides of the same coin: the emotional currency of existential malcontentment), most tantrums thrown by otherwise reasonable adults, most blamethirsty fingers pointed at some impartial reality, involve the self-victimization of drama.",
-        "keywords": [
-          "drama",
-          "reality",
-          "life"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "4e6ba330a1dd",
       "sourceId": "core77",
       "sourceName": "Core77",
@@ -3334,6 +3483,35 @@
       "contentHtml": null
     },
     {
+      "id": "b243d4af752f",
+      "sourceId": "microsoft",
+      "sourceName": "Microsoft Design",
+      "feedUrl": "https://microsoft.design/feed/",
+      "mode": "practice",
+      "title": "OpenType to Unicode",
+      "excerpt": "Expanding typographic support across languages and platforms. The post OpenType to Unicode appeared first on Microsoft Design . In the world of fonts and typography, we are proud to announce that OpenType, the font format standard, is moving under the umbrella of the Unicode Consortium.",
+      "url": "https://microsoft.design/articles/opentype-to-unicode/",
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "firstSeen": "2026-12-10T23:12:48.568Z",
+      "thumbnail": "https://microsoft.design/wp-content/uploads/2026/10/Box2.webp",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "In the world of fonts and typography, we are proud to announce that OpenType, the font format standard, is moving under the umbrella of the Unicode Consortium. OpenType and the Unicode Standard are complementary technology standards that together are the foundation for support of text today on billions of digital devices of every kind.",
+        "keywords": [
+          "Unicode Consortium",
+          "font format",
+          "OpenType",
+          "text"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Tech Industry",
+        "UX"
+      ],
+      "contentHtml": null
+    },
+    {
       "id": "e75a09f68d15",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3443,62 +3621,6 @@
         "Product",
         "Tech Industry",
         "AI"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "7dd64bfc342b",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "How to Know Yourself: A Forgotten Poet’s Extraordinary Century-old Letters to a Little Girl",
-      "excerpt": "\"People who for some reason find it impossible to think about themselves, and so really be themselves, try to make up for not thinking with doing.\"",
-      "url": "https://www.themarginalian.org/2026/12/09/laura-riding-four-unposted-letters-to-catherine/",
-      "publishedAt": "2026-12-10T04:23:04.000Z",
-      "firstSeen": "2026-12-10T23:13:51.910Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2017/02/laurariding_fourunpostedletters.jpg?fit=320%2C431&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In 1926, having just divorced her first husband at the age of twenty-five, the American poet, critic, essayist, and short story writer Laura Riding (January 16, 1901–September 2, 1991) moved to England and founded, together with her friend the poet Robert Graves, a small independent press. All this extra doing interferes, in fact, with comfort and fun and makes a bad kind of laziness instead of a good kind.",
-        "keywords": [
-          "Laura Riding",
-          "poet",
-          "fun",
-          "comfort"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "266bcd39d04b",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "How Not to Waste Your Life",
-      "excerpt": "“Let me not seem to have lived in vain,” the Danish astronomer Tycho Brahe whispered on his deathbed, not realizing that the astronomical tables he was leaving behind would become the portal through which Kepler arrives at the laws of planetary motion; not realizing that the measure of an unwasted life is not what outlives it but how it was lived — how much integrity and authenticity and creative vitality filled these numbered days, these unrepeatable hours.",
-      "url": "https://www.themarginalian.org/2026/12/09/hawthorne-life/",
-      "publishedAt": "2026-12-10T01:12:44.000Z",
-      "firstSeen": "2026-12-10T23:12:51.910Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2025/10/hawthorne_notebooks.jpg?fit=320%2C480&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Between story ideas (one of which became The Scarlet Letter), tender records of raising his young son, and lyrical accounts of his rambles in nature, he keeps reckoning with how to live in order not to look back with “a lament for life’s wasted sunshine.” Because the mind is the crucible of experience and perception, there is no greater waste of life than the waste of mind.",
-        "keywords": [
-          "life",
-          "waste",
-          "order",
-          "live"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
       ],
       "contentHtml": null
     },
@@ -3757,34 +3879,6 @@
       "contentHtml": null
     },
     {
-      "id": "5cec85e989c7",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Someone else’s war",
-      "excerpt": "Like many young Nepalis, I went abroad for work. Mine happened to be Russia’s war - by Sunita Neupane Read on Psyche.",
-      "url": "https://psyche.co/turning-points/i-survived-the-russian-army-then-i-fought-for-myself",
-      "publishedAt": "2026-12-08T11:00:00.000Z",
-      "firstSeen": "2026-12-08T18:51:43.947Z",
-      "thumbnail": "https://images.aeonmedia.co/images/331a7662-94d1-4866-9e7c-71a0606892a4/bloodied-sneaker.jpg?top=231&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The Gurkhas are the most famous but even before the British raised their first battalion in the early 1800s, young Nepalis would travel to the city of Lahore, in what is now Pakistan, to fight on behalf of the Sikh empire. My elder brothers and neighbours had made it into the Indian army, and whenever they returned from their deployments, our entire village in Dailekh would come together to hear about their exploits.",
-        "keywords": [
-          "Indian army",
-          "young Nepalis",
-          "fight",
-          "travel"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "899d90b52bd1",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3928,34 +4022,6 @@
       "contentHtml": null
     },
     {
-      "id": "ff2bc00fcb78",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://aeon.co/feed.rss",
-      "mode": "deep",
-      "title": "Permission to belong",
-      "excerpt": "From Mullaitivu to Vancouver Island, refugees are welcomed by people and detained by states. Who should get to decide? - by Ambihai Akilan Read on Aeon.",
-      "url": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
-      "publishedAt": "2026-12-07T11:00:00.000Z",
-      "firstSeen": "2026-12-08T02:22:13.790Z",
-      "thumbnail": "https://images.aeonmedia.co/images/ef6b054d-0058-4b98-81b8-073a1c2a5a2e/essay-panos_00236737.jpg?width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "My own family arrived in Canada as Eelam Tamil refugees, fleeing the same war and genocide in Sri Lanka. Refugees are welcomed into a political order built upon the dispossession of Indigenous peoples, on terms that leave the state’s claims to land, sovereignty and the power to regulate belonging largely unquestioned.",
-        "keywords": [
-          "political order",
-          "Sri Lanka",
-          "Eelam Tamil",
-          "Indigenous peoples"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "24ab2e786b40",
       "sourceId": "nngroup",
       "sourceName": "NN/g",
@@ -4030,34 +4096,6 @@
           "Nagel",
           "Prize",
           "idea"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "a0daaa8b0a63",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://aeon.co/feed.rss",
-      "mode": "deep",
-      "title": "When I vanished",
-      "excerpt": "A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed - by Webb Wright Read on Aeon.",
-      "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
-      "publishedAt": "2026-12-04T11:00:00.000Z",
-      "firstSeen": "2026-12-04T21:03:15.408Z",
-      "thumbnail": "https://images.aeonmedia.co/images/cd03847d-2315-482e-878e-94207b1e5bf7/essay-nn11525145.jpg?width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Within minutes, the whole system would be engulfed in an electrical firestorm, and I would succumb to a full-blown grand mal seizure, the kind that involves generalised convulsions and a loss of consciousness. In Metzinger’s view, altered states – regarded for so long by mainstream science as deviations from a healthy baseline – are crucial if we are to build a more complete picture of the human mind.",
-        "keywords": [
-          "altered states",
-          "Metzinger",
-          "consciousness",
-          "seizure"
         ],
         "by": "extract"
       },
@@ -4694,33 +4732,6 @@
         "AI",
         "Product",
         "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "fa1e642112ef",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/technology/feed/",
-      "mode": "inspiration",
-      "title": "Was the Cybertruck a flop, or a design success?",
-      "excerpt": "Plus: what do we know about the fire that ravaged an award-tipped new building? And why have wired headphones made a comeback? Listen to the latest episode of Dezeen Weekly now.",
-      "url": "https://www.dezeen.com/2026/11/13/tesla-cybertruck-la-querola-fire-sony-headphones-dezeen-weekly-podcast/",
-      "publishedAt": "2026-11-13T10:00:00.000Z",
-      "firstSeen": "2026-11-24T13:10:48.949Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/11/dezeen-weekly-podcast-13-november-2026-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Listen to the latest episode of Dezeen Weekly now. After that, they discuss the developing situation regarding a Dezeen Award-shortlisted architecture project designed by Jean Nouvel that has been badly damaged in a fire. Finally, they consider Sony's reissue of its classic Walkman-era headphones and the wider resurgence of wired headphones.",
-        "keywords": [
-          "Dezeen Weekly",
-          "latest episode"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product",
-        "Tech Industry"
       ],
       "contentHtml": null
     },
