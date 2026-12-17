@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T13:34:10.259Z",
+  "updated": "2026-12-17T22:20:44.767Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,29 +472,665 @@
   "public": true,
   "items": [
     {
-      "id": "beea060f0914",
+      "id": "92d8b8df36c3",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "Manual Golub's Tachomesas: 5-Gallon-Bucket Rolling End Tables",
+      "excerpt": "A few years ago we looked at this project by industrial designer Manuel Golub . His Tachoseat experiments sought to turn discarded 5-gallon buckets into low-cost DIY seating, thanks to a few 3D-printed components: Now he's simplified the caster design and rolled out this Tachomesa , a rolling table variant meant to double as storage.",
+      "url": "https://www.core77.com/posts/145710/Manual-Golubs-Tachomesas-5-Gallon-Bucket-Rolling-End-Tables",
+      "publishedAt": null,
+      "firstSeen": "2026-12-17T22:18:11.406Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1854734_lead_400_145710_.jpg",
+      "extractionStatus": "excerpt-only",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "A few years ago we looked at this project by industrial designer Manuel Golub. Now he's simplified the caster design and rolled out this Tachomesa, a rolling table variant meant to double as storage. The price is listed as $72,000 per pop; note that Golub is based in Argentina, which uses \"$\" to denote their pesos.",
+        "keywords": [
+          "Golub",
+          "rolling"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "0bd5bc1264e6",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "SKIL's Two-Headed Drill Quickly Switches Between Drilling and Driving",
+      "excerpt": "This Brushless Flip Drill by SKIL features a nifty trick: Its Janus-like head rotates, giving you drill or drive functionality without changing tools or bits. The buttons aft of the handle let you adjust the torque.",
+      "url": "https://www.core77.com/posts/145953/SKILs-Two-Headed-Drill-Quickly-Switches-Between-Drilling-and-Driving",
+      "publishedAt": null,
+      "firstSeen": "2026-12-17T22:17:11.406Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1857586_lead_400_145953_.jpg",
+      "extractionStatus": "excerpt-only",
+      "tags": [
+        "HMI / Mobility",
+        "Product"
+      ],
+      "digest": {
+        "brief": "This Brushless Flip Drill by SKIL features a nifty trick: Its Janus-like head rotates, giving you drill or drive functionality without changing tools or bits. The latter sits on the top of the tool, which I prefer; some other manufacturers have it on the front or side, and I find those locations make it easier for the fastener to break free (typically when you're up on a ladder).",
+        "keywords": [
+          "Drill",
+          "SKIL"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "72b049c7d0bc",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "Design for a Low-Cost Manual Washing Machine Impacts Over 100,000 People",
+      "excerpt": "British engineer Dr. Navjot Sawhney formerly worked at Dyson as a Cost Engineer, fine-tuning both the BOM and manufacturing methods to keep costs down.",
+      "url": "https://www.core77.com/posts/145707/Design-for-a-Low-Cost-Manual-Washing-Machine-Impacts-Over-100000-People",
+      "publishedAt": null,
+      "firstSeen": "2026-12-17T22:16:11.406Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1854674_lead_400_145707_.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Sawhney would often catch up with Divya, who'd be doing chores—cooking, doing dishes, washing clothes—\"for the entire evening.\" \"It occurred to me that I could make a washing machine for Divya,\" Dr. Sawhney set up a social enterprise to design and produce a low-cost washing machine that would save time, money, labor, and wear-and-tear on the human body.",
+        "keywords": [
+          "washing machine",
+          "Divya",
+          "Sawhney",
+          "design"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "3ab9fadcffa7",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "Sketchbooks With Dark-Colored Pages",
+      "excerpt": "Perhaps this will appeal to those who set their tablets on night mode, preferring to read white text on a dark background. These Chalkline Notebooks come in green, blue, black and dark pink, making them a bit easier on the eyes under harsh lighting.",
+      "url": "https://www.core77.com/posts/145950/Sketchbooks-With-Dark-Colored-Pages",
+      "publishedAt": null,
+      "firstSeen": "2026-12-17T22:15:11.406Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1857568_lead_400_145950_.png",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Perhaps this will appeal to those who set their tablets on night mode, preferring to read white text on a dark background. If you're out of white Prismacolors, these come with a white-gel-ink pen by art supply company Sakura. While the appeal of these seems self-evident, the manufacturer felt compelled to add a bit of marketing spin: \"The color changes how the page feels,\" they write.",
+        "keywords": [
+          "bit"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "9fb7011b7a08",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "Furniture Design Student Work: Pushing the Boundaries of Molded Wood",
+      "excerpt": "You have to envy the access that design students at good schools are granted to manufacturers. Felix Sand Sørensen , a Furniture Design student at the Royal Danish Academy , was connected with Becker Brakel , an industry leader in molded wood manufacturing technology.",
+      "url": "https://www.core77.com/posts/145711/Furniture-Design-Student-Work-Pushing-the-Boundaries-of-Molded-Wood",
+      "publishedAt": null,
+      "firstSeen": "2026-12-17T22:14:11.406Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1854760_lead_400_145711_.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Felix Sand Sørensen, a Furniture Design student at the Royal Danish Academy, was connected with Becker Brakel, an industry leader in molded wood manufacturing technology. My final thesis project, Sheets (2026), is the culmination of a series of experiments exploring compound curvature in veneer through the use of cut-outs.",
+        "keywords": [
+          "Becker Brakel",
+          "Furniture",
+          "final",
+          "molded"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "0de8795ccd02",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "Brodie Neill's Beautiful Terrane Bench",
+      "excerpt": "Australian furniture designer/builder Brodie Neill , whose work we drooled over here , is at it again. His Terrane bench, at first glance, appears to be made out of sumptuous leather: In fact it's made out of metal.",
+      "url": "https://www.core77.com/posts/145957/Brodie-Neills-Beautiful-Terrane-Bench",
+      "publishedAt": null,
+      "firstSeen": "2026-12-17T22:13:11.406Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1857636_lead_400_145957_.jpg",
+      "extractionStatus": "excerpt-only",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Australian furniture designer/builder Brodie Neill, whose work we drooled over here, is at it again. Inspired by geological movement and the shifting forms of the landscape, five sculpted bronze volumes come together to create an inhabitable landscape of form, movement and material. Richly patinated in warm, earthy tones, Terrane invites visitors to pause, gather and experience sculpture in a new way.",
+        "keywords": [
+          "Brodie",
+          "Neill",
+          "Terrane"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "90372f0e9cb3",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "Best Kitchen and Food Related Designs Spotted in 2026",
+      "excerpt": "During the pandemic, our only choice was to eat in. Six years on, for many the habit has stuck. The demand for well-designed kitchenware has kept pace, as an army of designers remains focused on how to make cooking, serving and dining easier.",
+      "url": "https://www.core77.com/posts/146411/Best-Kitchen-and-Food-Related-Designs-Spotted-in-2026",
+      "publishedAt": null,
+      "firstSeen": "2026-12-17T22:12:11.406Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866520_lead_400_146411_.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "During the pandemic, our only choice was to eat in. The demand for well-designed kitchenware has kept pace, as an army of designers remains focused on how to make cooking, serving and dining easier.",
+        "keywords": [],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "335bef174121",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "Best Digital Fabrication Projects of 2026",
+      "excerpt": "It's funny to think that during 3D printing's ascendancy, years ago, it and digital fabrication were referred to as \"rapid prototyping.\"",
+      "url": "https://www.core77.com/posts/146409/Best-Digital-Fabrication-Projects-of-2026",
+      "publishedAt": null,
+      "firstSeen": "2026-12-17T22:11:11.406Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866512_lead_400_146409_.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "UX",
+        "Product"
+      ],
+      "digest": {
+        "brief": "It's funny to think that during 3D printing's ascendancy, years ago, it and digital fabrication were referred to as \"rapid prototyping.\" The thought was that digital production methods would solely be for prototyping purposes, the domain of ID modelmaking shops. Now we see digital fabrication changing the way that we make finished products.",
+        "keywords": [
+          "digital fabrication"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "fcc1744d1a84",
       "sourceId": "verge",
       "sourceName": "The Verge",
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "mode": "pulse",
-      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "excerpt": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us.",
-      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "publishedAt": "2026-12-17T13:30:00.000Z",
-      "firstSeen": "2026-12-17T13:31:47.652Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "title": "I’ve tested many Switch 2 controllers, and these are the best",
+      "excerpt": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with a 3.",
+      "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+      "publishedAt": "2026-12-17T21:00:00.000Z",
+      "firstSeen": "2026-12-17T22:18:10.168Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257964_Switch_2_controllers_CVirginia4.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Each offering also includes better, longer-lasting joystick technology than you’ll get with Nintendo’s flagship controller; the Switch 2 Pro Controller’s potentiometer-based joysticks are prone to degradation over time, after all, but our picks include either Hall effect or TMR joysticks.",
+        "keywords": [
+          "Nintendo Switch",
+          "Pro Controller",
+          "TMR joysticks",
+          "Hall effect"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "19dfaf9d1d58",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
+      "excerpt": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th.",
+      "url": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
+      "publishedAt": "2026-12-17T20:15:00.000Z",
+      "firstSeen": "2026-12-17T22:17:10.169Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Hoto-PixelDrive-Deal-Image.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver, which is currently matching its all-time low of $59. 99 ($20 off) at Amazon and Hoto’s online storefront, where it normally floats between $69.",
+        "keywords": [
+          "all-time low",
+          "Hoto",
+          "PixelDrive",
+          "Screwdriver"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "3a71274c8b85",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
+      "excerpt": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air.",
+      "url": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
+      "publishedAt": "2026-12-17T19:15:00.000Z",
+      "firstSeen": "2026-12-17T22:16:10.170Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268408_Apple_MacBook_Air_15_M5_laptop_ADiBenedetto_0002.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air. Thankfully, the 13-inch M5 MacBook Air with 16GB of RAM and 512GB of storage has returned to its Black Friday low of $999.",
+        "keywords": [
+          "MacBook Air",
+          "inch",
+          "RAM",
+          "Neo"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "111c87ef7e81",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "red-and-white curtains frame steel-and-timber stalls and open-air rooms for christmas market in brno",
+      "excerpt": "peer collective and kateřina šedá use modular stage trusses, hanging curtains, and a shape-shifting confessional to turn římské náměstí into an accessible holiday venue.",
+      "url": "https://www.designboom.com/architecture/red-white-curtains-steel-timber-stalls-open-air-rooms-christmas-market-brno-peer-collective-katerina-seda/",
+      "publishedAt": "2026-12-17T19:10:26.000Z",
+      "firstSeen": "2026-12-17T22:19:35.711Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/peer-collective-katerina-seda-brno-christmas-festival-bad-habits-designboom-700-500x400-22b08q85r553.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "UX",
+        "Tech Industry",
+        "Product"
+      ],
+      "digest": {
+        "brief": "Returning to Římské náměstí in Brno for its second edition, the Christmas Festival of Bad Habits: Spill It Out! Commissioned by the Brno-střed Municipal District in collaboration with the nonprofit Renadi, the alcohol-free market spans 2,202 sqm using modular stage trusses and red and white curtains.",
+        "keywords": [
+          "white curtains",
+          "market",
+          "Christmas",
+          "Brno"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "314173d4f39d",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "excerpt": "Can OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips? Our results were mixed but concerning.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "publishedAt": "2026-12-17T18:53:08.000Z",
+      "firstSeen": "2026-12-17T22:15:10.170Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ASTRA_LIP_READ.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
       "extractionStatus": "full",
       "tags": [
         "AI",
         "Tech Industry"
       ],
       "digest": {
-        "brief": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don’t come crying to us. As agents have become more widely used, entities like banks and retailers have developed their own rules around who’s responsible for what actions AI takes, putting the onus on AI companies and/or customers.",
+        "brief": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI’s latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Even the more dubious viral videos raise very real questions about what happens when this kind of technology is available to pretty much everyone.",
         "keywords": [
-          "agent",
-          "actions",
-          "banks",
-          "responsible"
+          "viral videos",
+          "shredded documents",
+          "real questions",
+          "model"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "43560fdc0124",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "excerpt": "The Alliance for Longevity Science, Arts & Entertainment is connecting screenwriters and scientists. Poor Demi Moore. Or, rather, her middle-aged character in The Substance , who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth.",
+      "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+      "publishedAt": "2026-12-17T18:30:17.000Z",
+      "firstSeen": "2026-12-17T22:20:23.012Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_LongevityHollywood.jpg?resize=1200,600",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The Alliance for Longevity Science, Arts & Entertainment (ALSAE) is introducing influential filmmakers and screenwriters to scientists working on ways to understand, slow, or prevent aspects of human aging. “When you tell people about our field, the first thoughts are always about the billionaires who want to live forever and the evil corporations that hire evil scientists,” says Entraigues Alan.",
+        "keywords": [
+          "Entraigues Alan",
+          "Longevity Science",
+          "aging",
+          "ALSAE"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "bd3f7bc849b7",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "excerpt": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "publishedAt": "2026-12-17T18:12:25.000Z",
+      "firstSeen": "2026-12-17T22:14:10.170Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude’s settings, you can click a text field in another app, like the box for an email draft, and hold a keyboard shortcut to start dictating what you want Claude to type in.",
+        "keywords": [
+          "quick write",
+          "Claude",
+          "text",
+          "apps"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "afc9bbeb56b5",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays",
+      "excerpt": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) […].",
+      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+      "publishedAt": "2026-12-17T18:12:00.000Z",
+      "firstSeen": "2026-12-17T22:13:10.170Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/NintendoSwitch2_NintendoSwitchSportsResort_Screenshot_11.png?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) at Walmart and Best Buy.",
+        "keywords": [
+          "Switch Sports",
+          "Nintendo",
+          "Resort",
+          "Bundle"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "6ff3eab99e0d",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "MVRDV completes solar-covered ‘sun rock’ shaped by the path of the sun in taiwan",
+      "excerpt": "clad in 2,270 photovoltaic panels, the renewable energy maintenance facility generates nearly twice the electricity it needs to operate.",
+      "url": "https://www.designboom.com/architecture/mvrdv-completes-solar-covered-sun-rock-changhua-taiwan/",
+      "publishedAt": "2026-12-17T17:45:30.000Z",
+      "firstSeen": "2026-12-17T22:18:35.711Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/MVRDV-sun-rock-changhua-taiwan-designboom-700-500x400-22b08q85r346.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "MVRDV completes Sun Rock, a building wrapped almost entirely in solar panels for Taiwan‘s government-owned power company, Taipower. The coastal site in Taiwan receives abundant sunlight throughout the year, and the geometry of MVRDV‘s Sun Rock is designed around the changing position of the sun over the course of a day.",
+        "keywords": [
+          "Sun Rock",
+          "MVRDV completes",
+          "solar panels",
+          "Taiwan"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "76c879caa8eb",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
+      "excerpt": "For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89. Posts from this topic will be added to your daily email digest and your homepage feed.",
+      "url": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals",
+      "publishedAt": "2026-12-17T16:32:31.000Z",
+      "firstSeen": "2026-12-17T22:12:10.170Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268538_Fitbit_Air_AKrales_0193.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89. 99, respectively, marking the first discount we’ve seen on either fitness tracker. The discounts are available until January 9th for most models, though the special-edition Pokémon Sleep version of the Air will only be on sale until December 26th.",
+        "keywords": [
+          "Air",
+          "Edge",
+          "Fitbit",
+          "sale"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "d94a5a114e02",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The Halide camera app is now faster at capturing photos",
+      "excerpt": "Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday.",
+      "url": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
+      "publishedAt": "2026-12-17T15:50:56.000Z",
+      "firstSeen": "2026-12-17T22:11:10.170Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/halide1_4cf5fb.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Lux Optics’ Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday. Capturing photos using the app’s Process Zero option that skips all of Apple’s AI and image processing is now 500 percent faster, while yesterday’s update doubles the speed of capturing photos to Apple’s ProRAW format.",
+        "keywords": [
+          "Capturing photos",
+          "Halide Mark",
+          "image processing",
+          "Process Zero"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "805d32395b3e",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Spotify will let you stream your own uploaded music and podcast files anywhere",
+      "excerpt": "Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone, smart home speaker, TV, or anywhere else where you can stream Spotify.",
+      "url": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
+      "publishedAt": "2026-12-17T15:41:55.000Z",
+      "firstSeen": "2026-12-17T22:10:10.171Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25378910/STK088_SPOTIFY_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone, smart home speaker, TV, or anywhere else where you can stream Spotify. Spotify’s new treatment of uploads works similarly to the way YouTube Music treats cloud uploads.",
+        "keywords": [
+          "Spotify",
+          "Music",
+          "uploads",
+          "files"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "a47adb6fa73c",
+      "sourceId": "noema",
+      "sourceName": "Noema",
+      "feedUrl": "https://www.noemamag.com/feed/",
+      "mode": "deep",
+      "title": "The End Of Empathy",
+      "excerpt": "The post The End Of Empathy appeared first on NOEMA . For decades, feeling another’s pain was treated as a civic virtue. Now, tech billionaires, politicians and pastors are calling it a civilizational flaw.",
+      "url": "https://www.noemamag.com/the-end-of-empathy",
+      "publishedAt": "2026-12-17T15:40:01.000Z",
+      "firstSeen": "2026-12-17T22:20:07.523Z",
+      "thumbnail": "https://noemamag.imgix.net/2026/12/dagou-final-file.jpeg?fm=pjpg&amp;ixlib=php-3.3.1&amp;s=ca5cb5482b925a650e354b290d1b736f",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "“Many of the country’s most powerful people are telling us that empathy is a misguided emotion, a civilizational glitch, a weakness prone to manipulation, a vulnerability that distracts us from our own Darwinian destinies.” Shah Alam died at a notable moment for empathy in America. This perspective on empathy found traction on the political right-wing, especially among conservative Christians.",
+        "keywords": [
+          "Shah Alam",
+          "empathy",
+          "weakness prone",
+          "misguided emotion"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "0fefa541990c",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "excerpt": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal.",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "firstSeen": "2026-12-17T22:09:10.171Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Four years ago, when Meredith was on the show, the biggest threat to encryption was governments and politicians with terrible ideas about privacy wanting to build back doors into popular products and platforms.",
+        "keywords": [
+          "Signal Foundation",
+          "Meredith Whittaker",
+          "biggest threat",
+          "encrypted messaging"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "484c97e9a01f",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Karyn Olivier creates staircase installation with banned books in Philadelphia",
+      "excerpt": "Karyn Olivier used thousands of books to create the Sit With It interactive staircase installation in the Free Library of Philadelphia lobby, highlighting the importance of free expression.",
+      "url": "https://www.dezeen.com/2026/12/17/karyn-olivier-banned-book-staircase-philadelphia/",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "firstSeen": "2026-12-17T22:19:32.817Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/karyn-olivier-sit-with-it-philadelphia-library_dezeen_2364_sq-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Artist Karyn Olivier used thousands of books to create the Sit With It interactive staircase installation in the Free Library of Philadelphia lobby, designed to highlight the importance of free expression. The installation consists of approximately 3,500 books, hard and soft cover, secured to a metal-and-wood bleacher. \"The initial idea was to build the staircase out of only banned books,\" Olivier told Dezeen.",
+        "keywords": [
+          "banned books",
+          "Karyn Olivier",
+          "staircase installation",
+          "Free Library"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "8c8d045408ee",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Paola Lenti's seating, tables and accessories feature on Dezeen Showroom",
+      "excerpt": "Italian indoor and outdoor furniture design brand Paola Lenti has listed an array of its seating, tables and accessories on Dezeen Showroom.",
+      "url": "https://www.dezeen.com/2026/12/17/paola-lenti-seating-tables-accessories-dezeen-showroom/",
+      "publishedAt": "2026-12-17T14:00:00.000Z",
+      "firstSeen": "2026-12-17T22:18:32.817Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/naga-bench-paola-lenti-dezeen-showroom_dezeen_2364_col_1-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Italian indoor and outdoor furniture design brand Paola Lenti has listed an array of its seating, tables and accessories on Dezeen Showroom. Paola Lenti frequently uses lengths of wrapped fabric as detailing in its products, of which the Naga bench is an example. Naga has a sold ash timber frame with fabric wound around it, creating a seat that is both visually distinctive and comfortable for the sitter.",
+        "keywords": [
+          "Paola Lenti",
+          "Dezeen Showroom",
+          "tables",
+          "accessories"
         ],
         "by": "extract"
       },
@@ -513,10 +1149,6 @@
       "firstSeen": "2026-12-17T13:33:46.613Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2024/02/0511013_01.jpg?w=840",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to the US. 3 China says Trump has offered to export it more chipsState media said both sides agreed to cooperate on chips.",
         "keywords": [
@@ -525,91 +1157,10 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "08f2e8ddc01e",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
-      "excerpt": "TikTok has been fined €1.91 billion (about $1.6 billion) under the European Union's online protection laws for \"neglecting the harmful impact of its addictive design\" on its users.",
-      "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
-      "publishedAt": "2026-12-17T13:07:21.000Z",
-      "firstSeen": "2026-12-17T13:30:47.653Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23951406/STK051_VRG_Illo_N_Barclay_6_tiktok.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
+        "AI",
         "Tech Industry"
       ],
-      "digest": {
-        "brief": "The European Commission says it found that TikTok features such as infinite scroll, autoplay, short videos, and personalised feeds lead to “excessive and compulsive use of the app,” and is now requiring the video platform to change its design, which includes disabling addictive features. TikTok’s addictive design poses serious well-being risks to all users,” EU tech chief Henna Virkkunen said in a statement.",
-        "keywords": [
-          "addictive design",
-          "infinite scroll",
-          "TikTok",
-          "well-being"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "81dcdeb12f4e",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Your Govee smart Christmas lights could have given a hacker your home address",
-      "excerpt": "'Tis the season you might be jealous of your neighbor's house, all lit up in festive color. Perhaps it's time to add a string of smart LEDs?",
-      "url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
-      "publishedAt": "2026-12-17T13:00:00.000Z",
-      "firstSeen": "2026-12-17T13:29:47.653Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/govee-xmas-lights-render.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "In October, a hacker realized he could spook nearly 15 million Govee customers by remotely controlling their devices from anywhere in the world. When we asked Azdoufal how he’d taken control of our smart home gear, he told us to look closely at our own Govee apps — where, we eventually found, he’d “shared” our devices with his account.",
-        "keywords": [
-          "smart home",
-          "million Govee",
-          "Azdoufal",
-          "devices"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "1c99de99dcf4",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Tesla spent 2026 quietly quitting the car business",
-      "excerpt": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab.",
-      "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
-      "publishedAt": "2026-12-17T12:00:00.000Z",
-      "firstSeen": "2026-12-17T13:28:47.653Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TESLA.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "HMI / Mobility"
-      ],
-      "digest": {
-        "brief": "When Elon Musk took the stage at Tesla’s annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab. On a January 2025 earnings call, Musk laid out his vision for Tesla’s future, outlining a plan to “go ballistic” on AI and humanoid robots.",
-        "keywords": [
-          "earnings call",
-          "Tesla",
-          "humanoid robots",
-          "shareholder meeting"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -625,9 +1176,6 @@
       "firstSeen": "2026-12-17T13:32:58.228Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/seating-reclinging-furniture-leisure-designboom-700-500x400-22b08q85r519.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "The seats are deep enough to sit with your legs up, and the seating encourages guests to make themselves at home throughout the evening. Centuries after the Romans had worked out a whole system of social rank around the arrangement of their dining couches, a group of young Italian designers saw some radical potential in the very same furniture typology.",
         "keywords": [
@@ -638,6 +1186,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -653,9 +1204,6 @@
       "firstSeen": "2026-12-17T13:32:55.527Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/pavilion-labyrinth-barcelona_dezeen_2364_sq_0-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Architects Ciro Najle and Josep Ferrando have installed 343 panels of laminated glass inside the iconic Barcelona Pavilion by Ludwig Mies van der Rohe and Lilly Reich, turning it into an iridescent maze. Titled Pavilion-Labyrinth, the installation took over the modernist landmark, also known as the Mies van der Rohe Pavilion, for two weeks, from 12 to 26 November.",
         "keywords": [
@@ -666,34 +1214,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "45e278bff310",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Google is limiting Search results for users who aren’t signed in",
-      "excerpt": "Google is limiting access to Search for people who aren't signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three pages of results before being prompted to sign in to view more.",
-      "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
-      "publishedAt": "2026-12-17T11:26:21.000Z",
-      "firstSeen": "2026-12-17T13:27:47.653Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK093_Google_04.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
-        "Tech Industry"
+        "Product"
       ],
-      "digest": {
-        "brief": "Google is limiting access to Search for people who aren’t signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three pages of results before being prompted to sign in to view more. Google hasn’t formally announced these Search restrictions, and it isn’t clear if they’re in effect globally.",
-        "keywords": [
-          "Google account",
-          "Search",
-          "results",
-          "signed"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -709,10 +1232,6 @@
       "firstSeen": "2026-12-17T13:31:58.228Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/technology_thumb_700x560-500x400-22b08q85r532.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "Product"
-      ],
       "digest": {
         "brief": "After two weeks of public voting, the designboom community has chosen the three technology winners of the inaugural designboom readers mark 2026. The three winners span a machine that knocks on wood on your superstitious behalf, a cooling garment powered by a CO₂ cartridge, and a music player built from secondhand computer drives.",
         "keywords": [
@@ -723,6 +1242,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -756,9 +1279,6 @@
       "firstSeen": "2026-12-17T13:31:55.527Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/sq-harry-nuriev-christmas-tree_dezeen_2364_col_0-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "A vacuum cleaner, a plastic bucket and a statue of the Eiffel Tower are among the miscellaneous objects stacked on top of each other to create the Christmas tree of the Hôtel de la Marine in Paris. The assortment, put together by designer Harry Nuriev of Crosby Studios, mixes mass-produced, inexpensive consumer objects with items that are considered more traditionally \"designed\" and desirable.",
         "keywords": [
@@ -769,6 +1289,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -784,9 +1307,6 @@
       "firstSeen": "2026-12-17T13:32:14.916Z",
       "thumbnail": "https://images.aeonmedia.co/images/cbf6e515-7a64-4f56-9979-28e1c3687d92/essay-gettyimages-1321525076.jpg?width=1200&quality=75&format=auto",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "My friend remembered more: the Hale-Bopp comet, which members believed was trailed by a spaceship that would take them to the Next Level; the goodbye videos, in which members smiled into the camera days before they died; and the mansion in a San Diego suburb where they died by suicide. Media coverage describes the couple as former cult followers who manage the Heaven’s Gate website and estate.",
         "keywords": [
@@ -797,6 +1317,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -812,10 +1335,6 @@
       "firstSeen": "2026-12-17T13:33:17.064Z",
       "thumbnail": "https://images.aeonmedia.co/images/2c9d531f-354b-4887-9155-3914e12ae8d8/sz-this-marc-andre-paradis-obmzkzeza5c-unsplash.jpg?top=131&left=0&cropWidth=2512&cropHeight=1413&width=1200&quality=75&format=auto",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative",
-        "Health"
-      ],
       "digest": {
         "brief": "Chelsea never explains how Kayla manages to avoid these symptoms, but her comments sound similar to a mental health concept that’s become increasingly popular – masking. ADHD and autism are now regularly described as ‘masked’ not only on TikTok videos, but also by advocacy groups such as the Attention Deficit Disorder Association and the National Autistic Society.",
         "keywords": [
@@ -826,6 +1345,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative",
+        "Health"
+      ],
       "contentHtml": null
     },
     {
@@ -841,10 +1364,6 @@
       "firstSeen": "2026-12-17T13:32:46.614Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rare-earth-china.jpg?resize=1200,600",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "AI"
-      ],
       "digest": {
         "brief": "China has built a dominant processing and refining industry, essentially controlling the market for many of these critical minerals. Taking advantage of the materials market isn’t a new piece of the country’s geopolitical strategy—infamously, China unofficially shut down rare earth exports to Japan over a diplomatic standoff in 2010 triggered by the detention of a Chinese fishing captain.",
         "keywords": [
@@ -855,6 +1374,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry",
+        "AI"
+      ],
       "contentHtml": null
     },
     {
@@ -870,9 +1393,6 @@
       "firstSeen": "2026-12-17T13:30:58.228Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/WDC_CARLO_Credit_BenKuhlmann-copia-2-500x400-22b08q85r868.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Ahead of its year as World Design Capital 2026, Frankfurt RheinMain embraced the ambitious challenge of building a participatory program from the ground up and introducing the initiative to the wider public. The event attracting the largest audience was Open Design Week Frankfurt RheinMain, which recorded around 35,000 visits from six continents attended 200 activities organized by 150 studios and businesses.",
         "keywords": [
@@ -883,6 +1403,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -898,10 +1421,6 @@
       "firstSeen": "2026-12-17T13:32:56.592Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/SketchUp-3D-software_dezeen_01sq-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "AI"
-      ],
       "digest": {
         "brief": "Agentic AI will dramatically shake up the architecture, engineering and construction industries, according to experts Dezeen spoke to at the Trimble Dimensions 2026 conference in Las Vegas. Proponents claim AI agents could carry out time-intensive tasks at every stage of the design and construction process, freeing up time for architects and engineers to focus on more creative and strategic work.",
         "keywords": [
@@ -912,6 +1431,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry",
+        "AI"
+      ],
       "contentHtml": null
     },
     {
@@ -927,9 +1450,6 @@
       "firstSeen": "2026-12-17T13:30:55.527Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/04/ikea-inflatable-chair-milan-design-week-ps-collection_dezeen_2364_col_4.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Having already picked our favourite buildings of the year, here the Dezeen editorial team each nail their colours to the mast regarding design in 2026, from furniture and lighting to cars and installations. Axelsson found a way to solve the well-known issues with the inflatable IKEA furniture of the 1990s and then spent over a decade convincing the retail giant to give it another try.\"",
         "keywords": [
@@ -940,6 +1460,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -955,11 +1478,6 @@
       "firstSeen": "2026-12-17T13:31:46.614Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Product",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "China is closing the gap fast: Chinese AI models are now only three to six months behind American ones in capability, and China already leads in robotics, producing 80% of the world's humanoid robots. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to the US.",
         "keywords": [
@@ -970,6 +1488,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Product",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -985,9 +1508,6 @@
       "firstSeen": "2026-12-17T13:29:58.228Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/stefano-boeri-architetti-1980s-brussels-office-building-3000-plants-vertical-forest-designboom-700-500x400-22b08q85r507.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "In Sint-Lambrechts-Woluwe, Brussels, Stefano Boeri Architetti is transforming an existing 1980s office building into Villa Verde, a residential complex with 54 apartments and a facade planted with 80 trees and more than 3,000 shrubs and perennial plants. The post stefano boeri wraps 1980s brussels office building in 3,000 plants appeared first on designboom | architecture & design magazine.",
         "keywords": [
@@ -998,6 +1518,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1013,10 +1536,6 @@
       "firstSeen": "2026-12-17T13:31:57.072Z",
       "thumbnail": "/images/power-over-ai-control-panel.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "UX"
-      ],
       "digest": {
         "brief": "One of the most insidious, and effective, tactics that the Big AI companies have used in the last several years while advancing their dangerous and destructive vision of technology is to present their relentless intrusions into everyday life as inevitable. Importantly, I don’t think we can change the trajectory of Big AI’s impact on our lives by simply saying “they’re bad, they should stop”.",
         "keywords": [
@@ -1026,6 +1545,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -1041,10 +1564,6 @@
       "firstSeen": "2026-12-17T13:30:57.072Z",
       "thumbnail": "https://bear-images.sfo2.cdn.digitaloceanspaces.com/michaelrbock/most-og-image-1200x628.webp",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "UX"
-      ],
       "digest": {
         "brief": "In path 1, the belief is the main bottleneck to automating more knowledge work is diffusion: a) configuring AI to work inside of enterprises and b) getting people to actually adopt it. C) Post-training custom models: Harvesting the unique data of companies to train open-weight models to get better performance on specific domains.",
         "keywords": [
@@ -1055,6 +1574,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -1070,11 +1593,6 @@
       "firstSeen": "2026-12-17T13:29:57.072Z",
       "thumbnail": "https://assets.claude.com/9341cab71ae66992d47c072afcb355570a4ad140.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry",
-        "UX"
-      ],
       "digest": {
         "brief": "By October 2026, our most-used internal agent platform had about 43,000 agents running at any one time, compared with about 5,300 employees. From March to October, work that would take a person a workweek or more grew from 4% to about 70% of agents’ output. In October, the median employee on a research team had a daily peak of about 10 agents working at once, up from about three in March.",
         "keywords": [
@@ -1085,6 +1603,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry",
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -1137,9 +1660,6 @@
       "firstSeen": "2026-12-17T13:28:58.228Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/atlanta-shade-commons-reconfigurable-public-pavilion-waste-pre-and-post-designboom-700-500x400-22b08q85r616.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Completed in September 2026 at LOOP, a cultural hub in Atlanta, Shade Commons is a reconfigurable public pavilion by Pre- and Post-, led by architect and researcher Hyojin Kwon. Blue fragments come from industrial transport pallets, white from milk jugs, and multicolored pieces from bottle caps and everyday items.",
         "keywords": [
@@ -1150,6 +1670,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1165,9 +1688,6 @@
       "firstSeen": "2026-12-17T13:27:58.228Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/Heat-Check-Jorge-Manes-Rubio-basketball-glassmaking-beadwork-embroidery-blown-glass-designboom-700-500x400-22b08q85r035.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Presented at the National Glass Museum in Leerdam, The Netherlands, Heat Check by Jorge Mañes Rubio bridges basketball culture and glassmaking through beadwork, embroidery, sculpture, and blown glass. Taking its title from the basketball term for a player on a scoring streak attempting a difficult shot to test their momentum, the exhibition marks the artist’s venture into unfamiliar mediums.",
         "keywords": [
@@ -1178,6 +1698,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1193,14 +1716,43 @@
       "firstSeen": "2026-12-17T13:33:35.667Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2016/02/arthurrackham_grimm27.jpg?w=680&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "One bleak English winter a long time ago, wandering through London in the wake of a relationship that had just unraveled, I walked into an antiquarian bookstore and chanced upon a rare century-old edition of the Brothers Grimm fairy tales — which I had grown up with — illustrated by Arthur Rackham. Most relationships fail and falter out of this confusion, whatever its manifestation.",
         "keywords": [
           "fairy tales",
           "Rackham"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Speculative"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "741abae60cef",
+      "sourceId": "ideo",
+      "sourceName": "IDEO",
+      "feedUrl": "https://www.ideo.com/thinking",
+      "mode": "practice",
+      "title": "How to lead with confidence in 2027",
+      "excerpt": "Constructive advice from leaders we admire. In times like this, it’s easy to get caught up in the swirl. Technology is moving faster than ever. The pressure is often on this quarter, instead of building toward your desired future.",
+      "url": "https://www.ideo.com/journal/how-to-lead-with-confidence-in-2027",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "firstSeen": "2026-12-17T22:15:26.771Z",
+      "thumbnail": "https://cdn.prod.website-files.com/68c99b3e3a4f357e8af47a40/6b242ec35b01ad31e8896938_6b22f49d052aafc1d2e5ab5b_HTLWC%2520in%25202027_Cover.webp",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative",
+        "UX"
+      ],
+      "digest": {
+        "brief": "Taking time for learning trips helps me pause and get inspiration from other organizations and leaders so that I can think boldly about the future and opportunities to create value. What they need is a culture of creative collaboration and shared power, where people can actually give input on the direction you want to take and explore the same questions you’re asking as a leader.",
+        "keywords": [
+          "learning",
+          "leaders",
+          "actually",
+          "organizations"
         ],
         "by": "extract"
       },
@@ -1319,61 +1871,6 @@
       "contentHtml": null
     },
     {
-      "id": "8e7d62737889",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "the perfect prefab house? this 102-year-old greek architect takes on the challenge",
-      "excerpt": "at 102, greek modernist architect nicos valsamakis presents a modular steel housing system at the architect show 2026 in athens, challenging conventional notions of prefabricated living. The post the perfect prefab house?",
-      "url": "https://www.designboom.com/architecture/nicos-valsamakis-prefabricated-modular-house-architect-show-athens-greece/",
-      "publishedAt": "2026-12-16T20:58:10.000Z",
-      "firstSeen": "2026-12-16T21:17:21.007Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/nicos-valsamakis-prefabricated-modular-house-architect-show-athens-greece-designboom-1-500x400-22b08q85r671.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "At 102 years old, Nicos Valsamakis, one of the most influential figures in modern Greek architecture, is still thinking about how we might live tomorrow. The Athens-born architect, whose buildings have helped shape the architectural identity of the Greek capital since the 1950s, presents a prefabricated residence at the Architect Show 2026.",
-        "keywords": [
-          "architect",
-          "Greek",
-          "Valsamakis",
-          "architectural"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "3743f355c678",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "This compact 45W power bank with two built-in cables is down to $30",
-      "excerpt": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have.",
-      "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
-      "publishedAt": "2026-12-16T20:30:00.000Z",
-      "firstSeen": "2026-12-16T21:16:02.455Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Baseus-PicoGo-AR11-45W-10000mAh-Portable-Charger-Press-Image.jpg.webp?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. This power bank is particularly handy thanks to its two built-in USB-C cables, leaving less for you to pack. The power bank’s pretty lightweight, too, weighing about as much as an iPhone 17 Pro Max.",
-        "keywords": [
-          "power bank",
-          "built-in",
-          "cables"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "21ed51708a95",
       "sourceId": "marginalian",
       "sourceName": "The Marginalian",
@@ -1386,9 +1883,6 @@
       "firstSeen": "2026-12-17T13:32:35.667Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2025/11/traversal_cover.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "“Death may snatch me from you, before you can weigh my advice,” Mary Wollstonecraft wrote in the philosophical novel she wouldn’t live to finish, addressing a daughter she was yet to have. Baffled, these thoroughly trained scientists fell to superstition — a priest walked through the doctors’ ward ringing a bell for each death and a theory emerged that the haunting sound was terrifying the living mothers into dying.",
         "keywords": [
@@ -1399,118 +1893,8 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "db2658559943",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
-      "excerpt": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead.",
-      "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
-      "publishedAt": "2026-12-16T20:21:56.000Z",
-      "firstSeen": "2026-12-16T21:15:02.456Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "According to Bloomberg, Apple store employees say the Vision Pro ‘feels like a dead product.’ Only three out of Apple’s 269 total US locations are still offering pickup for online Vision Pro orders with estimated pickup dates that aren’t until February, according to Bloomberg, along with little supply for walk-in customers or deliveries.",
-        "keywords": [
-          "Vision Pro",
-          "Apple store",
-          "dead product",
-          "Bloomberg"
-        ],
-        "by": "extract"
-      },
       "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "5341db90a6b1",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Alexa is coming to the Amazon Photos app",
-      "excerpt": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the smart assistant to find specific photos in your library that […].",
-      "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
-      "publishedAt": "2026-12-16T20:06:29.000Z",
-      "firstSeen": "2026-12-16T21:14:02.457Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/alexaphotos.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "One of the most useful features of Amazon’s recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the smart assistant to find specific photos in your library that can then be turned into organized albums.",
-        "keywords": [
-          "Amazon Photos",
-          "Alexa",
-          "coming",
-          "app"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "12d99dd3e462",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
-      "excerpt": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over and over again.",
-      "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
-      "publishedAt": "2026-12-16T19:45:40.000Z",
-      "firstSeen": "2026-12-16T21:13:02.457Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/XFT2760_comp_ILM_v0008.1027.jpg?quality=90&strip=all&crop=8.0325012207031,7.0143745936492,91.967498779297,92.985625406351",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Marvel clearly intends for Doomsday to both get the MCU back on track and also appeal to audiences with a hyperpotent dose of nostalgia. After years of Marvel mucking around in the multiverse, Doomsday brings most of its established heroes together as they try to figure out how to keep multiple worlds from being erased.",
-        "keywords": [
-          "Doomsday",
-          "Marvel",
-          "MCU",
-          "heroes"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "0e531e577f40",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "lamp and stool disguise pill dispenser and body monitor for people on daily medication",
-      "excerpt": "jaehong jeon’s project pairs powder-blue breakfast ensemble with discreet app tracking to record health metrics between clinical visits.",
-      "url": "https://www.designboom.com/design/lamp-stool-pill-dispenser-body-monitor-people-daily-medication-argon-jaehong-jeon/",
-      "publishedAt": "2026-12-16T19:10:14.000Z",
-      "firstSeen": "2026-12-17T06:11:35.894Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/argon-jaehong-jeon-daily-medication-table-ensemble-lamp-stool-designboom-700-500x400-22b08q85r153.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Developed as a 2026 industrial design graduation project at Hongik University by Jaehong Jeon, Argon integrates daily medication dispensing and biometric tracking into domestic furniture. Beside it, the Perch stool captures lower-body composition upon sitting and full-body metrics through a pull-out handle concealed beneath the seat.",
-        "keywords": [
-          "daily medication",
-          "Jaehong Jeon",
-          "stool",
-          "body"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product",
-        "Health"
+        "Speculative"
       ],
       "contentHtml": null
     },
@@ -1539,34 +1923,6 @@
       },
       "tags": [
         "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "8eeb45506d46",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "I tested several cases for the Switch 2 and these are the best",
-      "excerpt": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design.",
-      "url": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
-      "publishedAt": "2026-12-16T18:31:40.000Z",
-      "firstSeen": "2026-12-16T21:12:02.457Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257824_buying_guide_switch_2_case_CVirginia3.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Genki’s Grips is a small ecosystem of cases and modular grips that can make your Switch 2 as comfortable — and colorful — as you want it to be. Like Genki’s aforementioned offering, the Basecase case takes a more modular approach, with swappable grips that add varying degrees of bulk to the Switch 2 in handheld mode.",
-        "keywords": [
-          "modular grips",
-          "handheld mode",
-          "Switch",
-          "cases"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
       ],
       "contentHtml": null
     },
@@ -1696,9 +2052,6 @@
       "firstSeen": "2026-12-17T13:31:35.667Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/08/love_by_mariapopova.jpg?w=680&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "To give up on anything — a dream, a loved one, love itself — is to deny this most irrepressible pulse-beat of being alive. For seventeen years, I have been spending hundreds of hours and thousands of dollars each month composing The Marginalian (which bore the outgrown name Brain Pickings for its first fifteen years).",
         "keywords": [
@@ -1706,6 +2059,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -2261,57 +2617,6 @@
       "contentHtml": null
     },
     {
-      "id": "ef1aac13112b",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "Best Bicycle Re-Thinks Spotted in 2026",
-      "excerpt": "Bicycles were invented in the 19th century, and here in the 21st, designers around the world are still tweaking every aspect of them, from usage to storage to safety.",
-      "url": "https://www.core77.com/posts/146398/Best-Bicycle-Re-Thinks-Spotted-in-2026",
-      "publishedAt": null,
-      "firstSeen": "2026-12-15T14:13:15.751Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866412_lead_400_146398_.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Bicycles were invented in the 19th century, and here in the 21st, designers around the world are still tweaking every aspect of them, from usage to storage to safety. Here are some of the best bike-based innovations we spotted in 2026.",
-        "keywords": [
-          "spotted"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "3522ff30b3e7",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "Best Architectural Re-Thinks Spotted in 2026",
-      "excerpt": "Other design blogs thoroughly cover the year's award-winning architecture, much of it commercial and in our opinion, staid. We're much more drawn to the odd, the quirky, the re-thinking of conventions.",
-      "url": "https://www.core77.com/posts/146390/Best-Architectural-Re-Thinks-Spotted-in-2026",
-      "publishedAt": null,
-      "firstSeen": "2026-12-15T14:12:15.751Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866407_lead_400_146390_.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Other design blogs thoroughly cover the year's award-winning architecture, much of it commercial and in our opinion, staid. Along those lines, here are some of the niftier architectural features and initiatives we spotted this year (as well as a couple of blasts from the past), from designers around the world.",
-        "keywords": [
-          "architectural",
-          "spotted"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "44eb879d2146",
       "sourceId": "mittr",
       "sourceName": "MIT Technology Review",
@@ -2504,35 +2809,6 @@
         "Product",
         "Tech Industry",
         "AI"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "4be2f6ec4246",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "excerpt": "Frontier models can tell a robot what to do, but carrying those instructions out must be learned on the robot’s body. Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough.",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "publishedAt": "2026-12-15T08:24:23.000Z",
-      "firstSeen": "2026-12-15T14:14:06.094Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. In other cases, robots learn from videos of people at work, or from people wearing gloves fitted with sensors that measure force. The company I cofounded, Eka Robotics, is betting that imitation teaches neither the speed nor the ability to recover from failure that real work requires.",
-        "keywords": [
-          "Eka Robotics",
-          "robots",
-          "learn",
-          "imitation"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
       ],
       "contentHtml": null
     },
@@ -2979,7 +3255,7 @@
       "id": "5441b1599995",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "feedUrl": "https://www.dezeen.com/technology/feed/",
       "mode": "inspiration",
       "title": "Six Bluetooth speakers aimed at design lovers",
       "excerpt": "Bluetooth and WiFi-enabled speakers have become ubiquitous in modern homes, but not all are created equal. Here, we round up six that really earn their place on the shelf.",
@@ -2999,51 +3275,6 @@
       "tags": [
         "Product",
         "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "1baea762b488",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "Core77 Weekly Roundup (12-7-26 to 12-11-26)",
-      "excerpt": "Here's what we looked at this week: D. Studio RedEye is a Brooklyn-based industrial design studio that helps brands bring bold, manufactura...",
-      "url": "https://www.core77.com/posts/146308/Core77-Weekly-Roundup-12-7-26-to-12-11-26",
-      "publishedAt": null,
-      "firstSeen": "2026-12-12T09:48:22.875Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1865580_lead_400_146308_.jpg",
-      "extractionStatus": "no-digest",
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "4f19cf5706a8",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "The PixelWerks One: BMW Designworks is Working On a Hi-Tech Walking Wheelchair",
-      "excerpt": "Three years ago, Jeff Rice received terrible news: His nephew, Matt, had been paralyzed in a motorcycle accident. Spending time with his nephew following the accident, Rice observed that modern wheelchairs have not kept pace with recent strides in the mobility products space.",
-      "url": "https://www.core77.com/posts/146385/The-PixelWerks-One-BMW-Designworks-is-Working-On-a-Hi-Tech-Walking-Wheelchair",
-      "publishedAt": null,
-      "firstSeen": "2026-12-12T09:47:22.875Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866246_lead_400_146385_.jpeg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Three years ago, Jeff Rice received terrible news: His nephew, Matt, had been paralyzed in a motorcycle accident. Spending time with his nephew following the accident, Rice observed that modern wheelchairs have not kept pace with recent strides in the mobility products space. \"Look at the incredible mobility products available today: Cars, motorcycles, scooters, e-bikes and even motorized skateboards,\" writes Rice.",
-        "keywords": [
-          "mobility products",
-          "Rice"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "HMI / Mobility",
-        "Product"
       ],
       "contentHtml": null
     },
@@ -3126,34 +3357,6 @@
       },
       "tags": [
         "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "c3bbe3de02c1",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Habitats begin to grow on Reefline's sunken sculptures in Miami",
-      "excerpt": "Miami's underwater sculpture park Reefline has showcased marine-grade concrete pouring for its next underwater installation, a giant whale heart as the project begins to show signs of life.",
-      "url": "https://www.dezeen.com/2026/12/11/reefline-underwater-sculpture-habitats-miami-art-week-2026/",
-      "publishedAt": "2026-12-11T20:41:40.000Z",
-      "firstSeen": "2026-12-12T09:49:25.160Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/reefline-miami-art-week-2026_dezeen_2364_sq-1-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Miami's underwater sculpture park Reefline has showcased marine-grade concrete pouring for its next underwater installation, a giant whale heart, as the project begins to show signs of life. Dezeen dived with the team to find out more during Miami art week. As part of the project, Reefline also grows a handful of \"baby\" corals at Miami Native Coral Lab.",
-        "keywords": [
-          "Miami art",
-          "whale heart",
-          "Reefline",
-          "underwater"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -3244,33 +3447,6 @@
       "contentHtml": null
     },
     {
-      "id": "c911f9b26cc3",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "A Furniture Design Classic: This Stunning C-115 Armchair",
-      "excerpt": "You could be forgiven for assuming this chair was designed by Santiago Calatrava after a vacation in Asia. In fact this C-115 Armchair was designed over 60 years ago, by Japanese industrial designer Katsuhei Toyoguchi.",
-      "url": "https://www.core77.com/posts/146372/A-Furniture-Design-Classic-This-Stunning-C-115-Armchair",
-      "publishedAt": null,
-      "firstSeen": "2026-12-11T15:27:33.648Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866095_lead_400_146372_.jpg",
-      "extractionStatus": "excerpt-only",
-      "digest": {
-        "brief": "In fact this C-115 Armchair was designed over 60 years ago, by Japanese industrial designer Katsuhei Toyoguchi. The groundbreaking design consists of thicker, steam-bent rattan frame members that support a radiating network of thinner rattan pieces. The low-slung height presumably made it more palatable to the Japanese market, where flooring was the most common seating surface.",
-        "keywords": [
-          "C-115",
-          "Armchair",
-          "design"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "dc07ed168366",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3350,89 +3526,6 @@
       },
       "tags": [
         "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "4e6ba330a1dd",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "The Most Widely-Distributed Package Design of All Time?",
-      "excerpt": "Yakult is a probiotic drink made of fermented milk. It was invented by Japanese microbiologist Minoru Shirota just over a century ago.",
-      "url": "https://www.core77.com/posts/146369/The-Most-Widely-Distributed-Package-Design-of-All-Time",
-      "publishedAt": null,
-      "firstSeen": "2026-12-10T23:12:06.675Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866075_lead_400_146369_.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "From the 1930s to the 1960s, it was sold in glass bottles that were collected and reused; this was possible because they were sold only in Japan, using a milkman-style system where local representatives delivered and collected the bottles in each community. In 1968 Yakult hired Isamu Kenmochi, a pioneering Japanese industrial designer, to design a plastic bottle for their product.",
-        "keywords": [
-          "bottles",
-          "sold",
-          "Yakult",
-          "design"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "a58dac48869d",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "The Sleek, Surprising Benjamin Armchair",
-      "excerpt": "This Benjamin Armchair (perhaps a translation issue, as it has no arms) is by Brazilian industrial designer Gustavo Bittencourt . The solid wood frame supports a handwoven cane surface, and the legs are steel.",
-      "url": "https://www.core77.com/posts/146366/The-Sleek-Surprising-Benjamin-Armchair",
-      "publishedAt": null,
-      "firstSeen": "2026-12-10T23:11:06.676Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866054_lead_400_146366_.jpg",
-      "extractionStatus": "excerpt-only",
-      "digest": {
-        "brief": "This Benjamin Armchair (perhaps a translation issue, as it has no arms) is by Brazilian industrial designer Gustavo Bittencourt. The solid wood frame supports a handwoven cane surface, and the legs are steel. \"The Benjamim Armchair is named in honor of my firstborn son.",
-        "keywords": [
-          "Armchair",
-          "Benjamin"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "b53b22cb28cf",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "No Jack Required: These Chinese SUVs Can Raise One Wheel Off the Ground (and Still Drive)",
-      "excerpt": "Though Chinese manufacturers have long been dogged by piracy, the country's automakers continue to show true innovation. A recent trend revealed by Car News China has been to offer a wheel-raising feature, which allows you to change a tire without using a jack.",
-      "url": "https://www.core77.com/posts/146365/No-Jack-Required-These-Chinese-SUVs-Can-Raise-One-Wheel-Off-the-Ground-and-Still-Drive",
-      "publishedAt": null,
-      "firstSeen": "2026-12-10T23:10:06.676Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866037_lead_400_146365_.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Though Chinese manufacturers have long been dogged by piracy, the country's automakers continue to show true innovation. A recent trend revealed by Car News China has been to offer a wheel-raising feature, which allows you to change a tire without using a jack. Furthermore these vehicles, all SUVS, can continue to drive on three wheels; this allows you to potentially free the vehicle from being bogged down.",
-        "keywords": [
-          "jack",
-          "SUVS",
-          "China",
-          "drive"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "HMI / Mobility",
-        "Product"
       ],
       "contentHtml": null
     },
@@ -4620,34 +4713,6 @@
       "contentHtml": null
     },
     {
-      "id": "700b59cd9a8f",
-      "sourceId": "noema",
-      "sourceName": "Noema",
-      "feedUrl": "https://www.noemamag.com/feed/",
-      "mode": "deep",
-      "title": "The End Of Extraction",
-      "excerpt": "The post The End Of Extraction appeared first on NOEMA . Synthetic substances replacing extractive industries is a tale as old as capitalism.",
-      "url": "https://www.noemamag.com/the-end-of-extraction",
-      "publishedAt": "2026-11-19T13:54:19.000Z",
-      "firstSeen": "2026-11-24T13:11:41.277Z",
-      "thumbnail": "https://noemamag.imgix.net/2026/11/Smid_Illustrations_x_Noema_Mag_FINAL.jpg?fm=pjpg&amp;ixlib=php-3.3.1&amp;s=55ffd12defb77817234168f52588e128",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Just as Norwegian and Chilean salmon producers learned to use less fishmeal by substituting plant proteins, the Chinese aquaculture industry will be quick to replicate the same industrial sleight of hand. Feed companies can already obtain prized fatty acids, used in both omega-3 supplements for humans and in feed for farmed salmon, from algae grown in fermentation tanks and from canola bioengineered to produce them.",
-        "keywords": [
-          "industry",
-          "salmon",
-          "already",
-          "fishmeal"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "45350310df7f",
       "sourceId": "ideo",
       "sourceName": "IDEO",
@@ -4911,36 +4976,6 @@
       "tags": [
         "AI",
         "Tech Industry",
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "8bff17cc547f",
-      "sourceId": "ideo",
-      "sourceName": "IDEO",
-      "feedUrl": "https://www.ideo.com/thinking",
-      "mode": "practice",
-      "title": "AI is changing women’s health",
-      "excerpt": "Let’s work together to make sure it’s for the better. AI is transforming healthcare at a remarkable pace. But our understanding of women’s health has a lot of catching up to do.",
-      "url": "https://www.ideo.com/journal/ai-is-changing-womens-health",
-      "publishedAt": "2026-10-15T00:00:00.000Z",
-      "firstSeen": "2026-11-10T06:00:00.000Z",
-      "thumbnail": "https://cdn.prod.website-files.com/68c99b3e3a4f357e8af47a40/6ad1037c8854a2bcde29672d_1_hero_heart_sml-paralax.webp",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "For decades, women’s health has been underfunded, overlooked, and too often reduced to reproductive care. To frame this exploration, we crafted six provocations about possible futures at the intersection of women’s health and AI. Reframe women’s biological complexity from a healthcare liability to a scientific asset and create new pathways for better care.",
-        "keywords": [
-          "women",
-          "health",
-          "healthcare",
-          "exploration"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Health",
         "UX"
       ],
       "contentHtml": null
