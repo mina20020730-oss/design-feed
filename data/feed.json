@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:18:33.280Z",
+  "updated": "2026-12-17T06:15:42.680Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,62 @@
   "public": true,
   "items": [
     {
+      "id": "dae15d7288c7",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "TOP 10 exhibitions of 2026",
+      "excerpt": "from do ho suh’s exploration of home and migration to carsten höller’s parallel exhibition worlds, these ten shows bring together artists and ideas that shaped the cultural landscape of 2026.",
+      "url": "https://www.designboom.com/art/top-10-exhibitions-2026/",
+      "publishedAt": "2026-12-16T21:35:34.000Z",
+      "firstSeen": "2026-12-17T06:14:35.894Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-exhibitions-2026-designboom-700-500x400-22b08q85r131.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "This year, Do Ho Suh brought four decades of work exploring home, memory, and migration to Seoul, while Jenny Holzer presented her first solo exhibition in Portugal at Porto’s Serralves Museum. Dries Van Noten opened a new cultural foundation in Venice, Es Devlin explored the worlds behind her creative practice in London, and Carsten Höller invited visitors in Beijing to experience one of two parallel exhibitions.",
+        "keywords": [
+          "Van Noten",
+          "solo exhibition",
+          "Serralves Museum",
+          "four decades"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "263abb68d575",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "inside shigeru ban’s self-designed retrospective at his own museum in france",
+      "excerpt": "shigeru ban returns to centre pompidou-metz with a self-designed retrospective framed by a monumental colonnade of cardboard tubes.",
+      "url": "https://www.designboom.com/architecture/shigeru-ban-retrospective-france-centre-pompidou-metz-building-better-world/",
+      "publishedAt": "2026-12-16T21:35:20.000Z",
+      "firstSeen": "2026-12-17T06:13:35.894Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/shigeru-ban-building-better-world-centre-pompidou-metz-exhibition-designboom-700-500x400-22b08q85r420.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Sixteen years after the opening of the Centre Pompidou-Metz in France, Japanese architect Shigeru Ban returns to the building he designed with Jean de Gastines for a retrospective of his own work. Shigeru Ban began experimenting with cardboard tubes in the mid-1980s as an inexpensive alternative to timber for the design of an Alvar Aalto exhibition in Tokyo.",
+        "keywords": [
+          "Shigeru Ban",
+          "Centre Pompidou-Metz",
+          "retrospective",
+          "France"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "8bccee241be3",
       "sourceId": "core77",
       "sourceName": "Core77",
@@ -484,9 +540,6 @@
       "firstSeen": "2026-12-16T21:16:04.859Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866467_lead_400_146407_.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "In a perfect world, you'd routinely leave your studio to visit other ID firms around the world, examining their projects and how they execute them. As a second best option, check out these online ID case studies and independent projects done by designers around the globe.",
         "keywords": [
@@ -497,6 +550,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -512,9 +568,6 @@
       "firstSeen": "2026-12-16T21:15:04.860Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866493_lead_400_146408_.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "For whatever reason, Industrial Design student projects have become increasingly hard to find online, perhaps because they've decentralized into individual social media accounts rather than schools routinely posting them in batches. Whatever the case, here's 18 that we spotted that demonstrate the relentless exploration required to push ID further.",
         "keywords": [
@@ -525,6 +578,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -540,9 +596,6 @@
       "firstSeen": "2026-12-16T21:17:21.007Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/nicos-valsamakis-prefabricated-modular-house-architect-show-athens-greece-designboom-1-500x400-22b08q85r671.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "At 102 years old, Nicos Valsamakis, one of the most influential figures in modern Greek architecture, is still thinking about how we might live tomorrow. The Athens-born architect, whose buildings have helped shape the architectural identity of the Greek capital since the 1950s, presents a prefabricated residence at the Architect Show 2026.",
         "keywords": [
@@ -553,6 +606,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -566,11 +622,8 @@
       "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
       "publishedAt": "2026-12-16T20:30:00.000Z",
       "firstSeen": "2026-12-16T21:16:02.455Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/baseues_5200f9.png?quality=90&strip=all&crop=0,0,100,100",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Baseus-PicoGo-AR11-45W-10000mAh-Portable-Charger-Press-Image.jpg.webp?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. This power bank is particularly handy thanks to its two built-in USB-C cables, leaving less for you to pack. The power bank’s pretty lightweight, too, weighing about as much as an iPhone 17 Pro Max.",
         "keywords": [
@@ -580,6 +633,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -595,9 +651,6 @@
       "firstSeen": "2026-12-16T21:15:02.456Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "According to Bloomberg, Apple store employees say the Vision Pro ‘feels like a dead product.’ Only three out of Apple’s 269 total US locations are still offering pickup for online Vision Pro orders with estimated pickup dates that aren’t until February, according to Bloomberg, along with little supply for walk-in customers or deliveries.",
         "keywords": [
@@ -608,6 +661,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -623,9 +679,6 @@
       "firstSeen": "2026-12-16T21:14:02.457Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/alexaphotos.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "One of the most useful features of Amazon’s recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the smart assistant to find specific photos in your library that can then be turned into organized albums.",
         "keywords": [
@@ -636,6 +689,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -651,9 +707,6 @@
       "firstSeen": "2026-12-16T21:13:02.457Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/XFT2760_comp_ILM_v0008.1027.jpg?quality=90&strip=all&crop=8.0325012207031,7.0143745936492,91.967498779297,92.985625406351",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Marvel clearly intends for Doomsday to both get the MCU back on track and also appeal to audiences with a hyperpotent dose of nostalgia. After years of Marvel mucking around in the multiverse, Doomsday brings most of its established heroes together as they try to figure out how to keep multiple worlds from being erased.",
         "keywords": [
@@ -661,6 +714,38 @@
           "Marvel",
           "MCU",
           "heroes"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Tech Industry"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "0e531e577f40",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "lamp and stool disguise pill dispenser and body monitor for people on daily medication",
+      "excerpt": "jaehong jeon’s project pairs powder-blue breakfast ensemble with discreet app tracking to record health metrics between clinical visits.",
+      "url": "https://www.designboom.com/design/lamp-stool-pill-dispenser-body-monitor-people-daily-medication-argon-jaehong-jeon/",
+      "publishedAt": "2026-12-16T19:10:14.000Z",
+      "firstSeen": "2026-12-17T06:11:35.894Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/argon-jaehong-jeon-daily-medication-table-ensemble-lamp-stool-designboom-700-500x400-22b08q85r153.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product",
+        "Health"
+      ],
+      "digest": {
+        "brief": "Developed as a 2026 industrial design graduation project at Hongik University by Jaehong Jeon, Argon integrates daily medication dispensing and biometric tracking into domestic furniture. Beside it, the Perch stool captures lower-body composition upon sitting and full-body metrics through a pull-out handle concealed beneath the seat.",
+        "keywords": [
+          "daily medication",
+          "Jaehong Jeon",
+          "stool",
+          "body"
         ],
         "by": "extract"
       },
@@ -679,9 +764,6 @@
       "firstSeen": "2026-12-16T21:17:16.766Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/soft-collection-molo-design-dezeen_2364_sq-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Canadian design studio Molo has listed five flexible products from its innovative Soft collection on Dezeen Showroom, including dividers, furnishings and lighting. Molo founders Stephanie Forsythe and Todd MacAllen began developing the Soft collection in 2002 while exploring sustainable alternatives to traditional rigid building materials and playing with ways that a room could be abstracted into sculptural elements.",
         "keywords": [
@@ -692,6 +774,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -707,9 +792,6 @@
       "firstSeen": "2026-12-16T21:12:02.457Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257824_buying_guide_switch_2_case_CVirginia3.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Genki’s Grips is a small ecosystem of cases and modular grips that can make your Switch 2 as comfortable — and colorful — as you want it to be. Like Genki’s aforementioned offering, the Basecase case takes a more modular approach, with swappable grips that add varying degrees of bulk to the Switch 2 in handheld mode.",
         "keywords": [
@@ -720,6 +802,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -735,10 +820,6 @@
       "firstSeen": "2026-12-16T21:11:02.457Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse’s name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you’re shopping, asking for the next step on a travel itinerary you gave Muse, or telling the AI to add an event you spot on a flyer to your calendar.",
         "keywords": [
@@ -749,6 +830,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -764,11 +849,6 @@
       "firstSeen": "2026-12-16T21:10:02.457Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry",
-        "Product"
-      ],
       "digest": {
         "brief": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). Google will soon let school administrators “choose a version of Search that does not have AI Overviews, AI Mode, or Lens” Common Sense Media Founder and CEO Jim Steyer called the settlement “a major victory for kids and schools.”",
         "keywords": [
@@ -779,6 +859,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -794,10 +879,6 @@
       "firstSeen": "2026-12-16T21:09:02.457Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/healthage.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Health",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "The idea was to use smart home sensors, a wristband, smart glasses, and a smart fridge alongside AI agents to manage your diet, exercise, sleep, and overall health. Apple clearly spells out that its Health Age feature is meant to help people reflect on daily habits, stating in a disclaimer that it’s “not an estimate of your lifespan and doesn’t account for everything that may influence your overall health.”",
         "keywords": [
@@ -805,6 +886,38 @@
           "smart glasses",
           "idea",
           "Apple"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health",
+        "Tech Industry"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "0523dece6a19",
+      "sourceId": "claude",
+      "sourceName": "Claude",
+      "feedUrl": "https://claude.com/resources/articles/rss.xml",
+      "mode": "practice",
+      "title": "How the Claude Code team uses Artifacts",
+      "excerpt": "How the Claude Code team uses short-term, or ephemeral artifacts, and living artifacts that provide lasting value and are maintained or connected to live data.",
+      "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+      "publishedAt": "2026-12-16T17:28:45.000Z",
+      "firstSeen": "2026-12-17T06:15:37.954Z",
+      "thumbnail": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts/opengraph-image/og",
+      "extractionStatus": "full",
+      "tags": [
+        "AI"
+      ],
+      "digest": {
+        "brief": "In October, the Claude Code team created and shared a \"Project Tracker\" artifact that held the team's overarching goals, milestones, owners, and rules. A living artifact, one a team depends on, needs an owner and upkeep, which we often delegate to Claude through a routine (a task Claude runs on a schedule).",
+        "keywords": [
+          "Claude Code",
+          "team",
+          "artifact",
+          "routine"
         ],
         "by": "extract"
       },
@@ -823,9 +936,6 @@
       "firstSeen": "2026-12-16T21:08:02.457Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/257943_Airpods_Pro3_AKrales_0103.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest AirPods Pro, Octobuddy’s suction mount, and Amazon’s new Alexa Photo Frame.",
         "keywords": [
@@ -835,6 +945,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -850,9 +963,6 @@
       "firstSeen": "2026-12-16T21:17:52.557Z",
       "thumbnail": "https://noemamag.imgix.net/2026/12/Colourway-2-Low-Res.jpg?fm=pjpg&amp;ixlib=php-3.3.1&amp;s=e357c667d1d7eacf0c33ea5745fabac7",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "“And a special warm welcome to our newest cancer warriors!” Poet Andrea Gibson, who died from metastatic ovarian cancer not long after my own diagnosis, wrote that their death was not a loss but rather a victory. Bethany Adair, who has Stage 4 metastatic breast cancer, thinks of her illness as a teacher.",
         "keywords": [
@@ -860,6 +970,66 @@
           "Bethany Adair",
           "metastatic",
           "diagnosis"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Speculative"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "063456e38841",
+      "sourceId": "claude",
+      "sourceName": "Claude",
+      "feedUrl": "https://claude.com/resources/articles/rss.xml",
+      "mode": "practice",
+      "title": "Advancing Claude for Microsoft 365",
+      "excerpt": "Claude for Outlook is now generally available on all paid plans, joining Claude for Excel, PowerPoint, and Word. Claude for Outlook (opens in new tab) is now generally available on all paid plans, joining Claude for Excel, PowerPoint, and Word (opens in new tab) .",
+      "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "publishedAt": "2026-12-16T17:09:17.000Z",
+      "firstSeen": "2026-12-17T06:14:37.954Z",
+      "thumbnail": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise/opengraph-image/og",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Claude for Outlook (opens in new tab) is now generally available on all paid plans, joining Claude for Excel, PowerPoint, and Word (opens in new tab). “At PwC, our teams are using Claude for PowerPoint within the Microsoft 365 tools they already rely on every day, raising the bar on how we turn complex analysis into clear, compelling stories for clients.",
+        "keywords": [
+          "Claude",
+          "Microsoft",
+          "tab",
+          "opens"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "75512a333c88",
+      "sourceId": "claude",
+      "sourceName": "Claude",
+      "feedUrl": "https://claude.com/resources/articles/rss.xml",
+      "mode": "practice",
+      "title": "Let users sign up and connect to your plugin with their Claude account",
+      "excerpt": "Developers can now add Claude as a sign in option for their plugin. Available today in beta. Starting today, users can sign up or sign in to supported plugins with their Claude account. Plugins connect Claude to apps and tools.",
+      "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+      "publishedAt": "2026-12-16T16:44:43.000Z",
+      "firstSeen": "2026-12-17T06:13:37.954Z",
+      "thumbnail": "https://claude.com/resources/articles/connect-plugins-with-claude-account/opengraph-image/og",
+      "extractionStatus": "full",
+      "tags": [
+        "AI"
+      ],
+      "digest": {
+        "brief": "When Claude suggests relevant ones in chat, like a research database for citing sources, new users often need an account first. Now, they can use their Claude account to create one, making it easier to add plugins with fewer logins to manage. To make that step simpler, developers can now add Claude as a sign in option from their plugin’s MCP server.",
+        "keywords": [
+          "Claude account",
+          "plugin",
+          "sign",
+          "users"
         ],
         "by": "extract"
       },
@@ -878,10 +1048,6 @@
       "firstSeen": "2026-12-16T21:07:02.457Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Sottiaux envisions AI agents that people use in actuality, not just in theory, to handle emails, order meals, book travel, and shop. The goal fits with OpenAI’s 2026 move away from so-called “side quests” (like AI video generation, a standalone browser, and ChatGPT sexting) and toward key revenue drivers like enterprise and coding, particularly as reports suggest the company is planning an IPO in early 2027.",
         "keywords": [
@@ -892,6 +1058,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -907,10 +1077,6 @@
       "firstSeen": "2026-12-16T21:18:07.996Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/06/AP25249306493046.jpg?fit=1456,818",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "The internet has never been busier, but at the same time it feels awfully lonely out there. Find out which viral trends went global, and the one thing that got people to stop browsing for a few minutes this year. In response, they’re increasingly turning to content-monitoring apps that scan their children’s texts, photos, emails, and chats, issuing alerts whenever an algorithm flags something it deems dangerous.",
         "keywords": [
@@ -919,6 +1085,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -934,10 +1104,6 @@
       "firstSeen": "2026-12-16T21:17:07.996Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/bot-traffic1a.jpg?resize=1200,600",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "“By virtue of having a global network and facilitating 20% of the internet’s traffic, we do just end up seeing a lot of signals of human attention,” says Lai Yi Ohlsen, head of Cloudflare Radar. Cloudflare first revealed over the summer that, according to its own bot detection algorithm, about three in five HTTP requests were coming from bots rather than humans.",
         "keywords": [
@@ -948,6 +1114,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -963,10 +1133,6 @@
       "firstSeen": "2026-12-16T21:16:07.996Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR_Hitachi-_coverv3-1.jpg?w=840",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "For 15 years, cloud-first was the prevailing approach for enterprise IT. Gartner has named hybrid computing the top trend reshaping enterprise infrastructure and operations in 2026; they’ve also projected that half of critical enterprise applications will live outside centralized public cloud locations by 2027.",
         "keywords": [
@@ -977,6 +1143,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -992,10 +1162,6 @@
       "firstSeen": "2026-12-16T21:15:07.996Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Capital-One-Software-social-card-1-v2.png?resize=1200,600",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Research by Seagate Technology has found that nearly 70% of enterprise data goes unused, in part because of security concerns. Vince Goveas, director of product management at Capital One Software, has seen the challenges of securing data at enterprise scale firsthand. As Goveas notes, “If you turn data security into a competitive advantage, that is a win for enterprises.",
         "keywords": [
@@ -1006,6 +1172,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -1021,9 +1191,6 @@
       "firstSeen": "2026-12-16T21:16:21.007Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/banksy-latest-mural-giant-yellow-smiley-balloon-city-ruins-newport-designboom-700-500x400-22b08q85r084.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Banksy has confirmed a new street artwork in Newport, Wales, sharing an image of the mural on his official Instagram account, titled ‘The office party’. The work features an enormous yellow balloon bearing a roughly painted black smiley face, floating above a monochromatic urban landscape filled with damaged buildings, scattered debris, leaning telephone poles, and small silhouetted figures.",
         "keywords": [
@@ -1034,6 +1201,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1049,10 +1219,6 @@
       "firstSeen": "2026-12-16T21:17:36.094Z",
       "thumbnail": "https://images.aeonmedia.co/images/616e35fa-bb7d-4a22-8e27-e7254899a16d/platos-ship-of-state-landscape-1.jpg?width=1200&quality=75&format=auto",
       "extractionStatus": "full",
-      "tags": [
-        "UX",
-        "Speculative"
-      ],
       "digest": {
         "brief": "Plato introduced his ‘ship of state’ thought experiment in the Republic to explore the perils of the Athenian democracy of his day – a form of direct democracy in which only adult male Athenian citizens had voting power. Although the political system Plato was writing about was specific to his time and place, his critique can still be applied to the representative democracies prevalent in much of the world today.",
         "keywords": [
@@ -1062,6 +1228,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "UX",
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -1077,9 +1247,6 @@
       "firstSeen": "2026-12-16T21:15:21.007Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/kelvin_bipod_designboom-700-500x400-22b08q85r837.gif",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Amid a wave of neutral palettes and uniform minimalism across design, architecture, and fashion, the Kelvin ultra-light thermal bottle brings color and soft curvature back to an everyday object. Sealed inside the vacuum cavity, this active material absorbs stray gas molecules over time so the thermal bottle can maintain extreme temperatures without needing thick, heavy walls.",
         "keywords": [
@@ -1090,6 +1257,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1105,9 +1275,6 @@
       "firstSeen": "2026-12-16T21:17:17.845Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/gta-VI-vice-city-rockstar_dezeen_2364_col_sq-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "By recreating Miami in such incredible detail, GTA VI reminds us about the joy and richness of exploring cities in real life, writes Cajsa Carlson. The game features a number of startlingly lifelike areas, and the care that has gone into crafting its virtual world makes GTA VI interesting not just for gamers, but for anyone with an interest in urban design.",
         "keywords": [
@@ -1118,33 +1285,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "7d7321a0b563",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Why catharsis isn’t the answer to anger",
-      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
-      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "firstSeen": "2026-12-16T21:17:39.250Z",
-      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
       "tags": [
-        "Health"
+        "Tech Industry"
       ],
-      "digest": {
-        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
-        "keywords": [
-          "anger",
-          "husband",
-          "punching"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -1160,9 +1303,6 @@
       "firstSeen": "2026-12-16T21:16:39.251Z",
       "thumbnail": "https://images.aeonmedia.co/images/a5ff7bd7-9007-4ff1-b494-18fc8a05c32a/img_5864-2.jpg?top=425&left=0&cropWidth=3328&cropHeight=1872&width=1200&quality=75&format=auto",
       "extractionStatus": "full",
-      "tags": [
-        "Health"
-      ],
       "digest": {
         "brief": "Much later, I’d call this mode of living ‘dirtbag rich’, adopting a term coined by the author Tim Mathis. Attempting to live dirtbag rich isn’t for everybody, nor should it be. Whether employed or self-employed, every member of the dirtbag rich I interviewed had done a very good job of making themselves extremely special in one little corner of the global economy.",
         "keywords": [
@@ -1173,6 +1313,36 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "7d7321a0b563",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Why catharsis isn’t the answer to anger",
+      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
+      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "firstSeen": "2026-12-16T21:17:39.250Z",
+      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
+        "keywords": [
+          "anger",
+          "husband",
+          "punching"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
       "contentHtml": null
     },
     {
@@ -1188,10 +1358,6 @@
       "firstSeen": "2026-12-16T21:14:07.996Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/MITTR-AI-at-Work-Social-Thumbnail-Soft-Mesh-Landscape-1920x1080-Square.png?resize=1200,600",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "AI"
-      ],
       "digest": {
         "brief": "Starting in January, we’re taking that coverage in a new direction, to help our audience incorporate these advanced technologies into their enterprises and daily working lives. Already, it is transforming enterprises of every size in every field as it becomes increasingly integrated into the workplace.",
         "keywords": [
@@ -1201,6 +1367,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry",
+        "AI"
+      ],
       "contentHtml": null
     },
     {
@@ -1244,9 +1414,6 @@
       "firstSeen": "2026-12-16T21:13:21.007Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/themaak-library-cape-town-young-learners-ideas-shape-dryden-street-primary-school-designboom-700-500x400-22b08q85r281.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "The MAAK completes the Dream Library at Dryden Street Primary School in Salt River, Cape Town, South Africa, introducing a dedicated reading facility shaped by the ideas of the school’s young learners. Approximately 530 learners commute to Dryden Street Primary from different parts of Cape Town, with many arriving early and leaving late.",
         "keywords": [
@@ -1257,6 +1424,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1272,9 +1442,6 @@
       "firstSeen": "2026-12-16T21:12:21.007Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/arclinea-kora-collection-designboom-700-500x400-22b08q85r744.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Designed by Antonio Citterio, Arclinea’s Kora kitchen brings sinuous geometry and continuous surfaces to the center of the home. Inspired by Attilio Marcolli’s 1969 architectural book Topos – Khora e Architettura, Kora expands on the open, social spirit of Citterio’s earlier Convivium kitchen, letting spatial openness shape its sculptural form.",
         "keywords": [
@@ -1285,6 +1452,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1300,9 +1470,6 @@
       "firstSeen": "2026-12-16T21:11:21.007Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/designboom-listens-daily-tous-les-jours-rhythm-connection-designboom-700-500x400-22b08q85r184.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "For Mouna Andraos and Melissa Mongiat, co-founders of Montreal-based studio Daily tous les jours, music moves between all these roles. This week on designboom listens, the duo share a soundtrack shaped by creative rituals, personal memories, Montréal’s musical scene, and the realities of running a collaborative studio.",
         "keywords": [
@@ -1313,6 +1480,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1478,34 +1648,6 @@
       "contentHtml": null
     },
     {
-      "id": "b435439f505d",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "ujizono architects uses curved timber partition and fabric curtains to zone kyoto residence",
-      "excerpt": "a curved timber wall, subtle level changes, and shifting daylight define living zones while maintaining visual and spatial continuity across the interior.",
-      "url": "https://www.designboom.com/architecture/ujizono-architects-curved-timber-partition-fabric-curtains-kyoto-residence-sugi-house/",
-      "publishedAt": "2026-12-16T07:15:15.000Z",
-      "firstSeen": "2026-12-16T08:44:40.207Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/kyoto-sugi-house-ujizono-architects-pitched-roof-timber-partition-residence-designboom-700-500x400-22b08q85r644.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Located along the southern approach to Yoshida Shrine in Kyoto, Sugi House by ujizono architects reinterprets an archetypal pitched-roof residential volume through subtle spatial adjustments. Rather than dividing the plan with rigid partitions, the design team at ujizono architects organizes the main living areas through changes in floor elevation, inter-floor openings, and a central curved timber wall.",
-        "keywords": [
-          "curved timber",
-          "ujizono architects",
-          "Kyoto"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "HMI / Mobility",
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "1d3c63835cf6",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -1534,34 +1676,6 @@
       "contentHtml": null
     },
     {
-      "id": "023db90c7307",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "SpY’s permanent kinetic sculpture contrasts rotating geometry with historic stone church in france",
-      "excerpt": "set against the historic architecture of notre-dame de la nativité, ITERATION transforms a single geometric element into an ever-changing visual composition.",
-      "url": "https://www.designboom.com/art/spy-permanent-kinetic-sculpture-rotating-geometry-historic-stone-church-france-iteration/",
-      "publishedAt": "2026-12-16T02:45:05.000Z",
-      "firstSeen": "2026-12-16T08:43:40.207Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/spys-permanent-kinetic-sculpture-rotating-geometry-historic-stone-church-france-iteration-designboom-700-500x400-22b08q85r746.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Installed permanently beside the historic Church of Notre-Dame de la Nativité in France’s Pays de Valois region, ITERATION by SpY is a kinetic sculpture built from the repetition and rotation of a single geometric element. Set against the stone facade of the church, the installation contrasts continuous mechanical motion with the static mass of the surrounding historic architecture.",
-        "keywords": [
-          "kinetic sculpture",
-          "historic",
-          "Church",
-          "SpY"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "373f92775158",
       "sourceId": "marginalian",
       "sourceName": "The Marginalian",
@@ -1574,9 +1688,6 @@
       "firstSeen": "2026-12-16T21:17:57.598Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/encounteringdragonflies_williams.jpg?fit=320%2C480&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "Hardly anything illustrates this better than the Vampire Problem thought experiment, except one thing: nature itself, in the living metaphor of the dragonfly. As if by ancient map, he moved toward the nearest vertical surface — not a reed, a tree trunk, or a stone wall, but a stiff sedge — and climbed.",
         "keywords": [
@@ -1585,34 +1696,8 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "6029c63bacda",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "kodak’s retro film slide keychain displays photos in color E Ink and doubles as a location tracker",
-      "excerpt": "kodak's SlideTag revisits the 1935 kodachrome slide mount with a miniature color E Ink display and built-in location tracking. The post kodak’s retro film slide keychain displays photos in color E Ink and doubles as a location tracker appeared first on designboom | architecture & design magazine .",
-      "url": "https://www.designboom.com/technology/kodak-retro-film-slide-keychain-photos-color-e-ink-location-tracker-reto/",
-      "publishedAt": "2026-12-15T21:35:22.000Z",
-      "firstSeen": "2026-12-16T08:42:40.207Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/kodak-slidetag-e-ink-keychain-designboom-700-500x400-22b08q85r463.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Hong Kong-based RETO Production looks back through Kodak‘s photographic archives with the release of the Kodak SlideTag, a miniature digital picture frame that doubles as a location tracker. 6 grams in weight, the device retains much of the visual character of the original slide mount, from its colorful borders to its retro Kodak graphics.",
-        "keywords": [
-          "location tracker",
-          "slide mount",
-          "Kodak",
-          "doubles"
-        ],
-        "by": "extract"
-      },
       "tags": [
-        "Tech Industry",
-        "Product"
+        "Speculative"
       ],
       "contentHtml": null
     },
@@ -1686,9 +1771,6 @@
       "firstSeen": "2026-12-16T21:16:57.598Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2025/09/pessoa_bookofdisquiet.jpg?fit=320%2C491&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "Two centuries ago, a small group of brilliant and troubled young people trembling with the unprocessed traumas of their childhoods laid in their poems and letters and journals the foundational modern mythos of love. Although none but one of them lived past their thirties, they touched the lives of generations to come with their art and their ideas about life.",
         "keywords": [
@@ -1697,6 +1779,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -2115,7 +2200,7 @@
       "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
       "mode": "deep",
       "title": "Jack Kerouac’s 30 Beliefs and Techniques for Writing and Life",
-      "excerpt": "\"No fear or shame in the dignity of yr experience, language & knowledge.\" Every month, I spend hundreds of hours and thousands of dollars keeping The Marginalian going.",
+      "excerpt": "\"No fear or shame in the dignity of yr experience, language & knowledge.\" In 2026 — the 20th year of The Marginalian — I spent thousands of hours and thousands of dollars keeping it going.",
       "url": "https://www.themarginalian.org/2026/12/14/jack-kerouac-belief-and-technique-for-modern-prose/",
       "publishedAt": "2026-12-15T03:53:08.000Z",
       "firstSeen": "2026-12-15T14:14:57.394Z",
@@ -2662,13 +2747,14 @@
       "feedUrl": "http://feeds.feedburner.com/core77/blog",
       "mode": "pulse",
       "title": "Core77 Weekly Roundup (12-7-26 to 12-11-26)",
-      "excerpt": "Here's what we looked at this week: D. Sundberg-Ferar, a product design firm, helps the world's leading durable product companies to turn c... BlueMap design is a multi-disciplinary product development firm.",
+      "excerpt": "Here's what we looked at this week: D. Fresco supports world-class brands with world-class design. Based in the Boston area, we provide est... CARD 79 gives form to future states by converging strategy, brand, and design.",
       "url": "https://www.core77.com/posts/146308/Core77-Weekly-Roundup-12-7-26-to-12-11-26",
       "publishedAt": null,
       "firstSeen": "2026-12-12T09:48:22.875Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1865580_lead_400_146308_.jpg",
       "extractionStatus": "no-digest",
       "tags": [
+        "Speculative",
         "Product"
       ],
       "contentHtml": null
@@ -2735,7 +2821,7 @@
       "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
       "mode": "deep",
       "title": "Darwin on the Power of Delight",
-      "excerpt": "\"No one can stand in these solitudes unmoved, and not feel that there is more in man than the mere breath of his body.\" Every month, I spend hundreds of hours and thousands of dollars keeping The Marginalian going.",
+      "excerpt": "\"No one can stand in these solitudes unmoved, and not feel that there is more in man than the mere breath of his body.\" In 2026 — the 20th year of The Marginalian — I spent thousands of hours and thousands of dollars keeping it going.",
       "url": "https://www.themarginalian.org/2026/12/11/darwin-chaos-of-delight/",
       "publishedAt": "2026-12-12T02:57:13.000Z",
       "firstSeen": "2026-12-13T04:42:25.595Z",
@@ -3475,63 +3561,6 @@
       "contentHtml": null
     },
     {
-      "id": "7f620094f3e0",
-      "sourceId": "claude",
-      "sourceName": "Claude",
-      "feedUrl": "https://claude.com/resources/articles/rss.xml",
-      "mode": "practice",
-      "title": "Find and build on artifacts your coworkers share",
-      "excerpt": "Explore helps your team find artifacts coworkers share and make their own version. It’s in beta on web and desktop, with a public page for new ideas.",
-      "url": "https://claude.com/resources/articles/explore-artifacts",
-      "publishedAt": "2026-12-09T18:48:42.000Z",
-      "firstSeen": "2026-12-10T23:13:18.397Z",
-      "thumbnail": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Starting today, when a coworker makes something useful with Claude and shares it on the Explore page (opens in new tab), you can use it or make your own version instead of starting from scratch. Artifacts can use live data, you can ask Claude questions in them, and you can install artifacts as apps on Mac or Windows (opens in new tab).",
-        "keywords": [
-          "Explore page",
-          "Artifacts",
-          "opens",
-          "tab"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "ad2356f0b3b1",
-      "sourceId": "claude",
-      "sourceName": "Claude",
-      "feedUrl": "https://claude.com/resources/articles/rss.xml",
-      "mode": "practice",
-      "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
-      "excerpt": "Apply the classification your company uses for files and email to how your employees use Claude. Claude Enterprise now supports Microsoft Purview sensitivity labels (MIP), so you can apply the classification your company already uses for files and email to how your employees use Claude.",
-      "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
-      "publishedAt": "2026-12-09T16:57:07.000Z",
-      "firstSeen": "2026-12-10T23:12:18.397Z",
-      "thumbnail": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels/opengraph-image/og",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Claude Enterprise now supports Microsoft Purview sensitivity labels (MIP), so you can apply the classification your company already uses for files and email to how your employees use Claude. The security center is also now generally available for Claude Enterprise, and admins can view their organization's connectors through the Admin API and Compliance API in beta.",
-        "keywords": [
-          "Claude Enterprise",
-          "sensitivity labels",
-          "Microsoft Purview",
-          "Compliance API"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "89d4ec53a88a",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3640,34 +3669,6 @@
       "tags": [
         "Product",
         "Tech Industry",
-        "AI"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "3218823c9bcd",
-      "sourceId": "claude",
-      "sourceName": "Claude",
-      "feedUrl": "https://claude.com/resources/articles/rss.xml",
-      "mode": "practice",
-      "title": "Claude Tag is now generally available in Slack",
-      "excerpt": "Claude Tag is now generally available in Slack, so teams can hand Claude work in a thread while admins control access, oversight, and spend.",
-      "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
-      "publishedAt": "2026-12-09T01:11:32.000Z",
-      "firstSeen": "2026-12-10T03:25:54.579Z",
-      "thumbnail": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack/opengraph-image/og",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats. Today, more than 20,000 organizations in over 100 countries use Claude Tag each week, and they have new capabilities and admin controls we've added since its initial beta (opens in new tab) release in June. Admins can now turn Claude Tag on in Slack Connect channels (opens in new tab).",
-        "keywords": [
-          "Claude Tag",
-          "Slack Connect",
-          "tab",
-          "opens"
-        ],
-        "by": "extract"
-      },
-      "tags": [
         "AI"
       ],
       "contentHtml": null
