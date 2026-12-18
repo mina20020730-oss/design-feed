@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T13:07:09.449Z",
+  "updated": "2026-12-18T22:15:53.295Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,419 @@
   "public": true,
   "items": [
     {
+      "id": "0597212614d7",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "Our Favorite Minimalist Furniture Designs Spotted in 2026",
+      "excerpt": "Here are pieces from 16 industrial designers and furniture designers who did more with less this year. Industrial designer Martina Claesson's Plinth stool, for Andersen Furniture.",
+      "url": "https://www.core77.com/posts/146422/Our-Favorite-Minimalist-Furniture-Designs-Spotted-in-2026",
+      "publishedAt": null,
+      "firstSeen": "2026-12-18T22:13:38.922Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866635_lead_400_146422_.jpg",
+      "extractionStatus": "no-digest",
+      "tags": [
+        "Product"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "6e94ef5f67d9",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "Noteworthy Vintage/Classic Furniture Designs Spotted in 2026",
+      "excerpt": "Like the fashion industry, the furniture design industry relentlessly churns out new product. It's at times wearying. The salve is to look back at what furniture designers did before Instagram.",
+      "url": "https://www.core77.com/posts/146420/Noteworthy-VintageClassic-Furniture-Designs-Spotted-in-2026",
+      "publishedAt": null,
+      "firstSeen": "2026-12-18T22:12:38.923Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866600_lead_400_146420_.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Like the fashion industry, the furniture design industry relentlessly churns out new product. The salve is to look back at what furniture designers did before Instagram. Here's a list of old designs that we found edifying, inspiring or plain-ol' eye-catching this year.",
+        "keywords": [
+          "furniture",
+          "designs"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "f56a12fa0ac4",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "TOP 10 installations of 2026",
+      "excerpt": "from a monumental fog sculpture in paris to a broken eiffel tower in the nevada desert, these projects turn familiar places into unexpected encounters with art, architecture, and imagination.",
+      "url": "https://www.designboom.com/art/top-10-installations-2026/",
+      "publishedAt": "2026-12-18T21:35:32.000Z",
+      "firstSeen": "2026-12-18T22:14:43.324Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/top-10-installations-2026-designboom-700-500x400-22b08q85r202.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "As we reflect on 2026, this annual roundup brings together ten installations that transform the way we experience art, architecture, and public space. Fujiko Nakaya fills Tadao Ando’s rotunda in Paris with shifting fog, Céleste Boursier-Mougenot’s porcelain bowls create an evolving soundscape in New York, and JR transforms the Pont Neuf into an inflatable cave.",
+        "keywords": [
+          "Pont Neuf",
+          "Fujiko Nakaya",
+          "leste Boursier-Mougenot",
+          "porcelain bowls"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "525580939660",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "sweet’n savoury studio 3D prints hingeless sunglasses that snap shut into magnetic loop",
+      "excerpt": "through everything (999) is a one-piece performance sunglass printed in glass-fibre nylon, with no hinges and no screws, but magnetic temple tips.",
+      "url": "https://www.designboom.com/design/sweet-n-savoury-studio-3d-print-hingeless-sunglasses-magnetic-loop-through-everything-999/",
+      "publishedAt": "2026-12-18T19:10:24.000Z",
+      "firstSeen": "2026-12-18T22:13:43.325Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/through-everything-999-one-piece-sunglass-3d-print-magnetic-temple-tips-sweet-n-savoury-studio-designboom-700-500x400-22b08q85r816.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Slovenian design studio Sweet’n Savoury Studio presents THROUGH EVERYTHING (999), a one-piece pair of performance sunglasses 3D printed in PA6-GF glass-fiber reinforced nylon without hinges or screws. Designed with magnets embedded in the temple tips, the frame snaps shut into a closed loop that clips onto a climbing rope, race vest, or bag when not in use, and pulls apart to be worn again.",
+        "keywords": [
+          "Savoury Studio",
+          "sunglasses",
+          "shut",
+          "loop"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "b600dea6435c",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+      "excerpt": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET.",
+      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+      "publishedAt": "2026-12-18T19:01:12.000Z",
+      "firstSeen": "2026-12-18T22:13:37.761Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Vampire Survivors developer Poncle’s next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. Vampire Party seems to be inspired by Nintendo 64 multiplayer classics such as Super Smash Bros. With the right group of people battling it out on the same screen, I think Vampire Party could be a blast.",
+        "keywords": [
+          "Vampire Party",
+          "developer Poncle",
+          "Survivors",
+          "multiplayer"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "8ed356f3e7b1",
+      "sourceId": "nngroup",
+      "sourceName": "NN/g",
+      "feedUrl": "https://www.nngroup.com/feed/rss/",
+      "mode": "practice",
+      "title": "Top 10 UX Articles of 2026",
+      "excerpt": "These 10 user-experience articles published in 2026 were the most popular at launch. The following user-experience articles published in 2026 were the most popular with our audience at launch:.",
+      "url": "https://www.nngroup.com/articles/top-articles-2026/",
+      "publishedAt": "2026-12-18T18:00:00.000Z",
+      "firstSeen": "2026-12-18T22:14:39.501Z",
+      "thumbnail": "https://media.nngroup.com/media/articles/opengraph_images/articlesopengraph_imagesTop_10_Articles_2026.png",
+      "extractionStatus": "full",
+      "tags": [
+        "Product",
+        "UX"
+      ],
+      "digest": {
+        "brief": "Summary: These 10 user-experience articles published in 2026 were the most popular at launch. UX faced instability from layoffs, hiring freezes, and AI hype; now, the field is stabilizing, but differentiation and business impact are vital. As more interface work is AI-generated, the output of research and design shifts from documents written for humans to curated context that guides AI.",
+        "keywords": [
+          "articles",
+          "AI-generated",
+          "research",
+          "design"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "230d34613649",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
+      "excerpt": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.",
+      "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+      "publishedAt": "2026-12-18T15:21:38.000Z",
+      "firstSeen": "2026-12-18T22:12:37.763Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/Amazon-Fire-TV-Stick-4K-Plus-Deal-Image.png?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27. 49 (about $46 off) for new customers, putting it roughly on par with its replacement, the Fire TV Stick 4K, which is also on sale at Amazon for $24.",
+        "keywords": [
+          "streaming sticks",
+          "Amazon",
+          "Plus",
+          "Woot"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "64d72d993200",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "007 First Light is getting a sequel",
+      "excerpt": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway.",
+      "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+      "publishedAt": "2026-12-18T15:18:04.000Z",
+      "firstSeen": "2026-12-18T22:11:37.763Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/ss_7683959b09f7863c5eb23bfdbcf039269765b5d6.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. While we don’t know anything about the story or gameplay of the new game, the developer notes that it plans to “expand on everything players loved about Bond’s first adventure.” While First Light rejuvenated the video game aspect of James Bond, a new era of the films is also underway.",
+        "keywords": [
+          "James Bond",
+          "Light",
+          "sequel",
+          "game"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "bd27f92cf11e",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The Snap Specs are a disaster",
+      "excerpt": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere.",
+      "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
+      "publishedAt": "2026-12-18T14:39:32.000Z",
+      "firstSeen": "2026-12-18T22:10:37.763Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268891_Snap_Specs_JSoares_0021.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry",
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "In all my time using Snap’s new augmented-reality Specs glasses, I thought I saw the future exactly once. Maybe someday Snap will be able to make Specs that offer actual utility or sustained fun, and maybe this model is a necessary step along the way. The bulk of my time with Specs has been spent with one of the several dozen Lenses (which, again, is what Snap calls apps) in the library.",
+        "keywords": [
+          "Specs",
+          "Snap",
+          "glasses",
+          "Lenses"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "1ad46f1099ea",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The first live-action Zelda movie footage is coming next week",
+      "excerpt": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie.",
+      "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
+      "publishedAt": "2026-12-18T14:21:39.000Z",
+      "firstSeen": "2026-12-18T22:09:37.763Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "This morning the company announced that it’s holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream “will feature footage from the film, giving a first look at the world of The Legend of Zelda brought to life in a live-action film.”",
+        "keywords": [
+          "Nintendo Direct",
+          "Zelda",
+          "live-action",
+          "movie"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "f32d97a58e60",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+      "excerpt": "More details about the Pixel 11A have leaked. Posts from this topic will be added to your daily email digest and your homepage feed. Posts from this topic will be added to your daily email digest and your homepage feed.",
+      "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+      "publishedAt": "2026-12-18T14:18:28.000Z",
+      "firstSeen": "2026-12-18T22:08:37.764Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/pixel11a.jpg?quality=90&strip=all&crop=0%2C10.715127532981%2C100%2C78.569744934037&w=1200",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "An Australian electronics retailer appears to have leaked details about Google’s next midrange Pixel phone. The most notable upgrade is that the 11A will use the Tensor G6 chipset first introduced with the Google Pixel 11 series earlier this year, and will skip the Tensor G5 that debuted over a year ago.",
+        "keywords": [
+          "Pixel",
+          "Google",
+          "Tensor",
+          "leaked"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "33d54d62b180",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Silksong’s first expansion feels like a grand pirate adventure",
+      "excerpt": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat.",
+      "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
+      "publishedAt": "2026-12-18T14:00:00.000Z",
+      "firstSeen": "2026-12-18T22:07:37.764Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_505522.png?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat. Sea of Sorrow begins after you stumble upon a new area (which is accessible starting midway through Act 2) and are captured by a band of pirate bugs.",
+        "keywords": [
+          "pirate bugs",
+          "Team Cherry",
+          "Silksong",
+          "Hollow Knight"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "f94a71770872",
+      "sourceId": "figma",
+      "sourceName": "Figma",
+      "feedUrl": "https://www.figma.com/blog/ai/",
+      "mode": "practice",
+      "title": "Jeetu Patel’s 10 Rules for Building AI Products at Scale",
+      "excerpt": "Cisco’s President and Chief Product Officer shares his approach to sweating the details, giving designers a seat at the table, and building products people can’t help talking about.",
+      "url": "https://www.figma.com/blog/jeetu-patels-10-rules/",
+      "publishedAt": "2026-12-18T14:00:00.000Z",
+      "firstSeen": "2026-12-18T22:14:14.981Z",
+      "thumbnail": "https://cdn.sanity.io/images/599r6htc/regionalized/1e583a6f04e97538a00ae46f6ce3972aff39ef09-1200x630.png?w=1200&q=70&fit=max&auto=format",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Product",
+        "UX"
+      ],
+      "digest": {
+        "brief": "Jeetu Patel wants to make Cisco one of the most design-forward companies in the world. When Jeetu started doing design reviews at Cisco, he wanted to do them with the practitioners on the team; designers, engineers, and product managers, not their VPs and SVPs. Cisco used to be a very engineering-centric organization, Jeetu shares, and designers often got buried in the product development process.",
+        "keywords": [
+          "Jeetu",
+          "product managers",
+          "design reviews",
+          "Cisco"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "03cbd87422be",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Dezeen Showroom's 10 most popular products of 2026",
+      "excerpt": "We published over 200 products on our Showroom section this year. As part of our 2026 review, we've rounded up those that were the most popular with our readers.",
+      "url": "https://www.dezeen.com/2026/12/18/dezeen-showrooms-10-most-popular-products-2026/",
+      "publishedAt": "2026-12-18T14:00:00.000Z",
+      "firstSeen": "2026-12-18T22:14:40.665Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/05/very-simple-kitchen-smart-shelf-showroom_dezeen_2364_col_0-411x411.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "The selection includes seating, lighting and kitchens, ranging from a pizza oven and a two-tone basin to a zip-up sofa bed and a freestanding wooden larder. Finnish company Khoy's pioneering sofa bed caught the attention of our readers this year, thanks to its simplistic zip-up functionality that deviates from the overly complex mechanisms within conventional sofa beds.",
+        "keywords": [
+          "pizza oven",
+          "sofa bed",
+          "larder",
+          "readers"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "927f00e688e8",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "publishedAt": "2026-12-18T13:10:00.000Z",
+      "firstSeen": "2026-12-18T22:15:28.923Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2024/10/stack-169.jpg?w=840",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "If you think about it, pretty much every film or television character who has attempted to defy aging and death has either been painted as a villain or faced horrific consequences. Find out how they plan to give longevity science a Hollywood makeover—and why not everyone is convinced. 4 House Democrats have unveiled plans to tax and regulate AIThey want model reviews, data centre rules, and new taxes.",
+        "keywords": [
+          "rules",
+          "Hollywood",
+          "longevity"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "2d01740fb775",
       "sourceId": "verge",
       "sourceName": "The Verge",
@@ -484,10 +897,6 @@
       "firstSeen": "2026-12-18T13:04:49.347Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Anthropic says its Claude AI agents have generated “tens of thousands” of potential discoveries in biology. In a blog post published Thursday, the AI company said its in-house scientists used teams of “thousands of Claude agents” to analyze publicly available genomics data and suggest new hypotheses.",
         "keywords": [
@@ -498,6 +907,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -513,11 +926,6 @@
       "firstSeen": "2026-12-18T13:05:56.147Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/audi-zero-5-6a5622ebde9ee-500x400-22b08q85r595.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "HMI / Mobility",
-        "Product"
-      ],
       "digest": {
         "brief": "From an electric car that captures its own tire dust to a hydrogen-powered record-breaking vehicle and MSCHF’s surreal automotive sculptures, designboom’s annual roundup brings together ten projects that explore different possibilities for the automobile. Ferrari introduces its first fully electric car with the Luce, developed in collaboration with LoveFrom, the creative collective led by Jony Ive and Marc Newson.",
         "keywords": [
@@ -528,6 +936,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry",
+        "HMI / Mobility",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -543,9 +956,6 @@
       "firstSeen": "2026-12-18T13:03:49.348Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TV-PRIVACY.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "ACR is one of the main ways TVs gather your data, including the IP address, account information, what you’re watching, how long you’re watching it, and the source you’re using. With the Roku TVs, ACR was still being used on the Roku Channel app, and with Vizio, opting out didn’t seem to affect data transmission at all.",
         "keywords": [
@@ -556,6 +966,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -571,11 +984,6 @@
       "firstSeen": "2026-12-18T13:02:49.348Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309066915.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "HMI / Mobility",
-        "AI",
-        "Speculative"
-      ],
       "digest": {
         "brief": "Rivian is a relative novice in the space while Tesla, for all its setbacks, is widely seen as one of the global leaders in building cars that can drive themselves. Tesla has a massive, seemingly insurmountable lead, having been developing its self-driving technology since at least 2013, when Rivian was still in its infancy.",
         "keywords": [
@@ -586,34 +994,11 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "c6b4a138bbca",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "TP-Link changed its name to Arqorem in the US",
-      "excerpt": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers.",
-      "url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
-      "publishedAt": "2026-12-18T11:55:56.000Z",
-      "firstSeen": "2026-12-18T13:01:49.348Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/tp-link-wifi-8.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
-        "Tech Industry"
+        "HMI / Mobility",
+        "AI",
+        "Speculative"
       ],
-      "digest": {
-        "brief": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The TP-Link name will still be used on the company’s Wi-Fi router products, however, with the Tapo, Omada, and Aginet brands also remaining under the overarching Arqorem company name.",
-        "keywords": [
-          "TP-Link Systems",
-          "name",
-          "Arqorem",
-          "changed"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -629,9 +1014,6 @@
       "firstSeen": "2026-12-18T13:04:56.147Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/angela-cappetta-wedding-rituals-unruly-pleasures-gathering-lartiere-designboom-700-500x400-22b08q85r294.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Angela Cappetta looks beyond the wedding ceremony to capture the rituals, relationships, and unpredictable encounters that make a gathering in We Are Gathered Here, a photography book published by L’Artiere. Cappetta moves through these celebrations with an observational approach, finding stories in the unscripted moments that many times escape wedding photography as we know it.",
         "keywords": [
@@ -642,6 +1024,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -657,9 +1042,6 @@
       "firstSeen": "2026-12-18T13:03:56.147Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/icex_designboom-700-2-500x400-22b08q85r692.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "This perspective resonates across Spanish design in 2026, as manufacturers explore new applications for familiar materials, refine production processes, and respond to changing demands in interiors and architecture. The post from recyclable aluminum to architectural ceramics, spanish design sheds the idea of materials as neutral surfaces appeared first on designboom.",
         "keywords": [
@@ -670,6 +1052,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -685,9 +1070,6 @@
       "firstSeen": "2026-12-18T13:06:14.712Z",
       "thumbnail": "https://images.aeonmedia.co/images/b240f0c0-49d9-4442-9ade-297193ba50cb/the-happiest-people-in-the-world-landscape-2.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
       "extractionStatus": "full",
-      "tags": [
-        "Health"
-      ],
       "digest": {
         "brief": "If you’re familiar with the annual publication on global wellbeing known as the World Happiness Report, you may know that the Nordic nation of Finland regularly generates headlines for landing atop its rankings, which it’s done each year since 2018.",
         "keywords": [
@@ -696,6 +1078,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Health"
+      ],
       "contentHtml": null
     },
     {
@@ -711,9 +1096,6 @@
       "firstSeen": "2026-12-18T13:06:12.504Z",
       "thumbnail": "https://images.aeonmedia.co/images/dd2649cb-acd1-4c1d-aed0-88a6af09cf7a/essay-ilsawynnehoelscher_12m_image5.jpg?width=1200&quality=75&format=auto",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "Doulas are supposed to have no agenda but I always arrive believing that how a woman and her baby are met in birth will stay with both of them for life. In 2026, an Aboriginal woman in custody was reported to have been shackled to a bed in a Queensland hospital while she gave birth to a premature baby by caesarean section.",
         "keywords": [
@@ -724,6 +1106,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -739,10 +1124,6 @@
       "firstSeen": "2026-12-18T13:05:14.712Z",
       "thumbnail": "https://images.aeonmedia.co/images/345b01b7-de4c-4c4e-9538-e3cea1c25d49/sz-rafael-de-nadai-a-uyhn_zt9o-unsplash.jpg?top=0&left=0&cropWidth=2576&cropHeight=1449&width=1200&quality=75&format=auto",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative",
-        "Health"
-      ],
       "digest": {
         "brief": "In 2005, with the release of The Adventures of Sharkboy and Lavagirl, I was introduced to the concept of lucid dreaming – the ability to become conscious in the midst of a dream. A seemingly endless supply of YouTube videos populated the screen, each claiming to guarantee lucidity that very night through some simple technique.",
         "keywords": [
@@ -753,6 +1134,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative",
+        "Health"
+      ],
       "contentHtml": null
     },
     {
@@ -768,9 +1153,6 @@
       "firstSeen": "2026-12-18T13:02:56.147Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/art_thumb_700x560-500x400-22b08q85r299.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "The art winners of the inaugural designboom readers mark 2026 are in. The three winners all work at the scale of their sites: a golden lookout sculpture high in the Australian Alps, an exhibition staged inside a Seoul building on the eve of its demolition, and a monumental land art wave made from discarded road signs on a Sardinian beach.",
         "keywords": [
@@ -781,6 +1163,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -796,10 +1181,6 @@
       "firstSeen": "2026-12-18T13:01:56.147Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/zeitz-mocaa-six-artists-past-future-african-cinema-afmac-turning-sun-julie-mehretu-bmw-designboom-700-500x400-22b08q85r512.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative",
-        "Product"
-      ],
       "digest": {
         "brief": "Presented with the support of BMW and the African Film and Media Arts Collective (AFMAC), the project grew out of BMW’s commission of Julie Mehretu to design its 20th Art Car, which is also on view in the Heatherwick Studio‘s-designed museum’s Atrium Bowl. African Film & Media Arts Collective (AFMAC) exhibition “Turning Towards the Sun” at Zeitz MOCAA, Cape Town, 2026.",
         "keywords": [
@@ -810,6 +1191,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -825,9 +1210,6 @@
       "firstSeen": "2026-12-18T13:05:53.239Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/dezeen-weekly-podcast-18-december-2026-sq-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "For the final Dezeen Weekly episode of the year, Jennifer Hahn, Nat Barker and Cajsa Carlson discuss the long-awaited opening of the Frank Gehry-designed Guggenheim Abu Dhabi. Dezeen Weekly is an original Dezeen podcast in which our journalists talk about the key design and architecture stories of the week.",
         "keywords": [
@@ -838,6 +1220,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -853,10 +1238,6 @@
       "firstSeen": "2026-12-18T13:06:44.138Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_CheckUp.jpg?resize=1200,600",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. Maria Entraigues Alan and her partner, Gary Alan, founded the Alliance for Longevity Science, Arts & Entertainment (ALSAE) to change popular narratives about the quest for longer life. By changing prevailing narratives, they hope to ultimately encourage more support and funding for the field.",
         "keywords": [
@@ -867,6 +1248,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -882,10 +1267,6 @@
       "firstSeen": "2026-12-18T13:05:44.138Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/h_16495910.jpg?resize=1200,600",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. As data center developers scramble to get servers online, many are opting to build their own natural-gas power generation on site rather than waiting in an often years-long queue to connect to regional electricity grids.",
         "keywords": [
@@ -896,6 +1277,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -911,9 +1296,6 @@
       "firstSeen": "2026-12-18T13:04:53.240Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/dune-sandworm-etihad-rail-train_dezeen_2364_sq_2-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "To mark the arrival of Dune: Part Three in cinemas, the UAE's national rail network has disguised one of its desert-crossing trains as one of the movie's giant sandworms. Etihad Rail partnered with the Creative Media Authority, Abu Dhabi Film Commission and Legendary Pictures to transform the passenger train, whose route travels through the desert where all three Dune movies were filmed.",
         "keywords": [
@@ -924,6 +1306,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -976,9 +1361,6 @@
       "firstSeen": "2026-12-18T13:02:57.171Z",
       "thumbnail": "https://yesterpedia.puntofisso.net/og-image.png",
       "extractionStatus": "excerpt-only",
-      "tags": [
-        "UX"
-      ],
       "digest": {
         "brief": "Every day, Yesterpedia shows the most-read English Wikipedia articles from the day before. Put the top five in order, from most read to fifth. Easy shows just the top 5, shuffled, and Pro hides them among the top 20.",
         "keywords": [
@@ -987,6 +1369,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -1000,11 +1385,8 @@
       "url": "https://github.com/os6/nospeaker",
       "publishedAt": "2026-12-18T08:31:18.000Z",
       "firstSeen": "2026-12-18T13:01:57.171Z",
-      "thumbnail": "https://opengraph.githubassets.com/e514053832690f07d9462a081cbb727f362e719862274fad27ade2698e725c71/os6/nospeaker",
+      "thumbnail": "https://opengraph.githubassets.com/e863f148481128a3137d91ff028757a3d751265fd03561ea0ec2bc1464efb495/os6/nospeaker",
       "extractionStatus": "full",
-      "tags": [
-        "UX"
-      ],
       "digest": {
         "brief": "NO SPEAKER drives that motor up to 4,000 times a second, fast enough to make sound you can hear, and turns it into a voice. Built with only the Command Line Tools, the Intel part needs macOS 13 or later. A Force Touch trackpad (built into MacBooks from 2015 on, or a Magic Trackpad 2 or newer), and macOS 12 or later.",
         "keywords": [
@@ -1015,6 +1397,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -1030,10 +1415,6 @@
       "firstSeen": "2026-12-18T13:00:57.171Z",
       "thumbnail": "https://karlgroves.com/wp-content/uploads/2022/04/karlgroves-headshot.jpeg",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "UX"
-      ],
       "digest": {
         "brief": "The authors assign the accessible page to an agent that reads the accessibility tree and finds the answer immediately. The report’s authors consulted Anthropic’s documentation and found that, under one documented configuration, a 1920 by 1080 screenshot cost about 1,560 tokens. The authors reduce the size of the accessibility tree from 15,000 tokens for a content-heavy page to 400 for a simple form.",
         "keywords": [
@@ -1044,6 +1425,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -1059,9 +1444,6 @@
       "firstSeen": "2026-12-18T13:00:56.147Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/unfurled-timber-holiday-house-polygoon-architectuur-designboom-700-500x400-22b08q85r853.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Positioned toward the rear center of a forested plot in Brasschaat, Belgium, the Unfurled Timber Holiday House by Polygoon Architectuur is a 50-sqm weekend retreat shared by two families. The building adopts a symmetrical L-shaped plan that opens wide toward the front and curves inward at the rear, with two sloping wings meeting along a ridge that rises toward the street.",
         "keywords": [
@@ -1072,6 +1454,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1087,10 +1472,6 @@
       "firstSeen": "2026-12-18T12:59:56.147Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/argon-jaehong-jeon-daily-medication-table-ensemble-lamp-stool-designboom-700-500x400-22b08q85r907.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "Health"
-      ],
       "digest": {
         "brief": "Developed as a 2026 industrial design graduation project at Hongik University by Jaehong Jeon, Argon integrates daily medication dispensing and biometric tracking into domestic furniture. Beside it, the Perch stool captures lower-body composition upon sitting and full-body metrics through a pull-out handle concealed beneath the seat.",
         "keywords": [
@@ -1101,6 +1482,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product",
+        "Health"
+      ],
       "contentHtml": null
     },
     {
@@ -1132,63 +1517,6 @@
       "contentHtml": null
     },
     {
-      "id": "51ece29d8d93",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "excerpt": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "publishedAt": "2026-12-18T02:01:55.000Z",
-      "firstSeen": "2026-12-18T05:39:28.252Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "To power Meta’s planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. The Louisiana Public Service Commission (LPSC) approved Entergy’s proposal on Wednesday after heated debate over whether the companies are in compliance with rules Congress just passed to prevent data centers from raising residents’ utility bills.",
-        "keywords": [
-          "data center",
-          "power plants",
-          "Meta",
-          "Entergy"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "378c5fc4fee3",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-      "excerpt": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies.",
-      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-      "publishedAt": "2026-12-17T23:52:44.000Z",
-      "firstSeen": "2026-12-18T05:38:28.253Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1726228474.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate “last mile deliveries” by Amazon and other companies. As Bloomberg notes, the bill bars companies from controlling delivery routes for independent contractors or delivery providers, or “hiring, firing and disciplining their employees.”",
-        "keywords": [
-          "Delivery Protection",
-          "Amazon",
-          "Act",
-          "bill"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "2a01bca7a4b6",
       "sourceId": "marginalian",
       "sourceName": "The Marginalian",
@@ -1201,9 +1529,6 @@
       "firstSeen": "2026-12-18T13:06:32.352Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/10/darkwood_ofraamit_cover.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "The infinite hours I poured into searching for meaning in matter — lichen and serpentine, clay and wood — made it all the more urgent that the little time left for reading be spent on good books, books that repay with the touch of the timeless. If this labor makes your own life more livable in any way, please consider lending a helping hand with a donation.",
         "keywords": [
@@ -1211,59 +1536,8 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "e2f418501409",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-      "excerpt": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history.",
-      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-      "publishedAt": "2026-12-17T23:05:35.000Z",
-      "firstSeen": "2026-12-18T05:37:28.254Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. The Chinese company’s absence has apparently triggered a scramble to reorganize the show floor at the Las Vegas Convention Center’s Central Hall, where Dreame had planned to occupy a massive booth.",
-        "keywords": [
-          "Dreame",
-          "CES",
-          "company"
-        ],
-        "by": "extract"
-      },
       "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "6e037fee46f1",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Netflix will stream the World Cup in 2030 and 2034",
-      "excerpt": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events.",
-      "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
-      "publishedAt": "2026-12-17T23:04:20.000Z",
-      "firstSeen": "2026-12-18T05:36:28.254Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305264494.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "As part of the deal, all 104 matches of both World Cups will stream on Netflix on all subscription tiers. Netflix will host “full live coverage of the tournaments, including pre-match, halftime and post-game shows, along with original programming celebrating the players, teams, stories and cultures that make the FIFA World Cup a global phenomenon.”",
-        "keywords": [
-          "Netflix",
-          "Cup",
-          "stream"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
+        "Speculative"
       ],
       "contentHtml": null
     },
@@ -1479,93 +1753,6 @@
       "contentHtml": null
     },
     {
-      "id": "61634b92e5c4",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
-      "excerpt": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app.",
-      "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
-      "publishedAt": "2026-12-17T22:00:03.000Z",
-      "firstSeen": "2026-12-18T05:35:28.254Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268755_Google_event_Acer_Googlebook_14_ADiBenedetto_0001.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy.",
-        "keywords": [
-          "Apps Lab",
-          "Linux",
-          "Googlebooks",
-          "running"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "cdc41b42f54c",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Congress found a guy they’re madder at than Jensen Huang",
-      "excerpt": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy.",
-      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-      "publishedAt": "2026-12-17T21:56:23.000Z",
-      "firstSeen": "2026-12-18T05:34:28.254Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Commerce Secretary Howard Lutnick confronted a skeptical — and often openly contemptuous — bipartisan panel of senators with “LFG” energy. Lawmakers are furious that Lutnick’s agency apparently failed to craft or enforce policies that could have halted chip smuggling earlier — and, in particular, that it seemingly delayed placing Megaspeed on a list restricting exports like chips.",
-        "keywords": [
-          "chip smuggling",
-          "Lutnick",
-          "Megaspeed",
-          "Secretary"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "111c87ef7e81",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "red-and-white curtains frame steel-and-timber stalls and open-air rooms for christmas market in brno",
-      "excerpt": "peer collective and kateřina šedá use modular stage trusses, hanging curtains, and a shape-shifting confessional to turn římské náměstí into an accessible holiday venue.",
-      "url": "https://www.designboom.com/architecture/red-white-curtains-steel-timber-stalls-open-air-rooms-christmas-market-brno-peer-collective-katerina-seda/",
-      "publishedAt": "2026-12-17T19:10:26.000Z",
-      "firstSeen": "2026-12-17T22:19:35.711Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/peer-collective-katerina-seda-brno-christmas-festival-bad-habits-designboom-700-500x400-22b08q85r553.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Returning to Římské náměstí in Brno for its second edition, the Christmas Festival of Bad Habits: Spill It Out! Commissioned by the Brno-střed Municipal District in collaboration with the nonprofit Renadi, the alcohol-free market spans 2,202 sqm using modular stage trusses and red and white curtains.",
-        "keywords": [
-          "white curtains",
-          "market",
-          "Christmas",
-          "Brno"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "UX",
-        "Tech Industry",
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "7fa1ce9487df",
       "sourceId": "claude",
       "sourceName": "Claude",
@@ -1578,10 +1765,6 @@
       "firstSeen": "2026-12-18T13:06:59.765Z",
       "thumbnail": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards/opengraph-image/og",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Product"
-      ],
       "digest": {
         "brief": "Companies building products on Claude can now offer their eligible customers zero data retention (ZDR) with Enterprise Frontier Safeguards (EFS), available today in public beta. 2, in your products with ZDR and automated safety monitoring to help detect sophisticated misuse. Through EFS, Anthropic can provide automated safety monitoring without storing any customer data.",
         "keywords": [
@@ -1592,6 +1775,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1607,9 +1794,6 @@
       "firstSeen": "2026-12-18T13:05:59.765Z",
       "thumbnail": "https://claude.com/resources/articles/how-teams-evaluate-new-models/opengraph-image/og",
       "extractionStatus": "full",
-      "tags": [
-        "AI"
-      ],
       "digest": {
         "brief": "Optiver, Deloitte, and Factory each found that a new model at a lower effort setting matched or beat an earlier model at a higher effort. 5 on medium matched Opus 5 at high on internal evals, while using 20 to 25% fewer output tokens, making it the first Anthropic model Factory would default to at medium effort.",
         "keywords": [
@@ -1620,6 +1804,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI"
+      ],
       "contentHtml": null
     },
     {
@@ -1664,10 +1851,6 @@
       "firstSeen": "2026-12-18T13:04:59.765Z",
       "thumbnail": "https://claude.com/resources/articles/how-t-mobile-uses-claude/opengraph-image/og",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Product"
-      ],
       "digest": {
         "brief": "T-Mobile (opens in new tab) has expanded the use of Claude across its software engineering teams to fundamentally change how it builds technology, bringing new experiences to customers faster, and improving the ones they already rely on. With Claude helping engineers work across complex systems and accelerate development, T-Mobile brought T-Mix to life in just a few months.",
         "keywords": [
@@ -1678,6 +1861,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1693,9 +1880,6 @@
       "firstSeen": "2026-12-18T13:03:59.765Z",
       "thumbnail": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start/opengraph-image/og",
       "extractionStatus": "full",
-      "tags": [
-        "AI"
-      ],
       "digest": {
         "brief": "For example, one with a corrected and merged repo map and a short, shared CLAUDE. For example, Code Review is part of Claude Ship, which needs GitHub repositories and a Claude Team or Enterprise plan. The target for the Claude Code team was for most PRs to merge with at most one person involved (inclusive of the author) without an increase in reverts or incidents.",
         "keywords": [
@@ -1706,6 +1890,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI"
+      ],
       "contentHtml": null
     },
     {
@@ -1721,9 +1908,6 @@
       "firstSeen": "2026-12-18T13:02:59.765Z",
       "thumbnail": "https://claude.com/resources/articles/talk-instead-of-type/opengraph-image/og",
       "extractionStatus": "full",
-      "tags": [
-        "AI"
-      ],
       "digest": {
         "brief": "Today, we’re launching quick write in beta in the Claude desktop app. On all plans, you can now dictate in 60 languages (opens in new tab), up from 23, and talk in voice mode in 50 languages (opens in new tab), up from 15. With live translation, you and someone who speaks another language can share one phone, and Claude translates out loud for both of you.",
         "keywords": [
@@ -1734,33 +1918,8 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "6ff3eab99e0d",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "MVRDV completes solar-covered ‘sun rock’ shaped by the path of the sun in taiwan",
-      "excerpt": "clad in 2,270 photovoltaic panels, the renewable energy maintenance facility generates nearly twice the electricity it needs to operate.",
-      "url": "https://www.designboom.com/architecture/mvrdv-completes-solar-covered-sun-rock-changhua-taiwan/",
-      "publishedAt": "2026-12-17T17:45:30.000Z",
-      "firstSeen": "2026-12-17T22:18:35.711Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/MVRDV-sun-rock-changhua-taiwan-designboom-700-500x400-22b08q85r085.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "MVRDV completes Sun Rock, a building wrapped almost entirely in solar panels for Taiwan‘s government-owned power company, Taipower. The coastal site in Taiwan receives abundant sunlight throughout the year, and the geometry of MVRDV‘s Sun Rock is designed around the changing position of the sun over the course of a day.",
-        "keywords": [
-          "Sun Rock",
-          "MVRDV completes",
-          "solar panels",
-          "Taiwan"
-        ],
-        "by": "extract"
-      },
       "tags": [
-        "Product"
+        "AI"
       ],
       "contentHtml": null
     },
@@ -2637,35 +2796,6 @@
       "contentHtml": null
     },
     {
-      "id": "466db88afb32",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "Making data security an advantage in the AI era",
-      "excerpt": "Tokenization can help organizations protect sensitive information without limiting its value for analytics, AI, and innovation. From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data.",
-      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "publishedAt": "2026-12-16T13:00:00.000Z",
-      "firstSeen": "2026-12-16T21:15:07.996Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Capital-One-Software-social-card-1-v2.png?resize=1200,600",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Research by Seagate Technology has found that nearly 70% of enterprise data goes unused, in part because of security concerns. Vince Goveas, director of product management at Capital One Software, has seen the challenges of securing data at enterprise scale firsthand. As Goveas notes, “If you turn data security into a competitive advantage, that is a win for enterprises.",
-        "keywords": [
-          "data security",
-          "Vince Goveas",
-          "product management",
-          "competitive advantage"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "27e3df1fc801",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -2694,31 +2824,31 @@
       "contentHtml": null
     },
     {
-      "id": "c1e2de7c7037",
+      "id": "77b74a60d924",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
       "feedUrl": "https://www.dezeen.com/technology/feed/",
       "mode": "inspiration",
       "title": "\"Playing GTA VI has made me think more inquisitively about how I move through my own city\"",
       "excerpt": "By recreating Miami in such incredible detail, GTA VI reminds us about the joy and richness of exploring cities in real life, writes Cajsa Carlson.",
-      "url": "https://www.dezeen.com/2026/12/16/playing-gta-vi-has-made-me-think-more-inquisitively-about-how-i-move-through-my-own-city/",
+      "url": "https://www.dezeen.com/2026/12/16/gta-vi-cities/",
       "publishedAt": "2026-12-16T11:00:00.000Z",
-      "firstSeen": "2026-12-16T21:17:17.845Z",
+      "firstSeen": "2026-12-18T22:13:41.749Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/gta-VI-vice-city-rockstar_dezeen_2364_col_sq-1024x1024.jpg",
       "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
       "digest": {
         "brief": "By recreating Miami in such incredible detail, GTA VI reminds us about the joy and richness of exploring cities in real life, writes Cajsa Carlson. The game features a number of startlingly lifelike areas, and the care that has gone into crafting its virtual world makes GTA VI interesting not just for gamers, but for anyone with an interest in urban design.",
         "keywords": [
           "real life",
           "GTA",
-          "game",
-          "areas"
+          "areas",
+          "game"
         ],
         "by": "extract"
       },
-      "tags": [
-        "Tech Industry"
-      ],
       "contentHtml": null
     },
     {
@@ -2773,55 +2903,6 @@
       },
       "tags": [
         "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "4bd796864d32",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "Good & Bad Automotive UI/UX Designs Spotted in 2026",
-      "excerpt": "It's no longer enough for new vehicles and concepts to look flashy on the outside; this year we saw a rash of design teams getting creative with the interiors. Some are pushing wild new UI/UX features--for better or worse.",
-      "url": "https://www.core77.com/posts/146400/Good-n-Bad-Automotive-UIUX-Designs-Spotted-in-2026",
-      "publishedAt": null,
-      "firstSeen": "2026-12-16T08:43:37.652Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866422_lead_400_146400_.png",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "It's no longer enough for new vehicles and concepts to look flashy on the outside; this year we saw a rash of design teams getting creative with the interiors. Some are pushing wild new UI/UX features--for better or worse.",
-        "keywords": [],
-        "by": "extract"
-      },
-      "tags": [
-        "HMI / Mobility",
-        "UX",
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "ff2c742a6eaf",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "New Cars and Concept Designs of 2026",
-      "excerpt": "While \"mobility\" has become a big buzzword in the 2020s, automakers still have most of the capital, and thus roll out the splashiest new concepts and production vehicles.",
-      "url": "https://www.core77.com/posts/146399/New-Cars-and-Concept-Designs-of-2026",
-      "publishedAt": null,
-      "firstSeen": "2026-12-16T08:42:37.652Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866417_lead_400_146399_.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "While \"mobility\" has become a big buzzword in the 2020s, automakers still have most of the capital, and thus roll out the splashiest new concepts and production vehicles. This year Europe flexed their design muscles, Saudi Arabia threw their hat into the ring and Chinese automakers continued to spread around the globe.",
-        "keywords": [],
-        "by": "extract"
-      },
-      "tags": [
-        "HMI / Mobility",
-        "Product"
       ],
       "contentHtml": null
     },
@@ -3154,7 +3235,7 @@
       "id": "be267dc22721",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "feedUrl": "https://www.dezeen.com/technology/feed/",
       "mode": "inspiration",
       "title": "The 10 weirdest and wildest gadgets of 2026",
       "excerpt": "A colour-sensing toaster, an AI toothbrush and a focus timer developed by an overstimulated design student feature in this roundup looking back at the year in gadgets as part of our review of 2026.",
@@ -4720,34 +4801,6 @@
       "contentHtml": null
     },
     {
-      "id": "b2a9a97adcdd",
-      "sourceId": "nngroup",
-      "sourceName": "NN/g",
-      "feedUrl": "https://www.nngroup.com/feed/rss/",
-      "mode": "practice",
-      "title": "UX Conference February Announced (Feb 22 - Feb 26)",
-      "excerpt": "Take up to 5 in-depth training courses, teaching user experience best practices for successful design. Courses focused on long-lasting skills for UX professionals. February 22 - February 26, 2027.",
-      "url": "https://www.nngroup.com/training/february/",
-      "publishedAt": "2026-11-20T03:16:44.000Z",
-      "firstSeen": "2026-11-24T13:33:23.135Z",
-      "thumbnail": "https://media.nngroup.com/media/events/opengraph_images/Feb_2226__Event_card.png",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Full-day live online courses about UX best practices, proven methods, and hands-on exercises led by NN/G experts and world-class invited speakers. Attend and pass exams for any 5 courses to earn a UX Certificate. Pass at least 5 courses in one topic, and receive Specialty recognition on your UX Certificate.",
-        "keywords": [
-          "pass exams",
-          "receive Specialty",
-          "Certificate",
-          "Attend"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "45350310df7f",
       "sourceId": "ideo",
       "sourceName": "IDEO",
@@ -5326,36 +5379,6 @@
           "generative tools",
           "shaders",
           "plugins"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Product",
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "b9b1ef532bec",
-      "sourceId": "figma",
-      "sourceName": "Figma",
-      "feedUrl": "https://www.figma.com/blog/ai/",
-      "mode": "practice",
-      "title": "How Do You Actually Measure the Impact of AI on Design?",
-      "excerpt": "In 2024, we kicked off a study to understand how AI would reshape design and product development. Now, AI is helping us run it.",
-      "url": "https://www.figma.com/blog/measuring-the-impact-of-ai/",
-      "publishedAt": "2026-08-28T19:30:00.000Z",
-      "firstSeen": "2026-11-24T13:04:23.573Z",
-      "thumbnail": "https://cdn.sanity.io/images/599r6htc/regionalized/8ca1f5a5603ac375aedd98cc7840afa22bfa23ec-1682x918.png?w=1200&q=70&fit=max&auto=format",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "When AI tools and products started gaining momentum a few years ago, we knew we wanted to track their impact on the design industry, from ways of working to product development strategy. To build Figma’s AI impact index, we asked designers, developers, and PMs questions like “Over the past 12 months, to what degree has AI affected your personal productivity and workflows?”",
-        "keywords": [
-          "impact index",
-          "personal productivity",
-          "wanted",
-          "Figma"
         ],
         "by": "extract"
       },
