@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T22:20:44.767Z",
+  "updated": "2026-12-18T05:41:49.096Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,145 @@
   "public": true,
   "items": [
     {
+      "id": "9a9640958fcf",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "poh sin studio’s radial steel-and-acrylic dome bathes visitors in prismatic light in malaysia",
+      "excerpt": "first light pairs a skeletal white steel frame with iridescent acrylic panels that split light into shifting color inside a central dome.",
+      "url": "https://www.designboom.com/art/poh-sin-studio-radial-steel-acrylic-dome-prismatic-light-malaysia-first-light-pamela-tan/",
+      "publishedAt": "2026-12-18T02:45:45.000Z",
+      "firstSeen": "2026-12-18T05:40:38.796Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/malaysia-first-light-pavilion-pamela-tan-poh-sin-studio-designboom-700-1-500x400-22b08q85r667.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Installed at IOI City Mall in Putrajaya, Malaysia, First Light is a prismatic pavilion by artist Pamela Tan of Poh Sin Studio. Commissioned for the Christmas season, the installation draws on light as a symbol shared across Malaysia’s multicultural communities, referencing the lanterns, lamps, candles, and festive lighting used to mark new beginnings and collective wishes.",
+        "keywords": [
+          "Poh Sin",
+          "Pamela Tan",
+          "Light",
+          "Malaysia"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "51ece29d8d93",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "excerpt": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "publishedAt": "2026-12-18T02:01:55.000Z",
+      "firstSeen": "2026-12-18T05:39:28.252Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "To power Meta’s planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. The Louisiana Public Service Commission (LPSC) approved Entergy’s proposal on Wednesday after heated debate over whether the companies are in compliance with rules Congress just passed to prevent data centers from raising residents’ utility bills.",
+        "keywords": [
+          "data center",
+          "power plants",
+          "Meta",
+          "Entergy"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "378c5fc4fee3",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "excerpt": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies.",
+      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "publishedAt": "2026-12-17T23:52:44.000Z",
+      "firstSeen": "2026-12-18T05:38:28.253Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1726228474.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate “last mile deliveries” by Amazon and other companies. As Bloomberg notes, the bill bars companies from controlling delivery routes for independent contractors or delivery providers, or “hiring, firing and disciplining their employees.”",
+        "keywords": [
+          "Delivery Protection",
+          "Amazon",
+          "Act",
+          "bill"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "e2f418501409",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+      "excerpt": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history.",
+      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+      "publishedAt": "2026-12-17T23:05:35.000Z",
+      "firstSeen": "2026-12-18T05:37:28.254Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. The Chinese company’s absence has apparently triggered a scramble to reorganize the show floor at the Las Vegas Convention Center’s Central Hall, where Dreame had planned to occupy a massive booth.",
+        "keywords": [
+          "Dreame",
+          "CES",
+          "company"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "6e037fee46f1",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Netflix will stream the World Cup in 2030 and 2034",
+      "excerpt": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events.",
+      "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+      "publishedAt": "2026-12-17T23:04:20.000Z",
+      "firstSeen": "2026-12-18T05:36:28.254Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305264494.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "As part of the deal, all 104 matches of both World Cups will stream on Netflix on all subscription tiers. Netflix will host “full live coverage of the tournaments, including pre-match, halftime and post-game shows, along with original programming celebrating the players, teams, stories and cultures that make the FIFA World Cup a global phenomenon.”",
+        "keywords": [
+          "Netflix",
+          "Cup",
+          "stream"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "92d8b8df36c3",
       "sourceId": "core77",
       "sourceName": "Core77",
@@ -484,9 +623,6 @@
       "firstSeen": "2026-12-17T22:18:11.406Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1854734_lead_400_145710_.jpg",
       "extractionStatus": "excerpt-only",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "A few years ago we looked at this project by industrial designer Manuel Golub. Now he's simplified the caster design and rolled out this Tachomesa, a rolling table variant meant to double as storage. The price is listed as $72,000 per pop; note that Golub is based in Argentina, which uses \"$\" to denote their pesos.",
         "keywords": [
@@ -495,6 +631,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -510,10 +649,6 @@
       "firstSeen": "2026-12-17T22:17:11.406Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1857586_lead_400_145953_.jpg",
       "extractionStatus": "excerpt-only",
-      "tags": [
-        "HMI / Mobility",
-        "Product"
-      ],
       "digest": {
         "brief": "This Brushless Flip Drill by SKIL features a nifty trick: Its Janus-like head rotates, giving you drill or drive functionality without changing tools or bits. The latter sits on the top of the tool, which I prefer; some other manufacturers have it on the front or side, and I find those locations make it easier for the fastener to break free (typically when you're up on a ladder).",
         "keywords": [
@@ -522,6 +657,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "HMI / Mobility",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -537,9 +676,6 @@
       "firstSeen": "2026-12-17T22:16:11.406Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1854674_lead_400_145707_.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Sawhney would often catch up with Divya, who'd be doing chores—cooking, doing dishes, washing clothes—\"for the entire evening.\" \"It occurred to me that I could make a washing machine for Divya,\" Dr. Sawhney set up a social enterprise to design and produce a low-cost washing machine that would save time, money, labor, and wear-and-tear on the human body.",
         "keywords": [
@@ -550,6 +686,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -565,9 +704,6 @@
       "firstSeen": "2026-12-17T22:15:11.406Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1857568_lead_400_145950_.png",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Perhaps this will appeal to those who set their tablets on night mode, preferring to read white text on a dark background. If you're out of white Prismacolors, these come with a white-gel-ink pen by art supply company Sakura. While the appeal of these seems self-evident, the manufacturer felt compelled to add a bit of marketing spin: \"The color changes how the page feels,\" they write.",
         "keywords": [
@@ -575,6 +711,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -590,10 +729,6 @@
       "firstSeen": "2026-12-17T22:14:11.406Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1854760_lead_400_145711_.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Felix Sand Sørensen, a Furniture Design student at the Royal Danish Academy, was connected with Becker Brakel, an industry leader in molded wood manufacturing technology. My final thesis project, Sheets (2026), is the culmination of a series of experiments exploring compound curvature in veneer through the use of cut-outs.",
         "keywords": [
@@ -604,6 +739,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -619,9 +758,6 @@
       "firstSeen": "2026-12-17T22:13:11.406Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1857636_lead_400_145957_.jpg",
       "extractionStatus": "excerpt-only",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Australian furniture designer/builder Brodie Neill, whose work we drooled over here, is at it again. Inspired by geological movement and the shifting forms of the landscape, five sculpted bronze volumes come together to create an inhabitable landscape of form, movement and material. Richly patinated in warm, earthy tones, Terrane invites visitors to pause, gather and experience sculpture in a new way.",
         "keywords": [
@@ -631,6 +767,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -646,14 +785,14 @@
       "firstSeen": "2026-12-17T22:12:11.406Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866520_lead_400_146411_.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "During the pandemic, our only choice was to eat in. The demand for well-designed kitchenware has kept pace, as an army of designers remains focused on how to make cooking, serving and dining easier.",
         "keywords": [],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -669,14 +808,71 @@
       "firstSeen": "2026-12-17T22:11:11.406Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866512_lead_400_146409_.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "UX",
-        "Product"
-      ],
       "digest": {
         "brief": "It's funny to think that during 3D printing's ascendancy, years ago, it and digital fabrication were referred to as \"rapid prototyping.\" The thought was that digital production methods would solely be for prototyping purposes, the domain of ID modelmaking shops. Now we see digital fabrication changing the way that we make finished products.",
         "keywords": [
           "digital fabrication"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "UX",
+        "Product"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "61634b92e5c4",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+      "excerpt": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app.",
+      "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+      "publishedAt": "2026-12-17T22:00:03.000Z",
+      "firstSeen": "2026-12-18T05:35:28.254Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268755_Google_event_Acer_Googlebook_14_ADiBenedetto_0001.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy.",
+        "keywords": [
+          "Apps Lab",
+          "Linux",
+          "Googlebooks",
+          "running"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "cdc41b42f54c",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "excerpt": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy.",
+      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "publishedAt": "2026-12-17T21:56:23.000Z",
+      "firstSeen": "2026-12-18T05:34:28.254Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Commerce Secretary Howard Lutnick confronted a skeptical — and often openly contemptuous — bipartisan panel of senators with “LFG” energy. Lawmakers are furious that Lutnick’s agency apparently failed to craft or enforce policies that could have halted chip smuggling earlier — and, in particular, that it seemingly delayed placing Megaspeed on a list restricting exports like chips.",
+        "keywords": [
+          "chip smuggling",
+          "Lutnick",
+          "Megaspeed",
+          "Secretary"
         ],
         "by": "extract"
       },
@@ -695,9 +891,6 @@
       "firstSeen": "2026-12-17T22:18:10.168Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257964_Switch_2_controllers_CVirginia4.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Each offering also includes better, longer-lasting joystick technology than you’ll get with Nintendo’s flagship controller; the Switch 2 Pro Controller’s potentiometer-based joysticks are prone to degradation over time, after all, but our picks include either Hall effect or TMR joysticks.",
         "keywords": [
@@ -708,6 +901,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -723,9 +919,6 @@
       "firstSeen": "2026-12-17T22:17:10.169Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Hoto-PixelDrive-Deal-Image.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver, which is currently matching its all-time low of $59. 99 ($20 off) at Amazon and Hoto’s online storefront, where it normally floats between $69.",
         "keywords": [
@@ -736,6 +929,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -751,9 +947,6 @@
       "firstSeen": "2026-12-17T22:16:10.170Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268408_Apple_MacBook_Air_15_M5_laptop_ADiBenedetto_0002.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air. Thankfully, the 13-inch M5 MacBook Air with 16GB of RAM and 512GB of storage has returned to its Black Friday low of $999.",
         "keywords": [
@@ -764,6 +957,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -779,11 +975,6 @@
       "firstSeen": "2026-12-17T22:19:35.711Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/peer-collective-katerina-seda-brno-christmas-festival-bad-habits-designboom-700-500x400-22b08q85r553.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "UX",
-        "Tech Industry",
-        "Product"
-      ],
       "digest": {
         "brief": "Returning to Římské náměstí in Brno for its second edition, the Christmas Festival of Bad Habits: Spill It Out! Commissioned by the Brno-střed Municipal District in collaboration with the nonprofit Renadi, the alcohol-free market spans 2,202 sqm using modular stage trusses and red and white curtains.",
         "keywords": [
@@ -794,6 +985,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "UX",
+        "Tech Industry",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -809,10 +1005,6 @@
       "firstSeen": "2026-12-17T22:15:10.170Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ASTRA_LIP_READ.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI’s latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Even the more dubious viral videos raise very real questions about what happens when this kind of technology is available to pretty much everyone.",
         "keywords": [
@@ -823,6 +1015,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -838,10 +1034,6 @@
       "firstSeen": "2026-12-17T22:20:23.012Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_LongevityHollywood.jpg?resize=1200,600",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "The Alliance for Longevity Science, Arts & Entertainment (ALSAE) is introducing influential filmmakers and screenwriters to scientists working on ways to understand, slow, or prevent aspects of human aging. “When you tell people about our field, the first thoughts are always about the billionaires who want to live forever and the evil corporations that hire evil scientists,” says Entraigues Alan.",
         "keywords": [
@@ -852,63 +1044,10 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "bd3f7bc849b7",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "excerpt": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "publishedAt": "2026-12-17T18:12:25.000Z",
-      "firstSeen": "2026-12-17T22:14:10.170Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
         "AI",
         "Tech Industry"
       ],
-      "digest": {
-        "brief": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude’s settings, you can click a text field in another app, like the box for an email draft, and hold a keyboard shortcut to start dictating what you want Claude to type in.",
-        "keywords": [
-          "quick write",
-          "Claude",
-          "text",
-          "apps"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "afc9bbeb56b5",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays",
-      "excerpt": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) […].",
-      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-      "publishedAt": "2026-12-17T18:12:00.000Z",
-      "firstSeen": "2026-12-17T22:13:10.170Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/NintendoSwitch2_NintendoSwitchSportsResort_Screenshot_11.png?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) at Walmart and Best Buy.",
-        "keywords": [
-          "Switch Sports",
-          "Nintendo",
-          "Resort",
-          "Bundle"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -924,9 +1063,6 @@
       "firstSeen": "2026-12-17T22:18:35.711Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/MVRDV-sun-rock-changhua-taiwan-designboom-700-500x400-22b08q85r346.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "MVRDV completes Sun Rock, a building wrapped almost entirely in solar panels for Taiwan‘s government-owned power company, Taipower. The coastal site in Taiwan receives abundant sunlight throughout the year, and the geometry of MVRDV‘s Sun Rock is designed around the changing position of the sun over the course of a day.",
         "keywords": [
@@ -937,90 +1073,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "76c879caa8eb",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
-      "excerpt": "For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89. Posts from this topic will be added to your daily email digest and your homepage feed.",
-      "url": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals",
-      "publishedAt": "2026-12-17T16:32:31.000Z",
-      "firstSeen": "2026-12-17T22:12:10.170Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268538_Fitbit_Air_AKrales_0193.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
-        "Tech Industry"
+        "Product"
       ],
-      "digest": {
-        "brief": "For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89. 99, respectively, marking the first discount we’ve seen on either fitness tracker. The discounts are available until January 9th for most models, though the special-edition Pokémon Sleep version of the Air will only be on sale until December 26th.",
-        "keywords": [
-          "Air",
-          "Edge",
-          "Fitbit",
-          "sale"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "d94a5a114e02",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The Halide camera app is now faster at capturing photos",
-      "excerpt": "Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday.",
-      "url": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
-      "publishedAt": "2026-12-17T15:50:56.000Z",
-      "firstSeen": "2026-12-17T22:11:10.170Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/halide1_4cf5fb.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "Lux Optics’ Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday. Capturing photos using the app’s Process Zero option that skips all of Apple’s AI and image processing is now 500 percent faster, while yesterday’s update doubles the speed of capturing photos to Apple’s ProRAW format.",
-        "keywords": [
-          "Capturing photos",
-          "Halide Mark",
-          "image processing",
-          "Process Zero"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "805d32395b3e",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Spotify will let you stream your own uploaded music and podcast files anywhere",
-      "excerpt": "Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone, smart home speaker, TV, or anywhere else where you can stream Spotify.",
-      "url": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
-      "publishedAt": "2026-12-17T15:41:55.000Z",
-      "firstSeen": "2026-12-17T22:10:10.171Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25378910/STK088_SPOTIFY_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone, smart home speaker, TV, or anywhere else where you can stream Spotify. Spotify’s new treatment of uploads works similarly to the way YouTube Music treats cloud uploads.",
-        "keywords": [
-          "Spotify",
-          "Music",
-          "uploads",
-          "files"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -1036,9 +1091,6 @@
       "firstSeen": "2026-12-17T22:20:07.523Z",
       "thumbnail": "https://noemamag.imgix.net/2026/12/dagou-final-file.jpeg?fm=pjpg&amp;ixlib=php-3.3.1&amp;s=ca5cb5482b925a650e354b290d1b736f",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "“Many of the country’s most powerful people are telling us that empathy is a misguided emotion, a civilizational glitch, a weakness prone to manipulation, a vulnerability that distracts us from our own Darwinian destinies.” Shah Alam died at a notable moment for empathy in America. This perspective on empathy found traction on the political right-wing, especially among conservative Christians.",
         "keywords": [
@@ -1049,35 +1101,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "0fefa541990c",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "excerpt": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal.",
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "publishedAt": "2026-12-17T15:00:00.000Z",
-      "firstSeen": "2026-12-17T22:09:10.171Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
-        "AI",
-        "Tech Industry"
+        "Speculative"
       ],
-      "digest": {
-        "brief": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Four years ago, when Meredith was on the show, the biggest threat to encryption was governments and politicians with terrible ideas about privacy wanting to build back doors into popular products and platforms.",
-        "keywords": [
-          "Signal Foundation",
-          "Meredith Whittaker",
-          "biggest threat",
-          "encrypted messaging"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -1093,9 +1119,6 @@
       "firstSeen": "2026-12-17T22:19:32.817Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/karyn-olivier-sit-with-it-philadelphia-library_dezeen_2364_sq-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Artist Karyn Olivier used thousands of books to create the Sit With It interactive staircase installation in the Free Library of Philadelphia lobby, designed to highlight the importance of free expression. The installation consists of approximately 3,500 books, hard and soft cover, secured to a metal-and-wood bleacher. \"The initial idea was to build the staircase out of only banned books,\" Olivier told Dezeen.",
         "keywords": [
@@ -1106,6 +1129,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1121,9 +1147,6 @@
       "firstSeen": "2026-12-17T22:18:32.817Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/naga-bench-paola-lenti-dezeen-showroom_dezeen_2364_col_1-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Italian indoor and outdoor furniture design brand Paola Lenti has listed an array of its seating, tables and accessories on Dezeen Showroom. Paola Lenti frequently uses lengths of wrapped fabric as detailing in its products, of which the Naga bench is an example. Naga has a sold ash timber frame with fabric wound around it, creating a seat that is both visually distinctive and comfortable for the sitter.",
         "keywords": [
@@ -1134,6 +1157,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1742,10 +1768,6 @@
       "firstSeen": "2026-12-17T22:15:26.771Z",
       "thumbnail": "https://cdn.prod.website-files.com/68c99b3e3a4f357e8af47a40/6b242ec35b01ad31e8896938_6b22f49d052aafc1d2e5ab5b_HTLWC%2520in%25202027_Cover.webp",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative",
-        "UX"
-      ],
       "digest": {
         "brief": "Taking time for learning trips helps me pause and get inspiration from other organizations and leaders so that I can think boldly about the future and opportunities to create value. What they need is a culture of creative collaboration and shared power, where people can actually give input on the direction you want to take and explore the same questions you’re asking as a leader.",
         "keywords": [
@@ -1756,6 +1778,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative",
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -1778,34 +1804,6 @@
           "solo exhibition",
           "Serralves Museum",
           "four decades"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "263abb68d575",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "inside shigeru ban’s self-designed retrospective at his own museum in france",
-      "excerpt": "shigeru ban returns to centre pompidou-metz with a self-designed retrospective framed by a monumental colonnade of cardboard tubes.",
-      "url": "https://www.designboom.com/architecture/shigeru-ban-retrospective-france-centre-pompidou-metz-building-better-world/",
-      "publishedAt": "2026-12-16T21:35:20.000Z",
-      "firstSeen": "2026-12-17T06:13:35.894Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/shigeru-ban-building-better-world-centre-pompidou-metz-exhibition-designboom-700-500x400-22b08q85r420.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Sixteen years after the opening of the Centre Pompidou-Metz in France, Japanese architect Shigeru Ban returns to the building he designed with Jean de Gastines for a retrospective of his own work. Shigeru Ban began experimenting with cardboard tubes in the mid-1980s as an inexpensive alternative to timber for the design of an Alvar Aalto exhibition in Tokyo.",
-        "keywords": [
-          "Shigeru Ban",
-          "Centre Pompidou-Metz",
-          "retrospective",
-          "France"
         ],
         "by": "extract"
       },
