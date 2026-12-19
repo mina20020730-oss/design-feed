@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T22:15:53.295Z",
+  "updated": "2026-12-19T05:32:26.192Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,92 @@
   "public": true,
   "items": [
     {
+      "id": "92b78ba7f8d5",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "excerpt": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers.",
+      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "publishedAt": "2026-12-18T23:47:42.000Z",
+      "firstSeen": "2026-12-19T05:30:06.398Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. Apps Lab also finally allowed me to get the desktop versions of Slack and Discord running on my Googlebook. The Linux versions are included in the built-in app catalog in Apps Lab.",
+        "keywords": [
+          "Apps Lab",
+          "Linux",
+          "Googlebooks",
+          "Chrome"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "2fe628f83eba",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "excerpt": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "publishedAt": "2026-12-18T23:04:08.000Z",
+      "firstSeen": "2026-12-19T05:29:06.399Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "OpenAI’s speedy computer use tool is coming to a new platform and will briefly be available on more ChatGPT plans in a limited way. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it’s now available on the ChatGPT desktop app for Windows, OpenAI announced today.",
+        "keywords": [
+          "ChatGPT plans",
+          "speedy computer",
+          "Skydive",
+          "voice"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "d2f963af8d6b",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "excerpt": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI.",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "publishedAt": "2026-12-18T22:37:33.000Z",
+      "firstSeen": "2026-12-19T05:28:06.399Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "You can’t skip antitrust scrutiny by simply hiring the competition and paying to license their technology. The FTC and DOJ say that it is “against the law” for merging parties to not report transactions as required by the Hart-Scott-Rodino Antitrust Improvements Act (HSR Act), when the deal applies to both people and technology.",
+        "keywords": [
+          "skip antitrust",
+          "HSR Act",
+          "simply hiring",
+          "FTC"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "0597212614d7",
       "sourceId": "core77",
       "sourceName": "Core77",
@@ -502,10 +588,6 @@
       "firstSeen": "2026-12-18T22:12:38.923Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866600_lead_400_146420_.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Like the fashion industry, the furniture design industry relentlessly churns out new product. The salve is to look back at what furniture designers did before Instagram. Here's a list of old designs that we found edifying, inspiring or plain-ol' eye-catching this year.",
         "keywords": [
@@ -514,6 +596,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -529,9 +615,6 @@
       "firstSeen": "2026-12-18T22:14:43.324Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/top-10-installations-2026-designboom-700-500x400-22b08q85r202.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "As we reflect on 2026, this annual roundup brings together ten installations that transform the way we experience art, architecture, and public space. Fujiko Nakaya fills Tadao Ando’s rotunda in Paris with shifting fog, Céleste Boursier-Mougenot’s porcelain bowls create an evolving soundscape in New York, and JR transforms the Pont Neuf into an inflatable cave.",
         "keywords": [
@@ -542,6 +625,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -557,9 +643,6 @@
       "firstSeen": "2026-12-18T22:13:43.325Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/through-everything-999-one-piece-sunglass-3d-print-magnetic-temple-tips-sweet-n-savoury-studio-designboom-700-500x400-22b08q85r816.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Slovenian design studio Sweet’n Savoury Studio presents THROUGH EVERYTHING (999), a one-piece pair of performance sunglasses 3D printed in PA6-GF glass-fiber reinforced nylon without hinges or screws. Designed with magnets embedded in the temple tips, the frame snaps shut into a closed loop that clips onto a climbing rope, race vest, or bag when not in use, and pulls apart to be worn again.",
         "keywords": [
@@ -570,6 +653,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -585,9 +671,6 @@
       "firstSeen": "2026-12-18T22:13:37.761Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Vampire Survivors developer Poncle’s next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. Vampire Party seems to be inspired by Nintendo 64 multiplayer classics such as Super Smash Bros. With the right group of people battling it out on the same screen, I think Vampire Party could be a blast.",
         "keywords": [
@@ -598,6 +681,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -613,10 +699,6 @@
       "firstSeen": "2026-12-18T22:14:39.501Z",
       "thumbnail": "https://media.nngroup.com/media/articles/opengraph_images/articlesopengraph_imagesTop_10_Articles_2026.png",
       "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "UX"
-      ],
       "digest": {
         "brief": "Summary: These 10 user-experience articles published in 2026 were the most popular at launch. UX faced instability from layoffs, hiring freezes, and AI hype; now, the field is stabilizing, but differentiation and business impact are vital. As more interface work is AI-generated, the output of research and design shifts from documents written for humans to curated context that guides AI.",
         "keywords": [
@@ -624,6 +706,38 @@
           "AI-generated",
           "research",
           "design"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Product",
+        "UX"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "6b880b97414b",
+      "sourceId": "claude",
+      "sourceName": "Claude",
+      "feedUrl": "https://claude.com/resources/articles/rss.xml",
+      "mode": "practice",
+      "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+      "excerpt": "Salesforce's Chief Trust and Infrastructure Officer on the questions security leaders should ask before running frontier AI. We spoke with Amiel about what Salesforce needed from safeguards for frontier models, how automated review in Claude’s Enterprise Frontier Safeguards (opens in new tab) will handle customer data, and the questions he'd ask any AI provider.",
+      "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+      "publishedAt": "2026-12-18T17:17:04.000Z",
+      "firstSeen": "2026-12-19T05:32:22.144Z",
+      "thumbnail": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture/opengraph-image/og",
+      "extractionStatus": "full",
+      "tags": [
+        "AI"
+      ],
+      "digest": {
+        "brief": "Meir Amiel, the company’s President and Chief Trust and Infrastructure Officer, is responsible for the trust and infrastructure foundations those customers rely on every day: availability, security, governance, and compliance. Salesforce and Anthropic’s security teams have worked closely together on new security and privacy capabilities intended to make frontier AI more practical for enterprise use.",
+        "keywords": [
+          "privacy capabilities",
+          "Salesforce",
+          "Amiel",
+          "security"
         ],
         "by": "extract"
       },
@@ -642,9 +756,6 @@
       "firstSeen": "2026-12-18T22:12:37.763Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/Amazon-Fire-TV-Stick-4K-Plus-Deal-Image.png?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27. 49 (about $46 off) for new customers, putting it roughly on par with its replacement, the Fire TV Stick 4K, which is also on sale at Amazon for $24.",
         "keywords": [
@@ -655,6 +766,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -670,9 +784,6 @@
       "firstSeen": "2026-12-18T22:11:37.763Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/ss_7683959b09f7863c5eb23bfdbcf039269765b5d6.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. While we don’t know anything about the story or gameplay of the new game, the developer notes that it plans to “expand on everything players loved about Bond’s first adventure.” While First Light rejuvenated the video game aspect of James Bond, a new era of the films is also underway.",
         "keywords": [
@@ -680,6 +791,38 @@
           "Light",
           "sequel",
           "game"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Tech Industry"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "fd1261980777",
+      "sourceId": "claude",
+      "sourceName": "Claude",
+      "feedUrl": "https://claude.com/resources/articles/rss.xml",
+      "mode": "practice",
+      "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
+      "excerpt": "Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.",
+      "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+      "publishedAt": "2026-12-18T15:00:08.000Z",
+      "firstSeen": "2026-12-19T05:31:22.144Z",
+      "thumbnail": "https://claude.com/resources/articles/morgan-stanley-works-with-claude/opengraph-image/og",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "When Morgan Stanley (opens in new tab) closes its books each month, finance staff known as controllers trace information across multiple systems to find out why some records don’t match. Morgan Stanley Fund Services (MSFS), which provides key back-office operations for hedge funds, is also working with Claude.",
+        "keywords": [
+          "Morgan Stanley",
+          "Fund Services",
+          "across multiple",
+          "Claude"
         ],
         "by": "extract"
       },
@@ -698,10 +841,6 @@
       "firstSeen": "2026-12-18T22:10:37.763Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268891_Snap_Specs_JSoares_0021.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "Speculative"
-      ],
       "digest": {
         "brief": "In all my time using Snap’s new augmented-reality Specs glasses, I thought I saw the future exactly once. Maybe someday Snap will be able to make Specs that offer actual utility or sustained fun, and maybe this model is a necessary step along the way. The bulk of my time with Specs has been spent with one of the several dozen Lenses (which, again, is what Snap calls apps) in the library.",
         "keywords": [
@@ -712,6 +851,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry",
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -727,9 +870,6 @@
       "firstSeen": "2026-12-18T22:09:37.763Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "This morning the company announced that it’s holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream “will feature footage from the film, giving a first look at the world of The Legend of Zelda brought to life in a live-action film.”",
         "keywords": [
@@ -740,6 +880,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -755,9 +898,6 @@
       "firstSeen": "2026-12-18T22:08:37.764Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/pixel11a.jpg?quality=90&strip=all&crop=0%2C10.715127532981%2C100%2C78.569744934037&w=1200",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "An Australian electronics retailer appears to have leaked details about Google’s next midrange Pixel phone. The most notable upgrade is that the 11A will use the Tensor G6 chipset first introduced with the Google Pixel 11 series earlier this year, and will skip the Tensor G5 that debuted over a year ago.",
         "keywords": [
@@ -768,6 +908,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -783,9 +926,6 @@
       "firstSeen": "2026-12-18T22:07:37.764Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_505522.png?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat. Sea of Sorrow begins after you stumble upon a new area (which is accessible starting midway through Act 2) and are captured by a band of pirate bugs.",
         "keywords": [
@@ -796,6 +936,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -811,11 +954,6 @@
       "firstSeen": "2026-12-18T22:14:14.981Z",
       "thumbnail": "https://cdn.sanity.io/images/599r6htc/regionalized/1e583a6f04e97538a00ae46f6ce3972aff39ef09-1200x630.png?w=1200&q=70&fit=max&auto=format",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Product",
-        "UX"
-      ],
       "digest": {
         "brief": "Jeetu Patel wants to make Cisco one of the most design-forward companies in the world. When Jeetu started doing design reviews at Cisco, he wanted to do them with the practitioners on the team; designers, engineers, and product managers, not their VPs and SVPs. Cisco used to be a very engineering-centric organization, Jeetu shares, and designers often got buried in the product development process.",
         "keywords": [
@@ -826,6 +964,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Product",
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -841,9 +984,6 @@
       "firstSeen": "2026-12-18T22:14:40.665Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/05/very-simple-kitchen-smart-shelf-showroom_dezeen_2364_col_0-411x411.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "The selection includes seating, lighting and kitchens, ranging from a pizza oven and a two-tone basin to a zip-up sofa bed and a freestanding wooden larder. Finnish company Khoy's pioneering sofa bed caught the attention of our readers this year, thanks to its simplistic zip-up functionality that deviates from the overly complex mechanisms within conventional sofa beds.",
         "keywords": [
@@ -854,6 +994,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -869,41 +1012,12 @@
       "firstSeen": "2026-12-18T22:15:28.923Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2024/10/stack-169.jpg?w=840",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "If you think about it, pretty much every film or television character who has attempted to defy aging and death has either been painted as a villain or faced horrific consequences. Find out how they plan to give longevity science a Hollywood makeover—and why not everyone is convinced. 4 House Democrats have unveiled plans to tax and regulate AIThey want model reviews, data centre rules, and new taxes.",
         "keywords": [
           "rules",
           "Hollywood",
           "longevity"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "2d01740fb775",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "excerpt": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "publishedAt": "2026-12-18T13:00:03.000Z",
-      "firstSeen": "2026-12-18T13:04:49.347Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Anthropic says its Claude AI agents have generated “tens of thousands” of potential discoveries in biology. In a blog post published Thursday, the AI company said its in-house scientists used teams of “thousands of Claude agents” to analyze publicly available genomics data and suggest new hypotheses.",
-        "keywords": [
-          "Anthropic",
-          "scientists",
-          "biology",
-          "Claude"
         ],
         "by": "extract"
       },
@@ -940,64 +1054,6 @@
         "Tech Industry",
         "HMI / Mobility",
         "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "110e45f446f7",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "In 2026, we asked what TVs were really doing with our data",
-      "excerpt": "The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017.",
-      "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
-      "publishedAt": "2026-12-18T12:00:00.000Z",
-      "firstSeen": "2026-12-18T13:03:49.348Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TV-PRIVACY.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "ACR is one of the main ways TVs gather your data, including the IP address, account information, what you’re watching, how long you’re watching it, and the source you’re using. With the Roku TVs, ACR was still being used on the Roku Channel app, and with Vizio, opting out didn’t seem to affect data transmission at all.",
-        "keywords": [
-          "TVs",
-          "data",
-          "ACR",
-          "opting"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "6691b520a264",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
-      "excerpt": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driving capabilities.",
-      "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
-      "publishedAt": "2026-12-18T12:00:00.000Z",
-      "firstSeen": "2026-12-18T13:02:49.348Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309066915.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Rivian is a relative novice in the space while Tesla, for all its setbacks, is widely seen as one of the global leaders in building cars that can drive themselves. Tesla has a massive, seemingly insurmountable lead, having been developing its self-driving technology since at least 2013, when Rivian was still in its infancy.",
-        "keywords": [
-          "Rivian",
-          "Tesla",
-          "self-driving",
-          "driving"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "HMI / Mobility",
-        "AI",
-        "Speculative"
       ],
       "contentHtml": null
     },
@@ -1231,7 +1287,7 @@
       "sourceName": "MIT Technology Review",
       "feedUrl": "https://www.technologyreview.com/feed/",
       "mode": "research",
-      "title": "Why people aren’t always onboard with longevity research",
+      "title": "Why people aren’t always on board with longevity research",
       "excerpt": "The field’s got an image problem. Weird science isn’t helping. Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it.",
       "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
       "publishedAt": "2026-12-18T10:00:00.000Z",
@@ -1385,7 +1441,7 @@
       "url": "https://github.com/os6/nospeaker",
       "publishedAt": "2026-12-18T08:31:18.000Z",
       "firstSeen": "2026-12-18T13:01:57.171Z",
-      "thumbnail": "https://opengraph.githubassets.com/e863f148481128a3137d91ff028757a3d751265fd03561ea0ec2bc1464efb495/os6/nospeaker",
+      "thumbnail": "https://opengraph.githubassets.com/e4c79cc10379e9408f98975b319a9239e2b5ca780dd0c7778e3774ada624b9c6/os6/nospeaker",
       "extractionStatus": "full",
       "digest": {
         "brief": "NO SPEAKER drives that motor up to 4,000 times a second, fast enough to make sound you can hear, and turns it into a voice. Built with only the Command Line Tools, the Intel part needs macOS 13 or later. A Force Touch trackpad (built into MacBooks from 2015 on, or a Magic Trackpad 2 or newer), and macOS 12 or later.",
@@ -2836,9 +2892,6 @@
       "firstSeen": "2026-12-18T22:13:41.749Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/gta-VI-vice-city-rockstar_dezeen_2364_col_sq-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "By recreating Miami in such incredible detail, GTA VI reminds us about the joy and richness of exploring cities in real life, writes Cajsa Carlson. The game features a number of startlingly lifelike areas, and the care that has gone into crafting its virtual world makes GTA VI interesting not just for gamers, but for anyone with an interest in urban design.",
         "keywords": [
@@ -2849,32 +2902,8 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "7d7321a0b563",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Why catharsis isn’t the answer to anger",
-      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
-      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "firstSeen": "2026-12-16T21:17:39.250Z",
-      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
-        "keywords": [
-          "anger",
-          "husband",
-          "punching"
-        ],
-        "by": "extract"
-      },
       "tags": [
-        "Health"
+        "Tech Industry"
       ],
       "contentHtml": null
     },
@@ -2898,6 +2927,33 @@
           "Tim Mathis",
           "little",
           "special"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "7d7321a0b563",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Why catharsis isn’t the answer to anger",
+      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
+      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "firstSeen": "2026-12-16T21:17:39.250Z",
+      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
+        "keywords": [
+          "anger",
+          "husband",
+          "punching"
         ],
         "by": "extract"
       },
@@ -3310,63 +3366,6 @@
       },
       "tags": [
         "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "0d85f8c3f3c7",
-      "sourceId": "claude",
-      "sourceName": "Claude",
-      "feedUrl": "https://claude.com/resources/articles/rss.xml",
-      "mode": "practice",
-      "title": "Introducing the reseller program for the Claude Partner Network",
-      "excerpt": "Anthropic's dedicated reseller program helps businesses work with authorized partners in their local languages and currencies. Businesses have long relied on trusted local partners to help them adopt new technologies.",
-      "url": "https://claude.com/resources/articles/introducing-reseller-program",
-      "publishedAt": "2026-12-14T21:02:41.000Z",
-      "firstSeen": "2026-12-15T14:15:22.395Z",
-      "thumbnail": "https://claude.com/resources/articles/introducing-reseller-program/opengraph-image/og",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Businesses have long relied on trusted local partners to help them adopt new technologies. Today, we’re announcing a reseller program for the Claude Partner Network (opens in new tab). “Our reseller partners know their industries and customers well, and this program gives them the training and support to help more organizations in Korea adopt Claude with confidence.”",
-        "keywords": [
-          "reseller program",
-          "Claude Partner",
-          "Network",
-          "customers"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "deab746a422b",
-      "sourceId": "claude",
-      "sourceName": "Claude",
-      "feedUrl": "https://claude.com/resources/articles/rss.xml",
-      "mode": "practice",
-      "title": "Make your own phone widgets with Claude",
-      "excerpt": "You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Available in beta on Pro, Max, and Ultra plans.",
-      "url": "https://claude.com/resources/articles/make-widgets",
-      "publishedAt": "2026-12-14T17:47:10.000Z",
-      "firstSeen": "2026-12-15T14:14:22.395Z",
-      "thumbnail": "https://claude.com/resources/articles/make-widgets/opengraph-image/og",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "When you’re happy with your widget, add it to your Home Screen alongside the apps you already use. Make me a Home Screen widget with my next meeting, what I need to know for it, and a button to join. Make me a Home Screen widget that counts down to our January 14 launch and lists what’s left: QA, the pricing page, and the press kit.",
-        "keywords": [
-          "Screen widget",
-          "Home",
-          "meeting",
-          "left"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI"
       ],
       "contentHtml": null
     },
