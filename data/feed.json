@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T12:37:23.821Z",
+  "updated": "2026-12-19T21:33:28.287Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,179 @@
   "public": true,
   "items": [
     {
+      "id": "996c5552ab10",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "excerpt": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case.",
+      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "publishedAt": "2026-12-19T18:00:00.000Z",
+      "firstSeen": "2026-12-19T21:31:17.442Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest AirPods Pro, Octobuddy’s suction mount, and Amazon’s new Alexa Photo Frame. To help you narrow down your options, we’ve rounded up the best deals on Verge-approved gifts, many of which you can still grab ahead of Christmas.",
+        "keywords": [
+          "Christmas",
+          "gifts",
+          "grab",
+          "ahead"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "55036d1e032c",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The Verge’s 2026 holiday gift guide for kids",
+      "excerpt": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying […].",
+      "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+      "publishedAt": "2026-12-19T15:00:00.000Z",
+      "firstSeen": "2026-12-19T21:30:17.443Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying to hit a moving target. The nifty audio gadget features a clock, an alarm, white noise, and a night light; however, its real selling point is that you can use it to play music and tell stories via a robust collection of cards.",
+        "keywords": [
+          "night light",
+          "little ones",
+          "gift",
+          "play"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "62ac0a4ffafc",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The year AI got better, and the backlash got worse",
+      "excerpt": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "publishedAt": "2026-12-19T15:00:00.000Z",
+      "firstSeen": "2026-12-19T21:29:17.444Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable.",
+        "keywords": [
+          "Hayden Field",
+          "Jensen Huang",
+          "Democratic Congress",
+          "enterprise company"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "e6d959b1ae83",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Of course AI can’t make GTA VI",
+      "excerpt": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […].",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "publishedAt": "2026-12-19T14:00:00.000Z",
+      "firstSeen": "2026-12-19T21:28:17.444Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Product",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The role of AI in game development and other creative pursuits has been an ongoing conversation for some time, but it was thrust back into the discourse recently following comments by Daniel Vogel, COO at Fortnite developer Epic Games. “On the current exponential curve, the mechanical aspects of building the game (world scale, content, interactions, systems) will be straightforward and fast in that timeframe.”",
+        "keywords": [
+          "Epic",
+          "game",
+          "Fortnite",
+          "development"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "38918de659b2",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "excerpt": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests.",
+      "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+      "publishedAt": "2026-12-19T14:00:00.000Z",
+      "firstSeen": "2026-12-19T21:27:17.444Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rtings-firmware-featured.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry",
+        "Product"
+      ],
+      "digest": {
+        "brief": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings’ name alongside references to its measurement tests. Rtings tests judder on TVs with both real-world content and a custom-built test pattern.",
+        "keywords": [
+          "test pattern",
+          "real-world content",
+          "judder",
+          "Rtings"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "628588c4c4ef",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Our favorite Installer things of 2026",
+      "excerpt": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.)",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "publishedAt": "2026-12-19T13:00:00.000Z",
+      "firstSeen": "2026-12-19T21:26:17.444Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The reviews I’ve seen are kind of all over the place, but these movies are so cool and stylish I’ll watch it either way. A fun surprise in my inbox was that there were almost no repeats — a few people mentioned their new Macs as a win for the year, and obviously everyone’s super into Dungeon Crawler Carl all the time, but beyond that there weren’t many specific products that came up over and over.",
+        "keywords": [
+          "seen",
+          "either",
+          "almost",
+          "watch"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "91857a84d3a8",
       "sourceId": "designboom",
       "sourceName": "designboom",
@@ -484,9 +657,6 @@
       "firstSeen": "2026-12-19T12:36:20.477Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/can-catford-london-house-tropicalia-designboom-700-500x400-22b08q85r336.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Architecture studio CAN has remodeled a detached 210-sqm family home in Catford, London, into House Tropicália. Designed for Fabiane and Robin Lee-Perrella and their two sons, the project draws on Lina Bo Bardi’s SESC Pompéia, Roberto Burle Marx’s landscapes, Moroccan riads, David Hockney paintings, and the late-1960s Tropicália movement.",
         "keywords": [
@@ -495,6 +665,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -669,10 +842,6 @@
       "firstSeen": "2026-12-19T12:36:54.614Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/02/TadpoleGalaxy_TheMarginalian.jpg?resize=680%2C743&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative",
-        "Health"
-      ],
       "digest": {
         "brief": "Fearing his patient might suffer the same fate unless something jolted his brain out of the spasmodic loop, Oliver suggested something radical yet emblematic of what would become his lifelong gift for harmonizing the physiology of the body and the poetry of the mind: bringing in a hypnotist. The patient woke up, free from hiccups, and they never recurred.",
         "keywords": [
@@ -683,6 +852,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative",
+        "Health"
+      ],
       "contentHtml": null
     },
     {
@@ -754,10 +927,6 @@
       "firstSeen": "2026-12-19T12:37:21.001Z",
       "thumbnail": "https://assets.claude.com/f397b57f008b4cf35a7d4a64a44668f87e7b6b01.png?rect=3%2C0%2C1194%2C627&w=1200&h=630&fit=crop",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "In the first post (opens in new tab) in our series Giving defenders the advantage, we covered six steps defenders can take right away to find and close security gaps. Give agents read access to the context analysts carry in their heads: source code, asset inventory, service ownership, network topology, change records, and past incident reports.",
         "keywords": [
@@ -768,6 +937,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -812,14 +985,14 @@
       "firstSeen": "2026-12-19T12:35:54.614Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/05/inpraiseofidleness_essays_russell.jpg?fit=320%2C434&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "The attempt to escape from pain drives men to triviality, to self-deception, to the invention of vast collective myths. Perhaps we can let philosopher Martha Nussbaum edit him instead with her rigorously reasoned insistence that “emotions are not just the fuel that powers the psychological mechanism of a reasoning creature, they are parts, highly complex and messy parts, of this creature’s reasoning itself.”",
         "keywords": [],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -851,62 +1024,6 @@
       "contentHtml": null
     },
     {
-      "id": "230d34613649",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
-      "excerpt": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.",
-      "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
-      "publishedAt": "2026-12-18T15:21:38.000Z",
-      "firstSeen": "2026-12-18T22:12:37.763Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/Amazon-Fire-TV-Stick-4K-Plus-Deal-Image.png?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27. 49 (about $46 off) for new customers, putting it roughly on par with its replacement, the Fire TV Stick 4K, which is also on sale at Amazon for $24.",
-        "keywords": [
-          "streaming sticks",
-          "Amazon",
-          "Plus",
-          "Woot"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "64d72d993200",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "007 First Light is getting a sequel",
-      "excerpt": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway.",
-      "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-      "publishedAt": "2026-12-18T15:18:04.000Z",
-      "firstSeen": "2026-12-18T22:11:37.763Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/ss_7683959b09f7863c5eb23bfdbcf039269765b5d6.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. While we don’t know anything about the story or gameplay of the new game, the developer notes that it plans to “expand on everything players loved about Bond’s first adventure.” While First Light rejuvenated the video game aspect of James Bond, a new era of the films is also underway.",
-        "keywords": [
-          "James Bond",
-          "Light",
-          "sequel",
-          "game"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "fd1261980777",
       "sourceId": "claude",
       "sourceName": "Claude",
@@ -931,119 +1048,6 @@
       },
       "tags": [
         "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "bd27f92cf11e",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The Snap Specs are a disaster",
-      "excerpt": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere.",
-      "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-      "publishedAt": "2026-12-18T14:39:32.000Z",
-      "firstSeen": "2026-12-18T22:10:37.763Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268891_Snap_Specs_JSoares_0021.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In all my time using Snap’s new augmented-reality Specs glasses, I thought I saw the future exactly once. Maybe someday Snap will be able to make Specs that offer actual utility or sustained fun, and maybe this model is a necessary step along the way. The bulk of my time with Specs has been spent with one of the several dozen Lenses (which, again, is what Snap calls apps) in the library.",
-        "keywords": [
-          "Specs",
-          "Snap",
-          "glasses",
-          "Lenses"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry",
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "1ad46f1099ea",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The first live-action Zelda movie footage is coming next week",
-      "excerpt": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie.",
-      "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
-      "publishedAt": "2026-12-18T14:21:39.000Z",
-      "firstSeen": "2026-12-18T22:09:37.763Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "This morning the company announced that it’s holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream “will feature footage from the film, giving a first look at the world of The Legend of Zelda brought to life in a live-action film.”",
-        "keywords": [
-          "Nintendo Direct",
-          "Zelda",
-          "live-action",
-          "movie"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "f32d97a58e60",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-      "excerpt": "More details about the Pixel 11A have leaked. Posts from this topic will be added to your daily email digest and your homepage feed. Posts from this topic will be added to your daily email digest and your homepage feed.",
-      "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-      "publishedAt": "2026-12-18T14:18:28.000Z",
-      "firstSeen": "2026-12-18T22:08:37.764Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/pixel11a.jpg?quality=90&strip=all&crop=0%2C10.715127532981%2C100%2C78.569744934037&w=1200",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "An Australian electronics retailer appears to have leaked details about Google’s next midrange Pixel phone. The most notable upgrade is that the 11A will use the Tensor G6 chipset first introduced with the Google Pixel 11 series earlier this year, and will skip the Tensor G5 that debuted over a year ago.",
-        "keywords": [
-          "Pixel",
-          "Google",
-          "Tensor",
-          "leaked"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "33d54d62b180",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Silksong’s first expansion feels like a grand pirate adventure",
-      "excerpt": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat.",
-      "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
-      "publishedAt": "2026-12-18T14:00:00.000Z",
-      "firstSeen": "2026-12-18T22:07:37.764Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_505522.png?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat. Sea of Sorrow begins after you stumble upon a new area (which is accessible starting midway through Act 2) and are captured by a band of pirate bugs.",
-        "keywords": [
-          "pirate bugs",
-          "Team Cherry",
-          "Silksong",
-          "Hollow Knight"
-        ],
-        "by": "extract"
-      },
-      "tags": [
         "Tech Industry"
       ],
       "contentHtml": null
@@ -1548,7 +1552,7 @@
       "url": "https://github.com/os6/nospeaker",
       "publishedAt": "2026-12-18T08:31:18.000Z",
       "firstSeen": "2026-12-18T13:01:57.171Z",
-      "thumbnail": "https://opengraph.githubassets.com/8996d8593c2e4cc840f6f27efb0ea6830eefca9086d0777bb74bd7f04b6dfc56/os6/nospeaker",
+      "thumbnail": "https://opengraph.githubassets.com/88f172a6a687414413a3c6fb2fdd8f488bd17b251ac71c9341014f2414dab825/os6/nospeaker",
       "extractionStatus": "full",
       "digest": {
         "brief": "NO SPEAKER drives that motor up to 4,000 times a second, fast enough to make sound you can hear, and turns it into a voice. Built with only the Command Line Tools, the Intel part needs macOS 13 or later. A Force Touch trackpad (built into MacBooks from 2015 on, or a Magic Trackpad 2 or newer), and macOS 12 or later.",
