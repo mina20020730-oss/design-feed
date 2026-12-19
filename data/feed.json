@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:32:26.192Z",
+  "updated": "2026-12-19T12:37:23.821Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,32 @@
   "public": true,
   "items": [
     {
+      "id": "91857a84d3a8",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "CAN reimagines london terraced home through brazilian modernism and industrial metalwork",
+      "excerpt": "pairing raw concrete, brick, and microcement with saturated kitchen cabinetry and handmade glazed tiles, house tropicália bridges two levels of a south london house via a rear extension and curved patio.",
+      "url": "https://www.designboom.com/architecture/can-london-terraced-home-brazilian-modernism-industrial-metalwork-house-tropicalia/",
+      "publishedAt": "2026-12-19T08:45:15.000Z",
+      "firstSeen": "2026-12-19T12:36:20.477Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/can-catford-london-house-tropicalia-designboom-700-500x400-22b08q85r336.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Architecture studio CAN has remodeled a detached 210-sqm family home in Catford, London, into House Tropicália. Designed for Fabiane and Robin Lee-Perrella and their two sons, the project draws on Lina Bo Bardi’s SESC Pompéia, Roberto Burle Marx’s landscapes, Moroccan riads, David Hockney paintings, and the late-1960s Tropicália movement.",
+        "keywords": [
+          "home",
+          "London"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "92b78ba7f8d5",
       "sourceId": "verge",
       "sourceName": "The Verge",
@@ -484,9 +510,6 @@
       "firstSeen": "2026-12-19T05:30:06.398Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. Apps Lab also finally allowed me to get the desktop versions of Slack and Discord running on my Googlebook. The Linux versions are included in the built-in app catalog in Apps Lab.",
         "keywords": [
@@ -497,6 +520,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -512,10 +538,6 @@
       "firstSeen": "2026-12-19T05:29:06.399Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "OpenAI’s speedy computer use tool is coming to a new platform and will briefly be available on more ChatGPT plans in a limited way. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it’s now available on the ChatGPT desktop app for Windows, OpenAI announced today.",
         "keywords": [
@@ -526,6 +548,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -541,10 +567,6 @@
       "firstSeen": "2026-12-19T05:28:06.399Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "You can’t skip antitrust scrutiny by simply hiring the competition and paying to license their technology. The FTC and DOJ say that it is “against the law” for merging parties to not report transactions as required by the Hart-Scott-Rodino Antitrust Improvements Act (HSR Act), when the deal applies to both people and technology.",
         "keywords": [
@@ -555,6 +577,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -631,6 +657,35 @@
       "contentHtml": null
     },
     {
+      "id": "0a79fe43ff8a",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "How to Get Over Someone: Help for Heartbreak from the Evolutionary History of Hiccups",
+      "excerpt": "Long before he became the world’s most beloved neurologist, Oliver Sacks was a twenty-seven-year-old medical resident on his first hospital post when an operation left one of his patients with an unstoppable hiccup.",
+      "url": "https://www.themarginalian.org/2026/12/18/heartbreak-hiccups/",
+      "publishedAt": "2026-12-18T21:01:12.000Z",
+      "firstSeen": "2026-12-19T12:36:54.614Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/02/TadpoleGalaxy_TheMarginalian.jpg?resize=680%2C743&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative",
+        "Health"
+      ],
+      "digest": {
+        "brief": "Fearing his patient might suffer the same fate unless something jolted his brain out of the spasmodic loop, Oliver suggested something radical yet emblematic of what would become his lifelong gift for harmonizing the physiology of the body and the poetry of the mind: bringing in a hypnotist. The patient woke up, free from hiccups, and they never recurred.",
+        "keywords": [
+          "hiccups",
+          "patient",
+          "brain",
+          "Oliver"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "525580939660",
       "sourceId": "designboom",
       "sourceName": "designboom",
@@ -687,6 +742,35 @@
       "contentHtml": null
     },
     {
+      "id": "f9d3c054037b",
+      "sourceId": "claude",
+      "sourceName": "Claude",
+      "feedUrl": "https://claude.com/resources/articles/rss.xml",
+      "mode": "practice",
+      "title": "Seven security projects for defenders to start now",
+      "excerpt": "Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.",
+      "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+      "publishedAt": "2026-12-18T18:08:46.000Z",
+      "firstSeen": "2026-12-19T12:37:21.001Z",
+      "thumbnail": "https://assets.claude.com/f397b57f008b4cf35a7d4a64a44668f87e7b6b01.png?rect=3%2C0%2C1194%2C627&w=1200&h=630&fit=crop",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "In the first post (opens in new tab) in our series Giving defenders the advantage, we covered six steps defenders can take right away to find and close security gaps. Give agents read access to the context analysts carry in their heads: source code, asset inventory, service ownership, network topology, change records, and past incident reports.",
+        "keywords": [
+          "asset inventory",
+          "security",
+          "defenders",
+          "tab"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "8ed356f3e7b1",
       "sourceId": "nngroup",
       "sourceName": "NN/g",
@@ -716,6 +800,29 @@
       "contentHtml": null
     },
     {
+      "id": "918cb57cfd19",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "Bertrand Russell on the Two Ingredients of Sanity in a Crazy World",
+      "excerpt": "“It is said that his time was easier than ours,” James Baldwin wrote in his magnificent essay on Shakespeare, “but I doubt it — no time can be easy if one is living through it.” The world has always been ending.",
+      "url": "https://www.themarginalian.org/2026/12/18/bertrand-russell-sanity/",
+      "publishedAt": "2026-12-18T17:27:28.000Z",
+      "firstSeen": "2026-12-19T12:35:54.614Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/05/inpraiseofidleness_essays_russell.jpg?fit=320%2C434&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "The attempt to escape from pain drives men to triviality, to self-deception, to the invention of vast collective myths. Perhaps we can let philosopher Martha Nussbaum edit him instead with her rigorously reasoned insistence that “emotions are not just the fuel that powers the psychological mechanism of a reasoning creature, they are parts, highly complex and messy parts, of this creature’s reasoning itself.”",
+        "keywords": [],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "6b880b97414b",
       "sourceId": "claude",
       "sourceName": "Claude",
@@ -728,9 +835,6 @@
       "firstSeen": "2026-12-19T05:32:22.144Z",
       "thumbnail": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture/opengraph-image/og",
       "extractionStatus": "full",
-      "tags": [
-        "AI"
-      ],
       "digest": {
         "brief": "Meir Amiel, the company’s President and Chief Trust and Infrastructure Officer, is responsible for the trust and infrastructure foundations those customers rely on every day: availability, security, governance, and compliance. Salesforce and Anthropic’s security teams have worked closely together on new security and privacy capabilities intended to make frontier AI more practical for enterprise use.",
         "keywords": [
@@ -741,6 +845,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI"
+      ],
       "contentHtml": null
     },
     {
@@ -812,10 +919,6 @@
       "firstSeen": "2026-12-19T05:31:22.144Z",
       "thumbnail": "https://claude.com/resources/articles/morgan-stanley-works-with-claude/opengraph-image/og",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "When Morgan Stanley (opens in new tab) closes its books each month, finance staff known as controllers trace information across multiple systems to find out why some records don’t match. Morgan Stanley Fund Services (MSFS), which provides key back-office operations for hedge funds, is also working with Claude.",
         "keywords": [
@@ -826,6 +929,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -1441,7 +1548,7 @@
       "url": "https://github.com/os6/nospeaker",
       "publishedAt": "2026-12-18T08:31:18.000Z",
       "firstSeen": "2026-12-18T13:01:57.171Z",
-      "thumbnail": "https://opengraph.githubassets.com/e4c79cc10379e9408f98975b319a9239e2b5ca780dd0c7778e3774ada624b9c6/os6/nospeaker",
+      "thumbnail": "https://opengraph.githubassets.com/8996d8593c2e4cc840f6f27efb0ea6830eefca9086d0777bb74bd7f04b6dfc56/os6/nospeaker",
       "extractionStatus": "full",
       "digest": {
         "brief": "NO SPEAKER drives that motor up to 4,000 times a second, fast enough to make sound you can hear, and turns it into a voice. Built with only the Command Line Tools, the Intel part needs macOS 13 or later. A Force Touch trackpad (built into MacBooks from 2015 on, or a Magic Trackpad 2 or newer), and macOS 12 or later.",
@@ -1541,34 +1648,6 @@
       "tags": [
         "Product",
         "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "9a9640958fcf",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "poh sin studio’s radial steel-and-acrylic dome bathes visitors in prismatic light in malaysia",
-      "excerpt": "first light pairs a skeletal white steel frame with iridescent acrylic panels that split light into shifting color inside a central dome.",
-      "url": "https://www.designboom.com/art/poh-sin-studio-radial-steel-acrylic-dome-prismatic-light-malaysia-first-light-pamela-tan/",
-      "publishedAt": "2026-12-18T02:45:45.000Z",
-      "firstSeen": "2026-12-18T05:40:38.796Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/malaysia-first-light-pavilion-pamela-tan-poh-sin-studio-designboom-700-1-500x400-22b08q85r667.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Installed at IOI City Mall in Putrajaya, Malaysia, First Light is a prismatic pavilion by artist Pamela Tan of Poh Sin Studio. Commissioned for the Christmas season, the installation draws on light as a symbol shared across Malaysia’s multicultural communities, referencing the lanterns, lamps, candles, and festive lighting used to mark new beginnings and collective wishes.",
-        "keywords": [
-          "Poh Sin",
-          "Pamela Tan",
-          "Light",
-          "Malaysia"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -3092,35 +3171,6 @@
       "contentHtml": null
     },
     {
-      "id": "84ec13387d6f",
-      "sourceId": "claude",
-      "sourceName": "Claude",
-      "feedUrl": "https://claude.com/resources/articles/rss.xml",
-      "mode": "practice",
-      "title": "Bringing Salesforce into Claude",
-      "excerpt": "Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with Anthropic's new Salesforce in Claude plugin.",
-      "url": "https://claude.com/resources/articles/salesforce-in-claude",
-      "publishedAt": "2026-12-15T16:59:18.000Z",
-      "firstSeen": "2026-12-16T08:44:44.147Z",
-      "thumbnail": "https://claude.com/resources/articles/salesforce-in-claude/opengraph-image/og",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Today we are making Salesforce in Claude generally available, a plugin built with Salesforce that brings a seller’s accounts, opportunities, and pipeline into Claude under their existing Salesforce permissions. From the brief, sellers can tell Claude to push a close date, change a stage or add a follow-up task, and Claude will make the update in Salesforce.",
-        "keywords": [
-          "tell Claude",
-          "close date",
-          "Salesforce",
-          "generally available"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "89b39154b3a1",
       "sourceId": "marginalian",
       "sourceName": "The Marginalian",
@@ -3558,60 +3608,6 @@
       "tags": [
         "Product",
         "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "f697bc98a2b7",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "The Science of Immortality and the Fundamental Law of Finding Meaning in Our Mortal Lives",
-      "excerpt": "We are proteins lit up with purpose that live suspended between the improbable and the inconsequential — here we are, the wildest bet that won against the cosmic odds of otherwise, perishable miracles of chemistry and chance only here for a little while: We live and die and the universe goes on.",
-      "url": "https://www.themarginalian.org/2026/12/11/alan-lightman-preparing-for-nothingness-immortality/",
-      "publishedAt": "2026-12-12T03:14:28.000Z",
-      "firstSeen": "2026-12-13T04:43:25.595Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/nothingness_lightman.jpg?fit=320%2C467&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Moment by moment, if we’re paying attention, we create meaning, we experience meaning. If I could label each of my atoms at this moment, imprint each with my name and date of birth, someone could follow them for the next thousand years as they floated in air, mixed with the soil, became parts of particular plants and trees, dissolved in the ocean and then floated again to the air.",
-        "keywords": [
-          "meaning",
-          "atoms",
-          "Moment",
-          "particular"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "071061175f62",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "Darwin on the Power of Delight",
-      "excerpt": "\"No one can stand in these solitudes unmoved, and not feel that there is more in man than the mere breath of his body.\" In 2026 — the 20th year of The Marginalian — I spent thousands of hours and thousands of dollars keeping it going.",
-      "url": "https://www.themarginalian.org/2026/12/11/darwin-chaos-of-delight/",
-      "publishedAt": "2026-12-12T02:57:13.000Z",
-      "firstSeen": "2026-12-13T04:42:25.595Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2022/08/darwin_anaturalistsvoyage.jpg?fit=320%2C537&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Rachel Carson knew this when she beheld the meaning of life in the rising tide and Emily Dickinson knew this when she saw the web of life in a single flower. Among the scenes which are deeply impressed on my mind, none exceed in sublimity the primeval forests undefaced by the hand of man; whether those of Brazil, where the powers of Life are predominant, or those of Tierra del Fuego, where Death and Decay prevail.",
-        "keywords": [
-          "man",
-          "life"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
       ],
       "contentHtml": null
     },
