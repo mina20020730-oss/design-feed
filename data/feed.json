@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T12:43:17.359Z",
+  "updated": "2026-12-20T21:49:59.759Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,119 @@
   "public": true,
   "items": [
     {
+      "id": "89d2a35976f4",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The Verge’s 2026 holiday gift guide",
+      "excerpt": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though.",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "publishedAt": "2026-12-20T18:00:00.000Z",
+      "firstSeen": "2026-12-20T21:47:40.469Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Existentialism aside, the Cricut StickerPix offers a new way to play with photos, providing you with everything you need to turn any picture into a pro-quality print or sticker. Insta360’s Luna Pro steadycam offers plenty of features to get the job done right, including 4K vertical video, swift file transfers, four hours of battery life, and a detachable touchscreen that doubles as a remote.",
+        "keywords": [
+          "battery life",
+          "offers",
+          "pro",
+          "play"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "855dad5ac305",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "marie chemorin on gelatin, food rituals and the beauty of the ephemeral",
+      "excerpt": "working between paris and normandy, the french artist uses gelatin, flowers, found objects and edible materials to create installations and culinary performances inspired by archaeology, history and the rituals of eating.",
+      "url": "https://www.designboom.com/art/marie-chemorin-gelatin-food-rituals-beauty-ephemeral-interview/",
+      "publishedAt": "2026-12-20T15:15:12.000Z",
+      "firstSeen": "2026-12-20T21:48:53.664Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/marie-chemorin-gelatin-food-rituals-beauty-ephemeral-interview-designboom-700-500x400-22b08q85r654.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Marie Chemorin works with food as an artistic material, creating gelatin compositions, edible installations and culinary performances that bring together ingredients, found objects and historical references. ‘For the past 15 years, I have worked with gelatin as though it were a living material, diverting it from its primary function,’ French artist Marie Chemorin says.",
+        "keywords": [
+          "Marie Chemorin",
+          "gelatin compositions",
+          "culinary performances",
+          "food"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "2e082e72b9a3",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+      "excerpt": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming.",
+      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+      "publishedAt": "2026-12-20T14:00:00.000Z",
+      "firstSeen": "2026-12-20T21:46:40.470Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25475342/DSCF7284.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The best Sonos headphones you can buy are the $449 Ace Ultra. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source with select Sonos soundbars. If you’re okay with missing out on the Ace Ultra’s enhanced audio-swapping feature, you’ll probably be happy you spent nearly half of the price on the original Ace.",
+        "keywords": [
+          "original Ace",
+          "Sonos",
+          "buy",
+          "headphones"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "b676e89ec31d",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The US is supercharging car dependency",
+      "excerpt": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J.",
+      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "publishedAt": "2026-12-20T13:00:00.000Z",
+      "firstSeen": "2026-12-20T21:45:40.471Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "HMI / Mobility",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Hours into his second term as president, Donald Trump went to work on one of his central campaign promises: signing an executive order to immediately halt federal funding for electric vehicle charging stations. Biden’s landmark Bipartisan Infrastructure Law poured tens of billions of dollars into a variety of federal programs aimed at public transit, active transportation projects, and street safety initiatives.",
+        "keywords": [
+          "Bipartisan Infrastructure",
+          "transit",
+          "funding",
+          "federal"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "c42d35410246",
       "sourceId": "verge",
       "sourceName": "The Verge",
@@ -484,10 +597,6 @@
       "firstSeen": "2026-12-20T12:40:53.530Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "OpenAI says it has solved one of mathematics’ most fiendish open problems, overcoming a challenge that has eluded some of the world’s best mathematicians for decades. The result has yet to be publicly accepted by the Clay Mathematics Institute, which administers the Millennium Prize and offers a $1 million bounty for each problem solved.",
         "keywords": [
@@ -498,6 +607,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -513,9 +626,6 @@
       "firstSeen": "2026-12-20T12:42:11.331Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/georgi-djongarski-d-i-cabinet-aluminum-steel-designboom-700-500x400-22b08q85r553.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Designed by Georgi Djongarski, d=I is a cabinet constructed from brushed aluminum sheet and a polished stainless-steel back panel. This mechanism, designed by Georgi Djongarski, allows either the horizontal or vertical compartment to be closed, altering the cabinet’s configuration and functional arrangement.",
         "keywords": [
@@ -526,6 +636,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -541,9 +654,6 @@
       "firstSeen": "2026-12-20T12:42:45.298Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/WeatherKeeper_cover.jpg?fit=320%2C299&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "“The love for and dedication to one’s work seems to me the basis for happiness,” the Nobel-winning biochemist Gerty Cori reflected in her short and splendid meditation on the good life. Inspired by a real woman in Iceland, The Weather Keeper (public library) by Nelly Buchet portrays a woman, part of a lineage of women, who tends to a little yellow lighthouse “on the edge of the world” and “reads the sky.”",
         "keywords": [
@@ -552,6 +662,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -595,9 +708,6 @@
       "firstSeen": "2026-12-20T12:41:45.298Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/10/darkwood_ofraamit_cover.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "The infinite hours I poured into searching for meaning in matter — lichen and serpentine, clay and wood — made it all the more urgent that the little time left for reading be spent on good books, books that repay with the touch of the timeless. If this labor makes your own life more livable in any way, please consider lending a helping hand with a donation.",
         "keywords": [
@@ -605,6 +715,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -765,9 +878,6 @@
       "firstSeen": "2026-12-20T12:40:45.298Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/03/roots1.jpg?resize=680%2C544&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "Beneath our feet, roots spread fractal and pulmonary, veining the biosphere with the bloodstream of life. Belonging to the last generation of scientists who were not yet schooled out of art and its power to magnify thought, he illustrated the book himself, drawing the root systems as he excavated them, always to exact measurements, and later retracing them in India ink.",
         "keywords": [
@@ -777,6 +887,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -792,9 +905,6 @@
       "firstSeen": "2026-12-20T12:39:45.298Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2025/07/unforgivable_campo.jpg?fit=320%2C512&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "The more complex and tessellated the concept, the emotion, the experience, the more deficient the word for it and the more urgent the yearning to speak it with the tongue of the mind, to give it shape in sound and meaning in metaphor. Over and over, we have struggled to name that quality of being, that state of mind, that orientation of the spirit which “the good life” asks of us.",
         "keywords": [
@@ -804,6 +914,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -829,92 +942,6 @@
       },
       "tags": [
         "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "92b78ba7f8d5",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-      "excerpt": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers.",
-      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-      "publishedAt": "2026-12-18T23:47:42.000Z",
-      "firstSeen": "2026-12-19T05:30:06.398Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. Apps Lab also finally allowed me to get the desktop versions of Slack and Discord running on my Googlebook. The Linux versions are included in the built-in app catalog in Apps Lab.",
-        "keywords": [
-          "Apps Lab",
-          "Linux",
-          "Googlebooks",
-          "Chrome"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "2fe628f83eba",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "excerpt": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "publishedAt": "2026-12-18T23:04:08.000Z",
-      "firstSeen": "2026-12-19T05:29:06.399Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "OpenAI’s speedy computer use tool is coming to a new platform and will briefly be available on more ChatGPT plans in a limited way. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it’s now available on the ChatGPT desktop app for Windows, OpenAI announced today.",
-        "keywords": [
-          "ChatGPT plans",
-          "speedy computer",
-          "Skydive",
-          "voice"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "d2f963af8d6b",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "excerpt": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI.",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "publishedAt": "2026-12-18T22:37:33.000Z",
-      "firstSeen": "2026-12-19T05:28:06.399Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "You can’t skip antitrust scrutiny by simply hiring the competition and paying to license their technology. The FTC and DOJ say that it is “against the law” for merging parties to not report transactions as required by the Hart-Scott-Rodino Antitrust Improvements Act (HSR Act), when the deal applies to both people and technology.",
-        "keywords": [
-          "skip antitrust",
-          "HSR Act",
-          "simply hiring",
-          "FTC"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
       ],
       "contentHtml": null
     },
@@ -1686,7 +1713,7 @@
       "url": "https://sidebar.io/out/50256?ref=rss",
       "publishedAt": "2026-12-18T08:31:00.000Z",
       "firstSeen": "2026-12-20T05:20:07.615Z",
-      "thumbnail": "https://opengraph.githubassets.com/2b98c583ffaecdb57e7a4c4790eedb10ac7a5b1476571ddacd12ea3794e741c9/os6/nospeaker",
+      "thumbnail": "https://opengraph.githubassets.com/d59ca033910294b6fd810ee6c3a20eb94f7065032e4a9d40cc8a1e2c74669fa8/os6/nospeaker",
       "extractionStatus": "full",
       "digest": {
         "brief": "NO SPEAKER drives that motor up to 4,000 times a second, fast enough to make sound you can hear, and turns it into a voice. Built with only the Command Line Tools, the Intel part needs macOS 13 or later. A Force Touch trackpad (built into MacBooks from 2015 on, or a Magic Trackpad 2 or newer), and macOS 12 or later.",
@@ -1729,34 +1756,6 @@
       "tags": [
         "AI",
         "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "f8c54c4aacd6",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "symmetrical L-shaped plan opens 50-sqm timber weekend cabin toward belgian forest",
-      "excerpt": "unfurled timber holiday house by polygoon architectuur contrasts a perforated front facade with a fully glazed rear elevation opening into the woods.",
-      "url": "https://www.designboom.com/architecture/symmetrical-l-shaped-plan-opens-50-sqm-timber-weekend-cabin-toward-belgian-forest/",
-      "publishedAt": "2026-12-18T07:15:15.000Z",
-      "firstSeen": "2026-12-18T13:00:56.147Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/unfurled-timber-holiday-house-polygoon-architectuur-designboom-700-500x400-22b08q85r853.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Positioned toward the rear center of a forested plot in Brasschaat, Belgium, the Unfurled Timber Holiday House by Polygoon Architectuur is a 50-sqm weekend retreat shared by two families. The building adopts a symmetrical L-shaped plan that opens wide toward the front and curves inward at the rear, with two sloping wings meeting along a ridge that rises toward the street.",
-        "keywords": [
-          "symmetrical L-shaped",
-          "Polygoon Architectuur",
-          "toward",
-          "Timber"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -3071,6 +3070,33 @@
       "contentHtml": null
     },
     {
+      "id": "7d7321a0b563",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Why catharsis isn’t the answer to anger",
+      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
+      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "firstSeen": "2026-12-16T21:17:39.250Z",
+      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
+        "keywords": [
+          "anger",
+          "husband",
+          "punching"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
       "id": "fe2465461f68",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3090,33 +3116,6 @@
           "Tim Mathis",
           "little",
           "special"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "7d7321a0b563",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Why catharsis isn’t the answer to anger",
-      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
-      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "firstSeen": "2026-12-16T21:17:39.250Z",
-      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
-        "keywords": [
-          "anger",
-          "husband",
-          "punching"
         ],
         "by": "extract"
       },
