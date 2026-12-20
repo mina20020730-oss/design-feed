@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:33:28.287Z",
+  "updated": "2026-12-20T05:25:29.358Z",
   "modes": [
     {
       "id": "pulse",
@@ -484,9 +484,6 @@
       "firstSeen": "2026-12-19T21:31:17.442Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest AirPods Pro, Octobuddy’s suction mount, and Amazon’s new Alexa Photo Frame. To help you narrow down your options, we’ve rounded up the best deals on Verge-approved gifts, many of which you can still grab ahead of Christmas.",
         "keywords": [
@@ -497,6 +494,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -512,9 +512,6 @@
       "firstSeen": "2026-12-19T21:30:17.443Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying to hit a moving target. The nifty audio gadget features a clock, an alarm, white noise, and a night light; however, its real selling point is that you can use it to play music and tell stories via a robust collection of cards.",
         "keywords": [
@@ -525,6 +522,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -540,10 +540,6 @@
       "firstSeen": "2026-12-19T21:29:17.444Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable.",
         "keywords": [
@@ -554,6 +550,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -569,11 +569,6 @@
       "firstSeen": "2026-12-19T21:28:17.444Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Product",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "The role of AI in game development and other creative pursuits has been an ongoing conversation for some time, but it was thrust back into the discourse recently following comments by Daniel Vogel, COO at Fortnite developer Epic Games. “On the current exponential curve, the mechanical aspects of building the game (world scale, content, interactions, systems) will be straightforward and fast in that timeframe.”",
         "keywords": [
@@ -584,6 +579,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Product",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -599,10 +599,6 @@
       "firstSeen": "2026-12-19T21:27:17.444Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rtings-firmware-featured.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "Product"
-      ],
       "digest": {
         "brief": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings’ name alongside references to its measurement tests. Rtings tests judder on TVs with both real-world content and a custom-built test pattern.",
         "keywords": [
@@ -613,6 +609,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -628,10 +628,6 @@
       "firstSeen": "2026-12-19T21:26:17.444Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "The reviews I’ve seen are kind of all over the place, but these movies are so cool and stylish I’ll watch it either way. A fun surprise in my inbox was that there were almost no repeats — a few people mentioned their new Macs as a win for the year, and obviously everyone’s super into Dungeon Crawler Carl all the time, but beyond that there weren’t many specific products that came up over and over.",
         "keywords": [
@@ -642,6 +638,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -1479,16 +1479,16 @@
       "contentHtml": null
     },
     {
-      "id": "c8357ec9cdc3",
+      "id": "99426eb5c288",
       "sourceId": "sidebar",
       "sourceName": "Sidebar",
       "feedUrl": "https://sidebar.io/feed.xml",
       "mode": "pulse",
       "title": "How to lose a streak of loyal users",
       "excerpt": "What Duolingo reveals about the seductive promise of doing more with AI.",
-      "url": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9",
-      "publishedAt": "2026-12-18T08:36:26.000Z",
-      "firstSeen": "2026-12-18T13:04:57.171Z",
+      "url": "https://sidebar.io/out/50259?ref=rss",
+      "publishedAt": "2026-12-18T08:36:00.000Z",
+      "firstSeen": "2026-12-20T05:23:07.614Z",
       "thumbnail": null,
       "extractionStatus": null,
       "tags": [
@@ -1498,16 +1498,16 @@
       "contentHtml": null
     },
     {
-      "id": "c0574ff23a03",
+      "id": "33f85dc6f962",
       "sourceId": "sidebar",
       "sourceName": "Sidebar",
       "feedUrl": "https://sidebar.io/feed.xml",
       "mode": "pulse",
       "title": "26 lists that explain 2026",
       "excerpt": "NYTimes has gathered columnists, contributors and friends to give them their own takes on the year in list form.",
-      "url": "https://www.nytimes.com/interactive/2026/12/17/opinion/list-of-lists.html?unlocked_article_code=1.YlE.NtPm.QfmLUZ4Uu_BK&smid=url-share",
-      "publishedAt": "2026-12-18T08:35:45.000Z",
-      "firstSeen": "2026-12-18T13:03:57.171Z",
+      "url": "https://sidebar.io/out/50258?ref=rss",
+      "publishedAt": "2026-12-18T08:35:00.000Z",
+      "firstSeen": "2026-12-20T05:22:07.615Z",
       "thumbnail": null,
       "extractionStatus": null,
       "tags": [
@@ -1516,18 +1516,21 @@
       "contentHtml": null
     },
     {
-      "id": "613c0dc645e7",
+      "id": "05bdcefc954a",
       "sourceId": "sidebar",
       "sourceName": "Sidebar",
       "feedUrl": "https://sidebar.io/feed.xml",
       "mode": "pulse",
       "title": "Yesterpedia",
       "excerpt": "A daily puzzle: what were yesterday’s most-read articles on English Wikipedia? Pick the top five, in order. What were yesterday's most-read articles on English Wikipedia? Pick the top five, in order.",
-      "url": "https://yesterpedia.puntofisso.net/",
-      "publishedAt": "2026-12-18T08:34:30.000Z",
-      "firstSeen": "2026-12-18T13:02:57.171Z",
+      "url": "https://sidebar.io/out/50257?ref=rss",
+      "publishedAt": "2026-12-18T08:34:00.000Z",
+      "firstSeen": "2026-12-20T05:21:07.615Z",
       "thumbnail": "https://yesterpedia.puntofisso.net/og-image.png",
       "extractionStatus": "excerpt-only",
+      "tags": [
+        "UX"
+      ],
       "digest": {
         "brief": "Every day, Yesterpedia shows the most-read English Wikipedia articles from the day before. Put the top five in order, from most read to fifth. Easy shows just the top 5, shuffled, and Pro hides them among the top 20.",
         "keywords": [
@@ -1536,66 +1539,63 @@
         ],
         "by": "extract"
       },
-      "tags": [
-        "UX"
-      ],
       "contentHtml": null
     },
     {
-      "id": "677c0e35fb16",
+      "id": "5f7f63d0052b",
       "sourceId": "sidebar",
       "sourceName": "Sidebar",
       "feedUrl": "https://sidebar.io/feed.xml",
       "mode": "pulse",
       "title": "Nospeaker",
       "excerpt": "Make your macbook’s trackpad talk using its haptic motor. There's no speaker in a MacBook trackpad, just a small haptic motor that taps the glass so you feel a click.",
-      "url": "https://github.com/os6/nospeaker",
-      "publishedAt": "2026-12-18T08:31:18.000Z",
-      "firstSeen": "2026-12-18T13:01:57.171Z",
-      "thumbnail": "https://opengraph.githubassets.com/88f172a6a687414413a3c6fb2fdd8f488bd17b251ac71c9341014f2414dab825/os6/nospeaker",
+      "url": "https://sidebar.io/out/50256?ref=rss",
+      "publishedAt": "2026-12-18T08:31:00.000Z",
+      "firstSeen": "2026-12-20T05:20:07.615Z",
+      "thumbnail": "https://opengraph.githubassets.com/29389e64649c5ddc1722250878aef5a0e0fb8c672e4a9c34cb66bc4890adf3be/os6/nospeaker",
       "extractionStatus": "full",
+      "tags": [
+        "UX"
+      ],
       "digest": {
         "brief": "NO SPEAKER drives that motor up to 4,000 times a second, fast enough to make sound you can hear, and turns it into a voice. Built with only the Command Line Tools, the Intel part needs macOS 13 or later. A Force Touch trackpad (built into MacBooks from 2015 on, or a Magic Trackpad 2 or newer), and macOS 12 or later.",
         "keywords": [
           "Touch trackpad",
           "Command Line",
           "fast enough",
-          "macOS"
+          "motor"
         ],
         "by": "extract"
       },
-      "tags": [
-        "UX"
-      ],
       "contentHtml": null
     },
     {
-      "id": "d8c65c4284ef",
+      "id": "66d7ac3d9471",
       "sourceId": "sidebar",
       "sourceName": "Sidebar",
       "feedUrl": "https://sidebar.io/feed.xml",
       "mode": "pulse",
       "title": "Does accessibility reduce the cost of AI?",
       "excerpt": "Accessibility as a cost saving for AI sounds like a win. The numbers behind the claim tell a shakier story. An AI agent can appear remarkably efficient by abandoning a transaction almost immediately.",
-      "url": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
-      "publishedAt": "2026-12-18T08:30:08.000Z",
-      "firstSeen": "2026-12-18T13:00:57.171Z",
+      "url": "https://sidebar.io/out/50255?ref=rss",
+      "publishedAt": "2026-12-18T08:30:00.000Z",
+      "firstSeen": "2026-12-20T05:19:07.615Z",
       "thumbnail": "https://karlgroves.com/wp-content/uploads/2022/04/karlgroves-headshot.jpeg",
       "extractionStatus": "full",
-      "digest": {
-        "brief": "The authors assign the accessible page to an agent that reads the accessibility tree and finds the answer immediately. The report’s authors consulted Anthropic’s documentation and found that, under one documented configuration, a 1920 by 1080 screenshot cost about 1,560 tokens. The authors reduce the size of the accessibility tree from 15,000 tokens for a content-heavy page to 400 for a simple form.",
-        "keywords": [
-          "accessibility tree",
-          "accessible page",
-          "authors assign",
-          "cost"
-        ],
-        "by": "extract"
-      },
       "tags": [
         "AI",
         "UX"
       ],
+      "digest": {
+        "brief": "The authors assign the accessible page to an agent that reads the accessibility tree and finds the answer immediately. The report’s authors consulted Anthropic’s documentation and found that, under one documented configuration, a 1920 by 1080 screenshot cost about 1,560 tokens. The first attempt costs 7,000 tokens less than the route assigned to the accessible page.",
+        "keywords": [
+          "accessibility tree",
+          "accessible page",
+          "authors assign",
+          "route assigned"
+        ],
+        "by": "extract"
+      },
       "contentHtml": null
     },
     {
@@ -2421,18 +2421,22 @@
       "contentHtml": null
     },
     {
-      "id": "be73bcb5e733",
+      "id": "113d20a9aa16",
       "sourceId": "sidebar",
       "sourceName": "Sidebar",
       "feedUrl": "https://sidebar.io/feed.xml",
       "mode": "pulse",
       "title": "You can have power over AI’s presence in your life",
       "excerpt": "Big AI wants its presence in your life to feel inevitable. It isn't, and the alternatives are already being built. One of the most insidious, and effective, tactics that the Big AI companies have used in the last several years while advancing their dangerous and destructive vision of technology is to present their relentless intrusions into everyday life as inevitable .",
-      "url": "https://www.anildash.com/2026/12/15/power-over-ai-in-your-life/",
-      "publishedAt": "2026-12-17T08:26:05.000Z",
-      "firstSeen": "2026-12-17T13:31:57.072Z",
+      "url": "https://sidebar.io/out/50254?ref=rss",
+      "publishedAt": "2026-12-17T08:26:00.000Z",
+      "firstSeen": "2026-12-20T05:18:07.615Z",
       "thumbnail": "/images/power-over-ai-control-panel.jpg",
       "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "UX"
+      ],
       "digest": {
         "brief": "One of the most insidious, and effective, tactics that the Big AI companies have used in the last several years while advancing their dangerous and destructive vision of technology is to present their relentless intrusions into everyday life as inevitable. Importantly, I don’t think we can change the trajectory of Big AI’s impact on our lives by simply saying “they’re bad, they should stop”.",
         "keywords": [
@@ -2442,54 +2446,55 @@
         ],
         "by": "extract"
       },
-      "tags": [
-        "AI",
-        "UX"
-      ],
       "contentHtml": null
     },
     {
-      "id": "7430cee7df95",
+      "id": "27d2eea1e0b2",
       "sourceId": "sidebar",
       "sourceName": "Sidebar",
       "feedUrl": "https://sidebar.io/feed.xml",
       "mode": "pulse",
       "title": "The most interesting question in the world right now",
       "excerpt": "Why can’t AI actually just do all knowledge work today? Why are we still hiring humans and not agents? I talked to ~40 companies in the last month about the most interesting question in the world right now:.",
-      "url": "https://michaelrbock.com/most/",
+      "url": "https://sidebar.io/out/50253?ref=rss",
       "publishedAt": "2026-12-17T08:24:38.000Z",
-      "firstSeen": "2026-12-17T13:30:57.072Z",
+      "firstSeen": "2026-12-20T05:17:07.615Z",
       "thumbnail": "https://bear-images.sfo2.cdn.digitaloceanspaces.com/michaelrbock/most-og-image-1200x628.webp",
       "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "UX"
+      ],
       "digest": {
         "brief": "In path 1, the belief is the main bottleneck to automating more knowledge work is diffusion: a) configuring AI to work inside of enterprises and b) getting people to actually adopt it. C) Post-training custom models: Harvesting the unique data of companies to train open-weight models to get better performance on specific domains.",
         "keywords": [
           "unique data",
-          "companies",
+          "custom",
           "models",
           "diffusion"
         ],
         "by": "extract"
       },
-      "tags": [
-        "AI",
-        "UX"
-      ],
       "contentHtml": null
     },
     {
-      "id": "ba69678fc758",
+      "id": "1ceac7a7da58",
       "sourceId": "sidebar",
       "sourceName": "Sidebar",
       "feedUrl": "https://sidebar.io/feed.xml",
       "mode": "pulse",
       "title": "Evidence from scaling agents at Anthropic",
       "excerpt": "Eight months of agents at work at Anthropic, and what larger agent teams add in AI research and beyond. Claude is doing more and more of the work at Anthropic.",
-      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "url": "https://sidebar.io/out/50252?ref=rss",
       "publishedAt": "2026-12-17T08:23:52.000Z",
-      "firstSeen": "2026-12-17T13:29:57.072Z",
+      "firstSeen": "2026-12-20T05:16:07.615Z",
       "thumbnail": "https://assets.claude.com/9341cab71ae66992d47c072afcb355570a4ad140.jpg",
       "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry",
+        "UX"
+      ],
       "digest": {
         "brief": "By October 2026, our most-used internal agent platform had about 43,000 agents running at any one time, compared with about 5,300 employees. From March to October, work that would take a person a workweek or more grew from 4% to about 70% of agents’ output. In October, the median employee on a research team had a daily peak of about 10 agents working at once, up from about three in March.",
         "keywords": [
@@ -2500,24 +2505,19 @@
         ],
         "by": "extract"
       },
-      "tags": [
-        "AI",
-        "Tech Industry",
-        "UX"
-      ],
       "contentHtml": null
     },
     {
-      "id": "513fef7bb2b8",
+      "id": "3afd1c99fbc0",
       "sourceId": "sidebar",
       "sourceName": "Sidebar",
       "feedUrl": "https://sidebar.io/feed.xml",
       "mode": "pulse",
       "title": "Drawably",
       "excerpt": "Hand-drawn UI controls. Every mount a fresh pen sketch. Zero dependencies. Twenty-five pieces, twelve hands each, six inks. Every one ships in the package. Click one to lock it. Shuffle the rest until the set reads as one hand.",
-      "url": "https://www.drawably.dev/",
+      "url": "https://sidebar.io/out/50251?ref=rss",
       "publishedAt": "2026-12-17T08:23:16.000Z",
-      "firstSeen": "2026-12-17T13:28:57.072Z",
+      "firstSeen": "2026-12-20T05:15:07.615Z",
       "thumbnail": null,
       "extractionStatus": "no-digest",
       "tags": [
@@ -2526,16 +2526,16 @@
       "contentHtml": null
     },
     {
-      "id": "83dba5ed31d9",
+      "id": "a06c98af9979",
       "sourceId": "sidebar",
       "sourceName": "Sidebar",
       "feedUrl": "https://sidebar.io/feed.xml",
       "mode": "pulse",
       "title": "AI won’t tell you what you need to hear",
       "excerpt": "Research can confirm what you think, blow it up, or point you somewhere you hadn’t looked. All of that still requires a real person.",
-      "url": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca",
+      "url": "https://sidebar.io/out/50250?ref=rss",
       "publishedAt": "2026-12-17T08:22:43.000Z",
-      "firstSeen": "2026-12-17T13:27:57.072Z",
+      "firstSeen": "2026-12-20T05:14:07.615Z",
       "thumbnail": null,
       "extractionStatus": null,
       "tags": [
@@ -3046,45 +3046,45 @@
       "contentHtml": null
     },
     {
-      "id": "a8e649e68101",
+      "id": "ddc40e64e5d2",
       "sourceId": "sidebar",
       "sourceName": "Sidebar",
       "feedUrl": "https://sidebar.io/feed.xml",
       "mode": "pulse",
       "title": "You too need a design factory",
       "excerpt": "Ramp’s brand team showed what a design factory can do. Product teams call it a design system. Ramp's brand team calls it brand as infrastructure. Growth teams call it a marketing factory. Engineers call it a software factory.",
-      "url": "https://josefrichter.design/blog/design-factories",
+      "url": "https://sidebar.io/out/50249?ref=rss",
       "publishedAt": "2026-12-16T07:44:03.000Z",
-      "firstSeen": "2026-12-16T08:43:43.669Z",
+      "firstSeen": "2026-12-20T05:13:07.615Z",
       "thumbnail": "https://josefrichter.design/assets/img/social/blog-design-factories.jpg?v=5c9f68b6",
       "extractionStatus": "full",
-      "digest": {
-        "brief": "A software factory is a system of agents that takes a task, writes the code, tests it and ships it, inside rules and acceptance criteria that people set. A design factory takes over the compliance part of design, so designers can do the consulting part. A good design factory can outline a direction for the sub-brand from the main brand’s strategy and from what makes the new product different.",
-        "keywords": [
-          "design factory",
-          "main brand",
-          "rules",
-          "tests"
-        ],
-        "by": "extract"
-      },
       "tags": [
         "Product",
         "UX"
       ],
+      "digest": {
+        "brief": "A software factory is a system of agents that takes a task, writes the code, tests it and ships it, inside rules and acceptance criteria that people set. Agents write code, run the tests, run linters and type checks, and fix what fails before a person reviews it. A good design factory can outline a direction for the sub-brand from the main brand’s strategy and from what makes the new product different.",
+        "keywords": [
+          "design factory",
+          "Agents write",
+          "main brand",
+          "rules"
+        ],
+        "by": "extract"
+      },
       "contentHtml": null
     },
     {
-      "id": "6587580f38c8",
+      "id": "d089884df258",
       "sourceId": "sidebar",
       "sourceName": "Sidebar",
       "feedUrl": "https://sidebar.io/feed.xml",
       "mode": "pulse",
       "title": "The best movie posters of 2026",
       "excerpt": "Nothing sells tickets like good old-fashioned word of mouth.",
-      "url": "https://www.creativereview.co.uk/article/the-best-movie-posters-of-the-year-2026/48m9svab0kcb9xq8pnxyqs9145",
+      "url": "https://sidebar.io/out/50248?ref=rss",
       "publishedAt": "2026-12-16T07:43:31.000Z",
-      "firstSeen": "2026-12-16T08:42:43.669Z",
+      "firstSeen": "2026-12-20T05:12:07.615Z",
       "thumbnail": null,
       "extractionStatus": null,
       "tags": [
