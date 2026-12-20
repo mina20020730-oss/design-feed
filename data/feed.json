@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:25:29.358Z",
+  "updated": "2026-12-20T12:43:17.359Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,89 @@
   "public": true,
   "items": [
     {
+      "id": "c42d35410246",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "excerpt": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "publishedAt": "2026-12-20T11:59:15.000Z",
+      "firstSeen": "2026-12-20T12:40:53.530Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "OpenAI says it has solved one of mathematics’ most fiendish open problems, overcoming a challenge that has eluded some of the world’s best mathematicians for decades. The result has yet to be publicly accepted by the Clay Mathematics Institute, which administers the Millennium Prize and offers a $1 million bounty for each problem solved.",
+        "keywords": [
+          "Millennium Prize",
+          "solved",
+          "mathematics",
+          "OpenAI"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "0caae1a23201",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "two corner-hinged doors shift configuration of brushed-aluminum and steel cabinet",
+      "excerpt": "built from brushed aluminum and polished stainless steel, the d=I cabinet uses corner-joined pivoting doors to alter its storage configuration along a shared axis.",
+      "url": "https://www.designboom.com/design/two-corner-hinged-doors-configuration-brushed-aluminum-steel-cabinet-d-i-georgi-djongarski/",
+      "publishedAt": "2026-12-20T06:45:10.000Z",
+      "firstSeen": "2026-12-20T12:42:11.331Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/georgi-djongarski-d-i-cabinet-aluminum-steel-designboom-700-500x400-22b08q85r553.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Designed by Georgi Djongarski, d=I is a cabinet constructed from brushed aluminum sheet and a polished stainless-steel back panel. This mechanism, designed by Georgi Djongarski, allows either the horizontal or vertical compartment to be closed, altering the cabinet’s configuration and functional arrangement.",
+        "keywords": [
+          "Georgi Djongarski",
+          "cabinet",
+          "configuration",
+          "steel"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "806cc3a413fc",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "The Weather Keeper: An Illustrated Ode to Hearing the Call of Your Calling",
+      "excerpt": "“The love for and dedication to one’s work seems to me the basis for happiness,” the Nobel-winning biochemist Gerty Cori reflected in her short and splendid meditation on the good life.",
+      "url": "https://www.themarginalian.org/2026/12/19/the-weather-keeper/",
+      "publishedAt": "2026-12-20T02:24:23.000Z",
+      "firstSeen": "2026-12-20T12:42:45.298Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/WeatherKeeper_cover.jpg?fit=320%2C299&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "“The love for and dedication to one’s work seems to me the basis for happiness,” the Nobel-winning biochemist Gerty Cori reflected in her short and splendid meditation on the good life. Inspired by a real woman in Iceland, The Weather Keeper (public library) by Nelly Buchet portrays a woman, part of a lineage of women, who tends to a little yellow lighthouse “on the edge of the world” and “reads the sky.”",
+        "keywords": [
+          "Weather Keeper",
+          "life"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "996c5552ab10",
       "sourceId": "verge",
       "sourceName": "The Verge",
@@ -497,6 +580,31 @@
       "tags": [
         "Tech Industry"
       ],
+      "contentHtml": null
+    },
+    {
+      "id": "875a8216ffef",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "Trees, Stars, and Golden Birds: Favorite Books of 2026",
+      "excerpt": "This year, the twentieth of The Marginalian, was a peculiar year. I spent much of it in the remote wilderness of the other hemisphere, so far from any library or bookstore that I didn’t see a finished copy of my own book, seven years in the making, until long after its publication.",
+      "url": "https://www.themarginalian.org/2026/12/19/best-books-2026/",
+      "publishedAt": "2026-12-19T17:26:05.000Z",
+      "firstSeen": "2026-12-20T12:41:45.298Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/10/darkwood_ofraamit_cover.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "The infinite hours I poured into searching for meaning in matter — lichen and serpentine, clay and wood — made it all the more urgent that the little time left for reading be spent on good books, books that repay with the touch of the timeless. If this labor makes your own life more livable in any way, please consider lending a helping hand with a donation.",
+        "keywords": [
+          "books"
+        ],
+        "by": "extract"
+      },
       "contentHtml": null
     },
     {
@@ -642,6 +750,60 @@
         "AI",
         "Tech Industry"
       ],
+      "contentHtml": null
+    },
+    {
+      "id": "fafc954a355a",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "Roots and the Meaning of Life",
+      "excerpt": "They are so far out of sight for us, creatures of the upper world, that we don’t readily think of them. But as soon as we do, as soon as we plunge the mind into the cold dark humus to which the body will one day return, they become a spell against despair and a consecration of all that is alive.",
+      "url": "https://www.themarginalian.org/2026/12/19/roots/",
+      "publishedAt": "2026-12-19T12:43:27.000Z",
+      "firstSeen": "2026-12-20T12:40:45.298Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/03/roots1.jpg?resize=680%2C544&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "Beneath our feet, roots spread fractal and pulmonary, veining the biosphere with the bloodstream of life. Belonging to the last generation of scientists who were not yet schooled out of art and its power to magnify thought, he illustrated the book himself, drawing the root systems as he excavated them, always to exact measurements, and later retracing them in India ink.",
+        "keywords": [
+          "root systems",
+          "life",
+          "Beneath"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "7bd163be0342",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "Finding Sanity in Sprezzatura: The Lost 16th-century Italian Art of Living with Fluency, Serenity, and Openness to Wonder",
+      "excerpt": "Language is a container for thought and feeling that shapes the contents. The great danger is that we come to mistake the shape for the substance, reducing concepts and experiences we cannot name or contain to the words tasked with holding the spill of the ineffable.",
+      "url": "https://www.themarginalian.org/2026/12/19/sprezzatura/",
+      "publishedAt": "2026-12-19T09:00:25.000Z",
+      "firstSeen": "2026-12-20T12:39:45.298Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2025/07/unforgivable_campo.jpg?fit=320%2C512&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "The more complex and tessellated the concept, the emotion, the experience, the more deficient the word for it and the more urgent the yearning to speak it with the tongue of the mind, to give it shape in sound and meaning in metaphor. Over and over, we have struggled to name that quality of being, that state of mind, that orientation of the spirit which “the good life” asks of us.",
+        "keywords": [
+          "name",
+          "word",
+          "life"
+        ],
+        "by": "extract"
+      },
       "contentHtml": null
     },
     {
@@ -883,34 +1045,6 @@
       },
       "tags": [
         "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "b600dea6435c",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-      "excerpt": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET.",
-      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-      "publishedAt": "2026-12-18T19:01:12.000Z",
-      "firstSeen": "2026-12-18T22:13:37.761Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Vampire Survivors developer Poncle’s next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. Vampire Party seems to be inspired by Nintendo 64 multiplayer classics such as Super Smash Bros. With the right group of people battling it out on the same screen, I think Vampire Party could be a blast.",
-        "keywords": [
-          "Vampire Party",
-          "developer Poncle",
-          "Survivors",
-          "multiplayer"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
       ],
       "contentHtml": null
     },
@@ -1528,9 +1662,6 @@
       "firstSeen": "2026-12-20T05:21:07.615Z",
       "thumbnail": "https://yesterpedia.puntofisso.net/og-image.png",
       "extractionStatus": "excerpt-only",
-      "tags": [
-        "UX"
-      ],
       "digest": {
         "brief": "Every day, Yesterpedia shows the most-read English Wikipedia articles from the day before. Put the top five in order, from most read to fifth. Easy shows just the top 5, shuffled, and Pro hides them among the top 20.",
         "keywords": [
@@ -1539,6 +1670,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -1552,11 +1686,8 @@
       "url": "https://sidebar.io/out/50256?ref=rss",
       "publishedAt": "2026-12-18T08:31:00.000Z",
       "firstSeen": "2026-12-20T05:20:07.615Z",
-      "thumbnail": "https://opengraph.githubassets.com/29389e64649c5ddc1722250878aef5a0e0fb8c672e4a9c34cb66bc4890adf3be/os6/nospeaker",
+      "thumbnail": "https://opengraph.githubassets.com/2b98c583ffaecdb57e7a4c4790eedb10ac7a5b1476571ddacd12ea3794e741c9/os6/nospeaker",
       "extractionStatus": "full",
-      "tags": [
-        "UX"
-      ],
       "digest": {
         "brief": "NO SPEAKER drives that motor up to 4,000 times a second, fast enough to make sound you can hear, and turns it into a voice. Built with only the Command Line Tools, the Intel part needs macOS 13 or later. A Force Touch trackpad (built into MacBooks from 2015 on, or a Magic Trackpad 2 or newer), and macOS 12 or later.",
         "keywords": [
@@ -1567,6 +1698,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -1582,10 +1716,6 @@
       "firstSeen": "2026-12-20T05:19:07.615Z",
       "thumbnail": "https://karlgroves.com/wp-content/uploads/2022/04/karlgroves-headshot.jpeg",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "UX"
-      ],
       "digest": {
         "brief": "The authors assign the accessible page to an agent that reads the accessibility tree and finds the answer immediately. The report’s authors consulted Anthropic’s documentation and found that, under one documented configuration, a 1920 by 1080 screenshot cost about 1,560 tokens. The first attempt costs 7,000 tokens less than the route assigned to the accessible page.",
         "keywords": [
@@ -1596,6 +1726,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -1623,60 +1757,6 @@
       },
       "tags": [
         "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "0e531e577f40",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "lamp and stool disguise pill dispenser and body monitor for people on daily medication",
-      "excerpt": "jaehong jeon’s project pairs powder-blue breakfast ensemble with discreet app tracking to record health metrics between clinical visits.",
-      "url": "https://www.designboom.com/design/lamp-stool-pill-dispenser-body-monitor-people-daily-medication-argon-jaehong-jeon/",
-      "publishedAt": "2026-12-18T07:10:14.000Z",
-      "firstSeen": "2026-12-18T12:59:56.147Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/argon-jaehong-jeon-daily-medication-table-ensemble-lamp-stool-designboom-700-500x400-22b08q85r907.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Developed as a 2026 industrial design graduation project at Hongik University by Jaehong Jeon, Argon integrates daily medication dispensing and biometric tracking into domestic furniture. Beside it, the Perch stool captures lower-body composition upon sitting and full-body metrics through a pull-out handle concealed beneath the seat.",
-        "keywords": [
-          "daily medication",
-          "Jaehong Jeon",
-          "stool",
-          "body"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product",
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "2a01bca7a4b6",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "Trees, Stars, and Golden Birds: Favorite Books of 2026",
-      "excerpt": "This year, the twentieth of The Marginalian, was a peculiar year. I spent much of it in the remote wilderness of the other hemisphere, so far from any library or bookstore that I didn’t see a finished copy of my own book, seven years in the making, until long after its publication.",
-      "url": "https://www.themarginalian.org/2026/12/17/best-books-2026/",
-      "publishedAt": "2026-12-17T23:28:05.000Z",
-      "firstSeen": "2026-12-18T13:06:32.352Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/10/darkwood_ofraamit_cover.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The infinite hours I poured into searching for meaning in matter — lichen and serpentine, clay and wood — made it all the more urgent that the little time left for reading be spent on good books, books that repay with the touch of the timeless. If this labor makes your own life more livable in any way, please consider lending a helping hand with a donation.",
-        "keywords": [
-          "books"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
       ],
       "contentHtml": null
     },
@@ -2433,10 +2513,6 @@
       "firstSeen": "2026-12-20T05:18:07.615Z",
       "thumbnail": "/images/power-over-ai-control-panel.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "UX"
-      ],
       "digest": {
         "brief": "One of the most insidious, and effective, tactics that the Big AI companies have used in the last several years while advancing their dangerous and destructive vision of technology is to present their relentless intrusions into everyday life as inevitable. Importantly, I don’t think we can change the trajectory of Big AI’s impact on our lives by simply saying “they’re bad, they should stop”.",
         "keywords": [
@@ -2446,6 +2522,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -2461,10 +2541,6 @@
       "firstSeen": "2026-12-20T05:17:07.615Z",
       "thumbnail": "https://bear-images.sfo2.cdn.digitaloceanspaces.com/michaelrbock/most-og-image-1200x628.webp",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "UX"
-      ],
       "digest": {
         "brief": "In path 1, the belief is the main bottleneck to automating more knowledge work is diffusion: a) configuring AI to work inside of enterprises and b) getting people to actually adopt it. C) Post-training custom models: Harvesting the unique data of companies to train open-weight models to get better performance on specific domains.",
         "keywords": [
@@ -2475,6 +2551,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -2490,11 +2570,6 @@
       "firstSeen": "2026-12-20T05:16:07.615Z",
       "thumbnail": "https://assets.claude.com/9341cab71ae66992d47c072afcb355570a4ad140.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry",
-        "UX"
-      ],
       "digest": {
         "brief": "By October 2026, our most-used internal agent platform had about 43,000 agents running at any one time, compared with about 5,300 employees. From March to October, work that would take a person a workweek or more grew from 4% to about 70% of agents’ output. In October, the median employee on a research team had a daily peak of about 10 agents working at once, up from about three in March.",
         "keywords": [
@@ -2505,6 +2580,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry",
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -3058,10 +3138,6 @@
       "firstSeen": "2026-12-20T05:13:07.615Z",
       "thumbnail": "https://josefrichter.design/assets/img/social/blog-design-factories.jpg?v=5c9f68b6",
       "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "UX"
-      ],
       "digest": {
         "brief": "A software factory is a system of agents that takes a task, writes the code, tests it and ships it, inside rules and acceptance criteria that people set. Agents write code, run the tests, run linters and type checks, and fix what fails before a person reviews it. A good design factory can outline a direction for the sub-brand from the main brand’s strategy and from what makes the new product different.",
         "keywords": [
@@ -3072,6 +3148,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product",
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -3397,33 +3477,6 @@
       "contentHtml": null
     },
     {
-      "id": "d2674ce5f623",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "How Should You Live Your Life",
-      "excerpt": "“Judging whether life is or is not worth living amounts to answering the fundamental question of philosophy,” Albert Camus wrote in one of the most sobering opening pages in literature.",
-      "url": "https://www.themarginalian.org/2026/12/14/marie-howe-the-maples/",
-      "publishedAt": "2026-12-14T22:05:26.000Z",
-      "firstSeen": "2026-12-15T14:13:57.394Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2024/04/mariehowe_newandselected.jpg?fit=320%2C479&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "“Judging whether life is or is not worth living amounts to answering the fundamental question of philosophy,” Albert Camus wrote in one of the most sobering opening pages in literature. In another, he was wrong in depicting life as a river you stand on the banks watching and waiting to cross without getting wet.",
-        "keywords": [
-          "fundamental question",
-          "life",
-          "stand"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "163a78f5a77d",
       "sourceId": "noema",
       "sourceName": "Noema",
@@ -3530,61 +3583,6 @@
       },
       "tags": [
         "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "7ac86432cd77",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "5 Uncommon Gifts to Bring Unabashed Delight",
-      "excerpt": "Last night I sat on the floor with my two-year-old goddaughter for an hour, rolling a jar of face cream back and forth, back and forth, as she signed for one more time and one more time and more time. The activity had no purpose.",
-      "url": "https://www.themarginalian.org/2026/12/12/uncommon-gifts/",
-      "publishedAt": "2026-12-12T18:59:31.000Z",
-      "firstSeen": "2026-12-13T04:45:25.594Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2024/11/EulersDisk.jpg?resize=680%2C325&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Bendik realized that if he toyed with a few variables — the smoothness of the surface, the mass of the spinning disk, the width of its edge — he could magnify the delight and make the science border on magic. Coupled with resistance from the air — the same air drag central to the physics of how birds fly — it eventually causes the whirring disk to sigh to a sudden stop: the sound of the singularity.",
-        "keywords": [
-          "delight",
-          "disk",
-          "spinning"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "07f63662df94",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "The Six Steps to Cosmic Consciousness: A Pioneering Theory of Transcendence by the 19th-Century Psychiatrist and Adventurer Maurice Bucke",
-      "excerpt": "We are not \"patches of life scattered through an infinite sea of non-living substance\" but \"specks of relative death in an infinite ocean of life.\"",
-      "url": "https://www.themarginalian.org/2026/12/12/cosmic-consciousness-maurice-bucke/",
-      "publishedAt": "2026-12-12T17:55:13.000Z",
-      "firstSeen": "2026-12-13T04:44:25.594Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2019/04/bucke_cosmicconsciousness.jpg?fit=320%2C472&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "A year earlier, the Canadian psychiatrist and adventurer Maurice Bucke (March 18, 1837–February 19, 1902) published a stunning personal account and psychological study of a dazzling form of consciousness that lies just on the other side of that filmiest of screens, accessible to all. “The instantaneousness of the illumination,” Bucke writes, “is one of its most striking features.",
-        "keywords": [
-          "Bucke writes",
-          "consciousness",
-          "illumination",
-          "study"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
       ],
       "contentHtml": null
     },
