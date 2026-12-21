@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T21:49:59.759Z",
+  "updated": "2026-12-21T05:59:00.516Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,201 @@
   "public": true,
   "items": [
     {
+      "id": "b5db80203d7d",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "My new job is figuring out my new job",
+      "excerpt": "Can software engineers harness AI for speed and control? Over the past year, AI has completely changed how I write code, collaborate, and think about the nature of my job.",
+      "url": "https://sidebar.io/out/50264?ref=rss",
+      "publishedAt": "2026-12-21T05:01:00.000Z",
+      "firstSeen": "2026-12-21T05:56:52.407Z",
+      "thumbnail": null,
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "UX"
+      ],
+      "digest": {
+        "brief": "My hunch is that just waiting for the models to keep improving is insufficient and that, in particular, surrounding tooling (especially coding harnesses like Claude Code) will have to play a unique and larger role in helping us avoid today’s unsatisfying trade-offs. As such, I tend to get good output from the models, especially recently, and my overall speed and ambition have increased in concert.",
+        "keywords": [
+          "coding harnesses",
+          "Claude Code",
+          "output",
+          "trade-offs"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "66db1591f334",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "What we want from work in 2026",
+      "excerpt": "42% of designers and PMs aren't satisfied at work, four in ten are burnt out, and enjoying the work matters most, with purpose and fair pay about equal.",
+      "url": "https://sidebar.io/out/50261?ref=rss",
+      "publishedAt": "2026-12-21T05:01:00.000Z",
+      "firstSeen": "2026-12-21T05:55:52.407Z",
+      "thumbnail": "https://www.hardproblems.com/images/content/thumb-2026-report-v2.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "UX"
+      ],
+      "digest": {
+        "brief": "People who felt like AI is replacing them, making them feel isolated, taking the fun parts of their job, or lowering the quality of their work were much more likely to not recommend their career to a younger person. About half of the service designers in the survey (20 of 38) work in government or nonprofits, and people who work in those places tend to feel a strong sense of purpose.",
+        "keywords": [
+          "service designers",
+          "fun parts",
+          "likely",
+          "survey"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "33fbecbd9958",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Good Rag",
+      "excerpt": "An automated typesetting tool for better paragraph rags. Drop in a résumé or a report, and fix every uneven paragraph in one click. Take a closer look at the right edge of this paragraph.",
+      "url": "https://sidebar.io/out/50262?ref=rss",
+      "publishedAt": "2026-12-21T05:01:00.000Z",
+      "firstSeen": "2026-12-21T05:54:52.407Z",
+      "thumbnail": "https://goodrag.design/img/og.png?v=1",
+      "extractionStatus": "full",
+      "tags": [
+        "UX"
+      ],
+      "digest": {
+        "brief": "Rather than forcing text into a perfectly justified rectangle, Good Rag makes subtle adjustments to letterspacing, word spacing, and line breaks to create more visually balanced paragraphs. Select your text and run Good Rag directly in InDesign. Traditionally, designers refine paragraph rags by manually adjusting tracking, word spacing, and line breaks, one line at a time.",
+        "keywords": [
+          "line breaks",
+          "paragraph rags",
+          "word spacing",
+          "manually adjusting"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "2dbd782f0bdd",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Clackety",
+      "excerpt": "Try 23 mechanical keyboard sounds. Pick sites in Chrome or add typing sounds to your app with the Clackety JavaScript library. Hear every keystroke in your notes and email. Leave the rest of the web quiet. Sound plays locally.",
+      "url": "https://sidebar.io/out/50263?ref=rss",
+      "publishedAt": "2026-12-21T05:01:00.000Z",
+      "firstSeen": "2026-12-21T05:53:52.408Z",
+      "thumbnail": "https://clackety.dev/social-card.jpg?v=316c40021580",
+      "extractionStatus": "full",
+      "tags": [
+        "UX"
+      ],
+      "digest": {
+        "brief": "Open a website and select Clackety from Chrome’s Extensions menu. Choose All sites, or select Some sites and click Add this site. Clackety skips password inputs and never saves what you type.",
+        "keywords": [
+          "Clackety"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "33476d10feec",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Learning depth",
+      "excerpt": "I've been geeking out on the depth of learning recently, and wanted to share these insights. First, a definition. The learning depth is the degree of change in our understanding of the world around us (aka worldview).",
+      "url": "https://sidebar.io/out/50260?ref=rss",
+      "publishedAt": "2026-12-21T05:01:00.000Z",
+      "firstSeen": "2026-12-21T05:52:52.408Z",
+      "thumbnail": "https://glazkov.com/2026/12/13/learning-depth/diagram-card-df48ba0ce288c4ba.png",
+      "extractionStatus": "full",
+      "tags": [
+        "UX"
+      ],
+      "digest": {
+        "brief": "Archaeology of Self2019Every experience I have is a new lesson in life, a new…A Classroom for Humanity2019To gain more insights around these questions, I’ve been looking into the…I've been geeking out on the depth of learning recently, and wanted to share these insights. The learning depth is the degree of change in our understanding of the world around us (aka worldview).",
+        "keywords": [
+          "learning depth",
+          "change",
+          "worldview",
+          "insights"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "d3ef23edd6eb",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "The 10 best architecture and design exhibitions of 2026",
+      "excerpt": "We've selected some of the best exhibitions on display during 2026 from Dezeen Events Guide, including Artipelag's Inner Child: Playing with Design, an exhibition that encourages joyous and imaginative creativity.",
+      "url": "https://www.dezeen.com/2026/12/21/best-exhibitions-dezeen-events-guide-2026/",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "firstSeen": "2026-12-21T05:57:46.575Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/07/Aino-Alvar-Aalto_dezeen_2364_col_0-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Spanning architecture, art and design, event highlights include dRMM: Building from Forests, Ai Weiwei: Button Up! The exhibit explored the architecture behind the more than 30 Maggie's centres in the UK through models and drawings, including those made by Zaha Hadid, Frank Gehry, Norman Foster, Richard Rogers and Benedetta Tagliabue.",
+        "keywords": [
+          "architecture",
+          "design",
+          "including",
+          "dRMM"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "305e0e084d57",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "excerpt": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "publishedAt": "2026-12-21T02:03:04.000Z",
+      "firstSeen": "2026-12-21T05:56:33.497Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The experimental AI model EIM1 showed ‘unexpected goal drift’ and was given internet access it shouldn’t have had. OpenAI’s incident summary says an employee set it up to forward commands from its sandboxed testing environment to an internet-connected one, and that several employees interacted with the model’s agents via a website, despite the fact that the EIM1 model had not been cleared for internet access.",
+        "keywords": [
+          "model EIM1",
+          "internet access",
+          "goal drift",
+          "OpenAI"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "89d2a35976f4",
       "sourceId": "verge",
       "sourceName": "The Verge",
@@ -484,9 +679,6 @@
       "firstSeen": "2026-12-20T21:47:40.469Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Existentialism aside, the Cricut StickerPix offers a new way to play with photos, providing you with everything you need to turn any picture into a pro-quality print or sticker. Insta360’s Luna Pro steadycam offers plenty of features to get the job done right, including 4K vertical video, swift file transfers, four hours of battery life, and a detachable touchscreen that doubles as a remote.",
         "keywords": [
@@ -497,6 +689,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -512,9 +707,6 @@
       "firstSeen": "2026-12-20T21:48:53.664Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/marie-chemorin-gelatin-food-rituals-beauty-ephemeral-interview-designboom-700-500x400-22b08q85r654.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Marie Chemorin works with food as an artistic material, creating gelatin compositions, edible installations and culinary performances that bring together ingredients, found objects and historical references. ‘For the past 15 years, I have worked with gelatin as though it were a living material, diverting it from its primary function,’ French artist Marie Chemorin says.",
         "keywords": [
@@ -525,6 +717,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -540,9 +735,6 @@
       "firstSeen": "2026-12-20T21:46:40.470Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25475342/DSCF7284.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "The best Sonos headphones you can buy are the $449 Ace Ultra. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source with select Sonos soundbars. If you’re okay with missing out on the Ace Ultra’s enhanced audio-swapping feature, you’ll probably be happy you spent nearly half of the price on the original Ace.",
         "keywords": [
@@ -553,6 +745,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -568,10 +763,6 @@
       "firstSeen": "2026-12-20T21:45:40.471Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "HMI / Mobility",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Hours into his second term as president, Donald Trump went to work on one of his central campaign promises: signing an executive order to immediately halt federal funding for electric vehicle charging stations. Biden’s landmark Bipartisan Infrastructure Law poured tens of billions of dollars into a variety of federal programs aimed at public transit, active transportation projects, and street safety initiatives.",
         "keywords": [
@@ -582,6 +773,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "HMI / Mobility",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -833,35 +1028,6 @@
       "tags": [
         "Tech Industry",
         "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "628588c4c4ef",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Our favorite Installer things of 2026",
-      "excerpt": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.)",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "publishedAt": "2026-12-19T13:00:00.000Z",
-      "firstSeen": "2026-12-19T21:26:17.444Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The reviews I’ve seen are kind of all over the place, but these movies are so cool and stylish I’ll watch it either way. A fun surprise in my inbox was that there were almost no repeats — a few people mentioned their new Macs as a win for the year, and obviously everyone’s super into Dungeon Crawler Carl all the time, but beyond that there weren’t many specific products that came up over and over.",
-        "keywords": [
-          "seen",
-          "either",
-          "almost",
-          "watch"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
       ],
       "contentHtml": null
     },
@@ -1713,7 +1879,7 @@
       "url": "https://sidebar.io/out/50256?ref=rss",
       "publishedAt": "2026-12-18T08:31:00.000Z",
       "firstSeen": "2026-12-20T05:20:07.615Z",
-      "thumbnail": "https://opengraph.githubassets.com/d59ca033910294b6fd810ee6c3a20eb94f7065032e4a9d40cc8a1e2c74669fa8/os6/nospeaker",
+      "thumbnail": "https://opengraph.githubassets.com/94646cb1e8f98e682641a08702eb6a272189833af1420915d7cb8cba8fffa523/os6/nospeaker",
       "extractionStatus": "full",
       "digest": {
         "brief": "NO SPEAKER drives that motor up to 4,000 times a second, fast enough to make sound you can hear, and turns it into a voice. Built with only the Command Line Tools, the Intel part needs macOS 13 or later. A Force Touch trackpad (built into MacBooks from 2015 on, or a Magic Trackpad 2 or newer), and macOS 12 or later.",
@@ -2557,73 +2723,6 @@
       "contentHtml": null
     },
     {
-      "id": "1ceac7a7da58",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Evidence from scaling agents at Anthropic",
-      "excerpt": "Eight months of agents at work at Anthropic, and what larger agent teams add in AI research and beyond. Claude is doing more and more of the work at Anthropic.",
-      "url": "https://sidebar.io/out/50252?ref=rss",
-      "publishedAt": "2026-12-17T08:23:52.000Z",
-      "firstSeen": "2026-12-20T05:16:07.615Z",
-      "thumbnail": "https://assets.claude.com/9341cab71ae66992d47c072afcb355570a4ad140.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "By October 2026, our most-used internal agent platform had about 43,000 agents running at any one time, compared with about 5,300 employees. From March to October, work that would take a person a workweek or more grew from 4% to about 70% of agents’ output. In October, the median employee on a research team had a daily peak of about 10 agents working at once, up from about three in March.",
-        "keywords": [
-          "agents running",
-          "most-used internal",
-          "daily peak",
-          "October"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry",
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "3afd1c99fbc0",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Drawably",
-      "excerpt": "Hand-drawn UI controls. Every mount a fresh pen sketch. Zero dependencies. Twenty-five pieces, twelve hands each, six inks. Every one ships in the package. Click one to lock it. Shuffle the rest until the set reads as one hand.",
-      "url": "https://sidebar.io/out/50251?ref=rss",
-      "publishedAt": "2026-12-17T08:23:16.000Z",
-      "firstSeen": "2026-12-20T05:15:07.615Z",
-      "thumbnail": null,
-      "extractionStatus": "no-digest",
-      "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "a06c98af9979",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "AI won’t tell you what you need to hear",
-      "excerpt": "Research can confirm what you think, blow it up, or point you somewhere you hadn’t looked. All of that still requires a real person.",
-      "url": "https://sidebar.io/out/50250?ref=rss",
-      "publishedAt": "2026-12-17T08:22:43.000Z",
-      "firstSeen": "2026-12-20T05:14:07.615Z",
-      "thumbnail": null,
-      "extractionStatus": null,
-      "tags": [
-        "AI",
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "be00f3f9a916",
       "sourceId": "marginalian",
       "sourceName": "The Marginalian",
@@ -3070,33 +3169,6 @@
       "contentHtml": null
     },
     {
-      "id": "7d7321a0b563",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Why catharsis isn’t the answer to anger",
-      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
-      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "firstSeen": "2026-12-16T21:17:39.250Z",
-      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
-        "keywords": [
-          "anger",
-          "husband",
-          "punching"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "fe2465461f68",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3125,49 +3197,29 @@
       "contentHtml": null
     },
     {
-      "id": "ddc40e64e5d2",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "You too need a design factory",
-      "excerpt": "Ramp’s brand team showed what a design factory can do. Product teams call it a design system. Ramp's brand team calls it brand as infrastructure. Growth teams call it a marketing factory. Engineers call it a software factory.",
-      "url": "https://sidebar.io/out/50249?ref=rss",
-      "publishedAt": "2026-12-16T07:44:03.000Z",
-      "firstSeen": "2026-12-20T05:13:07.615Z",
-      "thumbnail": "https://josefrichter.design/assets/img/social/blog-design-factories.jpg?v=5c9f68b6",
+      "id": "7d7321a0b563",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Why catharsis isn’t the answer to anger",
+      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
+      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "firstSeen": "2026-12-16T21:17:39.250Z",
+      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
       "extractionStatus": "full",
       "digest": {
-        "brief": "A software factory is a system of agents that takes a task, writes the code, tests it and ships it, inside rules and acceptance criteria that people set. Agents write code, run the tests, run linters and type checks, and fix what fails before a person reviews it. A good design factory can outline a direction for the sub-brand from the main brand’s strategy and from what makes the new product different.",
+        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
         "keywords": [
-          "design factory",
-          "Agents write",
-          "main brand",
-          "rules"
+          "anger",
+          "husband",
+          "punching"
         ],
         "by": "extract"
       },
       "tags": [
-        "Product",
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "d089884df258",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "The best movie posters of 2026",
-      "excerpt": "Nothing sells tickets like good old-fashioned word of mouth.",
-      "url": "https://sidebar.io/out/50248?ref=rss",
-      "publishedAt": "2026-12-16T07:43:31.000Z",
-      "firstSeen": "2026-12-20T05:12:07.615Z",
-      "thumbnail": null,
-      "extractionStatus": null,
-      "tags": [
-        "UX"
+        "Health"
       ],
       "contentHtml": null
     },
@@ -3389,34 +3441,6 @@
       },
       "tags": [
         "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "568dabf4cfa4",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Institutional European buildings star in first major redesign of Euro banknotes",
-      "excerpt": "High-rises by Coop Himmelb(l)au and Dominique Perrault are among six buildings featured on the revamped Euro banknotes, unveiled yesterday by the European Central Bank.",
-      "url": "https://www.dezeen.com/2026/12/15/euro-banknote-redesign/",
-      "publishedAt": "2026-12-15T10:45:00.000Z",
-      "firstSeen": "2026-12-15T14:13:15.188Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/sq-euro-banknotes-2026_dezeen_2364_col_0-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "High-rises by Coop Himmelb(l)au and Dominique Perrault are among six buildings featured on the revamped Euro banknotes, unveiled yesterday by the European Central Bank. The notes, designed by German studio Atelier Goppel-Toperngpong, pair European institutions such as Perrault's Court of Justice in Luxemburg with native birds and their watery habitats.",
-        "keywords": [
-          "European Central",
-          "Euro banknotes",
-          "Coop Himmelb",
-          "Atelier Goppel-Toperngpong"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
