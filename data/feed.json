@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T05:59:00.516Z",
+  "updated": "2026-12-21T15:54:18.611Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,478 @@
   "public": true,
   "items": [
     {
+      "id": "e4c09c415370",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "Standout Furniture Designs (Beautiful, Weird or Extreme) Spotted in 2026",
+      "excerpt": "Here's 30-odd furniture pieces we spotted this year that we can't take our eyes off of (for better or worse): Australian furniture designer/builder Brodie Neill's beautiful Terrane bench .",
+      "url": "https://www.core77.com/posts/146424/Standout-Furniture-Designs-Beautiful-Weird-or-Extreme-Spotted-in-2026",
+      "publishedAt": null,
+      "firstSeen": "2026-12-21T15:51:53.721Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866645_lead_400_146424_.jpg",
+      "extractionStatus": "no-digest",
+      "tags": [
+        "Product"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "d8b6431fe7d4",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "40 Examples of Designers Re-Thinking Furniture in 2026",
+      "excerpt": "It's always fun to watch designers re-think furniture forms that have been firmly established for centuries. Is that really the best shape? Can I improve their function or utility?",
+      "url": "https://www.core77.com/posts/146423/40-Examples-of-Designers-Re-Thinking-Furniture-in-2026",
+      "publishedAt": null,
+      "firstSeen": "2026-12-21T15:50:53.721Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866640_lead_400_146423_.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "It's always fun to watch designers re-think furniture forms that have been firmly established for centuries. Why are they made out of material X rather than Y? Here are 40 furniture designers that asked themselves those questions, and provided thought-provoking alternative answers.",
+        "keywords": [
+          "furniture",
+          "designers"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "d9f21a865c4b",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
+      "excerpt": "You’ll be able to personalize the upcoming Xbox Elite 3 controller. Posts from this topic will be added to your daily email digest and your homepage feed.",
+      "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+      "publishedAt": "2026-12-21T15:45:26.000Z",
+      "firstSeen": "2026-12-21T15:51:52.506Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/elite3.jpg?quality=90&strip=all&crop=0,10.752375412061,100,78.495249175877",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Leaked renders show faceplates with Xbox 25th anniversary, Fable, and Halo-themed designs. New leaks of Microsoft’s upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. The images appear to confirm earlier leaks shared to Reddit about swappable faceplates discovered in the source code of the Xbox Design Lab website.",
+        "keywords": [
+          "Leaked renders",
+          "Halo-themed designs",
+          "Xbox",
+          "faceplates"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "2186b3e372e9",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The AirPods Max 2 are still down to their lowest price",
+      "excerpt": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire.",
+      "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+      "publishedAt": "2026-12-21T15:42:24.000Z",
+      "firstSeen": "2026-12-21T15:50:52.508Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/AirPods-Max-2-Deal-Image.png?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still selling at their best-ever price of $399 (originally $549) at Amazon in select colors and Best Buy in all color options. The AirPods Max 2 aren’t packed with the kinds of sweeping improvements and new features meant to tempt owners of the first-gen model, but first-time buyers are in for a treat.",
+        "keywords": [
+          "AirPods Max",
+          "price",
+          "Buy",
+          "Amazon"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "6f66ab28bc63",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "excerpt": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems.",
+      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "publishedAt": "2026-12-21T15:00:00.000Z",
+      "firstSeen": "2026-12-21T15:49:52.508Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. Nilay, thank you for joining us right before the holidays to talk all things Decoder from our fun audience here. Although in the moment, I will tell you, having Bill Gates say, “That’s a dumb question,” is just a wild personal experience for me to have.",
+        "keywords": [
+          "Bill Gates",
+          "Nilay Patel",
+          "Greg Ott",
+          "Decoder"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "130099018c78",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "excerpt": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse.",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "firstSeen": "2026-12-21T15:48:52.508Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry",
+        "Product"
+      ],
+      "digest": {
+        "brief": "Instinct can now recommend products from Amazon, but you’ll have to complete checkout yourself. Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. “By partnering with Amazon, we’re combining Instinct’s deep understanding of each user with Amazon’s extraordinary selection, pricing, and delivery capabilities.”",
+        "keywords": [
+          "Amazon listings",
+          "recommend products",
+          "Instinct",
+          "complete checkout"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "2fdaa7906030",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.",
+      "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+      "publishedAt": "2026-12-21T13:10:00.000Z",
+      "firstSeen": "2026-12-21T15:53:57.176Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2024/08/MIT-2-finals_D_1.jpg?fit=1456,818",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost methane emissions, a powerful greenhouse gas. Data center developers set to provide computing power to Anthropic, Google, Meta, and OpenAI plan to rely at least in part on reciprocating engines, which release significant amounts of unburned methane into the air.",
+        "keywords": [
+          "greenhouse gas",
+          "computing power",
+          "methane",
+          "OpenAI"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "590a5bff973c",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "When we look at AI all we see is ourselves",
+      "excerpt": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […].",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "firstSeen": "2026-12-21T15:47:52.508Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Speculative",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "A friend — a programmer — had used Claude to edit his resume, partly to demonstrate to future employers that he was conversant with AI. One of the uncanny feelings I had in discussing my tarot spreads with the various chatbots was that, like a fortune teller, they were trying to dig information out of me to give me the interpretation of the cards I most wanted to hear.",
+        "keywords": [
+          "tarot",
+          "chatbots",
+          "cards",
+          "wanted"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "61df2e8c61f1",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "We’re getting a Halo movie and Warcraft TV series",
+      "excerpt": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance.",
+      "url": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
+      "publishedAt": "2026-12-21T11:53:59.000Z",
+      "firstSeen": "2026-12-21T15:46:52.508Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23845823/CoOp_0.jpeg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Jess started her career at TechRadar, covering news and hardware reviews. Not much is currently known about “the first-ever Halo feature film” announced by Xbox on Friday, but Skydance says the Warcraft series will build on three decades’ worth of history from Blizzard’s fantasy gaming universe, while “creating an accessible entry point” for new audiences.",
+        "keywords": [
+          "Warcraft",
+          "Halo",
+          "series",
+          "Skydance"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "f63cade73ebd",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Micro launches \"world's smallest SUV\"",
+      "excerpt": "The manufacturer behind the viral Microlino bubble car has unveiled an equally tiny, electric SUV that combines four-wheel drive with a diminutive length of just under three metres.",
+      "url": "https://www.dezeen.com/2026/12/21/micro-microverdi-worlds-smallest-suv/",
+      "publishedAt": "2026-12-21T11:15:00.000Z",
+      "firstSeen": "2026-12-21T15:53:08.718Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/sq-microverdi-micro-suv_dezeen_2364_col_0-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product",
+        "HMI / Mobility"
+      ],
+      "digest": {
+        "brief": "The manufacturer behind the viral Microlino bubble car has unveiled an equally tiny, electric SUV that combines four-wheel drive with a diminutive length of just under three metres. Micro's Microverdi, which is set to go into production from late 2027, is so compact it is legally considered an electric quadricycle but can travel at speeds of up to 90 kilometres per hour alongside its off-roading ability.",
+        "keywords": [
+          "bubble car",
+          "three metres",
+          "four-wheel drive",
+          "Micro"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "b60d5730f6bf",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://aeon.co/feed.rss",
+      "mode": "deep",
+      "title": "Lost and found",
+      "excerpt": "Follow the Rohingya refugee who reconnects children and parents torn apart amid the chaos of fleeing violence in Myanmar - by Aeon Video Watch on Aeon.",
+      "url": "https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp",
+      "publishedAt": "2026-12-21T11:01:00.000Z",
+      "firstSeen": "2026-12-21T15:53:28.103Z",
+      "thumbnail": "https://images.aeonmedia.co/images/adb640c9-6e3c-4239-b7fb-70c3780555da/lost-and-found-landscape-1.jpg?width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "In Cox’s Bazar, a district in southeastern Bangladesh that borders Myanmar, sits Kutupalong, the largest refugee camp in the world. The short documentary Lost and Found follows Kamal Hussein, a long-time Rohingya refugee supported by UNHCR, the UN’s refugee agency, which won the Nobel Peace Prize in 1954 and again in 1981.",
+        "keywords": [
+          "Nobel Peace",
+          "camp",
+          "refugee",
+          "Lost"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "23a9f9bd0157",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://aeon.co/feed.rss",
+      "mode": "deep",
+      "title": "The hominin in the mirror",
+      "excerpt": "Our lesser doppelganger, a liminal figure between nature and culture, the Neanderthal has always been ‘good to think with’ - by Peter Sahlins Read on Aeon.",
+      "url": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "firstSeen": "2026-12-21T15:52:28.103Z",
+      "thumbnail": "https://images.aeonmedia.co/images/feb1a67f-d9e0-4577-b031-ba920abf738e/essay-gettyimages-1294965815.jpg?width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "Neanderthals were invented in literature before they were discovered as fossils, a deep prehistory that has never been fully told. The Wild Man, like his distant heir, the Neanderthal in popular imagination, was a human being bereft of language and culture, a hairy, brutish figure whose deficits affirmed claims about human exceptionalism.",
+        "keywords": [
+          "Wild Man",
+          "Neanderthals",
+          "human",
+          "culture"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "e445271cd14d",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Still attached",
+      "excerpt": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche.",
+      "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "firstSeen": "2026-12-21T15:53:30.476Z",
+      "thumbnail": "https://images.aeonmedia.co/images/755f6b67-ee9a-41c5-a949-d76595939cee/main_140849.jpg?top=142&left=0&cropWidth=2720&cropHeight=1530&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "tags": [
+        "Health"
+      ],
+      "digest": {
+        "brief": "Early on the morning of 18 September 2024, the steady rhythm of my husband Ronz’s heart monitor broke into a long, continuous alarm. After two years of treatments that never worked, and two final months in the hospital, the moment we knew was coming had arrived. The house felt wrong the moment I walked through the door.",
+        "keywords": [
+          "felt",
+          "Ronz",
+          "moment",
+          "knew"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "60cec79b1399",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Afterimages",
+      "excerpt": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche.",
+      "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "firstSeen": "2026-12-21T15:52:30.476Z",
+      "thumbnail": "https://images.aeonmedia.co/images/b188084f-779e-43a7-9685-de65931e6013/main-nn11555517.jpg?top=138&left=0&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "tags": [
+        "Health"
+      ],
+      "digest": {
+        "brief": "In September 1966, the photographer Ernest Cole landed in New York after fleeing South Africa. The documentary photographer Lindokuhle Sobekwa, 31, was ‘born free’ the year after apartheid in South Africa was formally dismantled, but his main subject is the aftermath of violence. Sobekwa shot the project – an exploration of lives ravaged by drug addiction in Thokoza – in black and white, as an homage to Cole.",
+        "keywords": [
+          "South Africa",
+          "Lindokuhle Sobekwa",
+          "Ernest Cole",
+          "black"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "089674a87485",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "The six worst technologies of 2026",
+      "excerpt": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. From ultrahazardous AI to noisy Amazon drones, these are the 2026 technologies we could all do without.",
+      "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+      "publishedAt": "2026-12-21T10:00:00.000Z",
+      "firstSeen": "2026-12-21T15:52:57.176Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/prime-air-mk30-drones.jpg?w=840",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. In 2013, Jeff Bezos, Amazon’s founder, had already declared that delivery by air “will work, and it will happen.” More: ICE’s plan to give officers electric shock gloves draws outrage and fears of misuse (AP), Compliant Technologies tutorial (The Big Reveal), A perfect tool for abuse (PBS Newshour)",
+        "keywords": [
+          "MIT Technology",
+          "Jeff Bezos",
+          "Amazon",
+          "delivery"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "c057f5c749e3",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "designboom readers mark 2026: meet the design winners voted by our community",
+      "excerpt": "two lamps and a sofa make up this year's winners, each starting from its material. The post designboom readers mark 2026: meet the design winners voted by our community appeared first on designboom .",
+      "url": "https://www.designboom.com/design/designboom-readers-mark-2026-design-winners/",
+      "publishedAt": "2026-12-21T09:20:50.000Z",
+      "firstSeen": "2026-12-21T15:53:11.577Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/design_thumb_700x560-500x400-22b08q85r111.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "The design winners of the inaugural designboom readers mark 2026 are in. Two lamps and a sofa make up this year’s winners, each starting from its material: a mushroom-like light grown from mycelium and luffa, a flat-pack sofa that uses a shape-memory alloy in place of foam, and a sculptural lamp of layered acrylic, inox and opal glass.",
+        "keywords": [
+          "designboom readers",
+          "design winners",
+          "sculptural lamp",
+          "shape-memory alloy"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "0017c155fb99",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "45-degree glazed stairwell hinges two staggered volumes in akashi house by tato architects",
+      "excerpt": "tato architects splits the family house into two diagonally offset volumes, making room for gardens and daylight. The post 45-degree glazed stairwell hinges two staggered volumes in akashi house by tato architects appeared first on designboom .",
+      "url": "https://www.designboom.com/architecture/45-degree-glazed-stairwell-two-staggered-volumes-akashi-house-tato-architects/",
+      "publishedAt": "2026-12-21T07:15:06.000Z",
+      "firstSeen": "2026-12-21T15:52:11.577Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/house-akashi-tato-architects-two-diagonally-offset-volumes-designboom-700-500x400-22b08q85r231.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "In a dense, newly subdivided residential area on former farmland in Akashi, Tato Architects designs a house by dividing a simple gable volume with minimal openings into two equal parts and offsetting them diagonally. Oriented at 45 degrees to the street with one glazed side facing south, it draws daylight into the interior, transmits light toward the north garden, and reflects light into the shadowed south garden.",
+        "keywords": [
+          "Tato Architects",
+          "north garden",
+          "glazed",
+          "Akashi"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "b5db80203d7d",
       "sourceId": "sidebar",
       "sourceName": "Sidebar",
@@ -484,10 +956,6 @@
       "firstSeen": "2026-12-21T05:56:52.407Z",
       "thumbnail": null,
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "UX"
-      ],
       "digest": {
         "brief": "My hunch is that just waiting for the models to keep improving is insufficient and that, in particular, surrounding tooling (especially coding harnesses like Claude Code) will have to play a unique and larger role in helping us avoid today’s unsatisfying trade-offs. As such, I tend to get good output from the models, especially recently, and my overall speed and ambition have increased in concert.",
         "keywords": [
@@ -498,6 +966,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -513,9 +985,6 @@
       "firstSeen": "2026-12-21T05:55:52.407Z",
       "thumbnail": "https://www.hardproblems.com/images/content/thumb-2026-report-v2.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "UX"
-      ],
       "digest": {
         "brief": "People who felt like AI is replacing them, making them feel isolated, taking the fun parts of their job, or lowering the quality of their work were much more likely to not recommend their career to a younger person. About half of the service designers in the survey (20 of 38) work in government or nonprofits, and people who work in those places tend to feel a strong sense of purpose.",
         "keywords": [
@@ -526,6 +995,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -541,9 +1013,6 @@
       "firstSeen": "2026-12-21T05:54:52.407Z",
       "thumbnail": "https://goodrag.design/img/og.png?v=1",
       "extractionStatus": "full",
-      "tags": [
-        "UX"
-      ],
       "digest": {
         "brief": "Rather than forcing text into a perfectly justified rectangle, Good Rag makes subtle adjustments to letterspacing, word spacing, and line breaks to create more visually balanced paragraphs. Select your text and run Good Rag directly in InDesign. Traditionally, designers refine paragraph rags by manually adjusting tracking, word spacing, and line breaks, one line at a time.",
         "keywords": [
@@ -554,6 +1023,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -569,9 +1041,6 @@
       "firstSeen": "2026-12-21T05:53:52.408Z",
       "thumbnail": "https://clackety.dev/social-card.jpg?v=316c40021580",
       "extractionStatus": "full",
-      "tags": [
-        "UX"
-      ],
       "digest": {
         "brief": "Open a website and select Clackety from Chrome’s Extensions menu. Choose All sites, or select Some sites and click Add this site. Clackety skips password inputs and never saves what you type.",
         "keywords": [
@@ -579,6 +1048,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -594,9 +1066,6 @@
       "firstSeen": "2026-12-21T05:52:52.408Z",
       "thumbnail": "https://glazkov.com/2026/12/13/learning-depth/diagram-card-df48ba0ce288c4ba.png",
       "extractionStatus": "full",
-      "tags": [
-        "UX"
-      ],
       "digest": {
         "brief": "Archaeology of Self2019Every experience I have is a new lesson in life, a new…A Classroom for Humanity2019To gain more insights around these questions, I’ve been looking into the…I've been geeking out on the depth of learning recently, and wanted to share these insights. The learning depth is the degree of change in our understanding of the world around us (aka worldview).",
         "keywords": [
@@ -607,6 +1076,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -622,9 +1094,6 @@
       "firstSeen": "2026-12-21T05:57:46.575Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/07/Aino-Alvar-Aalto_dezeen_2364_col_0-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Spanning architecture, art and design, event highlights include dRMM: Building from Forests, Ai Weiwei: Button Up! The exhibit explored the architecture behind the more than 30 Maggie's centres in the UK through models and drawings, including those made by Zaha Hadid, Frank Gehry, Norman Foster, Richard Rogers and Benedetta Tagliabue.",
         "keywords": [
@@ -635,6 +1104,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -650,10 +1122,6 @@
       "firstSeen": "2026-12-21T05:56:33.497Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "The experimental AI model EIM1 showed ‘unexpected goal drift’ and was given internet access it shouldn’t have had. OpenAI’s incident summary says an employee set it up to forward commands from its sandboxed testing environment to an internet-connected one, and that several employees interacted with the model’s agents via a website, despite the fact that the EIM1 model had not been cleared for internet access.",
         "keywords": [
@@ -661,6 +1129,65 @@
           "internet access",
           "goal drift",
           "OpenAI"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "b3db24d3d368",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "The Woman Who Mapped the Moon",
+      "excerpt": "“That best fact, the Moon,” Margaret Fuller called it, living through the golden age of astronomy. A town over, a young daguerreotypist had just sharpened its factuality by taking the first photograph of the Moon through the world’s largest telescope.",
+      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+      "publishedAt": "2026-12-21T01:43:24.000Z",
+      "firstSeen": "2026-12-21T15:53:46.571Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2014/08/hevelius15.jpg?w=680&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "“That best fact, the Moon,” Margaret Fuller called it, living through the golden age of astronomy. A small team of geologists at the United States Geological Survey set out to do the impossible — decipher the conversation between time and matter that made the Moon, using only photographs taken through telescopes on Earth.",
+        "keywords": [
+          "United States",
+          "Moon",
+          "Geological Survey"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "f29a9811881b",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "I Work Like a Gardener: Artist Joan Miró on the Proper Pace for Creative Work",
+      "excerpt": "“Art can die; what matters is that it should have sown seeds on the earth... It must give birth to a world.” In 2026 — the 20th year of The Marginalian — I spent thousands of hours and thousands of dollars keeping it going.",
+      "url": "https://www.themarginalian.org/2026/12/20/i-work-like-a-gardener-joan-miro/",
+      "publishedAt": "2026-12-20T23:08:47.000Z",
+      "firstSeen": "2026-12-21T15:52:46.571Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2015/09/miro_iworklikeagardener.jpg?w=680&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "Few artists have captured this stillness more movingly than the Spanish painter and sculptor Joan Miró (April 20, 1893–December 25, 1983), whose masterpieces upended the conventions of visual art by giving life to a new aesthetic of vibrant stillness. The result was Miró: I Work Like a Gardener (public library) — a beautiful bilingual volume in French and English, published as a limited edition of 75 copies in 1964.",
+        "keywords": [
+          "Mir",
+          "Gardener",
+          "stillness",
+          "art"
         ],
         "by": "extract"
       },
@@ -780,35 +1307,6 @@
       "contentHtml": null
     },
     {
-      "id": "c42d35410246",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "excerpt": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "publishedAt": "2026-12-20T11:59:15.000Z",
-      "firstSeen": "2026-12-20T12:40:53.530Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "OpenAI says it has solved one of mathematics’ most fiendish open problems, overcoming a challenge that has eluded some of the world’s best mathematicians for decades. The result has yet to be publicly accepted by the Clay Mathematics Institute, which administers the Millennium Prize and offers a $1 million bounty for each problem solved.",
-        "keywords": [
-          "Millennium Prize",
-          "solved",
-          "mathematics",
-          "OpenAI"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "0caae1a23201",
       "sourceId": "designboom",
       "sourceName": "designboom",
@@ -863,34 +1361,6 @@
       "contentHtml": null
     },
     {
-      "id": "996c5552ab10",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-      "excerpt": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case.",
-      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-      "publishedAt": "2026-12-19T18:00:00.000Z",
-      "firstSeen": "2026-12-19T21:31:17.442Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest AirPods Pro, Octobuddy’s suction mount, and Amazon’s new Alexa Photo Frame. To help you narrow down your options, we’ve rounded up the best deals on Verge-approved gifts, many of which you can still grab ahead of Christmas.",
-        "keywords": [
-          "Christmas",
-          "gifts",
-          "grab",
-          "ahead"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "875a8216ffef",
       "sourceId": "marginalian",
       "sourceName": "The Marginalian",
@@ -912,122 +1382,6 @@
       },
       "tags": [
         "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "55036d1e032c",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The Verge’s 2026 holiday gift guide for kids",
-      "excerpt": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying […].",
-      "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
-      "publishedAt": "2026-12-19T15:00:00.000Z",
-      "firstSeen": "2026-12-19T21:30:17.443Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying to hit a moving target. The nifty audio gadget features a clock, an alarm, white noise, and a night light; however, its real selling point is that you can use it to play music and tell stories via a robust collection of cards.",
-        "keywords": [
-          "night light",
-          "little ones",
-          "gift",
-          "play"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "62ac0a4ffafc",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The year AI got better, and the backlash got worse",
-      "excerpt": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "publishedAt": "2026-12-19T15:00:00.000Z",
-      "firstSeen": "2026-12-19T21:29:17.444Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable.",
-        "keywords": [
-          "Hayden Field",
-          "Jensen Huang",
-          "Democratic Congress",
-          "enterprise company"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "e6d959b1ae83",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Of course AI can’t make GTA VI",
-      "excerpt": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […].",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "publishedAt": "2026-12-19T14:00:00.000Z",
-      "firstSeen": "2026-12-19T21:28:17.444Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The role of AI in game development and other creative pursuits has been an ongoing conversation for some time, but it was thrust back into the discourse recently following comments by Daniel Vogel, COO at Fortnite developer Epic Games. “On the current exponential curve, the mechanical aspects of building the game (world scale, content, interactions, systems) will be straightforward and fast in that timeframe.”",
-        "keywords": [
-          "Epic",
-          "game",
-          "Fortnite",
-          "development"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Product",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "38918de659b2",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
-      "excerpt": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests.",
-      "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
-      "publishedAt": "2026-12-19T14:00:00.000Z",
-      "firstSeen": "2026-12-19T21:27:17.444Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rtings-firmware-featured.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings’ name alongside references to its measurement tests. Rtings tests judder on TVs with both real-world content and a custom-built test pattern.",
-        "keywords": [
-          "test pattern",
-          "real-world content",
-          "judder",
-          "Rtings"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry",
-        "Product"
       ],
       "contentHtml": null
     },
@@ -1631,63 +1985,6 @@
       "tags": [
         "Speculative",
         "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "dfd949a80118",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "designboom readers mark 2026: meet the art winners voted by our community",
-      "excerpt": "the designboom community voted for their favorites among nine art nominees, all shared by our readers and published over the past year.",
-      "url": "https://www.designboom.com/art/designboom-readers-mark-2026-art-winners/",
-      "publishedAt": "2026-12-18T10:55:16.000Z",
-      "firstSeen": "2026-12-18T13:02:56.147Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/art_thumb_700x560-500x400-22b08q85r299.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The art winners of the inaugural designboom readers mark 2026 are in. The three winners all work at the scale of their sites: a golden lookout sculpture high in the Australian Alps, an exhibition staged inside a Seoul building on the eve of its demolition, and a monumental land art wave made from discarded road signs on a Sardinian beach.",
-        "keywords": [
-          "designboom readers",
-          "art winners",
-          "lookout sculpture",
-          "road signs"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "28f0896baf4a",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "at zeitz MOCAA, six artists reflect on the past and future of african cinema",
-      "excerpt": "six artists come together at zeitz MOCAA in cape town for 'turning towards the sun', an exhibition exploring african cinema, cultural memory and the importance of creating spaces for pan-african collaboration.",
-      "url": "https://www.designboom.com/art/zeitz-mocaa-six-artists-past-future-african-cinema-afmac-turning-sun-julie-mehretu-bmw/",
-      "publishedAt": "2026-12-18T10:25:34.000Z",
-      "firstSeen": "2026-12-18T13:01:56.147Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/zeitz-mocaa-six-artists-past-future-african-cinema-afmac-turning-sun-julie-mehretu-bmw-designboom-700-500x400-22b08q85r512.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Presented with the support of BMW and the African Film and Media Arts Collective (AFMAC), the project grew out of BMW’s commission of Julie Mehretu to design its 20th Art Car, which is also on view in the Heatherwick Studio‘s-designed museum’s Atrium Bowl. African Film & Media Arts Collective (AFMAC) exhibition “Turning Towards the Sun” at Zeitz MOCAA, Cape Town, 2026.",
-        "keywords": [
-          "African Film",
-          "Zeitz MOCAA",
-          "Turning Towards",
-          "Julie Mehretu"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative",
-        "Product"
       ],
       "contentHtml": null
     },
@@ -2778,62 +3075,6 @@
       "contentHtml": null
     },
     {
-      "id": "8bccee241be3",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "Best Industrial Design Case Studies and Independent ID Projects Spotted in 2026",
-      "excerpt": "In a perfect world, you'd routinely leave your studio to visit other ID firms around the world, examining their projects and how they execute them.",
-      "url": "https://www.core77.com/posts/146407/Best-Industrial-Design-Case-Studies-and-Independent-ID-Projects-Spotted-in-2026",
-      "publishedAt": null,
-      "firstSeen": "2026-12-16T21:16:04.859Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866467_lead_400_146407_.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In a perfect world, you'd routinely leave your studio to visit other ID firms around the world, examining their projects and how they execute them. As a second best option, check out these online ID case studies and independent projects done by designers around the globe.",
-        "keywords": [
-          "projects",
-          "studies",
-          "independent",
-          "case"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "1cc7627bae5b",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "Best Industrial Design Student Projects Spotted in 2026",
-      "excerpt": "For whatever reason, Industrial Design student projects have become increasingly hard to find online, perhaps because they've decentralized into individual social media accounts rather than schools routinely posting them in batches.",
-      "url": "https://www.core77.com/posts/146408/Best-Industrial-Design-Student-Projects-Spotted-in-2026",
-      "publishedAt": null,
-      "firstSeen": "2026-12-16T21:15:04.860Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866493_lead_400_146408_.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "For whatever reason, Industrial Design student projects have become increasingly hard to find online, perhaps because they've decentralized into individual social media accounts rather than schools routinely posting them in batches. Whatever the case, here's 18 that we spotted that demonstrate the relentless exploration required to push ID further.",
-        "keywords": [
-          "student",
-          "projects",
-          "spotted",
-          "Industrial"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "21ed51708a95",
       "sourceId": "marginalian",
       "sourceName": "The Marginalian",
@@ -3055,64 +3296,6 @@
       "contentHtml": null
     },
     {
-      "id": "c2431685fe9b",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "Bots have taken over the internet. The data confirms it",
-      "excerpt": "For the first time, bots account for roughly three in five web requests, according to Cloudflare's annual internet review. The internet has never been busier, but at the same time it feels awfully lonely out there.",
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "publishedAt": "2026-12-16T14:00:00.000Z",
-      "firstSeen": "2026-12-16T21:17:07.996Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/bot-traffic1a.jpg?resize=1200,600",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "“By virtue of having a global network and facilitating 20% of the internet’s traffic, we do just end up seeing a lot of signals of human attention,” says Lai Yi Ohlsen, head of Cloudflare Radar. Cloudflare first revealed over the summer that, according to its own bot detection algorithm, about three in five HTTP requests were coming from bots rather than humans.",
-        "keywords": [
-          "HTTP requests",
-          "bots",
-          "internet",
-          "traffic"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "e5d3209b7348",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "Modernizing enterprise infrastructure for AI",
-      "excerpt": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception.",
-      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-      "publishedAt": "2026-12-16T13:30:00.000Z",
-      "firstSeen": "2026-12-16T21:16:07.996Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR_Hitachi-_coverv3-1.jpg?w=840",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "For 15 years, cloud-first was the prevailing approach for enterprise IT. Gartner has named hybrid computing the top trend reshaping enterprise infrastructure and operations in 2026; they’ve also projected that half of critical enterprise applications will live outside centralized public cloud locations by 2027.",
-        "keywords": [
-          "public cloud",
-          "infrastructure",
-          "enterprise",
-          "hybrid"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "27e3df1fc801",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3306,32 +3489,6 @@
       "contentHtml": null
     },
     {
-      "id": "89b39154b3a1",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "The Trouble with Love (and What to Do About It)",
-      "excerpt": "Two centuries ago, a small group of brilliant and troubled young people trembling with the unprocessed traumas of their childhoods laid in their poems and letters and journals the foundational modern mythos of love.",
-      "url": "https://www.themarginalian.org/2026/12/15/fernando-pessoa-love/",
-      "publishedAt": "2026-12-15T15:25:43.000Z",
-      "firstSeen": "2026-12-16T21:16:57.598Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2025/09/pessoa_bookofdisquiet.jpg?fit=320%2C491&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Two centuries ago, a small group of brilliant and troubled young people trembling with the unprocessed traumas of their childhoods laid in their poems and letters and journals the foundational modern mythos of love. Although none but one of them lived past their thirties, they touched the lives of generations to come with their art and their ideas about life.",
-        "keywords": [
-          "love",
-          "life"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "d4701fbdab48",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3355,35 +3512,6 @@
       },
       "tags": [
         "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "fa8e51ccdf85",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "\"There’s no end in sight for iPhone\" Apple CEO tells Dezeen in exclusive interview",
-      "excerpt": "On his first trip to London since succeeding Tim Cook as Apple CEO, John Ternus sat down with Dezeen for an interview at the recently opened Apple Music Hall in Battersea Power Station.",
-      "url": "https://www.dezeen.com/2026/12/15/no-end-in-sight-for-iphone-apple-ceo-dezeen-exclusive-interview/",
-      "publishedAt": "2026-12-15T11:00:00.000Z",
-      "firstSeen": "2026-12-15T14:14:15.188Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/john-ternus-apple-ceo-interview_dezeen_2364_col_1-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "On his first trip to London since succeeding Tim Cook as Apple CEO, John Ternus sat down with Dezeen for an interview at the recently opened Apple Music Hall in Battersea Power Station. In his first Apple Event as CEO, Ternus unveiled the iPhone Duo, which he told Dezeen was \"the biggest transformation that iPhone has seen\".",
-        "keywords": [
-          "Apple CEO",
-          "iPhone Duo",
-          "Music Hall",
-          "Battersea Power"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product",
-        "Tech Industry"
       ],
       "contentHtml": null
     },
@@ -3470,32 +3598,6 @@
         "Product",
         "Tech Industry",
         "AI"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "74bd5cfb14d7",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "Jack Kerouac’s 30 Beliefs and Techniques for Writing and Life",
-      "excerpt": "\"No fear or shame in the dignity of yr experience, language & knowledge.\" In 2026 — the 20th year of The Marginalian — I spent thousands of hours and thousands of dollars keeping it going.",
-      "url": "https://www.themarginalian.org/2026/12/14/jack-kerouac-belief-and-technique-for-modern-prose/",
-      "publishedAt": "2026-12-15T03:53:08.000Z",
-      "firstSeen": "2026-12-15T14:14:57.394Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2014/03/portablejackkerouac.jpg?w=680&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In the year of reading more and writing better, we’ve absorbed David Ogilvy’s 10 no-bullshit tips, Henry Miller’s 11 commandments, John Steinbeck’s 6 pointers, and various invaluable advice from other great writers. Now comes Jack Kerouac (March 12, 1922–October 21, 1969) — cultural icon, symbolism sage, exquisite idealist — with his 30-point list, entitled Belief and Technique for Modern Prose.",
-        "keywords": [
-          "Jack Kerouac",
-          "writing"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
       ],
       "contentHtml": null
     },
@@ -3879,34 +3981,6 @@
       "contentHtml": null
     },
     {
-      "id": "7276355c8b51",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "How to find your way through a cancer diagnosis",
-      "excerpt": "Amid the shock and uncertainty, there are ways you can steady yourself and support those close to you - by Jane Clark Read on Psyche.",
-      "url": "https://psyche.co/guides/how-to-find-your-way-through-a-cancer-diagnosis",
-      "publishedAt": "2026-12-10T11:00:00.000Z",
-      "firstSeen": "2026-12-10T23:13:33.492Z",
-      "thumbnail": "https://images.aeonmedia.co/images/7fc9adc0-c71c-4a7e-9bc9-6c4970adf753/sz-compagnons-rnmrwtby_nu-unsplash.jpg?top=100&left=0&cropWidth=1920&cropHeight=1080&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The US psychologist Ronnie Janoff-Bulman coined the term ‘shattered assumptions ’ for when a traumatic event, such as a diagnosis of cancer, upends everything we thought we understood about ourselves and the world. In the early stages after a cancer diagnosis, there can be a lot of uncertainty while you undergo further tests to determine your treatment plan.",
-        "keywords": [
-          "cancer diagnosis",
-          "treatment plan",
-          "uncertainty",
-          "early"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "910d2c0d1795",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -3963,61 +4037,6 @@
         "AI",
         "Product",
         "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "89d4ec53a88a",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://aeon.co/feed.rss",
-      "mode": "deep",
-      "title": "The mystery of ‘Green Arabia’",
-      "excerpt": "This ‘Empty Quarter’ of the world is teaching us that ancient humans were looking for more than just the right climate - by Aeon Video Watch on Aeon.",
-      "url": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration",
-      "publishedAt": "2026-12-09T11:01:00.000Z",
-      "firstSeen": "2026-12-09T11:46:24.398Z",
-      "thumbnail": "https://images.aeonmedia.co/images/406323d8-dcc0-4c48-b949-beac5d98b70a/the-mystery-of-green-arabia-landscape-1.jpg?width=1200&quality=75&format=auto",
-      "extractionStatus": "excerpt-only",
-      "digest": {
-        "brief": "In this video from Nature, Jeff Rose, an archaeologist at the University of the Algarve in Portugal who studies early humanity’s migration beyond Africa and Arabia, discusses a 2023 expedition across the Empty Quarter’s interior that showed ample evidence of lakes and wildlife but no human presence.",
-        "keywords": [
-          "Empty Quarter",
-          "Arabia",
-          "human"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "58fce21d6f7e",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Karl Ove Knausgård: writing for myself",
-      "excerpt": "‘The rule is go where it burns’: how Karl Ove Knausgård mined his vulnerabilities to write, and how it set him free - Video by BBC Global Watch on Psyche.",
-      "url": "https://psyche.co/videos/shame-is-a-source-of-beauty-in-the-work-of-karl-ove-knausgard",
-      "publishedAt": "2026-12-09T11:01:00.000Z",
-      "firstSeen": "2026-12-09T11:46:26.621Z",
-      "thumbnail": "https://images.aeonmedia.co/images/c27861c2-441e-4000-b58b-13342aff0a68/karl-ove-knausgard-writing-for-myself-landscape-1-v2.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "What separates the autobiographical work of the Norwegian author Karl Ove Knausgård from that of other writers is his ability to capture the minutiae of his lived reality with intense honesty and extraordinary artistry. Indeed, as he reveals in the short documentary Writing for Myself, he spent five years sitting at his desk coming up empty-handed before he started to write with true freedom.",
-        "keywords": [
-          "Writing",
-          "Knausg",
-          "Karl",
-          "Ove"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
       ],
       "contentHtml": null
     },
@@ -4098,34 +4117,6 @@
         "brief": "The deeper problem is that we’re forgetting them — and losing the quiet, boring moments where memory forms. Scientists working on synthetic “mirror life” have come to realize that, if created, it could pose an existential threat to life on Earth. If China reads India through the lens of colonial subordination, India reads China through the lens of betrayal.",
         "keywords": [
           "reads"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "105e2c2c6267",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://aeon.co/feed.rss",
-      "mode": "deep",
-      "title": "The whole of capitalism",
-      "excerpt": "The economic order that made the modern world is as much Asian as European. Only its full history can explain the present - by Sven Beckert Read on Aeon.",
-      "url": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
-      "publishedAt": "2026-12-08T11:00:00.000Z",
-      "firstSeen": "2026-12-08T18:52:41.735Z",
-      "thumbnail": "https://images.aeonmedia.co/images/ef0f8bc9-4b1a-4698-9b67-6bd5a379ed73/essay-al-hariri-traders-v2.jpg?width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The importance of Asia to the unfolding of capitalism did not end with the arrival of European ships on Asian shores, something we fail to see if we consider Europeans as the only significant actors in the construction of global capitalism. Trade with the vibrant economies of various parts of Asia thus were crucial to global capitalism’s ascendancy, a trade that built on the local activities of Asian merchants.",
-        "keywords": [
-          "global capitalism",
-          "Asian merchants",
-          "various parts",
-          "Asia"
         ],
         "by": "extract"
       },
