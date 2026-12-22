@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T00:54:14.465Z",
+  "updated": "2026-12-22T14:28:16.693Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,652 @@
   "public": true,
   "items": [
     {
+      "id": "67dc47954c5b",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+      "excerpt": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: today the company released the very first trailer for the upcoming live-action film.",
+      "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+      "publishedAt": "2026-12-22T14:09:36.000Z",
+      "firstSeen": "2026-12-22T14:25:34.729Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Nintendo is capping off The Legend of Zelda’s 40th anniversary in a big way: today the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and the iconic music.",
+        "keywords": [
+          "Zelda",
+          "Legend",
+          "trailer",
+          "film"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "4f1781f0ccba",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "excerpt": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from.",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "publishedAt": "2026-12-22T13:27:18.000Z",
+      "firstSeen": "2026-12-22T14:24:34.730Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "In a now-removed blog post, Google said the ‘contract between websites and crawlers’ is ‘breaking.’ Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they’re sourcing information from. For twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blue links to click.",
+        "keywords": [
+          "now-removed blog",
+          "websites",
+          "search",
+          "Google"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "154fc0d39388",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "inside pedro almodóvar’s cinematic kitchens: from design classics to domestic rituals",
+      "excerpt": "oscar-winning filmmaker pedro almodóvar transforms kitchens into spaces of desire and connection, where iconic furniture and everyday rituals shape the emotional world of his films.",
+      "url": "https://www.designboom.com/design/inside-pedro-almodovars-cinematic-kitchens-a-world-of-design-color-and-iconic-furniture/",
+      "publishedAt": "2026-12-22T13:23:56.000Z",
+      "firstSeen": "2026-12-22T14:27:00.680Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/inside-pedro-almodovars-cinematic-kitchens-a-world-of-design-color-and-iconic-furniture-designboom-2-500x400-22b08q85r662.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "In Pedro Almodóvar’s cinema, a kitchen is rarely just a kitchen. From the exuberant apartment in Women on the Verge of a Nervous Breakdown (1988) to the more introspective interiors of Bitter Christmas (2026), Almodóvar’s fascination with design reveals how much of our emotional existence is negotiated around the objects we live with.",
+        "keywords": [
+          "Pedro Almod",
+          "var",
+          "Bitter Christmas",
+          "interiors"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "7897f9fcce77",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.",
+      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+      "publishedAt": "2026-12-22T13:10:00.000Z",
+      "firstSeen": "2026-12-22T14:27:46.862Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2025/12/MIT-TR-TR102026-Thumbnail-Centered-1.jpg?w=840",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than wise. For more tech misfires, revisit last year’s pick of technology flops, from the Cybertruck to a dire wolf that wasn’t.",
+        "keywords": [
+          "tech",
+          "worst",
+          "technology",
+          "list"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "51c6ab65aca7",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Xbox is down, stopping users from signing in and playing games",
+      "excerpt": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally.",
+      "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+      "publishedAt": "2026-12-22T13:07:33.000Z",
+      "firstSeen": "2026-12-22T14:23:34.730Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Xbox Live is currently experiencing a “major” outage that’s leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally. According to Xbox’s most recent update, engineers are currently working to bring systems back online.",
+        "keywords": [
+          "Xbox support",
+          "games",
+          "users",
+          "currently"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "b1a0907a3086",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The Arc browser is dead. It’s also everywhere",
+      "excerpt": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development.",
+      "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+      "publishedAt": "2026-12-22T13:00:00.000Z",
+      "firstSeen": "2026-12-22T14:22:34.730Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25631539/STK283_ARC_BROWSER.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "At its apex, Arc had more than a million weekly active users, says Josh Miller, The Browser Company’s CEO. The numbers were growing fastest in 2024, just before the company announced it was pivoting to a new product, another browser called Dia, and putting Arc into maintenance mode. When The Browser Company announced its Dia pivot, Miller told me and anyone else who asked that Arc wasn’t going away.",
+        "keywords": [
+          "Browser Company",
+          "Arc",
+          "Miller",
+          "Dia"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "70fb287aa9bc",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The danger in Surprise",
+      "excerpt": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke.",
+      "url": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
+      "publishedAt": "2026-12-22T12:30:00.000Z",
+      "firstSeen": "2026-12-22T14:21:34.730Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268926_ICE_is_fighting_to_open_a_detention_center_next_to_a_chemical_warehouse_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke. A few days after the detention center plan was revealed, hundreds of incredulous Surprise residents – including Overs – crammed into a City Council meeting to speak out against the facility.",
+        "keywords": [
+          "detention center",
+          "Surprise residents",
+          "City Council",
+          "High School"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "5ba450c45cd1",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The smart home in 2026 was all talk",
+      "excerpt": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem.",
+      "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "firstSeen": "2026-12-22T14:20:34.730Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SMART-HOME.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "This new breed of generative AI-powered assistants, which arrived in millions of homes this year, was supposed to put us on a path to the proactive smart home we’ve long been promised. Siri AI, which arrived in the home just last month, responds fastest to smart home commands, and adding personal context has elevated Siri from an often frustrating voice assistant to something closer to a competent personal assistant.",
+        "keywords": [
+          "smart home",
+          "personal context",
+          "assistant",
+          "Siri"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "dfc659cabaaa",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Grinding is making you worse",
+      "excerpt": "We’re told that to achieve greatness, we have to work harder – but research shows that it’s actually ‘no play, no gain’ - Video by Daniel Pink Watch on Psyche.",
+      "url": "https://psyche.co/videos/to-achieve-a-major-goal-ditch-the-grindset-and-learn-how-to-play",
+      "publishedAt": "2026-12-22T11:01:00.000Z",
+      "firstSeen": "2026-12-22T14:27:19.343Z",
+      "thumbnail": "https://images.aeonmedia.co/images/fd338c13-c3a4-48b3-aeba-ac0e59cb8167/grinding-is-making-you-worse-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
+      "extractionStatus": "excerpt-only",
+      "tags": [
+        "Health"
+      ],
+      "digest": {
+        "brief": "To make the case, he integrates decades of psychological research, personal experience and the stories of high achievers including the author Dr Seuss, the physicist Richard Feynman and the figure skating champion Alysa Liu, before detailing some practical steps anyone can take no matter their aim.",
+        "keywords": [],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "4791b9cf57cf",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "AAU Anastas explores the walking trails of Palestine at Design Doha",
+      "excerpt": "Palestinian architecture practice AAU Anastas has explored the hiking trails of its region with Walking Light, part of the Arab Design Now exhibition at Design Doha.",
+      "url": "https://www.dezeen.com/2026/12/22/aau-anastas-walking-light-palestine-design-doha/",
+      "publishedAt": "2026-12-22T11:00:00.000Z",
+      "firstSeen": "2026-12-22T14:26:57.792Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/walking-light-aau-anastas-design-doha_dezeen_2364_sq-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Palestinian architecture practice AAU Anastas has explored the hiking trails of its region with Walking Light, part of the Arab Design Now exhibition at Design Doha. Walking Light brings together a new collection of portable furniture from AAU Anastas' design studio, Local Industries, with objects that respond to themes of movement in a contested landscape.",
+        "keywords": [
+          "AAU Anastas",
+          "Walking Light",
+          "Design Doha",
+          "Local Industries"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "05c0f5e237c2",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://aeon.co/feed.rss",
+      "mode": "deep",
+      "title": "Mapping our dynamic minds",
+      "excerpt": "Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible - by Morten L Kringelbach & Gustavo Deco Read on Aeon.",
+      "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+      "publishedAt": "2026-12-22T11:00:00.000Z",
+      "firstSeen": "2026-12-22T14:27:17.181Z",
+      "thumbnail": "https://images.aeonmedia.co/images/ef1898ec-b0f7-4f4a-9ed4-6f8ef5d80b92/gettyimages-3431874.jpg?width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "A deeper understanding of these dynamics can initiate a neuroscience of care, where whole-brain models predict where to intervene to reduce unnecessary suffering. Whole-brain modelling shows how the brain orchestrates interacting large-scale networks emerging from the wiring of the brain, with activity patterns forming and dissolving as the whole system hovers just below the tipping point balancing order and chaos.",
+        "keywords": [
+          "Whole-brain modelling",
+          "dynamics",
+          "brain",
+          "predict"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "11784686dabd",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "There is a transformative power in learning how to pause",
+      "excerpt": "As a therapist, I’ve seen how taking a moment between impulse and action can change how we relate to each other - by Maya Peretzman Read on Psyche.",
+      "url": "https://psyche.co/ideas/there-is-a-transformative-power-in-learning-how-to-pause",
+      "publishedAt": "2026-12-22T11:00:00.000Z",
+      "firstSeen": "2026-12-22T14:26:19.343Z",
+      "thumbnail": "https://images.aeonmedia.co/images/37324c3f-23cf-4e3b-aa93-fde5b0610c41/sz-caitlin-venerussi-wlysmppqtws-unsplash.jpg?top=128&left=0&cropWidth=2448&cropHeight=1377&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "tags": [
+        "Health"
+      ],
+      "digest": {
+        "brief": "Some of the most important moments in our relationships pass almost unnoticed. Together, we wondered what might happen if, the next time he felt the urge to humiliate another student, he simply paused instead. Slowly, he began to describe what it felt like to stop trying to appear invulnerable.",
+        "keywords": [
+          "felt",
+          "moments",
+          "trying",
+          "urge"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "ccabb8bc14ab",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "designboom readers mark 2026: meet the architecture winners voted by our community",
+      "excerpt": "the architecture winners close our announcements of the inaugural designboom readers mark 2026. The post designboom readers mark 2026: meet the architecture winners voted by our community appeared first on designboom .",
+      "url": "https://www.designboom.com/architecture/designboom-readers-mark-2026-architecture-winners/",
+      "publishedAt": "2026-12-22T10:55:52.000Z",
+      "firstSeen": "2026-12-22T14:26:00.680Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/architecture_thumb_700x560-500x400-22b08q85r670.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "The architecture winners close our announcements of the inaugural designboom readers mark 2026. The three winners are built for people to gather and pause: a modular timber folly that travels around Pittsburgh, a public park in Ahmedabad shaped around how children, carers and seniors use it, and an airport lounge in São Paulo that brings Brazilian art and design to travelers.",
+        "keywords": [
+          "designboom readers",
+          "architecture winners",
+          "modular timber",
+          "brings Brazilian"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "ea13722bb676",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Meta Muses can now talk to each other",
+      "excerpt": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page […].",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "publishedAt": "2026-12-22T10:41:22.000Z",
+      "firstSeen": "2026-12-22T14:19:34.730Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. Some of the use case examples Meta provided for Muse Network include partners and parents coordinating school pickups and adjusting travel plans around flight schedules, or planning birthday parties and vacations between close friends that take all the participants’ preferences into account.",
+        "keywords": [
+          "Muse Network",
+          "Meta",
+          "planning",
+          "shared"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "454545459dca",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "AI in science: 5 existential questions, answered",
+      "excerpt": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts.",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "publishedAt": "2026-12-22T10:00:00.000Z",
+      "firstSeen": "2026-12-22T14:26:46.862Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Two decades later, AI has swept across science, logging discoveries and igniting worry among some researchers that the tech could swipe their ideas. In a 2025 survey of doctoral students published in Nature, 75% thought AI helped them work more efficiently; 65% thought that it might weaken their critical thinking, research, and writing skills.",
+        "keywords": [
+          "doctoral students",
+          "critical thinking",
+          "writing skills",
+          "science"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "02c4ee198c41",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "MIT Technology Review’s most popular stories of 2026",
+      "excerpt": "Breakthrough technologies, data center haters and organs kept alive outside the body captivated our readers this year. Before we dive into whatever 2027 may hold, let’s take a brief look back at the year that was—and some of the stories that resonated the most with our readers.",
+      "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+      "publishedAt": "2026-12-22T10:00:00.000Z",
+      "firstSeen": "2026-12-22T14:25:46.862Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_MostRead.jpg?resize=1200,600",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative",
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. Ten years after AlphaGo’s match against the Go champion Lee Sedol, today’s AI still isn’t tapping into the machinery that made that win possible, Thore Graepel, chair of machine learning at University College London, argued in an opinion piece.",
+        "keywords": [
+          "technology",
+          "AlphaGo"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "015ab0889f48",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "sealed off from its own engine, ressence type 10 watch floats inside a monochromatic oil chamber",
+      "excerpt": "four years in the making, ressence’s TYPE 10 DN combines 538 components, an oil-filled dial, and the brand’s in-house movement, the RW-04 self-winding calibre, inside an 82-gram deep blue titanium case.",
+      "url": "https://www.designboom.com/design/ressence-type-10-watch-monochromatic-oil-chamber/",
+      "publishedAt": "2026-12-22T09:30:12.000Z",
+      "firstSeen": "2026-12-22T14:25:00.680Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/ressence-type-10-dn-designboom-700-500x400-22b08q85r923.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "With the TYPE 10 DN (Dark Night), Ressence gives form to what a mechanical watch might look like if it evolved through nature. To keep the two environments completely separate, Ressence houses them inside two sealed chambers, where the movement drives a magnet-embedded disc on the air side and a matching disc mirrors its every move in the oil.",
+        "keywords": [
+          "oil",
+          "TYPE",
+          "watch",
+          "inside"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "032fda66a871",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "photographs of gray, windowless data center facades across northern virginia examine AI’s physical footprint",
+      "excerpt": "for three years, photographer stephen voss traced fence lines, forded streams, and pushed through underbrush in a corner of northern virginia that holds the largest concentration of data centers on earth.",
+      "url": "https://www.designboom.com/art/photographs-gray-windowless-data-center-facades-northern-virginia-ai-physical-footprint-every-past-and-tomorrow-stephen-voss/",
+      "publishedAt": "2026-12-22T07:05:58.000Z",
+      "firstSeen": "2026-12-22T14:24:00.680Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/every-past-and-tomorrow-photographer-stephen-voss-data-centers-designboom-700-500x400-22b08q85r159.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Product"
+      ],
+      "digest": {
+        "brief": "In Every Past and Tomorrow, photographer Stephen Voss documents the architecture of data centers across Northern Virginia, home to the largest concentration of such facilities globally. Near an old brick yard, data center footprints stand close to Revolutionary War graves; at Tippett’s Hill Cemetery in Sterling, a facility wraps around three sides of a burial site containing 1700s grave markers of enslaved people.",
+        "keywords": [
+          "Northern Virginia",
+          "data center",
+          "Stephen Voss",
+          "across"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "54f3d4634991",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "How to innovate?",
+      "excerpt": "Thoughts on innovation and how to do it. The best innovations introduce the greatest amount of differentiation through the smallest amount of user adaptation . For a product to innovate, it needs to do something different.",
+      "url": "https://sidebar.io/out/50265?ref=rss",
+      "publishedAt": "2026-12-22T05:01:00.000Z",
+      "firstSeen": "2026-12-22T14:26:03.934Z",
+      "thumbnail": "https://www.gustavofior.com/og/how-to-innovate.png",
+      "extractionStatus": "full",
+      "tags": [
+        "Product",
+        "UX"
+      ],
+      "digest": {
+        "brief": "The best innovations introduce the greatest amount of differentiation through the smallest amount of user adaptation. For a product to increase its chances of success, it should get as much differentiation as possible out of its innovation budget. Familiarity makes innovation cheaper: preserving conventions allows you to introduce more innovation without asking more of the user.",
+        "keywords": [
+          "innovation",
+          "conventions",
+          "budget",
+          "adaptation"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "7bfdbda223ba",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "AI can’t see (yet)",
+      "excerpt": "LLMs can describe an image, but that’s not the same as actually seeing it. The difference explains why AI can solve advanced math problems, but still can’t design.",
+      "url": "https://sidebar.io/out/50267?ref=rss",
+      "publishedAt": "2026-12-22T05:01:00.000Z",
+      "firstSeen": "2026-12-22T14:25:03.935Z",
+      "thumbnail": "https://mattstromawn.com/images/ai-cant-see-og.png",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "UX"
+      ],
+      "digest": {
+        "brief": "Your brain makes this guess in near-real-time, from a trickle of fuzzy, upside-down signals traveling through your optic nerve into the visual cortex at the back of your skull. To reason about reality, your brain turns the two-dimensional image hitting your retina into a full 3D model of the world, making its best guess about ambiguous stimuli.",
+        "keywords": [
+          "visual cortex",
+          "optic nerve",
+          "image",
+          "reason"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "6907db1514ea",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Microinteraction examples in CSS & JS",
+      "excerpt": "Explore interactive UI microinteractions with live demos, timing notes, accessibility considerations, and copyable HTML, CSS, and JavaScript.",
+      "url": "https://sidebar.io/out/50266?ref=rss",
+      "publishedAt": "2026-12-22T05:01:00.000Z",
+      "firstSeen": "2026-12-22T14:24:03.935Z",
+      "thumbnail": "https://microinteractions.dev/social-preview.png",
+      "extractionStatus": "excerpt-only",
+      "tags": [
+        "UX"
+      ],
+      "digest": {
+        "brief": "The ticks grow around the pointer, and a card previews the section under it. Copy the markup, styles, and script, or install the React port with the shadcn CLI. Set the colors of the ticks, the lit tick, and the current section on the component or any ancestor.",
+        "keywords": [
+          "card",
+          "ticks",
+          "section"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "999074b0c58f",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "The collapse of insects",
+      "excerpt": "The most diverse group of organisms on the planet are in trouble and the consequences could be dire. As a boy in the 1960s, David Wagner would run around his family’s Missouri farm with a glass jar clutched in his hand, scooping flickering fireflies out of the sky.",
+      "url": "https://sidebar.io/out/50268?ref=rss",
+      "publishedAt": "2026-12-22T05:01:00.000Z",
+      "firstSeen": "2026-12-22T14:23:03.935Z",
+      "thumbnail": "https://graphics.reuters.com/GLOBAL-ENVIRONMENT/INSECT-APOCALYPSE/egpbykdxjvq/img/share.png",
+      "extractionStatus": "full",
+      "tags": [
+        "UX"
+      ],
+      "digest": {
+        "brief": "The most diverse group of organisms on the planet are in trouble, with recent research suggesting insect populations are declining at an unprecedented rate. By comparison, there are roughly 73,000 vertebrates, or animals with a backbone from humans to birds and fish — these represent less than 5% of the known Animal Kingdom, according to the International Union for Conservation of Nature (IUCN).",
+        "keywords": [
+          "unprecedented rate",
+          "Animal Kingdom",
+          "International Union",
+          "insect"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "42b742d3de05",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Compressing the world",
+      "excerpt": "How pre-training moves from language to code and scientific data, with Claude models learning protein sequences and 3D structure. We call them language models because they started on language.",
+      "url": "https://sidebar.io/out/50269?ref=rss",
+      "publishedAt": "2026-12-22T05:01:00.000Z",
+      "firstSeen": "2026-12-22T14:22:03.935Z",
+      "thumbnail": "https://xinmingtu.cn/assets/img/compressing-the-world/social_card.png",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "UX"
+      ],
+      "digest": {
+        "brief": "5 continue a protein's PDB file by one residue clearly better than copying the most similar pieces of known structures, even for proteins released after their training. Rotate and shift the coordinates of the partial structure, and the predicted residue rotates and shifts with them, though the model is never told the rotation or shift.",
+        "keywords": [
+          "PDB file",
+          "predicted residue",
+          "protein",
+          "coordinates"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "73718ec6f837",
       "sourceId": "verge",
       "sourceName": "The Verge",
@@ -484,10 +1130,6 @@
       "firstSeen": "2026-12-22T00:51:42.645Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Congress has sent three chip export control bills to President Donald Trump’s desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. Collectively, the bills would give Congress stronger oversight of chip exports, increase restrictions on manufacturing equipment to make chips, and require advanced chips to have mechanisms to check their location before export.",
         "keywords": [
@@ -498,6 +1140,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -513,9 +1159,6 @@
       "firstSeen": "2026-12-22T00:50:42.646Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STK471_Government_Surveillance_CVirginia_E.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners’ communications without a warrant. Mike Lee (R-UT) said he’d hold up a vote in the Senate to get a warrant requirement on the books.",
         "keywords": [
@@ -526,6 +1169,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -541,9 +1187,6 @@
       "firstSeen": "2026-12-22T00:49:42.646Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268581_Steam_Machine_AKrales_0443.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2. As Phoronix reports, now that AMD’s open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2. The expanded device support comes a few months after Qualcomm announced plans to officially support Linux on its Snapdragon X2 chips.",
         "keywords": [
@@ -554,6 +1197,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -569,9 +1215,6 @@
       "firstSeen": "2026-12-22T00:53:03.248Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/fran-silvester-intersecting-cylinders-house-designboom-700-500x400-22b08q85r191.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Throughout 2026, some of our favorite residential projects have challenged familiar ideas about domestic architecture. The earthy palette gives the house a wonderful affinity with its surroundings, while the succession of open-air spaces offers an intimate way to experience the Mediterranean landscape.",
         "keywords": [
@@ -582,31 +1225,60 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
-      "id": "1d1443ad36a5",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
-      "excerpt": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th.",
-      "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
-      "publishedAt": "2026-12-21T20:50:41.000Z",
-      "firstSeen": "2026-12-22T00:48:42.646Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa1.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "id": "4986262fe110",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "How to Live a Miraculous Life",
+      "excerpt": "Suppose we agree that we are here to love anyway — to love even though the work is almost unbearably difficult, even though we know that everything alive is dying, that everything beautiful is perishable, that everything we love will eventually be taken from us by one form of entropy or another, culminating with life itself.",
+      "url": "https://www.themarginalian.org/2026/12/21/brian-doyle-humility-love/",
+      "publishedAt": "2026-12-21T21:08:02.000Z",
+      "firstSeen": "2026-12-22T14:27:35.972Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2024/11/riverofsong_doyle.jpg?fit=320%2C483&ssl=1",
       "extractionStatus": "full",
       "tags": [
-        "Tech Industry"
+        "Speculative"
       ],
       "digest": {
-        "brief": "5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. Other images feature cratered landscapes as well as a patch of sand dunes identified using Odyssey’s Thermal Emission Imaging System (THEMIS) camera that scientists have relied on to distinguish between different materials on the planet.",
+        "brief": "Suppose we agree that, as Rilke so passionately insisted, “for one human being to love another… is perhaps the most difficult of all our tasks, the ultimate, the last test and proof, the work for which all other work is but preparation.” The trick, of course, is learning how to be here — how to remain fully present and filled with that ferocious love — knowing we will one day be gone, knowing it might be tomorrow.",
         "keywords": [
-          "Odyssey",
-          "images",
-          "orbiter",
-          "NASA"
+          "love",
+          "learning"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "eccbada95826",
+      "sourceId": "claude",
+      "sourceName": "Claude",
+      "feedUrl": "https://claude.com/resources/articles/rss.xml",
+      "mode": "practice",
+      "title": "Turn ideas into physical objects with Claude 3D Builds",
+      "excerpt": "Go from idea to 3D model with Claude 3D Builds, now in beta. Today, we’re launching Claude 3D Builds (opens in new tab) , a new type of artifact for designing 3D objects with Claude.",
+      "url": "https://claude.com/resources/articles/claude-3d-builds",
+      "publishedAt": "2026-12-21T19:34:45.000Z",
+      "firstSeen": "2026-12-22T14:28:02.940Z",
+      "thumbnail": "https://claude.com/resources/articles/claude-3d-builds/opengraph-image/og",
+      "extractionStatus": "full",
+      "tags": [
+        "AI"
+      ],
+      "digest": {
+        "brief": "Today, we’re launching Claude 3D Builds (opens in new tab), a new type of artifact for designing 3D objects with Claude. Describe what you want to make, like custom storage or toys that move on their own, and Claude builds a 3D model. Claude builds the first version, and from there, you can ask for changes in the chat, comment directly on the design to flag edits, or adjust the size and specs.",
+        "keywords": [
+          "Claude builds",
+          "objects",
+          "chat",
+          "Describe"
         ],
         "by": "extract"
       },
@@ -625,10 +1297,6 @@
       "firstSeen": "2026-12-22T00:53:50.654Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/asterisk-slide2.jpg?resize=1200,600",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. What’s generating the most division among biologists is not a dispute over whether Claude’s ideas are good, but the fact Anthropic is now paying scientists to test them and, in doing so, may increasingly dominate how science is done.",
         "keywords": [
@@ -639,35 +1307,10 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "60c0e7ed2f24",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "excerpt": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\"",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "publishedAt": "2026-12-21T19:00:00.000Z",
-      "firstSeen": "2026-12-22T00:47:42.647Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
         "AI",
         "Tech Industry"
       ],
-      "digest": {
-        "brief": "On Monday, Anthropic introduced two new models — Claude Opus 5. Anthropic cofounder Sam McCandlish framed the decision in Friday’s blog post as “expanding safeguards on the use of Claude for AI research,” starting with blocking research on pretraining (which is the earliest stage of developing large language models).",
-        "keywords": [
-          "blog post",
-          "Anthropic",
-          "models",
-          "McCandlish"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -683,9 +1326,6 @@
       "firstSeen": "2026-12-22T00:52:59.748Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/celsuis-ovens-asko-showroom_dezeen_2364_col_0-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "A high-tech, sleek oven designed to bring professional-grade cooking to the home is among the products published on Dezeen Showroom this week. Among Swedish appliance brand Asko's latest releases are its Celsius Ovens, which aim to give home chefs unparalleled control of temperature, steam and humidity levels.",
         "keywords": [
@@ -696,31 +1336,31 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
-      "id": "859a6ef5ca0c",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
-      "excerpt": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite.",
-      "url": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
-      "publishedAt": "2026-12-21T17:57:29.000Z",
-      "firstSeen": "2026-12-22T00:46:42.647Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0122.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "id": "79c690b3ebb9",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "How to Break Free from the Tyranny of Certainty: The Japanese Concept of “Ma”",
+      "excerpt": "“Whatever inspiration is, it’s born from a continuous ‘I don’t know,'” the Polish poet Wisława Szymborska observed in her magnificent Nobel Prize acceptance speech.",
+      "url": "https://www.themarginalian.org/2026/12/21/ma/",
+      "publishedAt": "2026-12-21T18:10:36.000Z",
+      "firstSeen": "2026-12-22T14:26:35.972Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/09/travelinginthebardo.jpg?fit=320%2C463&ssl=1",
       "extractionStatus": "full",
       "tags": [
-        "Tech Industry"
+        "Speculative"
       ],
       "digest": {
-        "brief": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Unlike the entry-level Kindle, the Paperwhite offers waterproofing, making it a better choice for those who like to read in the bathtub or by the pool.",
+        "brief": "“Whatever inspiration is, it’s born from a continuous ‘I don’t know,'” the Polish poet Wisława Szymborska observed in her magnificent Nobel Prize acceptance speech. Ma is found in unpainted areas on folding screens, void areas in a photograph, silence during conversation, the hush between breaking waves.",
         "keywords": [
-          "Paperwhite offers",
-          "Kindle",
-          "sale",
-          "Amazon"
+          "void"
         ],
         "by": "extract"
       },
@@ -754,34 +1394,6 @@
         "HMI / Mobility",
         "Product"
       ],
-      "contentHtml": null
-    },
-    {
-      "id": "bc8fe79b8420",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
-      "excerpt": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages.",
-      "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-      "publishedAt": "2026-12-21T17:22:16.000Z",
-      "firstSeen": "2026-12-22T00:45:42.647Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23630720/acastro_STK019_02.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "Hackers accessed Coinbase customers’ personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. Coinbase says it has “stopped providing data to Au10tix” and is using a different service for identity verification now.",
-        "keywords": [
-          "exposed data",
-          "identity verification",
-          "customers",
-          "Coinbase"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -829,91 +1441,6 @@
       "contentHtml": null
     },
     {
-      "id": "d9f21a865c4b",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-      "excerpt": "You’ll be able to personalize the upcoming Xbox Elite 3 controller. Posts from this topic will be added to your daily email digest and your homepage feed.",
-      "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
-      "publishedAt": "2026-12-21T15:45:26.000Z",
-      "firstSeen": "2026-12-21T15:51:52.506Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/elite3.jpg?quality=90&strip=all&crop=0,10.752375412061,100,78.495249175877",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Leaked renders show faceplates with Xbox 25th anniversary, Fable, and Halo-themed designs. New leaks of Microsoft’s upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. The images appear to confirm earlier leaks shared to Reddit about swappable faceplates discovered in the source code of the Xbox Design Lab website.",
-        "keywords": [
-          "Leaked renders",
-          "Halo-themed designs",
-          "Xbox",
-          "faceplates"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "2186b3e372e9",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The AirPods Max 2 are still down to their lowest price",
-      "excerpt": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire.",
-      "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
-      "publishedAt": "2026-12-21T15:42:24.000Z",
-      "firstSeen": "2026-12-21T15:50:52.508Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/AirPods-Max-2-Deal-Image.png?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still selling at their best-ever price of $399 (originally $549) at Amazon in select colors and Best Buy in all color options. The AirPods Max 2 aren’t packed with the kinds of sweeping improvements and new features meant to tempt owners of the first-gen model, but first-time buyers are in for a treat.",
-        "keywords": [
-          "AirPods Max",
-          "price",
-          "Buy",
-          "Amazon"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "6f66ab28bc63",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "excerpt": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems.",
-      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "publishedAt": "2026-12-21T15:00:00.000Z",
-      "firstSeen": "2026-12-21T15:49:52.508Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. Nilay, thank you for joining us right before the holidays to talk all things Decoder from our fun audience here. Although in the moment, I will tell you, having Bill Gates say, “That’s a dumb question,” is just a wild personal experience for me to have.",
-        "keywords": [
-          "Bill Gates",
-          "Nilay Patel",
-          "Greg Ott",
-          "Decoder"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "2fdaa7906030",
       "sourceId": "mittr",
       "sourceName": "MIT Technology Review",
@@ -940,6 +1467,32 @@
         "AI",
         "Tech Industry"
       ],
+      "contentHtml": null
+    },
+    {
+      "id": "11bf469b4ca2",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "How Not to Be a Victim of Time: Rebecca West on Music and Life",
+      "excerpt": "Time is the book we fill with the story of our lives. All great storytelling has the shape of music. All music is a shelter in time.",
+      "url": "https://www.themarginalian.org/2026/12/21/rebecca-west-music/",
+      "publishedAt": "2026-12-21T12:29:07.000Z",
+      "firstSeen": "2026-12-22T14:25:35.972Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2017/02/rebeccawest_blacklambgreyfalcon.jpg?fit=320%2C498&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "Music can deal with more than literature… Art covers not even a corner of life, only a knot or two here and there, far apart and without relation to the pattern. The greatest music offers something even greater than itself — an amelioration of the most subterranean struggle of human life: our anxiety about time.",
+        "keywords": [
+          "Music",
+          "life"
+        ],
+        "by": "extract"
+      },
       "contentHtml": null
     },
     {
@@ -1175,7 +1728,7 @@
       "feedUrl": "https://sidebar.io/feed.xml",
       "mode": "pulse",
       "title": "My new job is figuring out my new job",
-      "excerpt": "Can software engineers harness AI for speed and control? Over the past year, AI has completely changed how I write code, collaborate, and think about the nature of my job.",
+      "excerpt": "Can software engineers harness AI for speed and control?",
       "url": "https://sidebar.io/out/50264?ref=rss",
       "publishedAt": "2026-12-21T05:01:00.000Z",
       "firstSeen": "2026-12-21T05:56:52.407Z",
@@ -1472,31 +2025,6 @@
       "contentHtml": null
     },
     {
-      "id": "875a8216ffef",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "Trees, Stars, and Golden Birds: Favorite Books of 2026",
-      "excerpt": "This year, the twentieth of The Marginalian, was a peculiar year. I spent much of it in the remote wilderness of the other hemisphere, so far from any library or bookstore that I didn’t see a finished copy of my own book, seven years in the making, until long after its publication.",
-      "url": "https://www.themarginalian.org/2026/12/19/best-books-2026/",
-      "publishedAt": "2026-12-19T17:26:05.000Z",
-      "firstSeen": "2026-12-20T12:41:45.298Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/10/darkwood_ofraamit_cover.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The infinite hours I poured into searching for meaning in matter — lichen and serpentine, clay and wood — made it all the more urgent that the little time left for reading be spent on good books, books that repay with the touch of the timeless. If this labor makes your own life more livable in any way, please consider lending a helping hand with a donation.",
-        "keywords": [
-          "books"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "fafc954a355a",
       "sourceId": "marginalian",
       "sourceName": "The Marginalian",
@@ -1547,32 +2075,6 @@
       },
       "tags": [
         "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "91857a84d3a8",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "CAN reimagines london terraced home through brazilian modernism and industrial metalwork",
-      "excerpt": "pairing raw concrete, brick, and microcement with saturated kitchen cabinetry and handmade glazed tiles, house tropicália bridges two levels of a south london house via a rear extension and curved patio.",
-      "url": "https://www.designboom.com/architecture/can-london-terraced-home-brazilian-modernism-industrial-metalwork-house-tropicalia/",
-      "publishedAt": "2026-12-19T08:45:15.000Z",
-      "firstSeen": "2026-12-19T12:36:20.477Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/can-catford-london-house-tropicalia-designboom-700-500x400-22b08q85r336.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Architecture studio CAN has remodeled a detached 210-sqm family home in Catford, London, into House Tropicália. Designed for Fabiane and Robin Lee-Perrella and their two sons, the project draws on Lina Bo Bardi’s SESC Pompéia, Roberto Burle Marx’s landscapes, Moroccan riads, David Hockney paintings, and the late-1960s Tropicália movement.",
-        "keywords": [
-          "home",
-          "London"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -1651,34 +2153,6 @@
       "contentHtml": null
     },
     {
-      "id": "525580939660",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "sweet’n savoury studio 3D prints hingeless sunglasses that snap shut into magnetic loop",
-      "excerpt": "through everything (999) is a one-piece performance sunglass printed in glass-fibre nylon, with no hinges and no screws, but magnetic temple tips.",
-      "url": "https://www.designboom.com/design/sweet-n-savoury-studio-3d-print-hingeless-sunglasses-magnetic-loop-through-everything-999/",
-      "publishedAt": "2026-12-18T19:10:24.000Z",
-      "firstSeen": "2026-12-18T22:13:43.325Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/through-everything-999-one-piece-sunglass-3d-print-magnetic-temple-tips-sweet-n-savoury-studio-designboom-700-500x400-22b08q85r816.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Slovenian design studio Sweet’n Savoury Studio presents THROUGH EVERYTHING (999), a one-piece pair of performance sunglasses 3D printed in PA6-GF glass-fiber reinforced nylon without hinges or screws. Designed with magnets embedded in the temple tips, the frame snaps shut into a closed loop that clips onto a climbing rope, race vest, or bag when not in use, and pulls apart to be worn again.",
-        "keywords": [
-          "Savoury Studio",
-          "sunglasses",
-          "shut",
-          "loop"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "f9d3c054037b",
       "sourceId": "claude",
       "sourceName": "Claude",
@@ -1733,34 +2207,6 @@
       "tags": [
         "Product",
         "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "f56a12fa0ac4",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "TOP 10 installations of 2026",
-      "excerpt": "from a monumental fog sculpture in paris to a broken eiffel tower in the nevada desert, these projects turn familiar places into unexpected encounters with art, architecture, and imagination.",
-      "url": "https://www.designboom.com/art/top-10-installations-2026/",
-      "publishedAt": "2026-12-18T17:59:32.000Z",
-      "firstSeen": "2026-12-18T22:14:43.324Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/top-10-installations-2026-designboom-700-500x400-22b08q85r500.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "As we reflect on 2026, this annual roundup brings together ten installations that transform the way we experience art, architecture, and public space. Fujiko Nakaya fills Tadao Ando’s rotunda in Paris with shifting fog, Céleste Boursier-Mougenot’s porcelain bowls create an evolving soundscape in New York, and JR transforms the Pont Neuf into an inflatable cave.",
-        "keywords": [
-          "Pont Neuf",
-          "Fujiko Nakaya",
-          "leste Boursier-Mougenot",
-          "porcelain bowls"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -1927,34 +2373,6 @@
       "tags": [
         "AI",
         "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "c3775a85981c",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "angela cappetta photographs wedding rituals and the unruly pleasures of gathering",
-      "excerpt": "an unpublished archive of documentary photographs looks beyond the wedding ceremony to the intimate gestures, family dynamics, and spontaneous encounters that bring people together.",
-      "url": "https://www.designboom.com/art/angela-cappetta-wedding-rituals-unruly-pleasures-gathering-lartiere/",
-      "publishedAt": "2026-12-18T11:50:33.000Z",
-      "firstSeen": "2026-12-18T13:04:56.147Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/angela-cappetta-wedding-rituals-unruly-pleasures-gathering-lartiere-designboom-700-500x400-22b08q85r294.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Angela Cappetta looks beyond the wedding ceremony to capture the rituals, relationships, and unpredictable encounters that make a gathering in We Are Gathered Here, a photography book published by L’Artiere. Cappetta moves through these celebrations with an observational approach, finding stories in the unscripted moments that many times escape wedding photography as we know it.",
-        "keywords": [
-          "Angela Cappetta",
-          "wedding",
-          "gathering",
-          "rituals"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -2188,89 +2606,6 @@
       "thumbnail": null,
       "extractionStatus": null,
       "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "05bdcefc954a",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Yesterpedia",
-      "excerpt": "A daily puzzle: what were yesterday’s most-read articles on English Wikipedia? Pick the top five, in order. What were yesterday's most-read articles on English Wikipedia? Pick the top five, in order.",
-      "url": "https://sidebar.io/out/50257?ref=rss",
-      "publishedAt": "2026-12-18T08:34:00.000Z",
-      "firstSeen": "2026-12-20T05:21:07.615Z",
-      "thumbnail": "https://yesterpedia.puntofisso.net/og-image.png",
-      "extractionStatus": "excerpt-only",
-      "digest": {
-        "brief": "Every day, Yesterpedia shows the most-read English Wikipedia articles from the day before. Put the top five in order, from most read to fifth. Easy shows just the top 5, shuffled, and Pro hides them among the top 20.",
-        "keywords": [
-          "top five",
-          "Yesterpedia"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "5f7f63d0052b",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Nospeaker",
-      "excerpt": "Make your macbook’s trackpad talk using its haptic motor. There's no speaker in a MacBook trackpad, just a small haptic motor that taps the glass so you feel a click.",
-      "url": "https://sidebar.io/out/50256?ref=rss",
-      "publishedAt": "2026-12-18T08:31:00.000Z",
-      "firstSeen": "2026-12-20T05:20:07.615Z",
-      "thumbnail": "https://opengraph.githubassets.com/ad6677363566a6c8cef6205e84bfcf28dd3f05fefb056834dc6598d50a4f38d2/os6/nospeaker",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "NO SPEAKER drives that motor up to 4,000 times a second, fast enough to make sound you can hear, and turns it into a voice. Built with only the Command Line Tools, the Intel part needs macOS 13 or later. A Force Touch trackpad (built into MacBooks from 2015 on, or a Magic Trackpad 2 or newer), and macOS 12 or later.",
-        "keywords": [
-          "Touch trackpad",
-          "Command Line",
-          "fast enough",
-          "motor"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "66d7ac3d9471",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Does accessibility reduce the cost of AI?",
-      "excerpt": "Accessibility as a cost saving for AI sounds like a win. The numbers behind the claim tell a shakier story. An AI agent can appear remarkably efficient by abandoning a transaction almost immediately.",
-      "url": "https://sidebar.io/out/50255?ref=rss",
-      "publishedAt": "2026-12-18T08:30:00.000Z",
-      "firstSeen": "2026-12-20T05:19:07.615Z",
-      "thumbnail": "https://karlgroves.com/wp-content/uploads/2026/12/karlgroves-does-accessibility-reduce-the-cost-of-ai.png",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The authors assign the accessible page to an agent that reads the accessibility tree and finds the answer immediately. The report’s authors consulted Anthropic’s documentation and found that, under one documented configuration, a 1920 by 1080 screenshot cost about 1,560 tokens. The first attempt costs 7,000 tokens less than the route assigned to the accessible page.",
-        "keywords": [
-          "accessibility tree",
-          "accessible page",
-          "authors assign",
-          "route assigned"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
         "UX"
       ],
       "contentHtml": null
@@ -2658,6 +2993,31 @@
       "contentHtml": null
     },
     {
+      "id": "2a01bca7a4b6",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "Trees, Stars, and Golden Birds: Favorite Books of 2026",
+      "excerpt": "This year, the twentieth of The Marginalian, was a peculiar year. I spent much of it in the remote wilderness of the other hemisphere, so far from any library or bookstore that I didn’t see a finished copy of my own book, seven years in the making, until long after its publication.",
+      "url": "https://www.themarginalian.org/2026/12/17/best-books-2026/",
+      "publishedAt": "2026-12-17T17:26:05.000Z",
+      "firstSeen": "2026-12-22T14:17:35.972Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/10/darkwood_ofraamit_cover.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "The infinite hours I poured into searching for meaning in matter — lichen and serpentine, clay and wood — made it all the more urgent that the little time left for reading be spent on good books, books that repay with the touch of the timeless. If this labor makes your own life more livable in any way, please consider lending a helping hand with a donation.",
+        "keywords": [
+          "books"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "a47adb6fa73c",
       "sourceId": "noema",
       "sourceName": "Noema",
@@ -2738,33 +3098,6 @@
       },
       "tags": [
         "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "70c82f599921",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
-      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI.",
-      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
-      "publishedAt": "2026-12-17T13:10:00.000Z",
-      "firstSeen": "2026-12-17T13:33:46.613Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2024/02/0511013_01.jpg?w=840",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to the US. 3 China says Trump has offered to export it more chipsState media said both sides agreed to cooperate on chips.",
-        "keywords": [
-          "China",
-          "media"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
       ],
       "contentHtml": null
     },
@@ -2900,35 +3233,6 @@
       "contentHtml": null
     },
     {
-      "id": "024c88b8d64d",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "Why is the world so worried about China’s control of rare earths?",
-      "excerpt": "Materials used in chips and motors are at the center of global politics. Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence.",
-      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-      "publishedAt": "2026-12-17T11:00:00.000Z",
-      "firstSeen": "2026-12-17T13:32:46.614Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rare-earth-china.jpg?resize=1200,600",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "China has built a dominant processing and refining industry, essentially controlling the market for many of these critical minerals. Taking advantage of the materials market isn’t a new piece of the country’s geopolitical strategy—infamously, China unofficially shut down rare earth exports to Japan over a diplomatic standoff in 2010 triggered by the detention of a Chinese fishing captain.",
-        "keywords": [
-          "rare earth",
-          "critical minerals",
-          "China",
-          "materials"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry",
-        "AI"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "4a4b4530b00a",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -2986,93 +3290,6 @@
       "contentHtml": null
     },
     {
-      "id": "ae85e8ca46ca",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "These 10 charts show what changed in AI in 2026",
-      "excerpt": "AI is being used to solve the hardest math problems and even to improve itself—but it’s also turbocharging cyberattacks. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself .",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "publishedAt": "2026-12-17T09:40:09.000Z",
-      "firstSeen": "2026-12-17T13:31:46.614Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "China is closing the gap fast: Chinese AI models are now only three to six months behind American ones in capability, and China already leads in robotics, producing 80% of the world's humanoid robots. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to the US.",
-        "keywords": [
-          "power among",
-          "quickly catching",
-          "months behind",
-          "humanoid robots"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Product",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "113d20a9aa16",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "You can have power over AI’s presence in your life",
-      "excerpt": "Big AI wants its presence in your life to feel inevitable. It isn't, and the alternatives are already being built. One of the most insidious, and effective, tactics that the Big AI companies have used in the last several years while advancing their dangerous and destructive vision of technology is to present their relentless intrusions into everyday life as inevitable .",
-      "url": "https://sidebar.io/out/50254?ref=rss",
-      "publishedAt": "2026-12-17T08:26:00.000Z",
-      "firstSeen": "2026-12-20T05:18:07.615Z",
-      "thumbnail": "https://www.anildash.com/images/power-over-ai-control-panel.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "One of the most insidious, and effective, tactics that the Big AI companies have used in the last several years while advancing their dangerous and destructive vision of technology is to present their relentless intrusions into everyday life as inevitable. Importantly, I don’t think we can change the trajectory of Big AI’s impact on our lives by simply saying “they’re bad, they should stop”.",
-        "keywords": [
-          "life",
-          "lives",
-          "bad"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "27d2eea1e0b2",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "The most interesting question in the world right now",
-      "excerpt": "Why can’t AI actually just do all knowledge work today? Why are we still hiring humans and not agents? I talked to ~40 companies in the last month about the most interesting question in the world right now:.",
-      "url": "https://sidebar.io/out/50253?ref=rss",
-      "publishedAt": "2026-12-17T08:24:38.000Z",
-      "firstSeen": "2026-12-20T05:17:07.615Z",
-      "thumbnail": "https://bear-images.sfo2.cdn.digitaloceanspaces.com/michaelrbock/most-og-image-1200x628.webp",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In path 1, the belief is the main bottleneck to automating more knowledge work is diffusion: a) configuring AI to work inside of enterprises and b) getting people to actually adopt it. C) Post-training custom models: Harvesting the unique data of companies to train open-weight models to get better performance on specific domains.",
-        "keywords": [
-          "unique data",
-          "custom",
-          "models",
-          "diffusion"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "be00f3f9a916",
       "sourceId": "marginalian",
       "sourceName": "The Marginalian",
@@ -3124,62 +3341,6 @@
       "tags": [
         "Speculative",
         "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "21ed51708a95",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "The Madman Who Saved Mothers: The Invention of Handwashing and the Bittersweet True Love Story Behind ‘Frankenstein’",
-      "excerpt": "This essay is adapted from Traversal. “Death may snatch me from you, before you can weigh my advice,” Mary Wollstonecraft wrote in the philosophical novel she wouldn’t live to finish, addressing a daughter she was yet to have.",
-      "url": "https://www.themarginalian.org/2026/12/16/wollstonecraft-godwin-semmelweis/",
-      "publishedAt": "2026-12-16T20:26:01.000Z",
-      "firstSeen": "2026-12-17T13:32:35.667Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2025/11/traversal_cover.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "“Death may snatch me from you, before you can weigh my advice,” Mary Wollstonecraft wrote in the philosophical novel she wouldn’t live to finish, addressing a daughter she was yet to have. Baffled, these thoroughly trained scientists fell to superstition — a priest walked through the doctors’ ward ringing a bell for each death and a theory emerged that the haunting sound was terrifying the living mothers into dying.",
-        "keywords": [
-          "Mary Wollstonecraft",
-          "mothers",
-          "Death",
-          "bell"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "369dfb51a69b",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Five products by Molo listed on Dezeen Showroom",
-      "excerpt": "Canadian design studio Molo has listed five flexible, creative products from its innovative Soft collection on Dezeen Showroom. The post Five products by Molo listed on Dezeen Showroom appeared first on Dezeen .",
-      "url": "https://www.dezeen.com/2026/12/16/products-molo-seating-dividers-lighting/",
-      "publishedAt": "2026-12-16T19:00:00.000Z",
-      "firstSeen": "2026-12-16T21:17:16.766Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/soft-collection-molo-design-dezeen_2364_sq-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Canadian design studio Molo has listed five flexible products from its innovative Soft collection on Dezeen Showroom, including dividers, furnishings and lighting. Molo founders Stephanie Forsythe and Todd MacAllen began developing the Soft collection in 2002 while exploring sustainable alternatives to traditional rigid building materials and playing with ways that a room could be abstracted into sculptural elements.",
-        "keywords": [
-          "Soft collection",
-          "Dezeen Showroom",
-          "Molo",
-          "products"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -3297,31 +3458,6 @@
       "contentHtml": null
     },
     {
-      "id": "1ec7fc85c717",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "How Love (Finally) Comes to You",
-      "excerpt": "We spend our days making plans, making promises, making predictions about the possible, and yet the most bewildering thing about life is that its imagination is always greater than that of the living — life keeps surprising us, keeps reminding us that all too often the wildest bet is the winning bet.",
-      "url": "https://www.themarginalian.org/2026/12/16/how-love-comes-to-you/",
-      "publishedAt": "2026-12-16T16:43:45.000Z",
-      "firstSeen": "2026-12-17T13:31:35.667Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/howlovecomes_MariaPopova.jpg?resize=680%2C850&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "To give up on anything — a dream, a loved one, love itself — is to deny this most irrepressible pulse-beat of being alive. For seventeen years, I have been spending hundreds of hours and thousands of dollars each month composing The Marginalian (which bore the outgrown name Brain Pickings for its first fifteen years).",
-        "keywords": [
-          "love"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "27e3df1fc801",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3378,33 +3514,6 @@
       "contentHtml": null
     },
     {
-      "id": "7d7321a0b563",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Why catharsis isn’t the answer to anger",
-      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
-      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "firstSeen": "2026-12-16T21:17:39.250Z",
-      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
-        "keywords": [
-          "anger",
-          "husband",
-          "punching"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "fe2465461f68",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3433,56 +3542,29 @@
       "contentHtml": null
     },
     {
-      "id": "373f92775158",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "id": "7d7321a0b563",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
       "mode": "deep",
-      "title": "How to Be a Dragonfly: Notes on Living Through Transformation",
-      "excerpt": "This is the paradox of transformation: When it is most profound, it is most imperceptible, for the former self is dismantled so incrementally yet so completely that it leaves no perceiving faculty, no one to imagine the reconfigured being on the other side.",
-      "url": "https://www.themarginalian.org/2026/12/15/dragonfly/",
-      "publishedAt": "2026-12-16T00:27:14.000Z",
-      "firstSeen": "2026-12-16T21:17:57.598Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/encounteringdragonflies_williams.jpg?fit=320%2C480&ssl=1",
+      "title": "Why catharsis isn’t the answer to anger",
+      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
+      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "firstSeen": "2026-12-16T21:17:39.250Z",
+      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
       "extractionStatus": "full",
       "digest": {
-        "brief": "Hardly anything illustrates this better than the Vampire Problem thought experiment, except one thing: nature itself, in the living metaphor of the dragonfly. As if by ancient map, he moved toward the nearest vertical surface — not a reed, a tree trunk, or a stone wall, but a stiff sedge — and climbed.",
+        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
         "keywords": [
-          "dragonfly",
-          "living"
+          "anger",
+          "husband",
+          "punching"
         ],
         "by": "extract"
       },
       "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "9956a96ff034",
-      "sourceId": "claude",
-      "sourceName": "Claude",
-      "feedUrl": "https://claude.com/resources/articles/rss.xml",
-      "mode": "practice",
-      "title": "Making Claude Science easier to use and share",
-      "excerpt": "Researchers can now use Claude Science alongside their other projects and tools in Claude. Claude Science is moving from a standalone app into Claude on web and desktop, and its core features come with it.",
-      "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
-      "publishedAt": "2026-12-15T18:57:21.000Z",
-      "firstSeen": "2026-12-16T08:45:44.147Z",
-      "thumbnail": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share/opengraph-image/og",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Claude Science is moving from a standalone app into Claude on web and desktop, and its core features come with it. Moving into Claude also makes Claude Science (opens in new tab) easier to use. As we shared with app users and admins earlier this month, the standalone Claude Science app will be available until December 16, 2026, on Pro, Max, Ultra, and Team plans, and until January 8, 2027, on Enterprise plans.",
-        "keywords": [
-          "Claude Science",
-          "Enterprise plans",
-          "tab",
-          "opens"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI"
+        "Health"
       ],
       "contentHtml": null
     },
@@ -3794,33 +3876,6 @@
       "contentHtml": null
     },
     {
-      "id": "dc07ed168366",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Matrescence",
-      "excerpt": "A meditation on ‘matrescence’, the profound biological, psychological and social transformations of motherhood - Directed by Elizabeth Laferrière Watch on Psyche.",
-      "url": "https://psyche.co/videos/matrescence-in-a-word-the-profound-ways-motherhood-reshapes-the-self",
-      "publishedAt": "2026-12-11T11:01:00.000Z",
-      "firstSeen": "2026-12-11T15:28:55.696Z",
-      "thumbnail": "https://images.aeonmedia.co/images/fc4f4ac9-9585-442c-9464-833ebcd2d369/matrescence-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "That motherhood transforms a person is widely acknowledged, yet the full scale of that transformation is only beginning to be understood. In it, Laferrière discusses her personal experience and a word she discovered that captures what becoming a mother had done to her: ‘matrescence’, a term the American anthropologist Dana Raphael introduced in the 1970s for the sweeping shift that motherhood sets in motion.",
-        "keywords": [
-          "matrescence",
-          "motherhood",
-          "Laferri"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "e5dac4b4819b",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3845,34 +3900,6 @@
       },
       "tags": [
         "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "375e212187cd",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "The ride of his life",
-      "excerpt": "The big wave surfer Andrew Cotton says you get one good ride and then it’s gone. You come up to the surface, catch your breath, and paddle back out - by M M Owen Read on Psyche.",
-      "url": "https://psyche.co/portraits/big-wave-surfer-andrew-cotton-on-chasing-the-perfect-ride",
-      "publishedAt": "2026-12-11T11:00:00.000Z",
-      "firstSeen": "2026-12-11T15:27:55.696Z",
-      "thumbnail": "https://images.aeonmedia.co/images/c74235f9-f64f-446b-8b3d-30bb730712ed/main-cotty_psych-1-2.jpg?top=128&left=0&cropWidth=2448&cropHeight=1377&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "‘Hold-downs’, in surfing vernacular, are when the downward pressure of a breaking wave holds you underwater. The rocks Andrew talks about form a deep, jagged corner underneath the Nazaré cliffs. The owners – ‘big kids in their 30s who just wanted to surf’ – would work enough to pay the bills, close the factory in winter, and then the whole group would go surfing.",
-        "keywords": [
-          "breaking wave",
-          "surfing",
-          "Andrew",
-          "surf"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
       ],
       "contentHtml": null
     },
@@ -3942,34 +3969,6 @@
           "ani",
           "Gorham",
           "monastery"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "9c8eb06c0eac",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://aeon.co/feed.rss",
-      "mode": "deep",
-      "title": "Our vital systems",
-      "excerpt": "The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they’re failing - by Nathalie Pettorelli Read on Aeon.",
-      "url": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
-      "publishedAt": "2026-12-10T11:00:00.000Z",
-      "firstSeen": "2026-12-10T23:12:31.263Z",
-      "thumbnail": "https://images.aeonmedia.co/images/be13b049-9b42-4189-8f6c-32194a98245d/essay-panos_00292351.jpg?width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Almost a century later, in the midst of a formidable environmental crisis underpinned by climate change, biodiversity loss and land degradation, Tansley’s ecosystems have been recognised as fundamental entities supporting our livelihoods and wellbeing. Three years later, the International Union for Conservation of Nature (IUCN) began its ledger of threatened species, which would become known as the ‘Red List’.",
-        "keywords": [
-          "land degradation",
-          "biodiversity loss",
-          "climate change",
-          "Red List"
         ],
         "by": "extract"
       },
