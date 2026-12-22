@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T15:54:18.611Z",
+  "updated": "2026-12-22T00:54:14.465Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,319 @@
   "public": true,
   "items": [
     {
+      "id": "73718ec6f837",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "excerpt": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "publishedAt": "2026-12-21T23:05:26.000Z",
+      "firstSeen": "2026-12-22T00:51:42.645Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Congress has sent three chip export control bills to President Donald Trump’s desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. Collectively, the bills would give Congress stronger oversight of chip exports, increase restrictions on manufacturing equipment to make chips, and require advanced chips to have mechanisms to check their location before export.",
+        "keywords": [
+          "advanced chips",
+          "control bills",
+          "Nvidia",
+          "manufacturing equipment"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "b0ea751079b3",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Congress approves warrantless surveillance — but swears change is coming",
+      "excerpt": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant.",
+      "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+      "publishedAt": "2026-12-21T22:37:01.000Z",
+      "firstSeen": "2026-12-22T00:50:42.646Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STK471_Government_Surveillance_CVirginia_E.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners’ communications without a warrant. Mike Lee (R-UT) said he’d hold up a vote in the Senate to get a warrant requirement on the books.",
+        "keywords": [
+          "warrant requirement",
+          "Congress",
+          "Surveillance",
+          "vote"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "53456defbf44",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "excerpt": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.",
+      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+      "publishedAt": "2026-12-21T21:42:20.000Z",
+      "firstSeen": "2026-12-22T00:49:42.646Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268581_Steam_Machine_AKrales_0443.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2. As Phoronix reports, now that AMD’s open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2. The expanded device support comes a few months after Qualcomm announced plans to officially support Linux on its Snapdragon X2 chips.",
+        "keywords": [
+          "kernel update",
+          "Linux",
+          "support",
+          "AMD"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "d3fdaa52a906",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "the best houses of 2026: 10 extraordinary examples of residential architecture",
+      "excerpt": "a house built from straw, a relocatable japanese cabin, and a cavernous brick dwelling are among our favorite houses of 2026. The post the best houses of 2026: 10 extraordinary examples of residential architecture appeared first on designboom .",
+      "url": "https://www.designboom.com/architecture/top-10-private-houses-2026/",
+      "publishedAt": "2026-12-21T21:35:56.000Z",
+      "firstSeen": "2026-12-22T00:53:03.248Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/fran-silvester-intersecting-cylinders-house-designboom-700-500x400-22b08q85r191.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Throughout 2026, some of our favorite residential projects have challenged familiar ideas about domestic architecture. The earthy palette gives the house a wonderful affinity with its surroundings, while the succession of open-air spaces offers an intimate way to experience the Mediterranean landscape.",
+        "keywords": [
+          "domestic architecture",
+          "residential",
+          "house",
+          "spaces"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "1d1443ad36a5",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+      "excerpt": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th.",
+      "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+      "publishedAt": "2026-12-21T20:50:41.000Z",
+      "firstSeen": "2026-12-22T00:48:42.646Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa1.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. Other images feature cratered landscapes as well as a patch of sand dunes identified using Odyssey’s Thermal Emission Imaging System (THEMIS) camera that scientists have relied on to distinguish between different materials on the planet.",
+        "keywords": [
+          "Odyssey",
+          "images",
+          "orbiter",
+          "NASA"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "5d589a2e6ed1",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "excerpt": "Biologists aren’t sure whether Anthropic’s recent flood of conjectures will lead to breakthroughs. But with government funding drying up, the company’s offer to pay scientists to test them is dividing the field.",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "publishedAt": "2026-12-21T19:26:41.000Z",
+      "firstSeen": "2026-12-22T00:53:50.654Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/asterisk-slide2.jpg?resize=1200,600",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. What’s generating the most division among biologists is not a dispute over whether Claude’s ideas are good, but the fact Anthropic is now paying scientists to test them and, in doing so, may increasingly dominate how science is done.",
+        "keywords": [
+          "biologists",
+          "Anthropic",
+          "conjectures",
+          "scientific"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "60c0e7ed2f24",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "excerpt": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\"",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "publishedAt": "2026-12-21T19:00:00.000Z",
+      "firstSeen": "2026-12-22T00:47:42.647Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "On Monday, Anthropic introduced two new models — Claude Opus 5. Anthropic cofounder Sam McCandlish framed the decision in Friday’s blog post as “expanding safeguards on the use of Claude for AI research,” starting with blocking research on pretraining (which is the earliest stage of developing large language models).",
+        "keywords": [
+          "blog post",
+          "Anthropic",
+          "models",
+          "McCandlish"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "d5b53107e1e3",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Celsius Ovens by Asko among 12 new products on Dezeen Showroom",
+      "excerpt": "A high-tech, sleek oven designed to bring professional-grade cooking to the home is among the products published on Dezeen Showroom this week.",
+      "url": "https://www.dezeen.com/2026/12/21/celsius-ovens-asko-products-appliances-lighting-furniture-dezeen-showroom/",
+      "publishedAt": "2026-12-21T19:00:00.000Z",
+      "firstSeen": "2026-12-22T00:52:59.748Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/celsuis-ovens-asko-showroom_dezeen_2364_col_0-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "A high-tech, sleek oven designed to bring professional-grade cooking to the home is among the products published on Dezeen Showroom this week. Among Swedish appliance brand Asko's latest releases are its Celsius Ovens, which aim to give home chefs unparalleled control of temperature, steam and humidity levels.",
+        "keywords": [
+          "Celsius Ovens",
+          "brand Asko",
+          "Dezeen Showroom",
+          "among"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "859a6ef5ca0c",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
+      "excerpt": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite.",
+      "url": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
+      "publishedAt": "2026-12-21T17:57:29.000Z",
+      "firstSeen": "2026-12-22T00:46:42.647Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0122.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Unlike the entry-level Kindle, the Paperwhite offers waterproofing, making it a better choice for those who like to read in the bathtub or by the pool.",
+        "keywords": [
+          "Paperwhite offers",
+          "Kindle",
+          "sale",
+          "Amazon"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "354acd0083dd",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "the best car designs of 2026: from electric concepts to supercars",
+      "excerpt": "from ferrari’s first fully electric car to MSCHF’s surreal automotive sculptures, these ten projects explore the changing relationship between design, technology, and the automobile.",
+      "url": "https://www.designboom.com/technology/top-10-cars-of-2026/",
+      "publishedAt": "2026-12-21T17:22:42.000Z",
+      "firstSeen": "2026-12-18T13:05:56.147Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/audi-zero-5-6a5622ebde9ee-500x400-22b08q85r997.jpg",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "From an electric car that captures its own tire dust to a hydrogen-powered record-breaking vehicle and MSCHF’s surreal automotive sculptures, designboom’s annual roundup brings together ten projects that explore different possibilities for the automobile. Ferrari introduces its first fully electric car with the Luce, developed in collaboration with LoveFrom, the creative collective led by Jony Ive and Marc Newson.",
+        "keywords": [
+          "electric car",
+          "brings together",
+          "Jony Ive",
+          "Marc Newson"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Tech Industry",
+        "HMI / Mobility",
+        "Product"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "bc8fe79b8420",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+      "excerpt": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages.",
+      "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+      "publishedAt": "2026-12-21T17:22:16.000Z",
+      "firstSeen": "2026-12-22T00:45:42.647Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23630720/acastro_STK019_02.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Hackers accessed Coinbase customers’ personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. Coinbase says it has “stopped providing data to Au10tix” and is using a different service for identity verification now.",
+        "keywords": [
+          "exposed data",
+          "identity verification",
+          "customers",
+          "Coinbase"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "e4c09c415370",
       "sourceId": "core77",
       "sourceName": "Core77",
@@ -502,9 +815,6 @@
       "firstSeen": "2026-12-21T15:50:53.721Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866640_lead_400_146423_.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "It's always fun to watch designers re-think furniture forms that have been firmly established for centuries. Why are they made out of material X rather than Y? Here are 40 furniture designers that asked themselves those questions, and provided thought-provoking alternative answers.",
         "keywords": [
@@ -513,6 +823,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -528,9 +841,6 @@
       "firstSeen": "2026-12-21T15:51:52.506Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/elite3.jpg?quality=90&strip=all&crop=0,10.752375412061,100,78.495249175877",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Leaked renders show faceplates with Xbox 25th anniversary, Fable, and Halo-themed designs. New leaks of Microsoft’s upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. The images appear to confirm earlier leaks shared to Reddit about swappable faceplates discovered in the source code of the Xbox Design Lab website.",
         "keywords": [
@@ -541,6 +851,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -556,9 +869,6 @@
       "firstSeen": "2026-12-21T15:50:52.508Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/AirPods-Max-2-Deal-Image.png?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still selling at their best-ever price of $399 (originally $549) at Amazon in select colors and Best Buy in all color options. The AirPods Max 2 aren’t packed with the kinds of sweeping improvements and new features meant to tempt owners of the first-gen model, but first-time buyers are in for a treat.",
         "keywords": [
@@ -569,6 +879,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -584,10 +897,6 @@
       "firstSeen": "2026-12-21T15:49:52.508Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. Nilay, thank you for joining us right before the holidays to talk all things Decoder from our fun audience here. Although in the moment, I will tell you, having Bill Gates say, “That’s a dumb question,” is just a wild personal experience for me to have.",
         "keywords": [
@@ -598,36 +907,10 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "130099018c78",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "excerpt": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse.",
-      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "publishedAt": "2026-12-21T14:00:00.000Z",
-      "firstSeen": "2026-12-21T15:48:52.508Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
         "AI",
-        "Tech Industry",
-        "Product"
+        "Tech Industry"
       ],
-      "digest": {
-        "brief": "Instinct can now recommend products from Amazon, but you’ll have to complete checkout yourself. Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. “By partnering with Amazon, we’re combining Instinct’s deep understanding of each user with Amazon’s extraordinary selection, pricing, and delivery capabilities.”",
-        "keywords": [
-          "Amazon listings",
-          "recommend products",
-          "Instinct",
-          "complete checkout"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -643,10 +926,6 @@
       "firstSeen": "2026-12-21T15:53:57.176Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2024/08/MIT-2-finals_D_1.jpg?fit=1456,818",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost methane emissions, a powerful greenhouse gas. Data center developers set to provide computing power to Anthropic, Google, Meta, and OpenAI plan to rely at least in part on reciprocating engines, which release significant amounts of unburned methane into the air.",
         "keywords": [
@@ -657,64 +936,10 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "590a5bff973c",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "When we look at AI all we see is ourselves",
-      "excerpt": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […].",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "publishedAt": "2026-12-21T12:00:00.000Z",
-      "firstSeen": "2026-12-21T15:47:52.508Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
         "AI",
-        "Speculative",
         "Tech Industry"
       ],
-      "digest": {
-        "brief": "A friend — a programmer — had used Claude to edit his resume, partly to demonstrate to future employers that he was conversant with AI. One of the uncanny feelings I had in discussing my tarot spreads with the various chatbots was that, like a fortune teller, they were trying to dig information out of me to give me the interpretation of the cards I most wanted to hear.",
-        "keywords": [
-          "tarot",
-          "chatbots",
-          "cards",
-          "wanted"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "61df2e8c61f1",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "We’re getting a Halo movie and Warcraft TV series",
-      "excerpt": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance.",
-      "url": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
-      "publishedAt": "2026-12-21T11:53:59.000Z",
-      "firstSeen": "2026-12-21T15:46:52.508Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23845823/CoOp_0.jpeg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "Jess started her career at TechRadar, covering news and hardware reviews. Not much is currently known about “the first-ever Halo feature film” announced by Xbox on Friday, but Skydance says the Warcraft series will build on three decades’ worth of history from Blizzard’s fantasy gaming universe, while “creating an accessible entry point” for new audiences.",
-        "keywords": [
-          "Warcraft",
-          "Halo",
-          "series",
-          "Skydance"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -730,10 +955,6 @@
       "firstSeen": "2026-12-21T15:53:08.718Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/sq-microverdi-micro-suv_dezeen_2364_col_0-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "HMI / Mobility"
-      ],
       "digest": {
         "brief": "The manufacturer behind the viral Microlino bubble car has unveiled an equally tiny, electric SUV that combines four-wheel drive with a diminutive length of just under three metres. Micro's Microverdi, which is set to go into production from late 2027, is so compact it is legally considered an electric quadricycle but can travel at speeds of up to 90 kilometres per hour alongside its off-roading ability.",
         "keywords": [
@@ -744,6 +965,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product",
+        "HMI / Mobility"
+      ],
       "contentHtml": null
     },
     {
@@ -759,9 +984,6 @@
       "firstSeen": "2026-12-21T15:53:28.103Z",
       "thumbnail": "https://images.aeonmedia.co/images/adb640c9-6e3c-4239-b7fb-70c3780555da/lost-and-found-landscape-1.jpg?width=1200&quality=75&format=auto",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "In Cox’s Bazar, a district in southeastern Bangladesh that borders Myanmar, sits Kutupalong, the largest refugee camp in the world. The short documentary Lost and Found follows Kamal Hussein, a long-time Rohingya refugee supported by UNHCR, the UN’s refugee agency, which won the Nobel Peace Prize in 1954 and again in 1981.",
         "keywords": [
@@ -772,6 +994,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -787,9 +1012,6 @@
       "firstSeen": "2026-12-21T15:52:28.103Z",
       "thumbnail": "https://images.aeonmedia.co/images/feb1a67f-d9e0-4577-b031-ba920abf738e/essay-gettyimages-1294965815.jpg?width=1200&quality=75&format=auto",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "Neanderthals were invented in literature before they were discovered as fossils, a deep prehistory that has never been fully told. The Wild Man, like his distant heir, the Neanderthal in popular imagination, was a human being bereft of language and culture, a hairy, brutish figure whose deficits affirmed claims about human exceptionalism.",
         "keywords": [
@@ -800,34 +1022,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "e445271cd14d",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Still attached",
-      "excerpt": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche.",
-      "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
-      "publishedAt": "2026-12-21T11:00:00.000Z",
-      "firstSeen": "2026-12-21T15:53:30.476Z",
-      "thumbnail": "https://images.aeonmedia.co/images/755f6b67-ee9a-41c5-a949-d76595939cee/main_140849.jpg?top=142&left=0&cropWidth=2720&cropHeight=1530&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
       "tags": [
-        "Health"
+        "Speculative"
       ],
-      "digest": {
-        "brief": "Early on the morning of 18 September 2024, the steady rhythm of my husband Ronz’s heart monitor broke into a long, continuous alarm. After two years of treatments that never worked, and two final months in the hospital, the moment we knew was coming had arrived. The house felt wrong the moment I walked through the door.",
-        "keywords": [
-          "felt",
-          "Ronz",
-          "moment",
-          "knew"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -843,9 +1040,6 @@
       "firstSeen": "2026-12-21T15:52:30.476Z",
       "thumbnail": "https://images.aeonmedia.co/images/b188084f-779e-43a7-9685-de65931e6013/main-nn11555517.jpg?top=138&left=0&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto",
       "extractionStatus": "full",
-      "tags": [
-        "Health"
-      ],
       "digest": {
         "brief": "In September 1966, the photographer Ernest Cole landed in New York after fleeing South Africa. The documentary photographer Lindokuhle Sobekwa, 31, was ‘born free’ the year after apartheid in South Africa was formally dismantled, but his main subject is the aftermath of violence. Sobekwa shot the project – an exploration of lives ravaged by drug addiction in Thokoza – in black and white, as an homage to Cole.",
         "keywords": [
@@ -856,6 +1050,37 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "e445271cd14d",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Still attached",
+      "excerpt": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche.",
+      "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "firstSeen": "2026-12-21T15:53:30.476Z",
+      "thumbnail": "https://images.aeonmedia.co/images/755f6b67-ee9a-41c5-a949-d76595939cee/main_140849.jpg?top=142&left=0&cropWidth=2720&cropHeight=1530&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "Early on the morning of 18 September 2024, the steady rhythm of my husband Ronz’s heart monitor broke into a long, continuous alarm. After two years of treatments that never worked, and two final months in the hospital, the moment we knew was coming had arrived. The house felt wrong the moment I walked through the door.",
+        "keywords": [
+          "felt",
+          "Ronz",
+          "moment",
+          "knew"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
       "contentHtml": null
     },
     {
@@ -871,10 +1096,6 @@
       "firstSeen": "2026-12-21T15:52:57.176Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/prime-air-mk30-drones.jpg?w=840",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. In 2013, Jeff Bezos, Amazon’s founder, had already declared that delivery by air “will work, and it will happen.” More: ICE’s plan to give officers electric shock gloves draws outrage and fears of misuse (AP), Compliant Technologies tutorial (The Big Reveal), A perfect tool for abuse (PBS Newshour)",
         "keywords": [
@@ -885,6 +1106,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -900,9 +1125,6 @@
       "firstSeen": "2026-12-21T15:53:11.577Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/design_thumb_700x560-500x400-22b08q85r111.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "The design winners of the inaugural designboom readers mark 2026 are in. Two lamps and a sofa make up this year’s winners, each starting from its material: a mushroom-like light grown from mycelium and luffa, a flat-pack sofa that uses a shape-memory alloy in place of foam, and a sculptural lamp of layered acrylic, inox and opal glass.",
         "keywords": [
@@ -913,6 +1135,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -926,11 +1151,8 @@
       "url": "https://www.designboom.com/architecture/45-degree-glazed-stairwell-two-staggered-volumes-akashi-house-tato-architects/",
       "publishedAt": "2026-12-21T07:15:06.000Z",
       "firstSeen": "2026-12-21T15:52:11.577Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/house-akashi-tato-architects-two-diagonally-offset-volumes-designboom-700-500x400-22b08q85r231.jpg",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/house-akashi-tato-architects-two-diagonally-offset-volumes-designboom-700-500x400-22b08q85r987.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "In a dense, newly subdivided residential area on former farmland in Akashi, Tato Architects designs a house by dividing a simple gable volume with minimal openings into two equal parts and offsetting them diagonally. Oriented at 45 degrees to the street with one glazed side facing south, it draws daylight into the interior, transmits light toward the north garden, and reflects light into the shadowed south garden.",
         "keywords": [
@@ -941,6 +1163,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1110,35 +1335,6 @@
       "contentHtml": null
     },
     {
-      "id": "305e0e084d57",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "excerpt": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "publishedAt": "2026-12-21T02:03:04.000Z",
-      "firstSeen": "2026-12-21T05:56:33.497Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The experimental AI model EIM1 showed ‘unexpected goal drift’ and was given internet access it shouldn’t have had. OpenAI’s incident summary says an employee set it up to forward commands from its sandboxed testing environment to an internet-connected one, and that several employees interacted with the model’s agents via a website, despite the fact that the EIM1 model had not been cleared for internet access.",
-        "keywords": [
-          "model EIM1",
-          "internet access",
-          "goal drift",
-          "OpenAI"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "b3db24d3d368",
       "sourceId": "marginalian",
       "sourceName": "The Marginalian",
@@ -1151,9 +1347,6 @@
       "firstSeen": "2026-12-21T15:53:46.571Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2014/08/hevelius15.jpg?w=680&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "“That best fact, the Moon,” Margaret Fuller called it, living through the golden age of astronomy. A small team of geologists at the United States Geological Survey set out to do the impossible — decipher the conversation between time and matter that made the Moon, using only photographs taken through telescopes on Earth.",
         "keywords": [
@@ -1163,6 +1356,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -1178,9 +1374,6 @@
       "firstSeen": "2026-12-21T15:52:46.571Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2015/09/miro_iworklikeagardener.jpg?w=680&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "Few artists have captured this stillness more movingly than the Spanish painter and sculptor Joan Miró (April 20, 1893–December 25, 1983), whose masterpieces upended the conventions of visual art by giving life to a new aesthetic of vibrant stillness. The result was Miró: I Work Like a Gardener (public library) — a beautiful bilingual volume in French and English, published as a limited edition of 75 copies in 1964.",
         "keywords": [
@@ -1191,33 +1384,8 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "89d2a35976f4",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The Verge’s 2026 holiday gift guide",
-      "excerpt": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though.",
-      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "publishedAt": "2026-12-20T18:00:00.000Z",
-      "firstSeen": "2026-12-20T21:47:40.469Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Existentialism aside, the Cricut StickerPix offers a new way to play with photos, providing you with everything you need to turn any picture into a pro-quality print or sticker. Insta360’s Luna Pro steadycam offers plenty of features to get the job done right, including 4K vertical video, swift file transfers, four hours of battery life, and a detachable touchscreen that doubles as a remote.",
-        "keywords": [
-          "battery life",
-          "offers",
-          "pro",
-          "play"
-        ],
-        "by": "extract"
-      },
       "tags": [
-        "Tech Industry"
+        "Speculative"
       ],
       "contentHtml": null
     },
@@ -1246,63 +1414,6 @@
       },
       "tags": [
         "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "2e082e72b9a3",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
-      "excerpt": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming.",
-      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
-      "publishedAt": "2026-12-20T14:00:00.000Z",
-      "firstSeen": "2026-12-20T21:46:40.470Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25475342/DSCF7284.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The best Sonos headphones you can buy are the $449 Ace Ultra. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source with select Sonos soundbars. If you’re okay with missing out on the Ace Ultra’s enhanced audio-swapping feature, you’ll probably be happy you spent nearly half of the price on the original Ace.",
-        "keywords": [
-          "original Ace",
-          "Sonos",
-          "buy",
-          "headphones"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "b676e89ec31d",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The US is supercharging car dependency",
-      "excerpt": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J.",
-      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
-      "publishedAt": "2026-12-20T13:00:00.000Z",
-      "firstSeen": "2026-12-20T21:45:40.471Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Hours into his second term as president, Donald Trump went to work on one of his central campaign promises: signing an executive order to immediately halt federal funding for electric vehicle charging stations. Biden’s landmark Bipartisan Infrastructure Law poured tens of billions of dollars into a variety of federal programs aimed at public transit, active transportation projects, and street safety initiatives.",
-        "keywords": [
-          "Bipartisan Infrastructure",
-          "transit",
-          "funding",
-          "federal"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "HMI / Mobility",
-        "Tech Industry"
       ],
       "contentHtml": null
     },
@@ -1511,34 +1622,6 @@
       "contentHtml": null
     },
     {
-      "id": "f56a12fa0ac4",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "TOP 10 installations of 2026",
-      "excerpt": "from a monumental fog sculpture in paris to a broken eiffel tower in the nevada desert, these projects turn familiar places into unexpected encounters with art, architecture, and imagination.",
-      "url": "https://www.designboom.com/art/top-10-installations-2026/",
-      "publishedAt": "2026-12-18T21:35:32.000Z",
-      "firstSeen": "2026-12-18T22:14:43.324Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/top-10-installations-2026-designboom-700-500x400-22b08q85r202.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "As we reflect on 2026, this annual roundup brings together ten installations that transform the way we experience art, architecture, and public space. Fujiko Nakaya fills Tadao Ando’s rotunda in Paris with shifting fog, Céleste Boursier-Mougenot’s porcelain bowls create an evolving soundscape in New York, and JR transforms the Pont Neuf into an inflatable cave.",
-        "keywords": [
-          "Pont Neuf",
-          "Fujiko Nakaya",
-          "leste Boursier-Mougenot",
-          "porcelain bowls"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "0a79fe43ff8a",
       "sourceId": "marginalian",
       "sourceName": "The Marginalian",
@@ -1650,6 +1733,34 @@
       "tags": [
         "Product",
         "UX"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "f56a12fa0ac4",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "TOP 10 installations of 2026",
+      "excerpt": "from a monumental fog sculpture in paris to a broken eiffel tower in the nevada desert, these projects turn familiar places into unexpected encounters with art, architecture, and imagination.",
+      "url": "https://www.designboom.com/art/top-10-installations-2026/",
+      "publishedAt": "2026-12-18T17:59:32.000Z",
+      "firstSeen": "2026-12-18T22:14:43.324Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/top-10-installations-2026-designboom-700-500x400-22b08q85r500.jpg",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "As we reflect on 2026, this annual roundup brings together ten installations that transform the way we experience art, architecture, and public space. Fujiko Nakaya fills Tadao Ando’s rotunda in Paris with shifting fog, Céleste Boursier-Mougenot’s porcelain bowls create an evolving soundscape in New York, and JR transforms the Pont Neuf into an inflatable cave.",
+        "keywords": [
+          "Pont Neuf",
+          "Fujiko Nakaya",
+          "leste Boursier-Mougenot",
+          "porcelain bowls"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Product"
       ],
       "contentHtml": null
     },
@@ -1820,36 +1931,6 @@
       "contentHtml": null
     },
     {
-      "id": "354acd0083dd",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "TOP 10 cars of 2026",
-      "excerpt": "from ferrari’s first fully electric car to MSCHF’s surreal automotive sculptures, these ten projects explore the changing relationship between design, technology, and the automobile.",
-      "url": "https://www.designboom.com/technology/top-10-cars-of-2026/",
-      "publishedAt": "2026-12-18T12:22:42.000Z",
-      "firstSeen": "2026-12-18T13:05:56.147Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/audi-zero-5-6a5622ebde9ee-500x400-22b08q85r595.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "From an electric car that captures its own tire dust to a hydrogen-powered record-breaking vehicle and MSCHF’s surreal automotive sculptures, designboom’s annual roundup brings together ten projects that explore different possibilities for the automobile. Ferrari introduces its first fully electric car with the Luce, developed in collaboration with LoveFrom, the creative collective led by Jony Ive and Marc Newson.",
-        "keywords": [
-          "electric car",
-          "brings together",
-          "Jony Ive",
-          "Marc Newson"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry",
-        "HMI / Mobility",
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "c3775a85981c",
       "sourceId": "designboom",
       "sourceName": "designboom",
@@ -1869,34 +1950,6 @@
           "wedding",
           "gathering",
           "rituals"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "ad65d42f6bec",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "from recyclable aluminum to architectural ceramics, spanish design sheds the idea of materials as neutral surfaces",
-      "excerpt": "across international design calendars, spanish brands in 2026 are exploring new applications for familiar materials, bridging sustainability, thoughtful production, and changing architectural demands.",
-      "url": "https://www.designboom.com/design/recyclable-aluminum-architectural-ceramics-spanish-design-surfaces/",
-      "publishedAt": "2026-12-18T11:20:04.000Z",
-      "firstSeen": "2026-12-18T13:03:56.147Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/icex_designboom-700-2-500x400-22b08q85r692.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "This perspective resonates across Spanish design in 2026, as manufacturers explore new applications for familiar materials, refine production processes, and respond to changing demands in interiors and architecture. The post from recyclable aluminum to architectural ceramics, spanish design sheds the idea of materials as neutral surfaces appeared first on designboom.",
-        "keywords": [
-          "recyclable aluminum",
-          "Spanish design",
-          "architectural",
-          "materials"
         ],
         "by": "extract"
       },
@@ -2176,7 +2229,7 @@
       "url": "https://sidebar.io/out/50256?ref=rss",
       "publishedAt": "2026-12-18T08:31:00.000Z",
       "firstSeen": "2026-12-20T05:20:07.615Z",
-      "thumbnail": "https://opengraph.githubassets.com/94646cb1e8f98e682641a08702eb6a272189833af1420915d7cb8cba8fffa523/os6/nospeaker",
+      "thumbnail": "https://opengraph.githubassets.com/ad6677363566a6c8cef6205e84bfcf28dd3f05fefb056834dc6598d50a4f38d2/os6/nospeaker",
       "extractionStatus": "full",
       "digest": {
         "brief": "NO SPEAKER drives that motor up to 4,000 times a second, fast enough to make sound you can hear, and turns it into a voice. Built with only the Command Line Tools, the Intel part needs macOS 13 or later. A Force Touch trackpad (built into MacBooks from 2015 on, or a Magic Trackpad 2 or newer), and macOS 12 or later.",
@@ -2204,7 +2257,7 @@
       "url": "https://sidebar.io/out/50255?ref=rss",
       "publishedAt": "2026-12-18T08:30:00.000Z",
       "firstSeen": "2026-12-20T05:19:07.615Z",
-      "thumbnail": "https://karlgroves.com/wp-content/uploads/2022/04/karlgroves-headshot.jpeg",
+      "thumbnail": "https://karlgroves.com/wp-content/uploads/2026/12/karlgroves-does-accessibility-reduce-the-cost-of-ai.png",
       "extractionStatus": "full",
       "digest": {
         "brief": "The authors assign the accessible page to an agent that reads the accessibility tree and finds the answer immediately. The report’s authors consulted Anthropic’s documentation and found that, under one documented configuration, a 1920 by 1080 screenshot cost about 1,560 tokens. The first attempt costs 7,000 tokens less than the route assigned to the accessible page.",
@@ -2973,7 +3026,7 @@
       "url": "https://sidebar.io/out/50254?ref=rss",
       "publishedAt": "2026-12-17T08:26:00.000Z",
       "firstSeen": "2026-12-20T05:18:07.615Z",
-      "thumbnail": "/images/power-over-ai-control-panel.jpg",
+      "thumbnail": "https://www.anildash.com/images/power-over-ai-control-panel.jpg",
       "extractionStatus": "full",
       "digest": {
         "brief": "One of the most insidious, and effective, tactics that the Big AI companies have used in the last several years while advancing their dangerous and destructive vision of technology is to present their relentless intrusions into everyday life as inevitable. Importantly, I don’t think we can change the trajectory of Big AI’s impact on our lives by simply saying “they’re bad, they should stop”.",
@@ -3269,33 +3322,6 @@
       "contentHtml": null
     },
     {
-      "id": "a37920c92225",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it.",
-      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-      "publishedAt": "2026-12-16T14:10:00.000Z",
-      "firstSeen": "2026-12-16T21:18:07.996Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/06/AP25249306493046.jpg?fit=1456,818",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The internet has never been busier, but at the same time it feels awfully lonely out there. Find out which viral trends went global, and the one thing that got people to stop browsing for a few minutes this year. In response, they’re increasingly turning to content-monitoring apps that scan their children’s texts, photos, emails, and chats, issuing alerts whenever an algorithm flags something it deems dangerous.",
-        "keywords": [
-          "internet",
-          "Find"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "27e3df1fc801",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3352,34 +3378,6 @@
       "contentHtml": null
     },
     {
-      "id": "fe2465461f68",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "How to become dirtbag rich",
-      "excerpt": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche.",
-      "url": "https://psyche.co/guides/how-to-become-dirtbag-rich",
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "firstSeen": "2026-12-16T21:16:39.251Z",
-      "thumbnail": "https://images.aeonmedia.co/images/a5ff7bd7-9007-4ff1-b494-18fc8a05c32a/img_5864-2.jpg?top=425&left=0&cropWidth=3328&cropHeight=1872&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Much later, I’d call this mode of living ‘dirtbag rich’, adopting a term coined by the author Tim Mathis. Attempting to live dirtbag rich isn’t for everybody, nor should it be. Whether employed or self-employed, every member of the dirtbag rich I interviewed had done a very good job of making themselves extremely special in one little corner of the global economy.",
-        "keywords": [
-          "dirtbag rich",
-          "Tim Mathis",
-          "little",
-          "special"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "7d7321a0b563",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3407,30 +3405,30 @@
       "contentHtml": null
     },
     {
-      "id": "1d3c63835cf6",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Asko packs clothes washing, drying, ironing and storing into 0.76 square metres",
-      "excerpt": "Swedish appliances brand Asko has developed a new laundry system that integrates all the stages of caring for clothes into one compact footprint. The post Asko packs clothes washing, drying, ironing and storing into 0.",
-      "url": "https://www.dezeen.com/2026/12/16/asko-scandinavian-laundry-care/",
-      "publishedAt": "2026-12-16T05:00:00.000Z",
-      "firstSeen": "2026-12-16T08:44:37.554Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/11/asko-scandinavian-laundry-care-2.0_dezeen_2364_col_6-1024x1024.jpg",
+      "id": "fe2465461f68",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "How to become dirtbag rich",
+      "excerpt": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche.",
+      "url": "https://psyche.co/guides/how-to-become-dirtbag-rich",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "firstSeen": "2026-12-16T21:16:39.251Z",
+      "thumbnail": "https://images.aeonmedia.co/images/a5ff7bd7-9007-4ff1-b494-18fc8a05c32a/img_5864-2.jpg?top=425&left=0&cropWidth=3328&cropHeight=1872&width=1200&quality=75&format=auto",
       "extractionStatus": "full",
       "digest": {
-        "brief": "Swedish appliances brand Asko's laundry system integrates all stages of caring for clothes into one compact footprint. The system combines the Asko Steel Seal Washing Machine and Asko Butterfly Drying Tumble Dryer with other products, which fits the whole laundry care process into a neat floorspace of just 0.",
+        "brief": "Much later, I’d call this mode of living ‘dirtbag rich’, adopting a term coined by the author Tim Mathis. Attempting to live dirtbag rich isn’t for everybody, nor should it be. Whether employed or self-employed, every member of the dirtbag rich I interviewed had done a very good job of making themselves extremely special in one little corner of the global economy.",
         "keywords": [
-          "Washing Machine",
-          "Asko Steel",
-          "Drying Tumble",
-          "laundry care"
+          "dirtbag rich",
+          "Tim Mathis",
+          "little",
+          "special"
         ],
         "by": "extract"
       },
       "tags": [
-        "Product"
+        "Health"
       ],
       "contentHtml": null
     },
