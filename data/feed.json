@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T14:28:16.693Z",
+  "updated": "2026-12-22T23:24:51.157Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,21 +472,325 @@
   "public": true,
   "items": [
     {
+      "id": "27bf9656964a",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "Standout Lighting Designs Spotted in 2026",
+      "excerpt": "You'd think that with the advent of LEDs, lighting designs would've become increasingly minimalist or even invisible. Instead the opposite has happened: People crave form, and lighting designers range from minimalist to maximalist.",
+      "url": "https://www.core77.com/posts/146434/Standout-Lighting-Designs-Spotted-in-2026",
+      "publishedAt": null,
+      "firstSeen": "2026-12-22T23:22:23.052Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866711_lead_400_146434_.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "You'd think that with the advent of LEDs, lighting designs would've become increasingly minimalist or even invisible. Instead the opposite has happened: People crave form, and lighting designers range from minimalist to maximalist. Here's a list of the standout lighting designs we saw this year, with some vintage goodies thrown in for good measure.",
+        "keywords": [
+          "lighting designs",
+          "standout"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "4b8bfa8a3138",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "Standout Interior Designs & Details Spotted in 2026",
+      "excerpt": "Exterior architecture projects a message to neighbors and passersby, but it's interior design details that define the way we truly live. They're also a personal, private record of what elements you enjoy surrounding yourself with.",
+      "url": "https://www.core77.com/posts/146433/Standout-Interior-Designs-n-Details-Spotted-in-2026",
+      "publishedAt": null,
+      "firstSeen": "2026-12-22T23:21:23.053Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866706_lead_400_146433_.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "HMI / Mobility",
+        "Product"
+      ],
+      "digest": {
+        "brief": "Exterior architecture projects a message to neighbors and passersby, but it's interior design details that define the way we truly live. They're also a personal, private record of what elements you enjoy surrounding yourself with.",
+        "keywords": [
+          "interior",
+          "details"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "21babb00ff7f",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "excerpt": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "publishedAt": "2026-12-22T22:54:35.000Z",
+      "firstSeen": "2026-12-22T23:22:21.932Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "5 million to settle a lawsuit over its “Expert Review” AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of the experts who appeared in the feature and broke likeness protection laws in New York and California.",
+        "keywords": [
+          "Expert Review",
+          "feature",
+          "lawsuit",
+          "Superhuman"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "4abf796f4f00",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "TOP 10 fashion design moments of 2026",
+      "excerpt": "from a closed-loop breaking wave in paris to dresses wired with 2,000 E Ink scales, we look back at the ten fashion moments that stood out in 2026. The post TOP 10 fashion design moments of 2026 appeared first on designboom .",
+      "url": "https://www.designboom.com/design/top-10-fashion-design-moments-2026/",
+      "publishedAt": "2026-12-22T21:35:35.000Z",
+      "firstSeen": "2026-12-22T23:23:46.217Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/giant-flowers-twisting-vines-bureau-betak-enchanted-garden-chanel-designboom-700-2-500x400-22b08q85r744.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "On the garment side, Kunihiko Morinaga wraps Anrealage dresses in up to 2,000 color-changing E Ink scales, Daniel Roseberry translates Gaudí’s mosaics into silicone and latex for Schiaparelli, and Iris Van Herpen brings more than 140 sculpted couture looks to the Brooklyn Museum. Together, they make up the top 10 fashion moments of 2026 that held our attention over the past twelve months.",
+        "keywords": [
+          "Van Herpen",
+          "Brooklyn Museum",
+          "Kunihiko Morinaga",
+          "Daniel Roseberry"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "ec2f20f71578",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "pikachu and snorlax become oversized rugs celebrating 30 years of pokémon",
+      "excerpt": "japanese manufacturer miyoshi rug celebrates pokémon’s 30th anniversary with hand-tufted pikachu, ditto, poké ball and snorlax rugs.",
+      "url": "https://www.designboom.com/design/pikachu-snorlax-pokemon-rugs-miyoshi-30th-anniversary/",
+      "publishedAt": "2026-12-22T20:43:06.000Z",
+      "firstSeen": "2026-12-22T23:22:46.217Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/pikachu-snorlax-pokemon-rugs-miyoshi-30th-anniversary-designboom-2-500x400-22b08q85r557.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Japanese manufacturer Miyoshi Rug celebrates the franchise’s anniversary with a collection of four hand-tufted rugs that transforms Pikachu, Ditto, Snorlax and the instantly recognizable Poké Ball into domestic accessories. The collection ranges in price from ¥5,500 for the Poké Ball chair rug to ¥110,000 for the life-size Snorlax, with Pikachu and Ditto occupying the more affordable middle ground.",
+        "keywords": [
+          "Miyoshi Rug",
+          "Pok",
+          "Pikachu",
+          "Snorlax"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "17308d4c212a",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "excerpt": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […].",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "publishedAt": "2026-12-22T19:43:10.000Z",
+      "firstSeen": "2026-12-22T23:21:21.934Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. Genlik then expanded the offer, asking Altman to send “anyone” at OpenAI who would be capable of giving a lecture series on the Millennium Prize problems the company claims to have solved. OpenAI did not respond to The Verge’s email asking whether it would send a representative to the event Genlik invited Altman to.",
+        "keywords": [
+          "Millennium Prize",
+          "company claims",
+          "OpenAI",
+          "Genlik"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "51c6ab65aca7",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Xbox service is ‘back to normal’ after this morning’s outage",
+      "excerpt": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue impacted users globally.",
+      "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+      "publishedAt": "2026-12-22T19:33:44.000Z",
+      "firstSeen": "2026-12-22T14:23:34.730Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "Xbox Live is currently experiencing a “major” outage that’s leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally. According to Xbox’s most recent update, engineers are currently working to bring systems back online.",
+        "keywords": [
+          "Xbox support",
+          "games",
+          "users",
+          "currently"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Tech Industry"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "4e1f85baebf6",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
+      "excerpt": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great titles both new and old, including some of our favorite games from the past year […].",
+      "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+      "publishedAt": "2026-12-22T17:49:44.000Z",
+      "firstSeen": "2026-12-22T23:19:21.934Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Big-Walk-Press-Image-Header.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Like clockwork, Steam’s annual Winter Sale has returned. Prices vary considerably from one title to the next, and while we have certainly seen some of these titles on sale for less, it’s still a solid opportunity to add to your backlog. Other 2026 standouts included in the sale are Resident Evil Requiem ($38.",
+        "keywords": [
+          "Sale",
+          "titles",
+          "Steam",
+          "Winter"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "29bfbbd036cf",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Amazon is now knocking more than 80 percent off select streaming services",
+      "excerpt": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered.",
+      "url": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+      "publishedAt": "2026-12-22T16:00:00.000Z",
+      "firstSeen": "2026-12-22T23:18:21.935Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IWTV_S2_LESTAT_LH_0704_0847_RT-e1719353582863.webp?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. In addition to original shows like Robin Hood and The Institute, the ad-free streaming service offers a number of films, including Gladiator II, Nickel Boys, and Blink Twice.",
+        "keywords": [
+          "streaming service",
+          "winter break",
+          "Amazon",
+          "offers"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "d6eafcc0c5c8",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+      "excerpt": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports.",
+      "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+      "publishedAt": "2026-12-22T15:19:40.000Z",
+      "firstSeen": "2026-12-22T23:17:21.935Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24369733/STK146_Roblox.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids’ and teens’ personal information, Reuters reports. The FTC’s lawsuit alleges Roblox hasn’t done enough to protect kids or warn parents about potential risks kids could face on its platform.",
+        "keywords": [
+          "David Baszucki",
+          "protect kids",
+          "Roblox",
+          "FTC"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "139dd43c12c9",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Cheap stuff that doesn’t suck, take 4",
+      "excerpt": "We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic.",
+      "url": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
+      "publishedAt": "2026-12-22T14:44:11.000Z",
+      "firstSeen": "2026-12-22T23:16:21.935Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/crkd1_d836b8.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The ongoing RAM shortage, aka RAMageddon, played a major role in the upward swing of gadget prices during a time when groceries, gas, and the overall cost of living already feel high. 99 FlipPad is a Game Boy-inspired controller that connects and draws all the power it needs from your phone’s USB-C port.",
+        "keywords": [
+          "USB-C",
+          "gadget",
+          "Game",
+          "controller"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "67dc47954c5b",
       "sourceId": "verge",
       "sourceName": "The Verge",
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "mode": "pulse",
       "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
-      "excerpt": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: today the company released the very first trailer for the upcoming live-action film.",
+      "excerpt": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film.",
       "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
       "publishedAt": "2026-12-22T14:09:36.000Z",
       "firstSeen": "2026-12-22T14:25:34.729Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Nintendo is capping off The Legend of Zelda’s 40th anniversary in a big way: today the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and the iconic music.",
         "keywords": [
@@ -497,6 +801,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -512,10 +819,6 @@
       "firstSeen": "2026-12-22T14:24:34.730Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "In a now-removed blog post, Google said the ‘contract between websites and crawlers’ is ‘breaking.’ Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they’re sourcing information from. For twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blue links to click.",
         "keywords": [
@@ -526,6 +829,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -541,9 +848,6 @@
       "firstSeen": "2026-12-22T14:27:00.680Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/inside-pedro-almodovars-cinematic-kitchens-a-world-of-design-color-and-iconic-furniture-designboom-2-500x400-22b08q85r662.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "In Pedro Almodóvar’s cinema, a kitchen is rarely just a kitchen. From the exuberant apartment in Women on the Verge of a Nervous Breakdown (1988) to the more introspective interiors of Bitter Christmas (2026), Almodóvar’s fascination with design reveals how much of our emotional existence is negotiated around the objects we live with.",
         "keywords": [
@@ -554,6 +858,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -569,10 +876,6 @@
       "firstSeen": "2026-12-22T14:27:46.862Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2025/12/MIT-TR-TR102026-Thumbnail-Centered-1.jpg?w=840",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than wise. For more tech misfires, revisit last year’s pick of technology flops, from the Cybertruck to a dire wolf that wasn’t.",
         "keywords": [
@@ -583,34 +886,10 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "51c6ab65aca7",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Xbox is down, stopping users from signing in and playing games",
-      "excerpt": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally.",
-      "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-      "publishedAt": "2026-12-22T13:07:33.000Z",
-      "firstSeen": "2026-12-22T14:23:34.730Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
+        "AI",
         "Tech Industry"
       ],
-      "digest": {
-        "brief": "Xbox Live is currently experiencing a “major” outage that’s leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally. According to Xbox’s most recent update, engineers are currently working to bring systems back online.",
-        "keywords": [
-          "Xbox support",
-          "games",
-          "users",
-          "currently"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -626,9 +905,6 @@
       "firstSeen": "2026-12-22T14:22:34.730Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25631539/STK283_ARC_BROWSER.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "At its apex, Arc had more than a million weekly active users, says Josh Miller, The Browser Company’s CEO. The numbers were growing fastest in 2024, just before the company announced it was pivoting to a new product, another browser called Dia, and putting Arc into maintenance mode. When The Browser Company announced its Dia pivot, Miller told me and anyone else who asked that Arc wasn’t going away.",
         "keywords": [
@@ -639,62 +915,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "70fb287aa9bc",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The danger in Surprise",
-      "excerpt": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke.",
-      "url": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
-      "publishedAt": "2026-12-22T12:30:00.000Z",
-      "firstSeen": "2026-12-22T14:21:34.730Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268926_ICE_is_fighting_to_open_a_detention_center_next_to_a_chemical_warehouse_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
         "Tech Industry"
       ],
-      "digest": {
-        "brief": "Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke. A few days after the detention center plan was revealed, hundreds of incredulous Surprise residents – including Overs – crammed into a City Council meeting to speak out against the facility.",
-        "keywords": [
-          "detention center",
-          "Surprise residents",
-          "City Council",
-          "High School"
-        ],
-        "by": "extract"
-      },
-      "contentHtml": null
-    },
-    {
-      "id": "5ba450c45cd1",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The smart home in 2026 was all talk",
-      "excerpt": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem.",
-      "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
-      "publishedAt": "2026-12-22T12:00:00.000Z",
-      "firstSeen": "2026-12-22T14:20:34.730Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SMART-HOME.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
-      "digest": {
-        "brief": "This new breed of generative AI-powered assistants, which arrived in millions of homes this year, was supposed to put us on a path to the proactive smart home we’ve long been promised. Siri AI, which arrived in the home just last month, responds fastest to smart home commands, and adding personal context has elevated Siri from an often frustrating voice assistant to something closer to a competent personal assistant.",
-        "keywords": [
-          "smart home",
-          "personal context",
-          "assistant",
-          "Siri"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -710,14 +933,14 @@
       "firstSeen": "2026-12-22T14:27:19.343Z",
       "thumbnail": "https://images.aeonmedia.co/images/fd338c13-c3a4-48b3-aeba-ac0e59cb8167/grinding-is-making-you-worse-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
       "extractionStatus": "excerpt-only",
-      "tags": [
-        "Health"
-      ],
       "digest": {
         "brief": "To make the case, he integrates decades of psychological research, personal experience and the stories of high achievers including the author Dr Seuss, the physicist Richard Feynman and the figure skating champion Alysa Liu, before detailing some practical steps anyone can take no matter their aim.",
         "keywords": [],
         "by": "extract"
       },
+      "tags": [
+        "Health"
+      ],
       "contentHtml": null
     },
     {
@@ -733,9 +956,6 @@
       "firstSeen": "2026-12-22T14:26:57.792Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/walking-light-aau-anastas-design-doha_dezeen_2364_sq-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Palestinian architecture practice AAU Anastas has explored the hiking trails of its region with Walking Light, part of the Arab Design Now exhibition at Design Doha. Walking Light brings together a new collection of portable furniture from AAU Anastas' design studio, Local Industries, with objects that respond to themes of movement in a contested landscape.",
         "keywords": [
@@ -746,6 +966,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -761,9 +984,6 @@
       "firstSeen": "2026-12-22T14:27:17.181Z",
       "thumbnail": "https://images.aeonmedia.co/images/ef1898ec-b0f7-4f4a-9ed4-6f8ef5d80b92/gettyimages-3431874.jpg?width=1200&quality=75&format=auto",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "A deeper understanding of these dynamics can initiate a neuroscience of care, where whole-brain models predict where to intervene to reduce unnecessary suffering. Whole-brain modelling shows how the brain orchestrates interacting large-scale networks emerging from the wiring of the brain, with activity patterns forming and dissolving as the whole system hovers just below the tipping point balancing order and chaos.",
         "keywords": [
@@ -774,6 +994,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -789,9 +1012,6 @@
       "firstSeen": "2026-12-22T14:26:19.343Z",
       "thumbnail": "https://images.aeonmedia.co/images/37324c3f-23cf-4e3b-aa93-fde5b0610c41/sz-caitlin-venerussi-wlysmppqtws-unsplash.jpg?top=128&left=0&cropWidth=2448&cropHeight=1377&width=1200&quality=75&format=auto",
       "extractionStatus": "full",
-      "tags": [
-        "Health"
-      ],
       "digest": {
         "brief": "Some of the most important moments in our relationships pass almost unnoticed. Together, we wondered what might happen if, the next time he felt the urge to humiliate another student, he simply paused instead. Slowly, he began to describe what it felt like to stop trying to appear invulnerable.",
         "keywords": [
@@ -802,6 +1022,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Health"
+      ],
       "contentHtml": null
     },
     {
@@ -817,9 +1040,6 @@
       "firstSeen": "2026-12-22T14:26:00.680Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/architecture_thumb_700x560-500x400-22b08q85r670.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "The architecture winners close our announcements of the inaugural designboom readers mark 2026. The three winners are built for people to gather and pause: a modular timber folly that travels around Pittsburgh, a public park in Ahmedabad shaped around how children, carers and seniors use it, and an airport lounge in São Paulo that brings Brazilian art and design to travelers.",
         "keywords": [
@@ -830,35 +1050,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "ea13722bb676",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Meta Muses can now talk to each other",
-      "excerpt": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page […].",
-      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "publishedAt": "2026-12-22T10:41:22.000Z",
-      "firstSeen": "2026-12-22T14:19:34.730Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
-        "AI",
-        "Tech Industry"
+        "Product"
       ],
-      "digest": {
-        "brief": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. Some of the use case examples Meta provided for Muse Network include partners and parents coordinating school pickups and adjusting travel plans around flight schedules, or planning birthday parties and vacations between close friends that take all the participants’ preferences into account.",
-        "keywords": [
-          "Muse Network",
-          "Meta",
-          "planning",
-          "shared"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -874,10 +1068,6 @@
       "firstSeen": "2026-12-22T14:26:46.862Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Two decades later, AI has swept across science, logging discoveries and igniting worry among some researchers that the tech could swipe their ideas. In a 2025 survey of doctoral students published in Nature, 75% thought AI helped them work more efficiently; 65% thought that it might weaken their critical thinking, research, and writing skills.",
         "keywords": [
@@ -888,6 +1078,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -903,11 +1097,6 @@
       "firstSeen": "2026-12-22T14:25:46.862Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_MostRead.jpg?resize=1200,600",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative",
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. Ten years after AlphaGo’s match against the Go champion Lee Sedol, today’s AI still isn’t tapping into the machinery that made that win possible, Thore Graepel, chair of machine learning at University College London, argued in an opinion piece.",
         "keywords": [
@@ -916,6 +1105,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative",
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -931,9 +1125,6 @@
       "firstSeen": "2026-12-22T14:25:00.680Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/ressence-type-10-dn-designboom-700-500x400-22b08q85r923.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "With the TYPE 10 DN (Dark Night), Ressence gives form to what a mechanical watch might look like if it evolved through nature. To keep the two environments completely separate, Ressence houses them inside two sealed chambers, where the movement drives a magnet-embedded disc on the air side and a matching disc mirrors its every move in the oil.",
         "keywords": [
@@ -944,6 +1135,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -959,10 +1153,6 @@
       "firstSeen": "2026-12-22T14:24:00.680Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/every-past-and-tomorrow-photographer-stephen-voss-data-centers-designboom-700-500x400-22b08q85r159.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Product"
-      ],
       "digest": {
         "brief": "In Every Past and Tomorrow, photographer Stephen Voss documents the architecture of data centers across Northern Virginia, home to the largest concentration of such facilities globally. Near an old brick yard, data center footprints stand close to Revolutionary War graves; at Tippett’s Hill Cemetery in Sterling, a facility wraps around three sides of a burial site containing 1700s grave markers of enslaved people.",
         "keywords": [
@@ -973,6 +1163,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -988,10 +1182,6 @@
       "firstSeen": "2026-12-22T14:26:03.934Z",
       "thumbnail": "https://www.gustavofior.com/og/how-to-innovate.png",
       "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "UX"
-      ],
       "digest": {
         "brief": "The best innovations introduce the greatest amount of differentiation through the smallest amount of user adaptation. For a product to increase its chances of success, it should get as much differentiation as possible out of its innovation budget. Familiarity makes innovation cheaper: preserving conventions allows you to introduce more innovation without asking more of the user.",
         "keywords": [
@@ -1002,6 +1192,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product",
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -1017,10 +1211,6 @@
       "firstSeen": "2026-12-22T14:25:03.935Z",
       "thumbnail": "https://mattstromawn.com/images/ai-cant-see-og.png",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "UX"
-      ],
       "digest": {
         "brief": "Your brain makes this guess in near-real-time, from a trickle of fuzzy, upside-down signals traveling through your optic nerve into the visual cortex at the back of your skull. To reason about reality, your brain turns the two-dimensional image hitting your retina into a full 3D model of the world, making its best guess about ambiguous stimuli.",
         "keywords": [
@@ -1031,6 +1221,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -1046,9 +1240,6 @@
       "firstSeen": "2026-12-22T14:24:03.935Z",
       "thumbnail": "https://microinteractions.dev/social-preview.png",
       "extractionStatus": "excerpt-only",
-      "tags": [
-        "UX"
-      ],
       "digest": {
         "brief": "The ticks grow around the pointer, and a card previews the section under it. Copy the markup, styles, and script, or install the React port with the shadcn CLI. Set the colors of the ticks, the lit tick, and the current section on the component or any ancestor.",
         "keywords": [
@@ -1058,6 +1249,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -1073,9 +1267,6 @@
       "firstSeen": "2026-12-22T14:23:03.935Z",
       "thumbnail": "https://graphics.reuters.com/GLOBAL-ENVIRONMENT/INSECT-APOCALYPSE/egpbykdxjvq/img/share.png",
       "extractionStatus": "full",
-      "tags": [
-        "UX"
-      ],
       "digest": {
         "brief": "The most diverse group of organisms on the planet are in trouble, with recent research suggesting insect populations are declining at an unprecedented rate. By comparison, there are roughly 73,000 vertebrates, or animals with a backbone from humans to birds and fish — these represent less than 5% of the known Animal Kingdom, according to the International Union for Conservation of Nature (IUCN).",
         "keywords": [
@@ -1086,6 +1277,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -1101,10 +1295,6 @@
       "firstSeen": "2026-12-22T14:22:03.935Z",
       "thumbnail": "https://xinmingtu.cn/assets/img/compressing-the-world/social_card.png",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "UX"
-      ],
       "digest": {
         "brief": "5 continue a protein's PDB file by one residue clearly better than copying the most similar pieces of known structures, even for proteins released after their training. Rotate and shift the coordinates of the partial structure, and the predicted residue rotates and shifts with them, though the model is never told the rotation or shift.",
         "keywords": [
@@ -1115,90 +1305,9 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "73718ec6f837",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Nvidia scandal propels Congress to crack down on chip exports",
-      "excerpt": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.",
-      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "publishedAt": "2026-12-21T23:05:26.000Z",
-      "firstSeen": "2026-12-22T00:51:42.645Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Congress has sent three chip export control bills to President Donald Trump’s desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. Collectively, the bills would give Congress stronger oversight of chip exports, increase restrictions on manufacturing equipment to make chips, and require advanced chips to have mechanisms to check their location before export.",
-        "keywords": [
-          "advanced chips",
-          "control bills",
-          "Nvidia",
-          "manufacturing equipment"
-        ],
-        "by": "extract"
-      },
       "tags": [
         "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "b0ea751079b3",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Congress approves warrantless surveillance — but swears change is coming",
-      "excerpt": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant.",
-      "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
-      "publishedAt": "2026-12-21T22:37:01.000Z",
-      "firstSeen": "2026-12-22T00:50:42.646Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STK471_Government_Surveillance_CVirginia_E.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners’ communications without a warrant. Mike Lee (R-UT) said he’d hold up a vote in the Senate to get a warrant requirement on the books.",
-        "keywords": [
-          "warrant requirement",
-          "Congress",
-          "Surveillance",
-          "vote"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "53456defbf44",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-      "excerpt": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.",
-      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
-      "publishedAt": "2026-12-21T21:42:20.000Z",
-      "firstSeen": "2026-12-22T00:49:42.646Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268581_Steam_Machine_AKrales_0443.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2. As Phoronix reports, now that AMD’s open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2. The expanded device support comes a few months after Qualcomm announced plans to officially support Linux on its Snapdragon X2 chips.",
-        "keywords": [
-          "kernel update",
-          "Linux",
-          "support",
-          "AMD"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
+        "UX"
       ],
       "contentHtml": null
     },
@@ -1208,8 +1317,8 @@
       "sourceName": "designboom",
       "feedUrl": "https://www.designboom.com/feed/",
       "mode": "inspiration",
-      "title": "the best houses of 2026: 10 extraordinary examples of residential architecture",
-      "excerpt": "a house built from straw, a relocatable japanese cabin, and a cavernous brick dwelling are among our favorite houses of 2026. The post the best houses of 2026: 10 extraordinary examples of residential architecture appeared first on designboom .",
+      "title": "TOP houses of 2026",
+      "excerpt": "a house built from straw, a relocatable japanese cabin, and a cavernous brick dwelling are among our favorite houses of 2026. The post TOP houses of 2026 appeared first on designboom .",
       "url": "https://www.designboom.com/architecture/top-10-private-houses-2026/",
       "publishedAt": "2026-12-21T21:35:56.000Z",
       "firstSeen": "2026-12-22T00:53:03.248Z",
@@ -1243,9 +1352,6 @@
       "firstSeen": "2026-12-22T14:27:35.972Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2024/11/riverofsong_doyle.jpg?fit=320%2C483&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "Suppose we agree that, as Rilke so passionately insisted, “for one human being to love another… is perhaps the most difficult of all our tasks, the ultimate, the last test and proof, the work for which all other work is but preparation.” The trick, of course, is learning how to be here — how to remain fully present and filled with that ferocious love — knowing we will one day be gone, knowing it might be tomorrow.",
         "keywords": [
@@ -1254,6 +1360,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -1269,9 +1378,6 @@
       "firstSeen": "2026-12-22T14:28:02.940Z",
       "thumbnail": "https://claude.com/resources/articles/claude-3d-builds/opengraph-image/og",
       "extractionStatus": "full",
-      "tags": [
-        "AI"
-      ],
       "digest": {
         "brief": "Today, we’re launching Claude 3D Builds (opens in new tab), a new type of artifact for designing 3D objects with Claude. Describe what you want to make, like custom storage or toys that move on their own, and Claude builds a 3D model. Claude builds the first version, and from there, you can ask for changes in the chat, comment directly on the design to flag edits, or adjust the size and specs.",
         "keywords": [
@@ -1282,6 +1388,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI"
+      ],
       "contentHtml": null
     },
     {
@@ -1354,9 +1463,6 @@
       "firstSeen": "2026-12-22T14:26:35.972Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/09/travelinginthebardo.jpg?fit=320%2C463&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "“Whatever inspiration is, it’s born from a continuous ‘I don’t know,'” the Polish poet Wisława Szymborska observed in her magnificent Nobel Prize acceptance speech. Ma is found in unpainted areas on folding screens, void areas in a photograph, silence during conversation, the hush between breaking waves.",
         "keywords": [
@@ -1364,6 +1470,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -1372,7 +1481,7 @@
       "sourceName": "designboom",
       "feedUrl": "https://www.designboom.com/feed/",
       "mode": "inspiration",
-      "title": "the best car designs of 2026: from electric concepts to supercars",
+      "title": "TOP car designs of 2026",
       "excerpt": "from ferrari’s first fully electric car to MSCHF’s surreal automotive sculptures, these ten projects explore the changing relationship between design, technology, and the automobile.",
       "url": "https://www.designboom.com/technology/top-10-cars-of-2026/",
       "publishedAt": "2026-12-21T17:22:42.000Z",
@@ -1482,9 +1591,6 @@
       "firstSeen": "2026-12-22T14:25:35.972Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2017/02/rebeccawest_blacklambgreyfalcon.jpg?fit=320%2C498&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "Music can deal with more than literature… Art covers not even a corner of life, only a knot or two here and there, far apart and without relation to the pattern. The greatest music offers something even greater than itself — an amelioration of the most subterranean struggle of human life: our anxiety about time.",
         "keywords": [
@@ -1493,6 +1599,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -1581,34 +1690,6 @@
       "contentHtml": null
     },
     {
-      "id": "60cec79b1399",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Afterimages",
-      "excerpt": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche.",
-      "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
-      "publishedAt": "2026-12-21T11:00:00.000Z",
-      "firstSeen": "2026-12-21T15:52:30.476Z",
-      "thumbnail": "https://images.aeonmedia.co/images/b188084f-779e-43a7-9685-de65931e6013/main-nn11555517.jpg?top=138&left=0&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In September 1966, the photographer Ernest Cole landed in New York after fleeing South Africa. The documentary photographer Lindokuhle Sobekwa, 31, was ‘born free’ the year after apartheid in South Africa was formally dismantled, but his main subject is the aftermath of violence. Sobekwa shot the project – an exploration of lives ravaged by drug addiction in Thokoza – in black and white, as an homage to Cole.",
-        "keywords": [
-          "South Africa",
-          "Lindokuhle Sobekwa",
-          "Ernest Cole",
-          "black"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "e445271cd14d",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -1628,6 +1709,34 @@
           "Ronz",
           "moment",
           "knew"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "60cec79b1399",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Afterimages",
+      "excerpt": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche.",
+      "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "firstSeen": "2026-12-21T15:52:30.476Z",
+      "thumbnail": "https://images.aeonmedia.co/images/b188084f-779e-43a7-9685-de65931e6013/main-nn11555517.jpg?top=138&left=0&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "In September 1966, the photographer Ernest Cole landed in New York after fleeing South Africa. The documentary photographer Lindokuhle Sobekwa, 31, was ‘born free’ the year after apartheid in South Africa was formally dismantled, but his main subject is the aftermath of violence. Sobekwa shot the project – an exploration of lives ravaged by drug addiction in Thokoza – in black and white, as an homage to Cole.",
+        "keywords": [
+          "South Africa",
+          "Lindokuhle Sobekwa",
+          "Ernest Cole",
+          "black"
         ],
         "by": "extract"
       },
@@ -1813,7 +1922,7 @@
       "feedUrl": "https://sidebar.io/feed.xml",
       "mode": "pulse",
       "title": "Clackety",
-      "excerpt": "Try 23 mechanical keyboard sounds. Pick sites in Chrome or add typing sounds to your app with the Clackety JavaScript library. Hear every keystroke in your notes and email. Leave the rest of the web quiet. Sound plays locally.",
+      "excerpt": "Try 23 mechanical keyboard sounds. Pick sites in Chrome or add typing sounds to your app with the Clackety JavaScript library.",
       "url": "https://sidebar.io/out/50263?ref=rss",
       "publishedAt": "2026-12-21T05:01:00.000Z",
       "firstSeen": "2026-12-21T05:53:52.408Z",
@@ -1939,62 +2048,6 @@
       },
       "tags": [
         "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "855dad5ac305",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "marie chemorin on gelatin, food rituals and the beauty of the ephemeral",
-      "excerpt": "working between paris and normandy, the french artist uses gelatin, flowers, found objects and edible materials to create installations and culinary performances inspired by archaeology, history and the rituals of eating.",
-      "url": "https://www.designboom.com/art/marie-chemorin-gelatin-food-rituals-beauty-ephemeral-interview/",
-      "publishedAt": "2026-12-20T15:15:12.000Z",
-      "firstSeen": "2026-12-20T21:48:53.664Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/marie-chemorin-gelatin-food-rituals-beauty-ephemeral-interview-designboom-700-500x400-22b08q85r654.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Marie Chemorin works with food as an artistic material, creating gelatin compositions, edible installations and culinary performances that bring together ingredients, found objects and historical references. ‘For the past 15 years, I have worked with gelatin as though it were a living material, diverting it from its primary function,’ French artist Marie Chemorin says.",
-        "keywords": [
-          "Marie Chemorin",
-          "gelatin compositions",
-          "culinary performances",
-          "food"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "0caae1a23201",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "two corner-hinged doors shift configuration of brushed-aluminum and steel cabinet",
-      "excerpt": "built from brushed aluminum and polished stainless steel, the d=I cabinet uses corner-joined pivoting doors to alter its storage configuration along a shared axis.",
-      "url": "https://www.designboom.com/design/two-corner-hinged-doors-configuration-brushed-aluminum-steel-cabinet-d-i-georgi-djongarski/",
-      "publishedAt": "2026-12-20T06:45:10.000Z",
-      "firstSeen": "2026-12-20T12:42:11.331Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/georgi-djongarski-d-i-cabinet-aluminum-steel-designboom-700-500x400-22b08q85r553.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Designed by Georgi Djongarski, d=I is a cabinet constructed from brushed aluminum sheet and a polished stainless-steel back panel. This mechanism, designed by Georgi Djongarski, allows either the horizontal or vertical compartment to be closed, altering the cabinet’s configuration and functional arrangement.",
-        "keywords": [
-          "Georgi Djongarski",
-          "cabinet",
-          "configuration",
-          "steel"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -2773,55 +2826,6 @@
       "contentHtml": null
     },
     {
-      "id": "90372f0e9cb3",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "Best Kitchen and Food Related Designs Spotted in 2026",
-      "excerpt": "During the pandemic, our only choice was to eat in. Six years on, for many the habit has stuck. The demand for well-designed kitchenware has kept pace, as an army of designers remains focused on how to make cooking, serving and dining easier.",
-      "url": "https://www.core77.com/posts/146411/Best-Kitchen-and-Food-Related-Designs-Spotted-in-2026",
-      "publishedAt": null,
-      "firstSeen": "2026-12-17T22:12:11.406Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866520_lead_400_146411_.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "During the pandemic, our only choice was to eat in. The demand for well-designed kitchenware has kept pace, as an army of designers remains focused on how to make cooking, serving and dining easier.",
-        "keywords": [],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "335bef174121",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "Best Digital Fabrication Projects of 2026",
-      "excerpt": "It's funny to think that during 3D printing's ascendancy, years ago, it and digital fabrication were referred to as \"rapid prototyping.\"",
-      "url": "https://www.core77.com/posts/146409/Best-Digital-Fabrication-Projects-of-2026",
-      "publishedAt": null,
-      "firstSeen": "2026-12-17T22:11:11.406Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866512_lead_400_146409_.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "It's funny to think that during 3D printing's ascendancy, years ago, it and digital fabrication were referred to as \"rapid prototyping.\" The thought was that digital production methods would solely be for prototyping purposes, the domain of ID modelmaking shops. Now we see digital fabrication changing the way that we make finished products.",
-        "keywords": [
-          "digital fabrication"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "UX",
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "7fa1ce9487df",
       "sourceId": "claude",
       "sourceName": "Claude",
@@ -3005,9 +3009,6 @@
       "firstSeen": "2026-12-22T14:17:35.972Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/10/darkwood_ofraamit_cover.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "The infinite hours I poured into searching for meaning in matter — lichen and serpentine, clay and wood — made it all the more urgent that the little time left for reading be spent on good books, books that repay with the touch of the timeless. If this labor makes your own life more livable in any way, please consider lending a helping hand with a donation.",
         "keywords": [
@@ -3015,6 +3016,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -3514,6 +3518,33 @@
       "contentHtml": null
     },
     {
+      "id": "7d7321a0b563",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Why catharsis isn’t the answer to anger",
+      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
+      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "firstSeen": "2026-12-16T21:17:39.250Z",
+      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
+        "keywords": [
+          "anger",
+          "husband",
+          "punching"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
       "id": "fe2465461f68",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3533,33 +3564,6 @@
           "Tim Mathis",
           "little",
           "special"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "7d7321a0b563",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Why catharsis isn’t the answer to anger",
-      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
-      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "firstSeen": "2026-12-16T21:17:39.250Z",
-      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
-        "keywords": [
-          "anger",
-          "husband",
-          "punching"
         ],
         "by": "extract"
       },
