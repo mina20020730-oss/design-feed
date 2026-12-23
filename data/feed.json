@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T23:24:51.157Z",
+  "updated": "2026-12-23T06:21:54.325Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,118 @@
   "public": true,
   "items": [
     {
+      "id": "1055725d96c1",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "We are entering the software singularity",
+      "excerpt": "Boris Cherny traces programming from machine code to prompting, arguing software is becoming faster to build than to plan. In 1948, the era of software began.",
+      "url": "https://sidebar.io/out/50270?ref=rss",
+      "publishedAt": "2026-12-23T05:01:00.000Z",
+      "firstSeen": "2026-12-23T06:19:46.082Z",
+      "thumbnail": null,
+      "extractionStatus": "full",
+      "tags": [
+        "UX"
+      ],
+      "digest": {
+        "brief": "Starting with machine code, we began to program by loading virtual instructions into a computer’s memory rather than using physical punch cards and switches as we had done in the decades prior. A few years ago, friction began to drop again, by another order of magnitude, as LLMs became powerful enough to enable us to create programs through prompting rather than writing source code by hand.",
+        "keywords": [
+          "machine code",
+          "friction",
+          "writing",
+          "program"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "ff1c61c2082d",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Mixtape",
+      "excerpt": "Make someone a mixtape with songs, a handwritten letter and a voice intro.",
+      "url": "https://sidebar.io/out/50271?ref=rss",
+      "publishedAt": "2026-12-23T05:01:00.000Z",
+      "firstSeen": "2026-12-23T06:18:46.082Z",
+      "thumbnail": "https://mixtape.shedsgns.me/mixtape-og.png",
+      "extractionStatus": "excerpt-only",
+      "tags": [
+        "UX"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "da1aafedd961",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "A universe for agents",
+      "excerpt": "A self-modifying browser canvas where a swarm of agents builds tools, edits each other's work and reshapes the interface itself. Self-modifying graphical interfaces powered by agents are fascinating.",
+      "url": "https://sidebar.io/out/50272?ref=rss",
+      "publishedAt": "2026-12-23T05:01:00.000Z",
+      "firstSeen": "2026-12-23T06:17:46.082Z",
+      "thumbnail": "media/screenshot-2026-12-20-at-00-38-59-2.png",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "UX"
+      ],
+      "digest": {
+        "brief": "Self-modifying graphical interfaces powered by agents are fascinating. After using one for a week I believe they are going to be the tool of choice for people who want to use agents extensively. After just a week using this I'm convinced that a blank page where agents benefit from the full capabilities of the browser is the \"obvious in retrospect\" interface.",
+        "keywords": [
+          "agents",
+          "interface",
+          "capabilities"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "484c1fd90914",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Every Apple app icon since 1997",
+      "excerpt": "An unofficial archive of the icons of 499 Apple apps across 57 releases, from Rhapsody DR1 (1997) to macOS 27 (2026), extracted from the original system software.",
+      "url": "https://sidebar.io/out/50273?ref=rss",
+      "publishedAt": "2026-12-23T05:01:00.000Z",
+      "firstSeen": "2026-12-23T06:16:46.082Z",
+      "thumbnail": null,
+      "extractionStatus": null,
+      "tags": [
+        "Tech Industry",
+        "UX"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "4eed89804648",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Every blocker is a tool you haven’t built yet",
+      "excerpt": "AI helps teams decide what to build, but designers need small tools of their own to get the details right.",
+      "url": "https://sidebar.io/out/50274?ref=rss",
+      "publishedAt": "2026-12-23T05:01:00.000Z",
+      "firstSeen": "2026-12-23T06:15:46.082Z",
+      "thumbnail": null,
+      "extractionStatus": null,
+      "tags": [
+        "AI",
+        "UX"
+      ],
+      "contentHtml": null
+    },
+    {
       "id": "27bf9656964a",
       "sourceId": "core77",
       "sourceName": "Core77",
@@ -484,9 +596,6 @@
       "firstSeen": "2026-12-22T23:22:23.052Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866711_lead_400_146434_.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "You'd think that with the advent of LEDs, lighting designs would've become increasingly minimalist or even invisible. Instead the opposite has happened: People crave form, and lighting designers range from minimalist to maximalist. Here's a list of the standout lighting designs we saw this year, with some vintage goodies thrown in for good measure.",
         "keywords": [
@@ -495,6 +604,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -510,10 +622,6 @@
       "firstSeen": "2026-12-22T23:21:23.053Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866706_lead_400_146433_.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "HMI / Mobility",
-        "Product"
-      ],
       "digest": {
         "brief": "Exterior architecture projects a message to neighbors and passersby, but it's interior design details that define the way we truly live. They're also a personal, private record of what elements you enjoy surrounding yourself with.",
         "keywords": [
@@ -522,6 +630,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "HMI / Mobility",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -537,10 +649,6 @@
       "firstSeen": "2026-12-22T23:22:21.932Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "5 million to settle a lawsuit over its “Expert Review” AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of the experts who appeared in the feature and broke likeness protection laws in New York and California.",
         "keywords": [
@@ -551,6 +659,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -566,9 +678,6 @@
       "firstSeen": "2026-12-22T23:23:46.217Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/giant-flowers-twisting-vines-bureau-betak-enchanted-garden-chanel-designboom-700-2-500x400-22b08q85r744.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "On the garment side, Kunihiko Morinaga wraps Anrealage dresses in up to 2,000 color-changing E Ink scales, Daniel Roseberry translates Gaudí’s mosaics into silicone and latex for Schiaparelli, and Iris Van Herpen brings more than 140 sculpted couture looks to the Brooklyn Museum. Together, they make up the top 10 fashion moments of 2026 that held our attention over the past twelve months.",
         "keywords": [
@@ -579,6 +688,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -594,9 +706,6 @@
       "firstSeen": "2026-12-22T23:22:46.217Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/pikachu-snorlax-pokemon-rugs-miyoshi-30th-anniversary-designboom-2-500x400-22b08q85r557.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Japanese manufacturer Miyoshi Rug celebrates the franchise’s anniversary with a collection of four hand-tufted rugs that transforms Pikachu, Ditto, Snorlax and the instantly recognizable Poké Ball into domestic accessories. The collection ranges in price from ¥5,500 for the Poké Ball chair rug to ¥110,000 for the life-size Snorlax, with Pikachu and Ditto occupying the more affordable middle ground.",
         "keywords": [
@@ -607,6 +716,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -622,10 +734,6 @@
       "firstSeen": "2026-12-22T23:21:21.934Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. Genlik then expanded the offer, asking Altman to send “anyone” at OpenAI who would be capable of giving a lecture series on the Millennium Prize problems the company claims to have solved. OpenAI did not respond to The Verge’s email asking whether it would send a representative to the event Genlik invited Altman to.",
         "keywords": [
@@ -636,6 +744,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -679,9 +791,6 @@
       "firstSeen": "2026-12-22T23:19:21.934Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Big-Walk-Press-Image-Header.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Like clockwork, Steam’s annual Winter Sale has returned. Prices vary considerably from one title to the next, and while we have certainly seen some of these titles on sale for less, it’s still a solid opportunity to add to your backlog. Other 2026 standouts included in the sale are Resident Evil Requiem ($38.",
         "keywords": [
@@ -692,6 +801,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -707,9 +819,6 @@
       "firstSeen": "2026-12-22T23:18:21.935Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IWTV_S2_LESTAT_LH_0704_0847_RT-e1719353582863.webp?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. In addition to original shows like Robin Hood and The Institute, the ad-free streaming service offers a number of films, including Gladiator II, Nickel Boys, and Blink Twice.",
         "keywords": [
@@ -720,6 +829,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -735,9 +847,6 @@
       "firstSeen": "2026-12-22T23:17:21.935Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24369733/STK146_Roblox.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids’ and teens’ personal information, Reuters reports. The FTC’s lawsuit alleges Roblox hasn’t done enough to protect kids or warn parents about potential risks kids could face on its platform.",
         "keywords": [
@@ -748,6 +857,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -763,9 +875,6 @@
       "firstSeen": "2026-12-22T23:16:21.935Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/crkd1_d836b8.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "The ongoing RAM shortage, aka RAMageddon, played a major role in the upward swing of gadget prices during a time when groceries, gas, and the overall cost of living already feel high. 99 FlipPad is a Game Boy-inspired controller that connects and draws all the power it needs from your phone’s USB-C port.",
         "keywords": [
@@ -776,6 +885,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -1228,33 +1340,6 @@
       "contentHtml": null
     },
     {
-      "id": "6907db1514ea",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Microinteraction examples in CSS & JS",
-      "excerpt": "Explore interactive UI microinteractions with live demos, timing notes, accessibility considerations, and copyable HTML, CSS, and JavaScript.",
-      "url": "https://sidebar.io/out/50266?ref=rss",
-      "publishedAt": "2026-12-22T05:01:00.000Z",
-      "firstSeen": "2026-12-22T14:24:03.935Z",
-      "thumbnail": "https://microinteractions.dev/social-preview.png",
-      "extractionStatus": "excerpt-only",
-      "digest": {
-        "brief": "The ticks grow around the pointer, and a card previews the section under it. Copy the markup, styles, and script, or install the React port with the shadcn CLI. Set the colors of the ticks, the lit tick, and the current section on the component or any ancestor.",
-        "keywords": [
-          "card",
-          "ticks",
-          "section"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "999074b0c58f",
       "sourceId": "sidebar",
       "sourceName": "Sidebar",
@@ -1274,6 +1359,33 @@
           "Animal Kingdom",
           "International Union",
           "insect"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "UX"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "6907db1514ea",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Microinteraction examples in CSS & JS",
+      "excerpt": "Explore interactive UI microinteractions with live demos, timing notes, accessibility considerations, and copyable HTML, CSS, and JavaScript.",
+      "url": "https://sidebar.io/out/50266?ref=rss",
+      "publishedAt": "2026-12-22T05:01:00.000Z",
+      "firstSeen": "2026-12-22T14:24:03.935Z",
+      "thumbnail": "https://microinteractions.dev/social-preview.png",
+      "extractionStatus": "excerpt-only",
+      "digest": {
+        "brief": "The ticks grow around the pointer, and a card previews the section under it. Copy the markup, styles, and script, or install the React port with the shadcn CLI. Set the colors of the ticks, the lit tick, and the current section on the component or any ancestor.",
+        "keywords": [
+          "card",
+          "ticks",
+          "section"
         ],
         "by": "extract"
       },
@@ -1690,34 +1802,6 @@
       "contentHtml": null
     },
     {
-      "id": "e445271cd14d",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Still attached",
-      "excerpt": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche.",
-      "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
-      "publishedAt": "2026-12-21T11:00:00.000Z",
-      "firstSeen": "2026-12-21T15:53:30.476Z",
-      "thumbnail": "https://images.aeonmedia.co/images/755f6b67-ee9a-41c5-a949-d76595939cee/main_140849.jpg?top=142&left=0&cropWidth=2720&cropHeight=1530&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Early on the morning of 18 September 2024, the steady rhythm of my husband Ronz’s heart monitor broke into a long, continuous alarm. After two years of treatments that never worked, and two final months in the hospital, the moment we knew was coming had arrived. The house felt wrong the moment I walked through the door.",
-        "keywords": [
-          "felt",
-          "Ronz",
-          "moment",
-          "knew"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "60cec79b1399",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -1737,6 +1821,34 @@
           "Lindokuhle Sobekwa",
           "Ernest Cole",
           "black"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "e445271cd14d",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Still attached",
+      "excerpt": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche.",
+      "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "firstSeen": "2026-12-21T15:53:30.476Z",
+      "thumbnail": "https://images.aeonmedia.co/images/755f6b67-ee9a-41c5-a949-d76595939cee/main_140849.jpg?top=142&left=0&cropWidth=2720&cropHeight=1530&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "Early on the morning of 18 September 2024, the steady rhythm of my husband Ronz’s heart monitor broke into a long, continuous alarm. After two years of treatments that never worked, and two final months in the hospital, the moment we knew was coming had arrived. The house felt wrong the moment I walked through the door.",
+        "keywords": [
+          "felt",
+          "Ronz",
+          "moment",
+          "knew"
         ],
         "by": "extract"
       },
@@ -1879,87 +1991,6 @@
           "fun parts",
           "likely",
           "survey"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "33fbecbd9958",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Good Rag",
-      "excerpt": "An automated typesetting tool for better paragraph rags. Drop in a résumé or a report, and fix every uneven paragraph in one click. Take a closer look at the right edge of this paragraph.",
-      "url": "https://sidebar.io/out/50262?ref=rss",
-      "publishedAt": "2026-12-21T05:01:00.000Z",
-      "firstSeen": "2026-12-21T05:54:52.407Z",
-      "thumbnail": "https://goodrag.design/img/og.png?v=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Rather than forcing text into a perfectly justified rectangle, Good Rag makes subtle adjustments to letterspacing, word spacing, and line breaks to create more visually balanced paragraphs. Select your text and run Good Rag directly in InDesign. Traditionally, designers refine paragraph rags by manually adjusting tracking, word spacing, and line breaks, one line at a time.",
-        "keywords": [
-          "line breaks",
-          "paragraph rags",
-          "word spacing",
-          "manually adjusting"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "2dbd782f0bdd",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Clackety",
-      "excerpt": "Try 23 mechanical keyboard sounds. Pick sites in Chrome or add typing sounds to your app with the Clackety JavaScript library.",
-      "url": "https://sidebar.io/out/50263?ref=rss",
-      "publishedAt": "2026-12-21T05:01:00.000Z",
-      "firstSeen": "2026-12-21T05:53:52.408Z",
-      "thumbnail": "https://clackety.dev/social-card.jpg?v=316c40021580",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Open a website and select Clackety from Chrome’s Extensions menu. Choose All sites, or select Some sites and click Add this site. Clackety skips password inputs and never saves what you type.",
-        "keywords": [
-          "Clackety"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "33476d10feec",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Learning depth",
-      "excerpt": "I've been geeking out on the depth of learning recently, and wanted to share these insights. First, a definition. The learning depth is the degree of change in our understanding of the world around us (aka worldview).",
-      "url": "https://sidebar.io/out/50260?ref=rss",
-      "publishedAt": "2026-12-21T05:01:00.000Z",
-      "firstSeen": "2026-12-21T05:52:52.408Z",
-      "thumbnail": "https://glazkov.com/2026/12/13/learning-depth/diagram-card-df48ba0ce288c4ba.png",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Archaeology of Self2019Every experience I have is a new lesson in life, a new…A Classroom for Humanity2019To gain more insights around these questions, I’ve been looking into the…I've been geeking out on the depth of learning recently, and wanted to share these insights. The learning depth is the degree of change in our understanding of the world around us (aka worldview).",
-        "keywords": [
-          "learning depth",
-          "change",
-          "worldview",
-          "insights"
         ],
         "by": "extract"
       },
@@ -2623,43 +2654,6 @@
       },
       "tags": [
         "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "99426eb5c288",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "How to lose a streak of loyal users",
-      "excerpt": "What Duolingo reveals about the seductive promise of doing more with AI.",
-      "url": "https://sidebar.io/out/50259?ref=rss",
-      "publishedAt": "2026-12-18T08:36:00.000Z",
-      "firstSeen": "2026-12-20T05:23:07.614Z",
-      "thumbnail": null,
-      "extractionStatus": null,
-      "tags": [
-        "AI",
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "33f85dc6f962",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "26 lists that explain 2026",
-      "excerpt": "NYTimes has gathered columnists, contributors and friends to give them their own takes on the year in list form.",
-      "url": "https://sidebar.io/out/50258?ref=rss",
-      "publishedAt": "2026-12-18T08:35:00.000Z",
-      "firstSeen": "2026-12-20T05:22:07.615Z",
-      "thumbnail": null,
-      "extractionStatus": null,
-      "tags": [
-        "UX"
       ],
       "contentHtml": null
     },
@@ -3518,33 +3512,6 @@
       "contentHtml": null
     },
     {
-      "id": "7d7321a0b563",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Why catharsis isn’t the answer to anger",
-      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
-      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "firstSeen": "2026-12-16T21:17:39.250Z",
-      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
-        "keywords": [
-          "anger",
-          "husband",
-          "punching"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "fe2465461f68",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3564,6 +3531,33 @@
           "Tim Mathis",
           "little",
           "special"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "7d7321a0b563",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Why catharsis isn’t the answer to anger",
+      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
+      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "firstSeen": "2026-12-16T21:17:39.250Z",
+      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
+        "keywords": [
+          "anger",
+          "husband",
+          "punching"
         ],
         "by": "extract"
       },
