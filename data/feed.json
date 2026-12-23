@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T06:21:54.325Z",
+  "updated": "2026-12-23T14:09:24.197Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,511 @@
   "public": true,
   "items": [
     {
+      "id": "52e902b33b11",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Friend’s AI pendant is now $999 per month",
+      "excerpt": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "publishedAt": "2026-12-23T14:03:21.000Z",
+      "firstSeen": "2026-12-23T14:06:55.171Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Friend has now been redesigned as a “much more premium experience,” according to founder Avi Schiffmann, with the software and pendant hardware package now costing users $999 per month. The standalone service to talk with Friend’s chatbot via a web portal, without the pendant hardware, has also increased if you go beyond the 50 free monthly messages, jumping from $9.",
+        "keywords": [
+          "pendant hardware",
+          "Friend",
+          "month",
+          "Schiffmann"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "1782f8efef19",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
+      "excerpt": "Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of them are actually good!",
+      "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
+      "publishedAt": "2026-12-23T13:30:00.000Z",
+      "firstSeen": "2026-12-23T14:05:55.172Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268928_MacBook_Neo_competitors_late2026_HP_Asus_Acer_Lenovo_Dell_ADiBenedetto_0002.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. The Swift Air’s LCD screen isn’t as bright or high resolution as the MacBook Neo’s or Dell XPS 13’s, and text isn’t quite as crisp, but it measures close in color quality to the Neo and sports a 120Hz refresh rate for a smooth experience.",
+        "keywords": [
+          "MacBook Neo",
+          "Dell XPS",
+          "Windows laptop",
+          "Swift Air"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "04267a1b341b",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "The Download: Science’s existential AI crisis and the right to know",
+      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "publishedAt": "2026-12-23T13:10:00.000Z",
+      "firstSeen": "2026-12-23T14:08:58.189Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/09/martincic-2026-supertopic-thumb_d7484f.jpg?w=840",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "AI has swept across science, logging discoveries and igniting worry among some researchers. Sociologist James Evans and philosopher Eamon Duede call this era “Science After Science.” Over the last few years, venture-backed startups have raised upwards of $100 million to collect data from thousands of agencies and turn it into AI-powered “signals” that help businesses sell to governments.",
+        "keywords": [
+          "science"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "6385000ee665",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The year wearables got creepy",
+      "excerpt": "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count.",
+      "url": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
+      "publishedAt": "2026-12-23T13:00:00.000Z",
+      "firstSeen": "2026-12-23T14:04:55.172Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/WEARABLES.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The public responded with a new name for this wearable technology: pervert glasses. With regard to smart glasses, plenty of people within the accessibility community have found the tech to be life-changing — and I believe even the most privacy-conscious people can see that there are beneficial use cases for exploring this technology.",
+        "keywords": [
+          "smart glasses",
+          "wearable",
+          "tech",
+          "privacy"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "6ec7e19a8311",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "excerpt": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers.",
+      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "publishedAt": "2026-12-23T12:30:00.000Z",
+      "firstSeen": "2026-12-23T14:03:55.172Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/257980_Meta_Ray-Ban_Display_AKrales_0220.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses — one that should’ve eased fears from privacy advocates and concerned consumers. When Meta did finally answer, I was directed by Richards to Meta’s smart glasses privacy policy website.",
+        "keywords": [
+          "smart glasses",
+          "privacy policy",
+          "Meta",
+          "feature"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "544dbd742c34",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "No human in the loop",
+      "excerpt": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete.",
+      "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "publishedAt": "2026-12-23T12:00:00.000Z",
+      "firstSeen": "2026-12-23T14:02:55.172Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Jesse-Zhang-AI-School-LEDE-Illustration.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Product",
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "Alpha School has promised to “2x” students’ learning while requiring only a few hours of instruction per day using a system called Timeback. A program dubbed Incept aims to introduce AI-generated material into students’ lessons, evaluated by an AI judge that can determine whether it meets a standard set by Alpha’s internal “learning science” team through rules dubbed “BrainLifts”.",
+        "keywords": [
+          "Alpha School",
+          "learning science",
+          "students",
+          "Timeback"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "a5b3fa3bf549",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "designboom listens: the festive soundtrack from our favorite holiday films",
+      "excerpt": "the designboom team shares the christmas songs and movie soundtracks that bring back memories, inspire traditions, and make the festive season feel special.",
+      "url": "https://www.designboom.com/design/designboom-listens-festive-soundtrack-favorite-holiday-films/",
+      "publishedAt": "2026-12-23T11:22:45.000Z",
+      "firstSeen": "2026-12-23T14:08:12.199Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/designboom-listens-festive-soundtrack-favorite-holiday-films-designboom-700-500x400-22b08q85r315.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "This year, we launched designboom listens as a way to get closer to the people shaping the worlds of art, architecture, and design through the music they love. With the festive season here, we invited the designboom team to revisit some of their favorite Christmas and winter movie moments, choosing the songs that have stayed with them long after the credits rolled.",
+        "keywords": [
+          "designboom listens",
+          "favorite Christmas",
+          "festive",
+          "movie"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "4749db5267e6",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "inside a french chapel, wooden automata set silk in motion to reveal the invisible language of air",
+      "excerpt": "seven wooden machines set silk flags in motion inside a chapel in france, turning air currents into a six-and-a-half-minute choreography of ripples, rotations, and falls.",
+      "url": "https://www.designboom.com/art/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage/",
+      "publishedAt": "2026-12-23T11:07:34.000Z",
+      "firstSeen": "2026-12-23T14:07:12.199Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage-designboom-700-500x400-22b08q85r556.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "In the chapel of Les 3 CHA art center in Châteaugiron, France, seven wooden automata move large pieces of silk through the air in Fanion Locomotion, an installation by Pinaffo & Pluvinage. In the installation by the French artist duo Pinaffo & Pluvinage, the silk fabrics act as instruments for recording these invisible forces, responding to air currents through subtle changes in shape and direction.",
+        "keywords": [
+          "wooden automata",
+          "Fanion Locomotion",
+          "air",
+          "silk"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "32751e5ec16d",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://aeon.co/feed.rss",
+      "mode": "deep",
+      "title": "Penny, here",
+      "excerpt": "On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano - by Aeon Video Watch on Aeon.",
+      "url": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
+      "publishedAt": "2026-12-23T11:01:00.000Z",
+      "firstSeen": "2026-12-23T14:08:28.523Z",
+      "thumbnail": "https://images.aeonmedia.co/images/379a23d7-0e71-4f26-8863-d3bb6ed9c6f3/penny-here-landscape-1-v2.jpg?width=1200&quality=75&format=auto",
+      "extractionStatus": "excerpt-only",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "‘You don’t push Big Sur, you dance with it,’ says Penny Vieregge in the short documentary Penny, Here, reflecting on her long-time home on the rugged, remote and scenic California coast. With almost nothing in the way of exposition, the US director Jackson Kroopf’s observational portrait drops viewers into Vieregge’s life as she improvises at the piano and confronts old age with openness and curiosity.",
+        "keywords": [
+          "Penny"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "46214bfe2d2a",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Understanding seasonal affective disorder",
+      "excerpt": "As the days shorten, about one per cent of people fall into depression. A psychologist explains what scientists know so far - Video by TED-Ed Watch on Psyche.",
+      "url": "https://psyche.co/videos/the-elusive-causes-of-seasonal-depression-and-how-to-treat-it",
+      "publishedAt": "2026-12-23T11:01:00.000Z",
+      "firstSeen": "2026-12-23T14:08:29.658Z",
+      "thumbnail": "https://images.aeonmedia.co/images/ee3470f4-62b4-40fc-9d9a-ca07cd9afa44/understanding-seasonal-affective-disorder-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "tags": [
+        "Health"
+      ],
+      "digest": {
+        "brief": "Roughly one per cent of people around the world are thought to live with seasonal affective disorder, or SAD – a form of depression that recurs annually with the turning of the seasons. With an appropriately moody colour palette and splashes of subtle humour, the animation details some hypothesised causes of SAD and explains that, whatever its origins, there are proven treatments.",
+        "keywords": [
+          "disorder",
+          "SAD",
+          "seasonal",
+          "affective"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "61dc7000aad4",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "The last heresy",
+      "excerpt": "When my fiancé pulled away from the new puppy, I saw a red flag. But I’m the one with the problem - by Olivia Richter Read on Psyche.",
+      "url": "https://psyche.co/turning-points/my-fiance-doesnt-like-dogs-the-red-flag-was-my-reaction",
+      "publishedAt": "2026-12-23T11:00:00.000Z",
+      "firstSeen": "2026-12-23T14:07:29.658Z",
+      "thumbnail": "https://images.aeonmedia.co/images/21821e53-da56-4870-afdf-eec9be899e53/main-winni-scale.jpg?top=129&left=0&cropWidth=2480&cropHeight=1395&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "tags": [
+        "Health"
+      ],
+      "digest": {
+        "brief": "The first time my fiancé Ben came home with me for Christmas, the ultimate present awaited us at my mother’s house in frigid New Hampshire: a three-month-old golden retriever puppy. Early in the visit, when Winni tottered over merrily to Ben’s place on the couch, I watched his face for the signs one expects from someone who’s just been approached by a puppy.",
+        "keywords": [
+          "golden retriever",
+          "Ben",
+          "Winni",
+          "visit"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "44dca35ccb32",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "snøhetta and batlleiroig win competition for liceu mar, a cultural landmark on barcelona’s waterfront",
+      "excerpt": "the winning proposal allocates just 10–15% of the 46,000 sqm moll d’espanya site to the cultural building, prioritizing open space and public access to the mediterranean.",
+      "url": "https://www.designboom.com/architecture/snohetta-batlleiroig-competition-liceu-mar-cultural-landmark-barcelona-waterfront/",
+      "publishedAt": "2026-12-23T10:56:15.000Z",
+      "firstSeen": "2026-12-23T14:06:12.199Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/snohetta-batlleiroig-competition-liceu-mar-cultural-landmark-barcelona-waterfront-designboom-700-500x400-22b08q85r699.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "The team led by Snøhetta and Batlleiroig wins the international architecture and urban design competition for Liceu Mar, a new cultural venue on Barcelona’s Mediterranean waterfront. Developed in collaboration with the Gran Teatre del Liceu, Barcelona’s historic opera house, and the Port of Barcelona, the project aims to extend the artistic, educational, and social mission of the institution towards the sea.",
+        "keywords": [
+          "Liceu Mar",
+          "Gran Teatre",
+          "historic opera",
+          "cultural"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "6c0ddd2485f4",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "This $99 phone has a vibe-codable OS",
+      "excerpt": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software.",
+      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "publishedAt": "2026-12-23T10:39:56.000Z",
+      "firstSeen": "2026-12-23T14:01:55.172Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Using AI to code your own custom apps is slowly taking off, and now there’s a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS that runs on the seL4 microkernel.",
+        "keywords": [
+          "Violet Phone",
+          "Immortal Protocols",
+          "apps"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "8870f878293a",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "This astrophysicist’s techniques could reveal the very first stars",
+      "excerpt": "Seiji Fujimoto’s work on the first galaxies is giving us a whole new window into how the universe began. Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic.",
+      "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "firstSeen": "2026-12-23T14:07:58.189Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/DS_C1A8169_Final-thumb.jpg?resize=1200,600",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Like many astronomers, Fujimoto examines distant objects by exploiting gravitational lensing, a celestial phenomenon in which the gravity of an object, such as a cluster of galaxies, can magnify the light of more distant objects as that light makes its way to Earth. The effort combined ALMA’s powerful array with the effects of gravitational lensing to uncover and study distant or faint galaxies.",
+        "keywords": [
+          "distant objects",
+          "gravitational lensing",
+          "Fujimoto",
+          "galaxies"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "676069aa5c41",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "not a club for insiders: how hong kong design centre opens design to everyone",
+      "excerpt": "from citywide activations to rent-free retail incubation, hong kong design centre bridges creative studios, global business, and the wider public.",
+      "url": "https://www.designboom.com/design/hong-kong-design-centre-opens-design-to-everyone-interview/",
+      "publishedAt": "2026-12-23T09:30:24.000Z",
+      "firstSeen": "2026-12-23T14:05:12.199Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/hong-kong-design-centre-designboom-700-1-500x400-22b08q85r109.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Across Hong Kong, design is stepping out of traditional gallery spaces and weaving directly into the city’s daily rhythms. Spearheaded by Hong Kong Design Centre (HKDC), this citywide movement is driven by a clear mission: to support the local design sector while promoting the value and application of design across all disciplines, both locally and internationally.",
+        "keywords": [
+          "Hong Kong",
+          "Design Centre",
+          "HKDC",
+          "sector"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "1c9d70d99d34",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "\"We are witnessing a cultural reawakening around listening\" says Marantz",
+      "excerpt": "Listening is growing in importance in the design world, says Begum Tomruk, industrial design director and creative director of audio brand Marantz.",
+      "url": "https://www.dezeen.com/2026/12/23/marantz-interview-promotions/",
+      "publishedAt": "2026-12-23T09:30:00.000Z",
+      "firstSeen": "2026-12-23T14:08:09.329Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/Marantz-flagship-10-Series-range-sq_dezeen_2364_col_0-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Listening is growing in importance in the design world, says Begum Tomruk, industrial design director and creative director of audio brand Marantz. Tomruk explained that the experience of listening to music is increasingly informing the design of hospitality and cultural spaces, with high-end audio equipment becoming a prominent feature of their interiors.",
+        "keywords": [
+          "audio equipment",
+          "Listening",
+          "Marantz",
+          "cultural"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "b6e14b452e30",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Build to Bond kit allows prisoners to make bamboo bicycle for their children's Christmas present",
+      "excerpt": "London initiative Bamboo Bicycle Club has designed Build to Bond, a kit of parts that enables prison inmates to handcraft a bike out of bamboo as a Christmas present for a child in their family.",
+      "url": "https://www.dezeen.com/2026/12/23/build-to-bond-bamboo-bicycle-club/",
+      "publishedAt": "2026-12-23T09:00:00.000Z",
+      "firstSeen": "2026-12-23T14:07:09.329Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/bamboo-bicycle-club-christmas-presents-made-by-prisoners-sq-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "London initiative Bamboo Bicycle Club has designed a DIY kit that enables prison inmates to handcraft a bike out of bamboo and gift it to a child in their family. The programme is a six-week, Level 2-accredited course in workshop skills and sustainable manufacturing that sees participants build a full-sized bamboo bicycle frame using a kit of purposefully simple hand tools.",
+        "keywords": [
+          "Bamboo Bicycle",
+          "kit",
+          "build",
+          "bike"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "ddf1fed52aaf",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "ulf mejergren architects stacks wrapped christmas presents into tapering winter shelter",
+      "excerpt": "using cardboard boxes, wrapping paper, and ribbons as uniform building units, UMA applies principles of material accumulation to carve a small interior space inside a pile of christmas presents.",
+      "url": "https://www.designboom.com/art/ulf-mejergren-architects-uma-wrapped-christmas-presents-tapering-winter-shelter/",
+      "publishedAt": "2026-12-23T07:25:40.000Z",
+      "firstSeen": "2026-12-23T14:04:12.199Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/christmas-gift.hut-ulf-mejergren-architects-uma-sweden-designboom-700-500x400-22b08q85r638.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "HMI / Mobility",
+        "Product"
+      ],
+      "digest": {
+        "brief": "In Christmas Gift Hut, Ulf Mejergren Architects (UMA) repurposes wrapped holiday presents as modular building blocks for a temporary winter shelter in Sweden. Larger packages form the base, supporting progressively smaller boxes stacked upward until the walls and roof merge into a continuous, tapering volume.",
+        "keywords": [
+          "Ulf Mejergren",
+          "winter shelter",
+          "Larger packages",
+          "wrapped"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "1055725d96c1",
       "sourceId": "sidebar",
       "sourceName": "Sidebar",
@@ -484,9 +989,6 @@
       "firstSeen": "2026-12-23T06:19:46.082Z",
       "thumbnail": null,
       "extractionStatus": "full",
-      "tags": [
-        "UX"
-      ],
       "digest": {
         "brief": "Starting with machine code, we began to program by loading virtual instructions into a computer’s memory rather than using physical punch cards and switches as we had done in the decades prior. A few years ago, friction began to drop again, by another order of magnitude, as LLMs became powerful enough to enable us to create programs through prompting rather than writing source code by hand.",
         "keywords": [
@@ -497,6 +999,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -530,10 +1035,6 @@
       "firstSeen": "2026-12-23T06:17:46.082Z",
       "thumbnail": "media/screenshot-2026-12-20-at-00-38-59-2.png",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "UX"
-      ],
       "digest": {
         "brief": "Self-modifying graphical interfaces powered by agents are fascinating. After using one for a week I believe they are going to be the tool of choice for people who want to use agents extensively. After just a week using this I'm convinced that a blank page where agents benefit from the full capabilities of the browser is the \"obvious in retrospect\" interface.",
         "keywords": [
@@ -543,6 +1044,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -779,6 +1284,34 @@
       "contentHtml": null
     },
     {
+      "id": "f67a1da66e36",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "The Art of Aimlessness: A Japanese Archery Master on How to Let Go of Yourself in Order to Lay Hold of Your Goal",
+      "excerpt": "It is an admirable thing, exerting a disciplined effort along the vector of your dreams and desires. A rewarded thing, in a culture that has replaced religion with achievement as its chief distraction from mortality.",
+      "url": "https://www.themarginalian.org/2026/12/22/zen-archery/",
+      "publishedAt": "2026-12-22T18:29:20.000Z",
+      "firstSeen": "2026-12-23T14:08:48.714Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/zen_arhery.jpg?fit=320%2C492&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "Twenty years later, he recounted his revelatory experience in the quiet classic Zen in the Art of Archery (public library), which, besides originating the Zen and…/ Zen in… trope of book titles, was largely responsible for introducing Eastern philosophy into the West. Again, Herrigel fell victim to his culture and found himself exerting a concerted effort to relax.",
+        "keywords": [
+          "Archery",
+          "Art",
+          "effort",
+          "Zen"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "4e1f85baebf6",
       "sourceId": "verge",
       "sourceName": "The Verge",
@@ -807,144 +1340,29 @@
       "contentHtml": null
     },
     {
-      "id": "29bfbbd036cf",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Amazon is now knocking more than 80 percent off select streaming services",
-      "excerpt": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered.",
-      "url": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
-      "publishedAt": "2026-12-22T16:00:00.000Z",
-      "firstSeen": "2026-12-22T23:18:21.935Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IWTV_S2_LESTAT_LH_0704_0847_RT-e1719353582863.webp?quality=90&strip=all&crop=0,0,100,100",
+      "id": "3dcf4dbcf0e9",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "How to Feel Whole in a Broken World: An Astronaut’s Antidote to Despair",
+      "excerpt": "Once our basic physical needs for sustenance and shelter are met, most of our psychological suffering is a problem of selfing — contracting the scope of reality to the pinhole of the self and using that to explain, always painfully, the actions and motives of others, the course and causality of events.",
+      "url": "https://www.themarginalian.org/2026/12/22/astronaut-aurora-despair/",
+      "publishedAt": "2026-12-22T16:43:43.000Z",
+      "firstSeen": "2026-12-23T14:07:48.715Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/03/ISS_TheMarginalian.jpg?resize=680%2C680&ssl=1",
       "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
       "digest": {
-        "brief": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. In addition to original shows like Robin Hood and The Institute, the ad-free streaming service offers a number of films, including Gladiator II, Nickel Boys, and Blink Twice.",
+        "brief": "As this cognitive corkscrew of rumination burrows deeper and deeper into the inner world, the outer — the world of clouds and crocuses and flickering spring light — recedes further and further past the horizon of our awareness, isolating us from all that is beautiful and true and full of wonder. A single gasp of elemental beauty is enough to reanimate the deflated lung of life, to undermine the narratives of despair.",
         "keywords": [
-          "streaming service",
-          "winter break",
-          "Amazon",
-          "offers"
+          "despair",
+          "life"
         ],
         "by": "extract"
       },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "d6eafcc0c5c8",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
-      "excerpt": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports.",
-      "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
-      "publishedAt": "2026-12-22T15:19:40.000Z",
-      "firstSeen": "2026-12-22T23:17:21.935Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24369733/STK146_Roblox.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids’ and teens’ personal information, Reuters reports. The FTC’s lawsuit alleges Roblox hasn’t done enough to protect kids or warn parents about potential risks kids could face on its platform.",
-        "keywords": [
-          "David Baszucki",
-          "protect kids",
-          "Roblox",
-          "FTC"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "139dd43c12c9",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Cheap stuff that doesn’t suck, take 4",
-      "excerpt": "We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic.",
-      "url": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
-      "publishedAt": "2026-12-22T14:44:11.000Z",
-      "firstSeen": "2026-12-22T23:16:21.935Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/crkd1_d836b8.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The ongoing RAM shortage, aka RAMageddon, played a major role in the upward swing of gadget prices during a time when groceries, gas, and the overall cost of living already feel high. 99 FlipPad is a Game Boy-inspired controller that connects and draws all the power it needs from your phone’s USB-C port.",
-        "keywords": [
-          "USB-C",
-          "gadget",
-          "Game",
-          "controller"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "67dc47954c5b",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
-      "excerpt": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film.",
-      "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
-      "publishedAt": "2026-12-22T14:09:36.000Z",
-      "firstSeen": "2026-12-22T14:25:34.729Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Nintendo is capping off The Legend of Zelda’s 40th anniversary in a big way: today the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and the iconic music.",
-        "keywords": [
-          "Zelda",
-          "Legend",
-          "trailer",
-          "film"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "4f1781f0ccba",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "excerpt": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from.",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "publishedAt": "2026-12-22T13:27:18.000Z",
-      "firstSeen": "2026-12-22T14:24:34.730Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In a now-removed blog post, Google said the ‘contract between websites and crawlers’ is ‘breaking.’ Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they’re sourcing information from. For twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blue links to click.",
-        "keywords": [
-          "now-removed blog",
-          "websites",
-          "search",
-          "Google"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "contentHtml": null
     },
     {
@@ -1000,34 +1418,6 @@
       },
       "tags": [
         "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "b1a0907a3086",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The Arc browser is dead. It’s also everywhere",
-      "excerpt": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development.",
-      "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
-      "publishedAt": "2026-12-22T13:00:00.000Z",
-      "firstSeen": "2026-12-22T14:22:34.730Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25631539/STK283_ARC_BROWSER.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "At its apex, Arc had more than a million weekly active users, says Josh Miller, The Browser Company’s CEO. The numbers were growing fastest in 2024, just before the company announced it was pivoting to a new product, another browser called Dia, and putting Arc into maintenance mode. When The Browser Company announced its Dia pivot, Miller told me and anyone else who asked that Arc wasn’t going away.",
-        "keywords": [
-          "Browser Company",
-          "Arc",
-          "Miller",
-          "Dia"
-        ],
-        "by": "extract"
-      },
-      "tags": [
         "Tech Industry"
       ],
       "contentHtml": null
@@ -1253,35 +1643,6 @@
       "contentHtml": null
     },
     {
-      "id": "032fda66a871",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "photographs of gray, windowless data center facades across northern virginia examine AI’s physical footprint",
-      "excerpt": "for three years, photographer stephen voss traced fence lines, forded streams, and pushed through underbrush in a corner of northern virginia that holds the largest concentration of data centers on earth.",
-      "url": "https://www.designboom.com/art/photographs-gray-windowless-data-center-facades-northern-virginia-ai-physical-footprint-every-past-and-tomorrow-stephen-voss/",
-      "publishedAt": "2026-12-22T07:05:58.000Z",
-      "firstSeen": "2026-12-22T14:24:00.680Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/every-past-and-tomorrow-photographer-stephen-voss-data-centers-designboom-700-500x400-22b08q85r159.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In Every Past and Tomorrow, photographer Stephen Voss documents the architecture of data centers across Northern Virginia, home to the largest concentration of such facilities globally. Near an old brick yard, data center footprints stand close to Revolutionary War graves; at Tippett’s Hill Cemetery in Sterling, a facility wraps around three sides of a burial site containing 1700s grave markers of enslaved people.",
-        "keywords": [
-          "Northern Virginia",
-          "data center",
-          "Stephen Voss",
-          "across"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "54f3d4634991",
       "sourceId": "sidebar",
       "sourceName": "Sidebar",
@@ -1424,60 +1785,6 @@
       "contentHtml": null
     },
     {
-      "id": "d3fdaa52a906",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "TOP houses of 2026",
-      "excerpt": "a house built from straw, a relocatable japanese cabin, and a cavernous brick dwelling are among our favorite houses of 2026. The post TOP houses of 2026 appeared first on designboom .",
-      "url": "https://www.designboom.com/architecture/top-10-private-houses-2026/",
-      "publishedAt": "2026-12-21T21:35:56.000Z",
-      "firstSeen": "2026-12-22T00:53:03.248Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/fran-silvester-intersecting-cylinders-house-designboom-700-500x400-22b08q85r191.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Throughout 2026, some of our favorite residential projects have challenged familiar ideas about domestic architecture. The earthy palette gives the house a wonderful affinity with its surroundings, while the succession of open-air spaces offers an intimate way to experience the Mediterranean landscape.",
-        "keywords": [
-          "domestic architecture",
-          "residential",
-          "house",
-          "spaces"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "4986262fe110",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "How to Live a Miraculous Life",
-      "excerpt": "Suppose we agree that we are here to love anyway — to love even though the work is almost unbearably difficult, even though we know that everything alive is dying, that everything beautiful is perishable, that everything we love will eventually be taken from us by one form of entropy or another, culminating with life itself.",
-      "url": "https://www.themarginalian.org/2026/12/21/brian-doyle-humility-love/",
-      "publishedAt": "2026-12-21T21:08:02.000Z",
-      "firstSeen": "2026-12-22T14:27:35.972Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2024/11/riverofsong_doyle.jpg?fit=320%2C483&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Suppose we agree that, as Rilke so passionately insisted, “for one human being to love another… is perhaps the most difficult of all our tasks, the ultimate, the last test and proof, the work for which all other work is but preparation.” The trick, of course, is learning how to be here — how to remain fully present and filled with that ferocious love — knowing we will one day be gone, knowing it might be tomorrow.",
-        "keywords": [
-          "love",
-          "learning"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "eccbada95826",
       "sourceId": "claude",
       "sourceName": "Claude",
@@ -1584,36 +1891,6 @@
       },
       "tags": [
         "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "354acd0083dd",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "TOP car designs of 2026",
-      "excerpt": "from ferrari’s first fully electric car to MSCHF’s surreal automotive sculptures, these ten projects explore the changing relationship between design, technology, and the automobile.",
-      "url": "https://www.designboom.com/technology/top-10-cars-of-2026/",
-      "publishedAt": "2026-12-21T17:22:42.000Z",
-      "firstSeen": "2026-12-18T13:05:56.147Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/audi-zero-5-6a5622ebde9ee-500x400-22b08q85r997.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "From an electric car that captures its own tire dust to a hydrogen-powered record-breaking vehicle and MSCHF’s surreal automotive sculptures, designboom’s annual roundup brings together ten projects that explore different possibilities for the automobile. Ferrari introduces its first fully electric car with the Luce, developed in collaboration with LoveFrom, the creative collective led by Jony Ive and Marc Newson.",
-        "keywords": [
-          "electric car",
-          "brings together",
-          "Jony Ive",
-          "Marc Newson"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry",
-        "HMI / Mobility",
-        "Product"
       ],
       "contentHtml": null
     },
@@ -1802,34 +2079,6 @@
       "contentHtml": null
     },
     {
-      "id": "60cec79b1399",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Afterimages",
-      "excerpt": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche.",
-      "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
-      "publishedAt": "2026-12-21T11:00:00.000Z",
-      "firstSeen": "2026-12-21T15:52:30.476Z",
-      "thumbnail": "https://images.aeonmedia.co/images/b188084f-779e-43a7-9685-de65931e6013/main-nn11555517.jpg?top=138&left=0&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In September 1966, the photographer Ernest Cole landed in New York after fleeing South Africa. The documentary photographer Lindokuhle Sobekwa, 31, was ‘born free’ the year after apartheid in South Africa was formally dismantled, but his main subject is the aftermath of violence. Sobekwa shot the project – an exploration of lives ravaged by drug addiction in Thokoza – in black and white, as an homage to Cole.",
-        "keywords": [
-          "South Africa",
-          "Lindokuhle Sobekwa",
-          "Ernest Cole",
-          "black"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "e445271cd14d",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -1849,6 +2098,34 @@
           "Ronz",
           "moment",
           "knew"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "60cec79b1399",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Afterimages",
+      "excerpt": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche.",
+      "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "firstSeen": "2026-12-21T15:52:30.476Z",
+      "thumbnail": "https://images.aeonmedia.co/images/b188084f-779e-43a7-9685-de65931e6013/main-nn11555517.jpg?top=138&left=0&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "In September 1966, the photographer Ernest Cole landed in New York after fleeing South Africa. The documentary photographer Lindokuhle Sobekwa, 31, was ‘born free’ the year after apartheid in South Africa was formally dismantled, but his main subject is the aftermath of violence. Sobekwa shot the project – an exploration of lives ravaged by drug addiction in Thokoza – in black and white, as an homage to Cole.",
+        "keywords": [
+          "South Africa",
+          "Lindokuhle Sobekwa",
+          "Ernest Cole",
+          "black"
         ],
         "by": "extract"
       },
@@ -1887,69 +2164,13 @@
       "contentHtml": null
     },
     {
-      "id": "c057f5c749e3",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "designboom readers mark 2026: meet the design winners voted by our community",
-      "excerpt": "two lamps and a sofa make up this year's winners, each starting from its material. The post designboom readers mark 2026: meet the design winners voted by our community appeared first on designboom .",
-      "url": "https://www.designboom.com/design/designboom-readers-mark-2026-design-winners/",
-      "publishedAt": "2026-12-21T09:20:50.000Z",
-      "firstSeen": "2026-12-21T15:53:11.577Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/design_thumb_700x560-500x400-22b08q85r111.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The design winners of the inaugural designboom readers mark 2026 are in. Two lamps and a sofa make up this year’s winners, each starting from its material: a mushroom-like light grown from mycelium and luffa, a flat-pack sofa that uses a shape-memory alloy in place of foam, and a sculptural lamp of layered acrylic, inox and opal glass.",
-        "keywords": [
-          "designboom readers",
-          "design winners",
-          "sculptural lamp",
-          "shape-memory alloy"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "0017c155fb99",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "45-degree glazed stairwell hinges two staggered volumes in akashi house by tato architects",
-      "excerpt": "tato architects splits the family house into two diagonally offset volumes, making room for gardens and daylight. The post 45-degree glazed stairwell hinges two staggered volumes in akashi house by tato architects appeared first on designboom .",
-      "url": "https://www.designboom.com/architecture/45-degree-glazed-stairwell-two-staggered-volumes-akashi-house-tato-architects/",
-      "publishedAt": "2026-12-21T07:15:06.000Z",
-      "firstSeen": "2026-12-21T15:52:11.577Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/11/house-akashi-tato-architects-two-diagonally-offset-volumes-designboom-700-500x400-22b08q85r987.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In a dense, newly subdivided residential area on former farmland in Akashi, Tato Architects designs a house by dividing a simple gable volume with minimal openings into two equal parts and offsetting them diagonally. Oriented at 45 degrees to the street with one glazed side facing south, it draws daylight into the interior, transmits light toward the north garden, and reflects light into the shadowed south garden.",
-        "keywords": [
-          "Tato Architects",
-          "north garden",
-          "glazed",
-          "Akashi"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "b5db80203d7d",
       "sourceId": "sidebar",
       "sourceName": "Sidebar",
       "feedUrl": "https://sidebar.io/feed.xml",
       "mode": "pulse",
       "title": "My new job is figuring out my new job",
-      "excerpt": "Can software engineers harness AI for speed and control?",
+      "excerpt": "Can software engineers harness AI for speed and control? Over the past year, AI has completely changed how I write code, collaborate, and think about the nature of my job.",
       "url": "https://sidebar.io/out/50264?ref=rss",
       "publishedAt": "2026-12-21T05:01:00.000Z",
       "firstSeen": "2026-12-21T05:56:52.407Z",
@@ -2601,35 +2822,6 @@
       "contentHtml": null
     },
     {
-      "id": "687bc979a324",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "The shocking methane math of the data center boom",
-      "excerpt": "Dozens of US data center proposals include plans to power the facilities off the grid, using engines known to release the powerful greenhouse gas.",
-      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-      "publishedAt": "2026-12-18T10:00:00.000Z",
-      "firstSeen": "2026-12-18T13:05:44.138Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/h_16495910.jpg?resize=1200,600",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. As data center developers scramble to get servers online, many are opting to build their own natural-gas power generation on site rather than waiting in an often years-long queue to connect to regional electricity grids.",
-        "keywords": [
-          "data center",
-          "natural-gas power",
-          "greenhouse gas",
-          "regional electricity"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "cdcd930cff62",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -2877,35 +3069,6 @@
       "contentHtml": null
     },
     {
-      "id": "43560fdc0124",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
-      "excerpt": "The Alliance for Longevity Science, Arts & Entertainment is connecting screenwriters and scientists. Poor Demi Moore. Or, rather, her middle-aged character in The Substance , who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth.",
-      "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
-      "publishedAt": "2026-12-17T18:30:17.000Z",
-      "firstSeen": "2026-12-17T22:20:23.012Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_LongevityHollywood.jpg?resize=1200,600",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The Alliance for Longevity Science, Arts & Entertainment (ALSAE) is introducing influential filmmakers and screenwriters to scientists working on ways to understand, slow, or prevent aspects of human aging. “When you tell people about our field, the first thoughts are always about the billionaires who want to live forever and the evil corporations that hire evil scientists,” says Entraigues Alan.",
-        "keywords": [
-          "Entraigues Alan",
-          "Longevity Science",
-          "aging",
-          "ALSAE"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "2b742380fd16",
       "sourceId": "claude",
       "sourceName": "Claude",
@@ -3146,34 +3309,6 @@
       "contentHtml": null
     },
     {
-      "id": "06e1c24ad317",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Harry Nuriev spray-paints everyday objects to form silvery Christmas tree",
-      "excerpt": "A vacuum cleaner, a plastic bucket and a statue of the Eiffel Tower are among the miscellaneous objects stacked on top of each other to create the Christmas tree of the Hôtel de la Marine in Paris.",
-      "url": "https://www.dezeen.com/2026/12/17/harry-nuriev-transformism-christmas-tree/",
-      "publishedAt": "2026-12-17T11:00:00.000Z",
-      "firstSeen": "2026-12-17T13:31:55.527Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/sq-harry-nuriev-christmas-tree_dezeen_2364_col_0-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "A vacuum cleaner, a plastic bucket and a statue of the Eiffel Tower are among the miscellaneous objects stacked on top of each other to create the Christmas tree of the Hôtel de la Marine in Paris. The assortment, put together by designer Harry Nuriev of Crosby Studios, mixes mass-produced, inexpensive consumer objects with items that are considered more traditionally \"designed\" and desirable.",
-        "keywords": [
-          "Christmas tree",
-          "Harry Nuriev",
-          "objects",
-          "designer"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "2a44c2e8c04d",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3256,60 +3391,6 @@
       "tags": [
         "Tech Industry",
         "AI"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "81f10d7897db",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "The best designs of 2026",
-      "excerpt": "Having already picked our favourite buildings of the year, here the Dezeen editorial team nail their colours to the mast regarding design in 2026. The post The best designs of 2026 appeared first on Dezeen .",
-      "url": "https://www.dezeen.com/2026/12/17/best-designs-2026-review/",
-      "publishedAt": "2026-12-17T10:00:00.000Z",
-      "firstSeen": "2026-12-17T13:30:55.527Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/04/ikea-inflatable-chair-milan-design-week-ps-collection_dezeen_2364_col_4.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Having already picked our favourite buildings of the year, here the Dezeen editorial team each nail their colours to the mast regarding design in 2026, from furniture and lighting to cars and installations. Axelsson found a way to solve the well-known issues with the inflatable IKEA furniture of the 1990s and then spent over a decade convincing the retail giant to give it another try.\"",
-        "keywords": [
-          "furniture",
-          "inflatable",
-          "favourite",
-          "cars"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "be00f3f9a916",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "How to Hold Yourself",
-      "excerpt": "One bleak English winter a long time ago, wandering through London in the wake of a relationship that had just unraveled, I walked into an antiquarian bookstore and chanced upon a rare century-old edition of the Brothers Grimm fairy tales — which I had grown up with — illustrated by Arthur Rackham.",
-      "url": "https://www.themarginalian.org/2026/12/16/wood/",
-      "publishedAt": "2026-12-17T00:00:47.000Z",
-      "firstSeen": "2026-12-17T13:33:35.667Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2016/02/arthurrackham_grimm27.jpg?w=680&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "One bleak English winter a long time ago, wandering through London in the wake of a relationship that had just unraveled, I walked into an antiquarian bookstore and chanced upon a rare century-old edition of the Brothers Grimm fairy tales — which I had grown up with — illustrated by Arthur Rackham. Most relationships fail and falter out of this confusion, whatever its manifestation.",
-        "keywords": [
-          "fairy tales",
-          "Rackham"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
       ],
       "contentHtml": null
     },
@@ -3623,34 +3704,6 @@
       "contentHtml": null
     },
     {
-      "id": "d4c071cffd09",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Horseback spirituality",
-      "excerpt": "What Jazz, my sweet English cob, taught me about the joy of devotion - by Mariam Ansar Read on Psyche.",
-      "url": "https://psyche.co/turning-points/how-horse-riding-opened-me-up-to-a-new-form-of-spirituality",
-      "publishedAt": "2026-12-15T11:00:00.000Z",
-      "firstSeen": "2026-12-15T14:13:37.400Z",
-      "thumbnail": "https://images.aeonmedia.co/images/fc0190f2-ca96-4052-83c8-c37dac2fd48c/img_2254.jpeg?top=107&left=0&cropWidth=2048&cropHeight=1152&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Afterwards, I sit on my prayer mat, a hand-embroidered relic carried over from the Holy Lands and spun with real sincerity, and I think about the scholars and spiritual people who weep when they pray. With my head throbbing and my breath ragged in my lungs, I look toward the horse: Jazz, my sweet English cob, who has not wandered to the far side of the arena nor trotted away to graze.",
-        "keywords": [
-          "horse",
-          "Jazz",
-          "spiritual",
-          "Afterwards"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "be267dc22721",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -3758,34 +3811,6 @@
       },
       "tags": [
         "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "ae128cd2c7a7",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Are bedtime sounds actually helpful for getting to sleep?",
-      "excerpt": "From white-noise machines to a sonic ‘pacemaker’, scientists are putting sounds to the test as sleep aids - by Sophia La Banca Read on Psyche.",
-      "url": "https://psyche.co/ideas/are-bedtime-sounds-actually-helpful-for-getting-to-sleep",
-      "publishedAt": "2026-12-14T11:00:00.000Z",
-      "firstSeen": "2026-12-14T14:36:43.917Z",
-      "thumbnail": "https://images.aeonmedia.co/images/0a45820a-f98a-4952-8a41-88f1214fe034/sz-iwin-b_s9am2o4mm-unsplash.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Fortunately, Ana Carolina found a non-pharmacological approach that seemed to help her tame her insomnia: the use of continuous sound during sleep. A quick online search turns up dozens of apps, and YouTube channels with eight-hour-plus videos that have titles like ‘Relaxing White Noise + Ocean Sounds for Deep Sleep’ and ‘Super Deep Smoothed Brown Noise’.",
-        "keywords": [
-          "Deep Sleep",
-          "continuous sound",
-          "White Noise",
-          "Ana Carolina"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
       ],
       "contentHtml": null
     },
@@ -3945,33 +3970,6 @@
       "tags": [
         "Tech Industry",
         "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "e75a09f68d15",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://aeon.co/feed.rss",
-      "mode": "deep",
-      "title": "Ani",
-      "excerpt": "To help the dead in their journey to reincarnation, these Tibetan nuns work, pray, and keep a light burning day and night - by Aeon Video Watch on Aeon.",
-      "url": "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one",
-      "publishedAt": "2026-12-10T11:01:00.000Z",
-      "firstSeen": "2026-12-10T23:13:31.263Z",
-      "thumbnail": "https://images.aeonmedia.co/images/aae7acb0-afc9-420b-94c8-71b1228e0fc8/ani-landscape-1-v2.jpg?width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In Tibetan Buddhism, nuns are known as ani, a word that also means ‘aunt’. For her observational short Ani, the US filmmaker Olivia Gorham visited Thupten Choling, a Tibetan Buddhist monastery high in the Himalayas of Nepal, home to hundreds of ani. Gorham documents how the ani devote their days to prayer, including rites for the dead, a practice handed down from one generation of nuns to the next.",
-        "keywords": [
-          "ani",
-          "Gorham",
-          "monastery"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
       ],
       "contentHtml": null
     },
