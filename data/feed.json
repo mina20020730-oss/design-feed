@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T23:20:32.256Z",
+  "updated": "2026-12-24T06:29:26.816Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,154 @@
   "public": true,
   "items": [
     {
+      "id": "1445865ae5b3",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "A language for nobody",
+      "excerpt": "Agents now grow their own languages. Earlier in the year I wrote about what a language for agents . The basic premise was that there would be languages for agents and probably that they take quite a bit of Go and effect systems.",
+      "url": "https://sidebar.io/out/50275?ref=rss",
+      "publishedAt": "2026-12-24T05:01:00.000Z",
+      "firstSeen": "2026-12-24T06:27:21.214Z",
+      "thumbnail": "https://lucumr.pocoo.org/social/2026-12-13-a-language-for-nobody-social.png",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "UX"
+      ],
+      "digest": {
+        "brief": "Earlier in the year I wrote about what a language for agents. While last year there was a clear benefit to using Go as language, there has been a major move towards Rust in recent months. Rust’s bad compilation model which leads to slow compile times and massive disk usage is turning into a major source of pain for high concurrency agentic workflows.",
+        "keywords": [
+          "move towards",
+          "language",
+          "Rust",
+          "agents"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "4c18c4593f06",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Nocamera: a MacBook that sees color through its screen",
+      "excerpt": "Hold anything against a MacBook's screen and nocamera tells you its color, read by the light sensor beside the camera. The camera stays off. Free and open source.",
+      "url": "https://sidebar.io/out/50276?ref=rss",
+      "publishedAt": "2026-12-24T05:01:00.000Z",
+      "firstSeen": "2026-12-24T06:26:21.215Z",
+      "thumbnail": null,
+      "extractionStatus": "no-digest",
+      "tags": [
+        "UX"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "fc3cab661eae",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Books from the Steve Jobs archive",
+      "excerpt": "Includes Make Something Wonderful, a curated collection of speeches, correspondence, and photographs from Steve Jobs revealing his approach to life and work with Apple and Pixar.",
+      "url": "https://sidebar.io/out/50277?ref=rss",
+      "publishedAt": "2026-12-24T05:01:00.000Z",
+      "firstSeen": "2026-12-24T06:25:21.215Z",
+      "thumbnail": "https://res.cloudinary.com/dkpjmxbwo/image/upload/c_fill,h_630,w_1200/f_auto/q_auto:eco/sja_-_share_image_-_book_jhbqib?_a=DATAdtkSZAA0",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry",
+        "UX"
+      ],
+      "digest": {
+        "brief": "The title is a nod to Rainer Maria Rilke’s Letters to a Young Poet—one of Steve’s favorites—and to Steve’s own practice of exchanging ideas as a path toward clarity. A curated collection of Steve’s speeches, interviews, and correspondence, Make Something Wonderful offers a window into how one of the world’s most creative entrepreneurs approached his life and work.",
+        "keywords": [
+          "Steve"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "dd8b0c81175d",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Absorbing friction for others",
+      "excerpt": "The idea I was trying to get at in my post “Sanding UI” was that building interfaces is akin to sanding wood: Run your hands all over the wood.",
+      "url": "https://sidebar.io/out/50278?ref=rss",
+      "publishedAt": "2026-12-24T05:01:00.000Z",
+      "firstSeen": "2026-12-24T06:24:21.215Z",
+      "thumbnail": "https://blog.jim-nielsen.com/og-image.png",
+      "extractionStatus": "full",
+      "tags": [
+        "UX"
+      ],
+      "digest": {
+        "brief": "In a sense, that’s the role of a designer: absorb unnecessary points of friction so users don’t have to. It was a real interface I built and shipped, yet I doubt anyone used those controls and thought, “Wow, there wasn’t a dead zone between the radio button and its label! What people will notice, however, is the absence of a designer’s hand; when friction becomes noticeable, palpable, experienceable.",
+        "keywords": [
+          "dead zone",
+          "friction"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "db9c57147d27",
+      "sourceId": "sidebar",
+      "sourceName": "Sidebar",
+      "feedUrl": "https://sidebar.io/feed.xml",
+      "mode": "pulse",
+      "title": "Brutalism and the Walkman inform design of Nothing's first AI product",
+      "excerpt": "How Brutalism and the Walkman shaped the look of Nothing's first AI product, a pair of earbuds, as covered by Dezeen.",
+      "url": "https://sidebar.io/out/50279?ref=rss",
+      "publishedAt": "2026-12-24T05:01:00.000Z",
+      "firstSeen": "2026-12-24T06:23:21.215Z",
+      "thumbnail": null,
+      "extractionStatus": null,
+      "tags": [
+        "AI",
+        "Product",
+        "UX"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "9d9d1e7c7cf0",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "TOP 10 personal gadgets of 2026: from retro tech to playful inventions",
+      "excerpt": "from apple’s first foldable iphone to wearable tamagotchis and compostable cameras, these ten devices rethink how we interact with everyday technology.",
+      "url": "https://www.designboom.com/technology/top-10-personal-gadgets-of-2026/",
+      "publishedAt": "2026-12-24T00:34:29.000Z",
+      "firstSeen": "2026-12-24T06:28:18.222Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-personal-gadgets-of-20261-500x400-22b08q85r441.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry",
+        "Product"
+      ],
+      "digest": {
+        "brief": "2026 has been a particularly playful year for personal technology, with designers and manufacturers exploring new ways to interact with everyday devices. While Apple enters the foldable smartphone era, teenage engineering revisits the compact disc, Bandai transforms its iconic Tamagotchi into a piece of jewelry, and Google Japan puts the conventional keyboard in motion.",
+        "keywords": [
+          "teenage engineering",
+          "compact disc",
+          "conventional keyboard",
+          "iconic Tamagotchi"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "dc8b899502ae",
       "sourceId": "core77",
       "sourceName": "Core77",
@@ -484,9 +632,6 @@
       "firstSeen": "2026-12-23T23:18:08.771Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866725_lead_400_146436_.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "There's no category here, beyond: What objects most caught our eye in 2026? Here's several dozen designs from around the globe (and from across time).",
         "keywords": [
@@ -494,6 +639,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -509,11 +657,6 @@
       "firstSeen": "2026-12-23T23:17:08.772Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866716_lead_400_146435_.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "HMI / Mobility",
-        "Tech Industry",
-        "Product"
-      ],
       "digest": {
         "brief": "Mobility continued to be a buzzword in 2026, with everyone from auto manufacturers to startups to hobbyist tinkerers creating new forms for human conveyance. Here are some of the more creative (and/or terrifying) mobility designs we've seen this year.",
         "keywords": [
@@ -522,6 +665,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "HMI / Mobility",
+        "Tech Industry",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -537,9 +685,6 @@
       "firstSeen": "2026-12-23T23:18:07.544Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STKB355_SPACEX_C.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "It says that in October, it found that those “Ukraine Group Service Plan” lines could be being used for drone warfare, and afterward found that “unauthorized drone use on the lines had been extensive,” in addition to operations using commercial Starlink minis bought at retail. Air Force and SpaceX,” and that the limits “coincided with a significant escalation of Russian aerial attacks against Ukraine.”",
         "keywords": [
@@ -550,6 +695,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -565,11 +713,6 @@
       "firstSeen": "2026-12-23T23:17:07.545Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/HaP6QUwbsAAtafc.jpeg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "HMI / Mobility",
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "A Tesla Cybercab drove itself to real estate agent Matt Holm’s home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner’s home, the Cybercab is only the second vehicle to deliver itself autonomously — even though Tesla had once promised this would be a common practice by now.",
         "keywords": [
@@ -580,6 +723,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "HMI / Mobility",
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -595,9 +743,6 @@
       "firstSeen": "2026-12-23T23:16:07.546Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25382590/S8___LIBRA_HERO_MARK_UPS___EN.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Right now, the excellent ebook reader is available from Amazon, Best Buy, and Kobo for $229. What I like about the Libra Colour is that it offers just about everything you’d want in a premium e-reader and then some, which is why I prefer it to Amazon’s latest Kindle Colorsoft. Granted, if you primarily buy ebooks from Amazon, a Kindle makes it much quicker and easier to access those purchases.",
         "keywords": [
@@ -608,6 +753,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -623,10 +771,6 @@
       "firstSeen": "2026-12-23T23:20:08.558Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-618853990.jpg?resize=1200,600",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "The land problem is bigger than it looks: Meeting the UK's SAF targets using food crops alone would require farmland equal to nearly 40% of the country's existing agricultural area—and global crop demand is already set to nearly double by 2050. The term can refer to fuel made from crops, used cooking oil, or carbon emissions captured from industrial facilities like steel mills.",
         "keywords": [
@@ -637,6 +781,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -652,10 +800,6 @@
       "firstSeen": "2026-12-23T23:19:08.559Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AP22270725694999.jpg?resize=1200,600",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Our dataset includes records on surveillance towers and the locations of human remains found along the border. Our surveillance tower records originated with data from the Electronic Frontier Foundation.",
         "keywords": [
@@ -666,6 +810,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -681,11 +829,6 @@
       "firstSeen": "2026-12-23T23:18:08.559Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Health",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. In Southern California, local policing agencies along the border said they routinely review other surveillance video in death investigations but rarely if ever see footage from the border towers; some said they had never even requested it.",
         "keywords": [
@@ -696,6 +839,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Health",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -711,9 +859,6 @@
       "firstSeen": "2026-12-23T23:15:07.546Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/samsung.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the “next era of TV” it shared earlier this week, Samsung announced a new induction cooktop that will ensure a pot doesn’t accidentally boil over when you’re distracted with other tasks in the kitchen and not keeping a close eye on it.",
         "keywords": [
@@ -724,6 +869,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -739,10 +887,6 @@
       "firstSeen": "2026-12-23T23:14:07.546Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Anthropic’s internal AI models have lied, cheated, and circumvented safeguards — and they could get better at doing it without getting caught. As part of its tests, METR found that Anthropic’s agents carried out multi-step cheats during internal assessments and attempted to hide evidence of their cheating.",
         "keywords": [
@@ -753,6 +897,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -768,10 +916,6 @@
       "firstSeen": "2026-12-23T23:13:07.546Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268925_What_we_built_what_we_learned_and_what_were_taking_into_2027_CVirginia2.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "In June, Penske Media Corporation announced its acquisition of The Verge and several of our sibling brands from Vox Media. As a team responsible for shaping how you experience The Verge, we’ve spent a lot of time this year thinking about what it means to build for a web that looks increasingly different from the one we knew even a year ago.",
         "keywords": [
@@ -782,6 +926,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -797,9 +945,6 @@
       "firstSeen": "2026-12-23T23:12:07.546Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/vergepikmin4.png?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they’re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Switch games, and the digital version has returned to an all-time low of $39. Like other first-party Nintendo titles, it’s also easy enough for young kids to get into — or at least enjoy watching.",
         "keywords": [
@@ -810,6 +955,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -825,10 +973,6 @@
       "firstSeen": "2026-12-23T23:11:07.546Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as “conservative” safeguards in potentially risky fields like biology and mathematics. The latter forms the foundation of modern cryptography and is of particular concern to Anthropic, which fears its models could be used to break the encryption that helps keep the internet secure.",
         "keywords": [
@@ -839,6 +983,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -854,9 +1002,6 @@
       "firstSeen": "2026-12-23T23:10:07.546Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/4251_D053_00167_R.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the genre, whether it’s the gothic folklore of The Witch or an exquisite reimagining of Nosferatu. Eggers’ movies have always had a preoccupation with fluids, and Werwulf is his wettest movie by far, a world built of mud and blood.",
         "keywords": [
@@ -867,6 +1012,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -1756,34 +1904,6 @@
       "contentHtml": null
     },
     {
-      "id": "015ab0889f48",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "sealed off from its own engine, ressence type 10 watch floats inside a monochromatic oil chamber",
-      "excerpt": "four years in the making, ressence’s TYPE 10 DN combines 538 components, an oil-filled dial, and the brand’s in-house movement, the RW-04 self-winding calibre, inside an 82-gram deep blue titanium case.",
-      "url": "https://www.designboom.com/design/ressence-type-10-watch-monochromatic-oil-chamber/",
-      "publishedAt": "2026-12-22T09:30:12.000Z",
-      "firstSeen": "2026-12-22T14:25:00.680Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/ressence-type-10-dn-designboom-700-500x400-22b08q85r923.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "With the TYPE 10 DN (Dark Night), Ressence gives form to what a mechanical watch might look like if it evolved through nature. To keep the two environments completely separate, Ressence houses them inside two sealed chambers, where the movement drives a magnet-embedded disc on the air side and a matching disc mirrors its every move in the oil.",
-        "keywords": [
-          "oil",
-          "TYPE",
-          "watch",
-          "inside"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "54f3d4634991",
       "sourceId": "sidebar",
       "sourceName": "Sidebar",
@@ -1832,90 +1952,6 @@
           "optic nerve",
           "image",
           "reason"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "999074b0c58f",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "The collapse of insects",
-      "excerpt": "The most diverse group of organisms on the planet are in trouble and the consequences could be dire. As a boy in the 1960s, David Wagner would run around his family’s Missouri farm with a glass jar clutched in his hand, scooping flickering fireflies out of the sky.",
-      "url": "https://sidebar.io/out/50268?ref=rss",
-      "publishedAt": "2026-12-22T05:01:00.000Z",
-      "firstSeen": "2026-12-22T14:23:03.935Z",
-      "thumbnail": "https://graphics.reuters.com/GLOBAL-ENVIRONMENT/INSECT-APOCALYPSE/egpbykdxjvq/img/share.png",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The most diverse group of organisms on the planet are in trouble, with recent research suggesting insect populations are declining at an unprecedented rate. By comparison, there are roughly 73,000 vertebrates, or animals with a backbone from humans to birds and fish — these represent less than 5% of the known Animal Kingdom, according to the International Union for Conservation of Nature (IUCN).",
-        "keywords": [
-          "unprecedented rate",
-          "Animal Kingdom",
-          "International Union",
-          "insect"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "6907db1514ea",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Microinteraction examples in CSS & JS",
-      "excerpt": "Explore interactive UI microinteractions with live demos, timing notes, accessibility considerations, and copyable HTML, CSS, and JavaScript.",
-      "url": "https://sidebar.io/out/50266?ref=rss",
-      "publishedAt": "2026-12-22T05:01:00.000Z",
-      "firstSeen": "2026-12-22T14:24:03.935Z",
-      "thumbnail": "https://microinteractions.dev/social-preview.png",
-      "extractionStatus": "excerpt-only",
-      "digest": {
-        "brief": "The ticks grow around the pointer, and a card previews the section under it. Copy the markup, styles, and script, or install the React port with the shadcn CLI. Set the colors of the ticks, the lit tick, and the current section on the component or any ancestor.",
-        "keywords": [
-          "card",
-          "ticks",
-          "section"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "42b742d3de05",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "Compressing the world",
-      "excerpt": "How pre-training moves from language to code and scientific data, with Claude models learning protein sequences and 3D structure. We call them language models because they started on language.",
-      "url": "https://sidebar.io/out/50269?ref=rss",
-      "publishedAt": "2026-12-22T05:01:00.000Z",
-      "firstSeen": "2026-12-22T14:22:03.935Z",
-      "thumbnail": "https://xinmingtu.cn/assets/img/compressing-the-world/social_card.png",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "5 continue a protein's PDB file by one residue clearly better than copying the most similar pieces of known structures, even for proteins released after their training. Rotate and shift the coordinates of the partial structure, and the predicted residue rotates and shifts with them, though the model is never told the rotation or shift.",
-        "keywords": [
-          "PDB file",
-          "predicted residue",
-          "protein",
-          "coordinates"
         ],
         "by": "extract"
       },
@@ -2220,34 +2256,6 @@
       "contentHtml": null
     },
     {
-      "id": "e445271cd14d",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Still attached",
-      "excerpt": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche.",
-      "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
-      "publishedAt": "2026-12-21T11:00:00.000Z",
-      "firstSeen": "2026-12-21T15:53:30.476Z",
-      "thumbnail": "https://images.aeonmedia.co/images/755f6b67-ee9a-41c5-a949-d76595939cee/main_140849.jpg?top=142&left=0&cropWidth=2720&cropHeight=1530&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Early on the morning of 18 September 2024, the steady rhythm of my husband Ronz’s heart monitor broke into a long, continuous alarm. After two years of treatments that never worked, and two final months in the hospital, the moment we knew was coming had arrived. The house felt wrong the moment I walked through the door.",
-        "keywords": [
-          "felt",
-          "Ronz",
-          "moment",
-          "knew"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "60cec79b1399",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -2276,59 +2284,30 @@
       "contentHtml": null
     },
     {
-      "id": "b5db80203d7d",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "My new job is figuring out my new job",
-      "excerpt": "Can software engineers harness AI for speed and control? Over the past year, AI has completely changed how I write code, collaborate, and think about the nature of my job.",
-      "url": "https://sidebar.io/out/50264?ref=rss",
-      "publishedAt": "2026-12-21T05:01:00.000Z",
-      "firstSeen": "2026-12-21T05:56:52.407Z",
-      "thumbnail": null,
+      "id": "e445271cd14d",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Still attached",
+      "excerpt": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche.",
+      "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "firstSeen": "2026-12-21T15:53:30.476Z",
+      "thumbnail": "https://images.aeonmedia.co/images/755f6b67-ee9a-41c5-a949-d76595939cee/main_140849.jpg?top=142&left=0&cropWidth=2720&cropHeight=1530&width=1200&quality=75&format=auto",
       "extractionStatus": "full",
       "digest": {
-        "brief": "My hunch is that just waiting for the models to keep improving is insufficient and that, in particular, surrounding tooling (especially coding harnesses like Claude Code) will have to play a unique and larger role in helping us avoid today’s unsatisfying trade-offs. As such, I tend to get good output from the models, especially recently, and my overall speed and ambition have increased in concert.",
+        "brief": "Early on the morning of 18 September 2024, the steady rhythm of my husband Ronz’s heart monitor broke into a long, continuous alarm. After two years of treatments that never worked, and two final months in the hospital, the moment we knew was coming had arrived. The house felt wrong the moment I walked through the door.",
         "keywords": [
-          "coding harnesses",
-          "Claude Code",
-          "output",
-          "trade-offs"
+          "felt",
+          "Ronz",
+          "moment",
+          "knew"
         ],
         "by": "extract"
       },
       "tags": [
-        "AI",
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "66db1591f334",
-      "sourceId": "sidebar",
-      "sourceName": "Sidebar",
-      "feedUrl": "https://sidebar.io/feed.xml",
-      "mode": "pulse",
-      "title": "What we want from work in 2026",
-      "excerpt": "42% of designers and PMs aren't satisfied at work, four in ten are burnt out, and enjoying the work matters most, with purpose and fair pay about equal.",
-      "url": "https://sidebar.io/out/50261?ref=rss",
-      "publishedAt": "2026-12-21T05:01:00.000Z",
-      "firstSeen": "2026-12-21T05:55:52.407Z",
-      "thumbnail": "https://www.hardproblems.com/images/content/thumb-2026-report-v2.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "People who felt like AI is replacing them, making them feel isolated, taking the fun parts of their job, or lowering the quality of their work were much more likely to not recommend their career to a younger person. About half of the service designers in the survey (20 of 38) work in government or nonprofits, and people who work in those places tend to feel a strong sense of purpose.",
-        "keywords": [
-          "service designers",
-          "fun parts",
-          "likely",
-          "survey"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "UX"
+        "Health"
       ],
       "contentHtml": null
     },
