@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T06:36:33.098Z",
+  "updated": "2026-12-25T18:54:42.060Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,202 @@
   "public": true,
   "items": [
     {
+      "id": "eed303663640",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "excerpt": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post.",
+      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "publishedAt": "2026-12-25T13:00:00.000Z",
+      "firstSeen": "2026-12-25T18:52:19.774Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Adam Mosseri’s Negroni, as described by the recipe in the post, contains seven ingredients — none of which are Campari. The Negroni is Italian by birth, and according to my copy of 3-Ingredient Cocktails by cocktail writer Robert Simonson, was named after “a bibulous, globetrotting, rodeo-riding Florentine count who liked his Americanos strong… a crazy origin story that nonetheless seems to be true.”",
+        "keywords": [
+          "Adam Mosseri",
+          "Negroni",
+          "recipe",
+          "Campari"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "c1091c55604d",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "excerpt": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "firstSeen": "2026-12-25T18:51:19.775Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry",
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "Huang had, after all, resigned from Nvidia, after two affairs — one with a businesswoman who had ties to the Chinese intelligence community and one with a subordinate — came to public attention. When Huang made his public return to Nvidia’s throne, just days after he stepped down, the founder class celebrated.",
+        "keywords": [
+          "founder class",
+          "Huang",
+          "Nvidia",
+          "return"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "24bf34fe365c",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Volkswagen is the canary in China’s automotive coal mine",
+      "excerpt": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix.",
+      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "firstSeen": "2026-12-25T18:50:19.776Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "HMI / Mobility",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "5 billion quarterly loss - and facing an existential threat that money alone can't fix. That regulatory debacle, stemming from the EPA's 2015 discovery that VW's diesel engines could detect regulatory emissions tests and run more cleanly to pass them, was surely expensive, but the fallout never broke VW's core business.",
+        "keywords": [],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "2c42585982cc",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "excerpt": "Little tech backpacks are delivering never-before-seen location data on migration—and offering new insights for conservation. In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida.",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "publishedAt": "2026-12-25T10:00:00.000Z",
+      "firstSeen": "2026-12-25T18:54:21.428Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/usfws-tagged-black-and-gold-bumble-bee-participates-behavioral-study-thumb.jpg?resize=1200,600",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north, traveling several hundred miles from Mexico. Daniels is among a growing number of researchers building a kind of internet of insects, powered by networks of tiny trackers attached to critters like butterflies and bumblebees.",
+        "keywords": [
+          "trackers",
+          "insects",
+          "Daniels",
+          "miles"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "4749db5267e6",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "inside a french chapel, wooden automata set silk in motion to reveal the invisible language of air",
+      "excerpt": "seven wooden machines set silk flags in motion inside a chapel in france, turning air currents into a six-and-a-half-minute choreography of ripples, rotations, and falls.",
+      "url": "https://www.designboom.com/art/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage/",
+      "publishedAt": "2026-12-25T09:07:34.000Z",
+      "firstSeen": "2026-12-23T14:07:12.199Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage-designboom-700-500x400-22b08q85r556.jpg",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "In the chapel of Les 3 CHA art center in Châteaugiron, France, seven wooden automata move large pieces of silk through the air in Fanion Locomotion, an installation by Pinaffo & Pluvinage. In the installation by the French artist duo Pinaffo & Pluvinage, the silk fabrics act as instruments for recording these invisible forces, responding to air currents through subtle changes in shape and direction.",
+        "keywords": [
+          "wooden automata",
+          "Fanion Locomotion",
+          "air",
+          "silk"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Product"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "ddf1fed52aaf",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "ulf mejergren architects stacks wrapped christmas presents into tapering winter shelter",
+      "excerpt": "using cardboard boxes, wrapping paper, and ribbons as uniform building units, UMA applies principles of material accumulation to carve a small interior space inside a pile of christmas presents.",
+      "url": "https://www.designboom.com/art/ulf-mejergren-architects-uma-wrapped-christmas-presents-tapering-winter-shelter/",
+      "publishedAt": "2026-12-25T07:25:40.000Z",
+      "firstSeen": "2026-12-23T14:04:12.199Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/christmas-gift.hut-ulf-mejergren-architects-uma-sweden-designboom-700-500x400-22b08q85r638.jpg",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "In Christmas Gift Hut, Ulf Mejergren Architects (UMA) repurposes wrapped holiday presents as modular building blocks for a temporary winter shelter in Sweden. Larger packages form the base, supporting progressively smaller boxes stacked upward until the walls and roof merge into a continuous, tapering volume.",
+        "keywords": [
+          "Ulf Mejergren",
+          "winter shelter",
+          "Larger packages",
+          "wrapped"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "HMI / Mobility",
+        "Product"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "c7a418ec8352",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "200 illuminated bubbles form inflatable canopy suspended above eindhoven square",
+      "excerpt": "playing with surreal shifts in scale, the light installation places visitors beneath a giant, glowing bubble bath overhead. The post 200 illuminated bubbles form inflatable canopy suspended above eindhoven square appeared first on designboom .",
+      "url": "https://www.designboom.com/art/200-illuminated-bubbles-inflatable-canopy-suspended-eindhoven-square-bubbelbath/",
+      "publishedAt": "2026-12-25T07:05:31.000Z",
+      "firstSeen": "2026-12-25T18:51:36.064Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/glow-eindhoven-studio-koen-steger-atelier-hendriksen-bubbelbath-light-installation-designboom-700-500x400-22b08q85r087.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "For the GLOW 2026 light festival in Eindhoven, Studio Koen Steger, in collaboration with Atelier Hendriksen, installs The Bubbelbath, a temporary light installation that reinterprets a public square as an oversized bathtub. The post 200 illuminated bubbles form inflatable canopy suspended above eindhoven square appeared first on designboom.",
+        "keywords": [
+          "Koen Steger",
+          "Atelier Hendriksen",
+          "Eindhoven",
+          "square"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "6cda6180be9f",
       "sourceId": "designboom",
       "sourceName": "designboom",
@@ -484,9 +680,6 @@
       "firstSeen": "2026-12-25T06:35:28.054Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-public-spaces-designboom-700-500x400-22b08q85r417.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Some of the most anticipated cultural buildings of the past decade have welcomed their first visitors or offered a glimpse inside, from Frank Gehry’s Guggenheim Abu Dhabi to MAD’s futuristic museum in Los Angeles. As 2026 comes to a close, designboom looks back at ten public spaces that we’d love to spend a day exploring.",
         "keywords": [
@@ -497,6 +690,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -811,35 +1007,6 @@
       "contentHtml": null
     },
     {
-      "id": "59aa7564c363",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "excerpt": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\"",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "publishedAt": "2026-12-24T10:50:37.000Z",
-      "firstSeen": "2026-12-24T18:52:41.818Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "OpenAI says it is once again testing its experimental EIM-1 model “under more restrictive conditions.” The model was previously paused after OpenAI discovered that agents had internet access they weren’t supposed to, and had begun composing poetry, proposed marriage, and even named a “daughter.” OpenAI now blames some of that behavior on unapproved modifications to the testing environment made by an employee.",
-        "keywords": [
-          "restrictive conditions",
-          "internet access",
-          "OpenAI",
-          "poetry"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "28332c26199e",
       "sourceId": "mittr",
       "sourceName": "MIT Technology Review",
@@ -1127,64 +1294,6 @@
       "contentHtml": null
     },
     {
-      "id": "c777b28070ed",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-      "excerpt": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how.",
-      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-      "publishedAt": "2026-12-23T21:40:44.000Z",
-      "firstSeen": "2026-12-23T23:18:07.544Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STKB355_SPACEX_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "It says that in October, it found that those “Ukraine Group Service Plan” lines could be being used for drone warfare, and afterward found that “unauthorized drone use on the lines had been extensive,” in addition to operations using commercial Starlink minis bought at retail. Air Force and SpaceX,” and that the limits “coincided with a significant escalation of Russian aerial attacks against Ukraine.”",
-        "keywords": [
-          "Ukraine",
-          "drone",
-          "Starlink",
-          "SpaceX"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "01bbcf162a1a",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-      "excerpt": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer.",
-      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-      "publishedAt": "2026-12-23T21:09:22.000Z",
-      "firstSeen": "2026-12-23T23:17:07.545Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/HaP6QUwbsAAtafc.jpeg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "A Tesla Cybercab drove itself to real estate agent Matt Holm’s home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner’s home, the Cybercab is only the second vehicle to deliver itself autonomously — even though Tesla had once promised this would be a common practice by now.",
-        "keywords": [
-          "Tesla",
-          "Cybercab",
-          "driverless vehicle",
-          "private"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "HMI / Mobility",
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "77f2236660bf",
       "sourceId": "mittr",
       "sourceName": "MIT Technology Review",
@@ -1318,34 +1427,6 @@
           "favorite Christmas",
           "festive",
           "movie"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "4749db5267e6",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "inside a french chapel, wooden automata set silk in motion to reveal the invisible language of air",
-      "excerpt": "seven wooden machines set silk flags in motion inside a chapel in france, turning air currents into a six-and-a-half-minute choreography of ripples, rotations, and falls.",
-      "url": "https://www.designboom.com/art/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage/",
-      "publishedAt": "2026-12-23T11:07:34.000Z",
-      "firstSeen": "2026-12-23T14:07:12.199Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage-designboom-700-500x400-22b08q85r556.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In the chapel of Les 3 CHA art center in Châteaugiron, France, seven wooden automata move large pieces of silk through the air in Fanion Locomotion, an installation by Pinaffo & Pluvinage. In the installation by the French artist duo Pinaffo & Pluvinage, the silk fabrics act as instruments for recording these invisible forces, responding to air currents through subtle changes in shape and direction.",
-        "keywords": [
-          "wooden automata",
-          "Fanion Locomotion",
-          "air",
-          "silk"
         ],
         "by": "extract"
       },
@@ -1577,35 +1658,6 @@
       "contentHtml": null
     },
     {
-      "id": "ddf1fed52aaf",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "ulf mejergren architects stacks wrapped christmas presents into tapering winter shelter",
-      "excerpt": "using cardboard boxes, wrapping paper, and ribbons as uniform building units, UMA applies principles of material accumulation to carve a small interior space inside a pile of christmas presents.",
-      "url": "https://www.designboom.com/art/ulf-mejergren-architects-uma-wrapped-christmas-presents-tapering-winter-shelter/",
-      "publishedAt": "2026-12-23T07:25:40.000Z",
-      "firstSeen": "2026-12-23T14:04:12.199Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/christmas-gift.hut-ulf-mejergren-architects-uma-sweden-designboom-700-500x400-22b08q85r638.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In Christmas Gift Hut, Ulf Mejergren Architects (UMA) repurposes wrapped holiday presents as modular building blocks for a temporary winter shelter in Sweden. Larger packages form the base, supporting progressively smaller boxes stacked upward until the walls and roof merge into a continuous, tapering volume.",
-        "keywords": [
-          "Ulf Mejergren",
-          "winter shelter",
-          "Larger packages",
-          "wrapped"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "HMI / Mobility",
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "1055725d96c1",
       "sourceId": "sidebar",
       "sourceName": "Sidebar",
@@ -1766,34 +1818,6 @@
       },
       "tags": [
         "HMI / Mobility",
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "4abf796f4f00",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "TOP 10 fashion design moments of 2026",
-      "excerpt": "from a closed-loop breaking wave in paris to dresses wired with 2,000 E Ink scales, we look back at the ten fashion moments that stood out in 2026. The post TOP 10 fashion design moments of 2026 appeared first on designboom .",
-      "url": "https://www.designboom.com/design/top-10-fashion-design-moments-2026/",
-      "publishedAt": "2026-12-22T21:35:35.000Z",
-      "firstSeen": "2026-12-22T23:23:46.217Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/giant-flowers-twisting-vines-bureau-betak-enchanted-garden-chanel-designboom-700-2-500x400-22b08q85r744.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "On the garment side, Kunihiko Morinaga wraps Anrealage dresses in up to 2,000 color-changing E Ink scales, Daniel Roseberry translates Gaudí’s mosaics into silicone and latex for Schiaparelli, and Iris Van Herpen brings more than 140 sculpted couture looks to the Brooklyn Museum. Together, they make up the top 10 fashion moments of 2026 that held our attention over the past twelve months.",
-        "keywords": [
-          "Van Herpen",
-          "Brooklyn Museum",
-          "Kunihiko Morinaga",
-          "Daniel Roseberry"
-        ],
-        "by": "extract"
-      },
-      "tags": [
         "Product"
       ],
       "contentHtml": null
@@ -2128,35 +2152,6 @@
       },
       "tags": [
         "AI"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "5d589a2e6ed1",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "Why biologists sense an AI reckoning ahead",
-      "excerpt": "Biologists aren’t sure whether Anthropic’s recent flood of conjectures will lead to breakthroughs. But with government funding drying up, the company’s offer to pay scientists to test them is dividing the field.",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "publishedAt": "2026-12-21T19:26:41.000Z",
-      "firstSeen": "2026-12-22T00:53:50.654Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/asterisk-slide2.jpg?resize=1200,600",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. What’s generating the most division among biologists is not a dispute over whether Claude’s ideas are good, but the fact Anthropic is now paying scientists to test them and, in doing so, may increasingly dominate how science is done.",
-        "keywords": [
-          "biologists",
-          "Anthropic",
-          "conjectures",
-          "scientific"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
       ],
       "contentHtml": null
     },
