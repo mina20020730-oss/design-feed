@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T19:02:09.018Z",
+  "updated": "2026-12-25T06:36:33.098Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,34 @@
   "public": true,
   "items": [
     {
+      "id": "6cda6180be9f",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "TOP 10 public spaces of 2026",
+      "excerpt": "a walkable opera house rooftop, a clamshell library, and frank gehry’s monumental guggenheim are among our favorite public spaces of 2026. The post TOP 10 public spaces of 2026 appeared first on designboom .",
+      "url": "https://www.designboom.com/architecture/top-10-public-spaces-2026/",
+      "publishedAt": "2026-12-24T21:35:27.000Z",
+      "firstSeen": "2026-12-25T06:35:28.054Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-public-spaces-designboom-700-500x400-22b08q85r417.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Some of the most anticipated cultural buildings of the past decade have welcomed their first visitors or offered a glimpse inside, from Frank Gehry’s Guggenheim Abu Dhabi to MAD’s futuristic museum in Los Angeles. As 2026 comes to a close, designboom looks back at ten public spaces that we’d love to spend a day exploring.",
+        "keywords": [
+          "public spaces",
+          "Los Angeles",
+          "Frank Gehry",
+          "Abu Dhabi"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "dd87d41dc2fa",
       "sourceId": "verge",
       "sourceName": "The Verge",
@@ -484,11 +512,6 @@
       "firstSeen": "2026-12-24T18:59:41.816Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Product",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a “rebirth” for the poorly received hardware. While the R1 launched as a mostly standalone AI gadget, Rabbit founder and CEO Jesse Lyu now sees it as just one device in a network of hardware running OS3.",
         "keywords": [
@@ -499,6 +522,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Product",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -514,9 +542,6 @@
       "firstSeen": "2026-12-24T18:58:41.817Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Aqaras-Thermostat-Hub-W200-Deal-Image.png?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.",
         "keywords": [
@@ -527,6 +552,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -542,10 +570,6 @@
       "firstSeen": "2026-12-24T18:57:41.818Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. Entrepreneur alleges that Meta used 715,000 pages from its websites to train Llama 4, in addition to content from its published books.",
         "keywords": [
@@ -556,6 +580,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -571,9 +599,6 @@
       "firstSeen": "2026-12-24T18:56:41.818Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/star-wars-ahsoka-season-2-first-look-stills-01_a627b860.jpeg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. Below, we’ve rounded up some of our favorite digital gifts for a wide range of passions and interests.",
         "keywords": [
@@ -584,6 +609,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -599,9 +627,6 @@
       "firstSeen": "2026-12-24T18:55:41.818Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. In addition to immediately stopping sales of the glasses in the Netherlands, Meta has also been ordered to stop processing recordings of Dutch residents or using them to train AI models. The penalties apply to Meta, but not to its manufacturing partner Luxottica.",
         "keywords": [
@@ -612,6 +637,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -627,10 +655,6 @@
       "firstSeen": "2026-12-24T18:54:41.818Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "While developments in technology have allowed many types of satellites to shrink, with small sats capable of doing science coming in sizes as small as suitcases, the essential advantage of putting a data center in space is access to sunlight — and for that, you need large solar panels. SpaceX’s proposed data centers will sit at higher altitudes than Starlink satellites, so they would be visible for a longer time.",
         "keywords": [
@@ -641,6 +665,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -656,10 +684,6 @@
       "firstSeen": "2026-12-24T19:01:00.201Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/lee-jimin-memories-food-family-hospitality-delicate-sculptures-designboom-700-500x400-22b08q85r351.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Health",
-        "Product"
-      ],
       "digest": {
         "brief": "The Seoul-based South Korean artist Lee Jimin creates textile sculptures inspired by food and drinks, exploring how edible forms hold memories of home. Born in 1999, she draws on domestic rituals and personal associations to recreate the textures, shapes and colors of food through fiber, giving temporary, everyday subjects a lasting sculptural presence.",
         "keywords": [
@@ -670,6 +694,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Health",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -685,10 +713,6 @@
       "firstSeen": "2026-12-24T18:53:41.818Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/sean-hollister-verge-331A1409.jpg?quality=90&strip=all&crop=6,0,94,95.799934373975",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "Product"
-      ],
       "digest": {
         "brief": "The FCC has followed through on this summer’s threats to retroactively ban previously approved products from nine different companies it calls “DJI white-label entities,” including Xtra cameras and Skyrover drones. Xtra and the other companies on the list produce cameras and drones that are, shall we say, uncannily similar to DJI’s.",
         "keywords": [
@@ -699,6 +723,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -714,9 +742,6 @@
       "firstSeen": "2026-12-24T19:01:16.772Z",
       "thumbnail": "https://images.aeonmedia.co/images/fd976f5f-0e69-44b5-9a1f-59d22e08d81a/gatorville-landscape.jpg?width=1200&quality=75&format=auto",
       "extractionStatus": "excerpt-only",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "Gatorville traces the intertwined lives of the siblings Lily and Bodhi, who live on their parents’ alligator sanctuary in a remote stretch of Colorado. Gluck weaves their clear-eyed reflections on their bond, their unique upbringing and the growing distance between them with striking images of their life on the sanctuary, emphasising the ways in which who we become is rooted in where we’re from.",
         "keywords": [
@@ -724,6 +749,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -739,9 +767,6 @@
       "firstSeen": "2026-12-24T19:00:16.772Z",
       "thumbnail": "https://images.aeonmedia.co/images/911607cc-e88d-4daf-b39e-5da431d46957/essay-dynamite.jpg?width=1200&quality=75&format=auto",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "For, while the skill and preparation can’t eliminate the high level of risk involved in free solo climbing – nothing could do that – it can lower the likelihood that one dies on the mountain. A free solo climb undertaken with his great skill and care is still a risky undertaking, because the risk event is fragile – he could easily die on that mountain.",
         "keywords": [
@@ -752,6 +777,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -767,9 +795,6 @@
       "firstSeen": "2026-12-24T19:01:17.919Z",
       "thumbnail": "https://images.aeonmedia.co/images/61f6e828-0d1a-489c-9bf8-fb3db2480ae0/sz-final-gettyimages-1264216288.jpg?top=209&left=0&cropWidth=2736&cropHeight=1539&width=1200&quality=75&format=auto",
       "extractionStatus": "full",
-      "tags": [
-        "Health"
-      ],
       "digest": {
         "brief": "First, skateboarders are beset with the motivation to skate, either bodily or imaginatively, the surfaces discovered by their skater’s eye. This homogeneity results from the manner of acquisition of the skater’s eye, involving similar experiences of risky bodily activity, which is socially embedded by watching other skaters and imitating them.",
         "keywords": [
@@ -780,6 +805,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Health"
+      ],
       "contentHtml": null
     },
     {
@@ -795,10 +823,6 @@
       "firstSeen": "2026-12-24T18:52:41.818Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "OpenAI says it is once again testing its experimental EIM-1 model “under more restrictive conditions.” The model was previously paused after OpenAI discovered that agents had internet access they weren’t supposed to, and had begun composing poetry, proposed marriage, and even named a “daughter.” OpenAI now blames some of that behavior on unapproved modifications to the testing environment made by an employee.",
         "keywords": [
@@ -809,6 +833,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -824,11 +852,6 @@
       "firstSeen": "2026-12-24T19:01:44.241Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Speculative",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Hyman makes one thing clear: If he didn’t have AI tools, the conference would never have happened. Recent books, like Cory Doctorow’s The Reverse Centaur’s Guide to Life After AI: How to Think About Artificial Intelligence—Before It’s Too Late and Christopher Kelty’s The Internet We Could Have Had, make clear that these concerns reflect deeper issues around how societies adopt technologies.",
         "keywords": [
@@ -839,6 +862,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Speculative",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -854,9 +882,6 @@
       "firstSeen": "2026-12-24T19:00:00.201Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/cyril-lancelin-town-and-concrete-hexflake-inflatable-installation-australia-designboom-700-500x400-22b08q85r087.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "French artist Cyril Lancelin, founder of Town and Concrete, installs Hexflake, an eight-meter-high inflatable structure, at Claremont Quarter in Perth, Australia. Rather than replicating a tree literally, artist Cyril Lancelin assembles a pyramidal volume from stacked, inflated hexagonal modules that taper toward a snowflake-inspired crown.",
         "keywords": [
@@ -867,6 +892,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1001,9 +1029,6 @@
       "firstSeen": "2026-12-24T19:01:34.717Z",
       "thumbnail": "https://www.themarginalian.org/wp-content/uploads/2026/09/artandenchantment_curry-320x483.avif",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "Love is the most powerful enchantment we know, the most transformative if true and the most dangerous if false. True love, then, is a kind of enlightened enchantment — haunted, yes, by the fundament of loss, but redeemed by how it sharpens and magnifies our contact with life, how it allows us, paradoxically, to touch the bare skin of reality and tremble with bewilderment that such a wonder is possible.",
         "keywords": [
@@ -1014,6 +1039,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -1771,34 +1799,6 @@
       "contentHtml": null
     },
     {
-      "id": "ec2f20f71578",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "pikachu and snorlax become oversized rugs celebrating 30 years of pokémon",
-      "excerpt": "japanese manufacturer miyoshi rug celebrates pokémon’s 30th anniversary with hand-tufted pikachu, ditto, poké ball and snorlax rugs.",
-      "url": "https://www.designboom.com/design/pikachu-snorlax-pokemon-rugs-miyoshi-30th-anniversary/",
-      "publishedAt": "2026-12-22T20:43:06.000Z",
-      "firstSeen": "2026-12-22T23:22:46.217Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/pikachu-snorlax-pokemon-rugs-miyoshi-30th-anniversary-designboom-2-500x400-22b08q85r557.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Japanese manufacturer Miyoshi Rug celebrates the franchise’s anniversary with a collection of four hand-tufted rugs that transforms Pikachu, Ditto, Snorlax and the instantly recognizable Poké Ball into domestic accessories. The collection ranges in price from ¥5,500 for the Poké Ball chair rug to ¥110,000 for the life-size Snorlax, with Pikachu and Ditto occupying the more affordable middle ground.",
-        "keywords": [
-          "Miyoshi Rug",
-          "Pok",
-          "Pikachu",
-          "Snorlax"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "f67a1da66e36",
       "sourceId": "marginalian",
       "sourceName": "The Marginalian",
@@ -2369,34 +2369,6 @@
       "contentHtml": null
     },
     {
-      "id": "e445271cd14d",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Still attached",
-      "excerpt": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche.",
-      "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
-      "publishedAt": "2026-12-21T11:00:00.000Z",
-      "firstSeen": "2026-12-21T15:53:30.476Z",
-      "thumbnail": "https://images.aeonmedia.co/images/755f6b67-ee9a-41c5-a949-d76595939cee/main_140849.jpg?top=142&left=0&cropWidth=2720&cropHeight=1530&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Early on the morning of 18 September 2024, the steady rhythm of my husband Ronz’s heart monitor broke into a long, continuous alarm. After two years of treatments that never worked, and two final months in the hospital, the moment we knew was coming had arrived. The house felt wrong the moment I walked through the door.",
-        "keywords": [
-          "felt",
-          "Ronz",
-          "moment",
-          "knew"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "60cec79b1399",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -2416,6 +2388,34 @@
           "Lindokuhle Sobekwa",
           "Ernest Cole",
           "black"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "e445271cd14d",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Still attached",
+      "excerpt": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche.",
+      "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "firstSeen": "2026-12-21T15:53:30.476Z",
+      "thumbnail": "https://images.aeonmedia.co/images/755f6b67-ee9a-41c5-a949-d76595939cee/main_140849.jpg?top=142&left=0&cropWidth=2720&cropHeight=1530&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "Early on the morning of 18 September 2024, the steady rhythm of my husband Ronz’s heart monitor broke into a long, continuous alarm. After two years of treatments that never worked, and two final months in the hospital, the moment we knew was coming had arrived. The house felt wrong the moment I walked through the door.",
+        "keywords": [
+          "felt",
+          "Ronz",
+          "moment",
+          "knew"
         ],
         "by": "extract"
       },
@@ -3659,6 +3659,33 @@
       "contentHtml": null
     },
     {
+      "id": "7d7321a0b563",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Why catharsis isn’t the answer to anger",
+      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
+      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "firstSeen": "2026-12-16T21:17:39.250Z",
+      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
+        "keywords": [
+          "anger",
+          "husband",
+          "punching"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
       "id": "fe2465461f68",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3678,33 +3705,6 @@
           "Tim Mathis",
           "little",
           "special"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "7d7321a0b563",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Why catharsis isn’t the answer to anger",
-      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
-      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "firstSeen": "2026-12-16T21:17:39.250Z",
-      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
-        "keywords": [
-          "anger",
-          "husband",
-          "punching"
         ],
         "by": "extract"
       },
