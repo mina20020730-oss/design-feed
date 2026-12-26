@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T13:32:19.938Z",
+  "updated": "2026-12-26T22:11:11.817Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,35 @@
   "public": true,
   "items": [
     {
+      "id": "24e6ccf38f2d",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "vertical aluminum turntable by ruka studio transforms spinning records into kinetic art",
+      "excerpt": "developed by former apple engineers, this TD-1 turntable plays vinyl vertically from a slim, machined aluminum body. The post vertical aluminum turntable by ruka studio transforms spinning records into kinetic art appeared first on designboom .",
+      "url": "https://www.designboom.com/technology/vertical-aluminum-turntable-ruka-studio-records-td-1/",
+      "publishedAt": "2026-12-26T21:35:56.000Z",
+      "firstSeen": "2026-12-26T22:10:06.195Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/td-1-turntable-ruka-studio-designboom-700-500x400-22b08q85r687.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry",
+        "Product"
+      ],
+      "digest": {
+        "brief": "A team of former Apple engineers and designers at Los Angeles-based Ruka Studio has developed the TD-1, a vertical turntable that puts spinning vinyl on display. Behind the pared-back industrial design, the team at Ruka Studio had to rethink some of the fundamental mechanics of a record player. The TD-1 marks the debut product from Ruka Studio, led by industrial designer Sam Kapor.",
+        "keywords": [
+          "Ruka Studio",
+          "record player",
+          "turntable",
+          "industrial design"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "b53fef626f03",
       "sourceId": "verge",
       "sourceName": "The Verge",
@@ -484,9 +513,6 @@
       "firstSeen": "2026-12-26T13:29:59.792Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "The proposed project still needs to undergo an environmental review before TMC can get the permit it needs to break ground. Nevertheless, Trump signed an executive order in 2025 attempting to open international waters to commercial deep-sea mining for the first time, directing NOAA to expedite permitting “in areas beyond national jurisdiction” under the 1980 US Deep Seabed Hard Mineral Resources Act (DSHMRA).",
         "keywords": [
@@ -497,6 +523,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -512,10 +541,6 @@
       "firstSeen": "2026-12-26T13:28:59.793Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2228882579.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "HMI / Mobility",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance — enough for useful extra hours on the road before you recharge, especially around town. The BMW, Mercedes, and a smartly designed Volvo EX60 underscore how European automakers are steadily closing a once-yawning technology gap with Tesla and top Chinese models.",
         "keywords": [
@@ -526,6 +551,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "HMI / Mobility",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -541,9 +570,6 @@
       "firstSeen": "2026-12-26T13:31:16.688Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/closer-look-james-turrell-as-seen-below-lens-david-altrath-designboom-700-500x400-22b08q85r212.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "David Altrath explores James Turrell’s As Seen Below, the subterranean Skyspace at ARoS Aarhus Art Museum in Denmark, through a photographic series capturing its shifting relationship between architecture, light, and perception. Across Altrath’s photographs, the chamber moves through warm amber and orange tones before shifting into saturated blue, violet, and pink.",
         "keywords": [
@@ -554,6 +580,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -569,9 +598,6 @@
       "firstSeen": "2026-12-26T13:30:16.688Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/tu-delft-out-of-place-dohar-pavilion-bangladeshi-floodplain-house-temporary-timber-pavilion-designboom-700-1-500x400-22b08q85r500.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Following Marina Tabassum’s 2024 Inheriting Wetness exhibition at TU Delft, the architect gifted her prefabricated Dohar House, originally designed for Bangladesh’s shifting Ganges Delta floodplains, to the university. Nineteen students dismantled, measured, and graded the stored materials: dark Nigerian teak framing, Koroi wood flooring, and corrugated metal cladding.",
         "keywords": [
@@ -581,6 +607,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1318,35 +1347,6 @@
       },
       "tags": [
         "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "9d9d1e7c7cf0",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "TOP 10 personal gadgets of 2026: from retro tech to playful inventions",
-      "excerpt": "from apple’s first foldable iphone to wearable tamagotchis and compostable cameras, these ten devices rethink how we interact with everyday technology.",
-      "url": "https://www.designboom.com/technology/top-10-personal-gadgets-of-2026/",
-      "publishedAt": "2026-12-24T00:34:29.000Z",
-      "firstSeen": "2026-12-24T06:28:18.222Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-personal-gadgets-of-20261-500x400-22b08q85r441.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "2026 has been a particularly playful year for personal technology, with designers and manufacturers exploring new ways to interact with everyday devices. While Apple enters the foldable smartphone era, teenage engineering revisits the compact disc, Bandai transforms its iconic Tamagotchi into a piece of jewelry, and Google Japan puts the conventional keyboard in motion.",
-        "keywords": [
-          "teenage engineering",
-          "compact disc",
-          "conventional keyboard",
-          "iconic Tamagotchi"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry",
-        "Product"
       ],
       "contentHtml": null
     },
@@ -2390,34 +2390,6 @@
       "contentHtml": null
     },
     {
-      "id": "60cec79b1399",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Afterimages",
-      "excerpt": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche.",
-      "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
-      "publishedAt": "2026-12-21T11:00:00.000Z",
-      "firstSeen": "2026-12-21T15:52:30.476Z",
-      "thumbnail": "https://images.aeonmedia.co/images/b188084f-779e-43a7-9685-de65931e6013/main-nn11555517.jpg?top=138&left=0&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In September 1966, the photographer Ernest Cole landed in New York after fleeing South Africa. The documentary photographer Lindokuhle Sobekwa, 31, was ‘born free’ the year after apartheid in South Africa was formally dismantled, but his main subject is the aftermath of violence. Sobekwa shot the project – an exploration of lives ravaged by drug addiction in Thokoza – in black and white, as an homage to Cole.",
-        "keywords": [
-          "South Africa",
-          "Lindokuhle Sobekwa",
-          "Ernest Cole",
-          "black"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "e445271cd14d",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -2437,6 +2409,34 @@
           "Ronz",
           "moment",
           "knew"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "60cec79b1399",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Afterimages",
+      "excerpt": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche.",
+      "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "firstSeen": "2026-12-21T15:52:30.476Z",
+      "thumbnail": "https://images.aeonmedia.co/images/b188084f-779e-43a7-9685-de65931e6013/main-nn11555517.jpg?top=138&left=0&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "In September 1966, the photographer Ernest Cole landed in New York after fleeing South Africa. The documentary photographer Lindokuhle Sobekwa, 31, was ‘born free’ the year after apartheid in South Africa was formally dismantled, but his main subject is the aftermath of violence. Sobekwa shot the project – an exploration of lives ravaged by drug addiction in Thokoza – in black and white, as an homage to Cole.",
+        "keywords": [
+          "South Africa",
+          "Lindokuhle Sobekwa",
+          "Ernest Cole",
+          "black"
         ],
         "by": "extract"
       },
