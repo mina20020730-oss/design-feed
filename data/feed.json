@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T18:54:42.060Z",
+  "updated": "2026-12-26T06:21:19.764Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,62 @@
   "public": true,
   "items": [
     {
+      "id": "3d88a1248f2c",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "TOP 10 chairs of 2026",
+      "excerpt": "from a mycelium chair grown underground to retired road-bike frames rebuilt as seating, we look back at the ten chair projects that we couldn’t stop thinking about in 2026.",
+      "url": "https://www.designboom.com/design/top-10-chairs-2026/",
+      "publishedAt": "2026-12-25T21:35:12.000Z",
+      "firstSeen": "2026-12-26T06:20:15.710Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/charlotte-kingsnorth-hybrid-furniture-craft-designboom-700-3-500x400-22b08q85r508.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Rounding out the list are Yinka Ilori’s light-blue Candle Holder Chair, Léa Mestres’ glass-mosaic bench depicting clouds and grass, Camilo Huinca’s hand-carved Palma Sucia, and Paweł Grunert’s wild wicker escaping a polished steel frame. Together, they capture the range of seating design that held our attention over the past twelve months, making this year’s top 10 list of chairs.",
+        "keywords": [
+          "Holder Chair",
+          "steel frame",
+          "Yinka Ilori",
+          "Camilo Huinca"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "56e19cc8f2e0",
+      "sourceId": "nngroup",
+      "sourceName": "NN/g",
+      "feedUrl": "https://www.nngroup.com/feed/rss/",
+      "mode": "practice",
+      "title": "Top 10 UX Videos of 2026",
+      "excerpt": "The videos published in 2026 that were most popular at launch. These are the videos published in 2026 that were most popular with our audience at launch. Each video runs for 3–7 minutes.",
+      "url": "https://www.nngroup.com/articles/top-videos-2026/",
+      "publishedAt": "2026-12-25T18:00:00.000Z",
+      "firstSeen": "2026-12-26T06:20:11.325Z",
+      "thumbnail": "https://media.nngroup.com/media/articles/opengraph_images/Top_10_Videos2026.png",
+      "extractionStatus": "full",
+      "tags": [
+        "Product",
+        "UX"
+      ],
+      "digest": {
+        "brief": "A close look at how complementary colors, visual hierarchy, and clean imagery come together to make Ritual. Learn the difference between perceived and operational simplicity for expert users. Neuroinclusive design helps all users by focusing on simplicity, clarity, control, support, and co-creation.",
+        "keywords": [
+          "Learn",
+          "users",
+          "design"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "eed303663640",
       "sourceId": "verge",
       "sourceName": "The Verge",
@@ -484,9 +540,6 @@
       "firstSeen": "2026-12-25T18:52:19.774Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Adam Mosseri’s Negroni, as described by the recipe in the post, contains seven ingredients — none of which are Campari. The Negroni is Italian by birth, and according to my copy of 3-Ingredient Cocktails by cocktail writer Robert Simonson, was named after “a bibulous, globetrotting, rodeo-riding Florentine count who liked his Americanos strong… a crazy origin story that nonetheless seems to be true.”",
         "keywords": [
@@ -497,6 +550,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -512,11 +568,6 @@
       "firstSeen": "2026-12-25T18:51:19.775Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry",
-        "Speculative"
-      ],
       "digest": {
         "brief": "Huang had, after all, resigned from Nvidia, after two affairs — one with a businesswoman who had ties to the Chinese intelligence community and one with a subordinate — came to public attention. When Huang made his public return to Nvidia’s throne, just days after he stepped down, the founder class celebrated.",
         "keywords": [
@@ -527,6 +578,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry",
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -542,15 +598,15 @@
       "firstSeen": "2026-12-25T18:50:19.776Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "HMI / Mobility",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "5 billion quarterly loss - and facing an existential threat that money alone can't fix. That regulatory debacle, stemming from the EPA's 2015 discovery that VW's diesel engines could detect regulatory emissions tests and run more cleanly to pass them, was surely expensive, but the fallout never broke VW's core business.",
         "keywords": [],
         "by": "extract"
       },
+      "tags": [
+        "HMI / Mobility",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -566,10 +622,6 @@
       "firstSeen": "2026-12-25T18:54:21.428Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/usfws-tagged-black-and-gold-bumble-bee-participates-behavioral-study-thumb.jpg?resize=1200,600",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north, traveling several hundred miles from Mexico. Daniels is among a growing number of researchers building a kind of internet of insects, powered by networks of tiny trackers attached to critters like butterflies and bumblebees.",
         "keywords": [
@@ -580,6 +632,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -652,9 +708,6 @@
       "firstSeen": "2026-12-25T18:51:36.064Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/glow-eindhoven-studio-koen-steger-atelier-hendriksen-bubbelbath-light-installation-designboom-700-500x400-22b08q85r087.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "For the GLOW 2026 light festival in Eindhoven, Studio Koen Steger, in collaboration with Atelier Hendriksen, installs The Bubbelbath, a temporary light installation that reinterprets a public square as an oversized bathtub. The post 200 illuminated bubbles form inflatable canopy suspended above eindhoven square appeared first on designboom.",
         "keywords": [
@@ -665,6 +718,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1574,34 +1630,6 @@
       "contentHtml": null
     },
     {
-      "id": "676069aa5c41",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "not a club for insiders: how hong kong design centre opens design to everyone",
-      "excerpt": "from citywide activations to rent-free retail incubation, hong kong design centre bridges creative studios, global business, and the wider public.",
-      "url": "https://www.designboom.com/design/hong-kong-design-centre-opens-design-to-everyone-interview/",
-      "publishedAt": "2026-12-23T09:30:24.000Z",
-      "firstSeen": "2026-12-23T14:05:12.199Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/hong-kong-design-centre-designboom-700-1-500x400-22b08q85r109.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Across Hong Kong, design is stepping out of traditional gallery spaces and weaving directly into the city’s daily rhythms. Spearheaded by Hong Kong Design Centre (HKDC), this citywide movement is driven by a clear mission: to support the local design sector while promoting the value and application of design across all disciplines, both locally and internationally.",
-        "keywords": [
-          "Hong Kong",
-          "Design Centre",
-          "HKDC",
-          "sector"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "1c9d70d99d34",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -2364,34 +2392,6 @@
       "contentHtml": null
     },
     {
-      "id": "60cec79b1399",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Afterimages",
-      "excerpt": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche.",
-      "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
-      "publishedAt": "2026-12-21T11:00:00.000Z",
-      "firstSeen": "2026-12-21T15:52:30.476Z",
-      "thumbnail": "https://images.aeonmedia.co/images/b188084f-779e-43a7-9685-de65931e6013/main-nn11555517.jpg?top=138&left=0&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In September 1966, the photographer Ernest Cole landed in New York after fleeing South Africa. The documentary photographer Lindokuhle Sobekwa, 31, was ‘born free’ the year after apartheid in South Africa was formally dismantled, but his main subject is the aftermath of violence. Sobekwa shot the project – an exploration of lives ravaged by drug addiction in Thokoza – in black and white, as an homage to Cole.",
-        "keywords": [
-          "South Africa",
-          "Lindokuhle Sobekwa",
-          "Ernest Cole",
-          "black"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "e445271cd14d",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -2411,6 +2411,34 @@
           "Ronz",
           "moment",
           "knew"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "60cec79b1399",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Afterimages",
+      "excerpt": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche.",
+      "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "firstSeen": "2026-12-21T15:52:30.476Z",
+      "thumbnail": "https://images.aeonmedia.co/images/b188084f-779e-43a7-9685-de65931e6013/main-nn11555517.jpg?top=138&left=0&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "In September 1966, the photographer Ernest Cole landed in New York after fleeing South Africa. The documentary photographer Lindokuhle Sobekwa, 31, was ‘born free’ the year after apartheid in South Africa was formally dismantled, but his main subject is the aftermath of violence. Sobekwa shot the project – an exploration of lives ravaged by drug addiction in Thokoza – in black and white, as an homage to Cole.",
+        "keywords": [
+          "South Africa",
+          "Lindokuhle Sobekwa",
+          "Ernest Cole",
+          "black"
         ],
         "by": "extract"
       },
@@ -4751,34 +4779,6 @@
       },
       "tags": [
         "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "76638b6888cd",
-      "sourceId": "nngroup",
-      "sourceName": "NN/g",
-      "feedUrl": "https://www.nngroup.com/feed/rss/",
-      "mode": "practice",
-      "title": "UX Conference March Announced (Mar 1 - Mar 4)",
-      "excerpt": "Take up to 2 in-depth training courses, teaching user experience best practices for successful design. Live online training focused on long-lasting skills for UX professionals. March 1-4, 2027 (Americas) | March 205 (Asia/AU).",
-      "url": "https://www.nngroup.com/training/nov-asia-au/",
-      "publishedAt": "2026-11-20T03:44:24.000Z",
-      "firstSeen": "2026-11-24T13:34:23.135Z",
-      "thumbnail": "https://media.nngroup.com/media/events/opengraph_images/Mar_Asia__Event_card.png",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Live online courses about UX best practices, proven methods, and hands-on exercises led by NN/g experts and world-class invited speakers. Attend and pass exams for any 5 courses to earn a UX Certificate. Pass at least 5 courses in one topic, and receive Specialty recognition on your UX Certificate.",
-        "keywords": [
-          "pass exams",
-          "receive Specialty",
-          "Live online",
-          "Certificate"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "UX"
       ],
       "contentHtml": null
     },
