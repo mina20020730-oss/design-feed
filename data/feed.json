@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T06:21:19.764Z",
+  "updated": "2026-12-26T13:32:19.938Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,118 @@
   "public": true,
   "items": [
     {
+      "id": "b53fef626f03",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "excerpt": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor.",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "publishedAt": "2026-12-26T13:00:00.000Z",
+      "firstSeen": "2026-12-26T13:29:59.792Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The proposed project still needs to undergo an environmental review before TMC can get the permit it needs to break ground. Nevertheless, Trump signed an executive order in 2025 attempting to open international waters to commercial deep-sea mining for the first time, directing NOAA to expedite permitting “in areas beyond national jurisdiction” under the 1980 US Deep Seabed Hard Mineral Resources Act (DSHMRA).",
+        "keywords": [
+          "deep-sea mining",
+          "national jurisdiction",
+          "Trump signed",
+          "international waters"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "588894669ce2",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+      "excerpt": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town.",
+      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "publishedAt": "2026-12-26T12:00:00.000Z",
+      "firstSeen": "2026-12-26T13:28:59.793Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2228882579.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "HMI / Mobility",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance — enough for useful extra hours on the road before you recharge, especially around town. The BMW, Mercedes, and a smartly designed Volvo EX60 underscore how European automakers are steadily closing a once-yawning technology gap with Tesla and top Chinese models.",
+        "keywords": [
+          "European automakers",
+          "BMW iX3",
+          "Chinese models",
+          "Mercedes"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "d82dfbc8b7d3",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "a closer look inside james turrell’s as seen below through the lens of david altrath",
+      "excerpt": "descending beneath a grassy landscape in αarhus, the subterranean installation transforms a circular architectural chamber into an ever-changing field of light.",
+      "url": "https://www.designboom.com/architecture/closer-look-james-turrell-as-seen-below-lens-david-altrath/",
+      "publishedAt": "2026-12-26T11:50:46.000Z",
+      "firstSeen": "2026-12-26T13:31:16.688Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/closer-look-james-turrell-as-seen-below-lens-david-altrath-designboom-700-500x400-22b08q85r212.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "David Altrath explores James Turrell’s As Seen Below, the subterranean Skyspace at ARoS Aarhus Art Museum in Denmark, through a photographic series capturing its shifting relationship between architecture, light, and perception. Across Altrath’s photographs, the chamber moves through warm amber and orange tones before shifting into saturated blue, violet, and pink.",
+        "keywords": [
+          "David Altrath",
+          "James Turrell",
+          "Seen",
+          "chamber"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "5bf71d56e3fc",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "students adapt bangladeshi floodplain house into timber pavilion for delft’s botanical garden",
+      "excerpt": "developed within tu delft’s out of place? studio, the dohar pavilion reconfigures marina tabassum’s donated bangladeshi floodplain house into a temporary, reversible timber structure for delft’s botanical garden.",
+      "url": "https://www.designboom.com/architecture/students-bangladeshi-floodplain-dohar-house-timber-pavilion-delft-botanical-garden/",
+      "publishedAt": "2026-12-26T07:25:09.000Z",
+      "firstSeen": "2026-12-26T13:30:16.688Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/tu-delft-out-of-place-dohar-pavilion-bangladeshi-floodplain-house-temporary-timber-pavilion-designboom-700-1-500x400-22b08q85r500.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Following Marina Tabassum’s 2024 Inheriting Wetness exhibition at TU Delft, the architect gifted her prefabricated Dohar House, originally designed for Bangladesh’s shifting Ganges Delta floodplains, to the university. Nineteen students dismantled, measured, and graded the stored materials: dark Nigerian teak framing, Koroi wood flooring, and corrugated metal cladding.",
+        "keywords": [
+          "students",
+          "Delft",
+          "House"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "3d88a1248f2c",
       "sourceId": "designboom",
       "sourceName": "designboom",
@@ -482,11 +594,8 @@
       "url": "https://www.designboom.com/design/top-10-chairs-2026/",
       "publishedAt": "2026-12-25T21:35:12.000Z",
       "firstSeen": "2026-12-26T06:20:15.710Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/charlotte-kingsnorth-hybrid-furniture-craft-designboom-700-3-500x400-22b08q85r508.jpg",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/charlotte-kingsnorth-hybrid-furniture-craft-designboom-700-3-500x400-22b08q85r932.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Rounding out the list are Yinka Ilori’s light-blue Candle Holder Chair, Léa Mestres’ glass-mosaic bench depicting clouds and grass, Camilo Huinca’s hand-carved Palma Sucia, and Paweł Grunert’s wild wicker escaping a polished steel frame. Together, they capture the range of seating design that held our attention over the past twelve months, making this year’s top 10 list of chairs.",
         "keywords": [
@@ -497,6 +606,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -512,10 +624,6 @@
       "firstSeen": "2026-12-26T06:20:11.325Z",
       "thumbnail": "https://media.nngroup.com/media/articles/opengraph_images/Top_10_Videos2026.png",
       "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "UX"
-      ],
       "digest": {
         "brief": "A close look at how complementary colors, visual hierarchy, and clean imagery come together to make Ritual. Learn the difference between perceived and operational simplicity for expert users. Neuroinclusive design helps all users by focusing on simplicity, clarity, control, support, and co-creation.",
         "keywords": [
@@ -525,6 +633,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product",
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -649,7 +761,7 @@
       "url": "https://www.designboom.com/art/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage/",
       "publishedAt": "2026-12-25T09:07:34.000Z",
       "firstSeen": "2026-12-23T14:07:12.199Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage-designboom-700-500x400-22b08q85r556.jpg",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage-designboom-700-500x400-22b08q85r688.jpg",
       "extractionStatus": "full",
       "digest": {
         "brief": "In the chapel of Les 3 CHA art center in Châteaugiron, France, seven wooden automata move large pieces of silk through the air in Fanion Locomotion, an installation by Pinaffo & Pluvinage. In the installation by the French artist duo Pinaffo & Pluvinage, the silk fabrics act as instruments for recording these invisible forces, responding to air currents through subtle changes in shape and direction.",
@@ -895,35 +1007,6 @@
       "contentHtml": null
     },
     {
-      "id": "ec3aab4dd015",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The night sky is not your server farm",
-      "excerpt": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living?",
-      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "publishedAt": "2026-12-24T12:00:00.000Z",
-      "firstSeen": "2026-12-24T18:54:41.818Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "While developments in technology have allowed many types of satellites to shrink, with small sats capable of doing science coming in sizes as small as suitcases, the essential advantage of putting a data center in space is access to sunlight — and for that, you need large solar panels. SpaceX’s proposed data centers will sit at higher altitudes than Starlink satellites, so they would be visible for a longer time.",
-        "keywords": [
-          "data centers",
-          "solar panels",
-          "Starlink satellites",
-          "SpaceX"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "4d3c23316acf",
       "sourceId": "designboom",
       "sourceName": "designboom",
@@ -948,35 +1031,6 @@
       },
       "tags": [
         "Health",
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "cf46db0ee3d6",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
-      "excerpt": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones.",
-      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-      "publishedAt": "2026-12-24T11:27:03.000Z",
-      "firstSeen": "2026-12-24T18:53:41.818Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/sean-hollister-verge-331A1409.jpg?quality=90&strip=all&crop=6,0,94,95.799934373975",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The FCC has followed through on this summer’s threats to retroactively ban previously approved products from nine different companies it calls “DJI white-label entities,” including Xtra cameras and Skyrover drones. Xtra and the other companies on the list produce cameras and drones that are, shall we say, uncannily similar to DJI’s.",
-        "keywords": [
-          "DJI",
-          "FCC",
-          "products",
-          "Xtra"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry",
         "Product"
       ],
       "contentHtml": null
@@ -1464,34 +1518,6 @@
       "contentHtml": null
     },
     {
-      "id": "a5b3fa3bf549",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "designboom listens: the festive soundtrack from our favorite holiday films",
-      "excerpt": "the designboom team shares the christmas songs and movie soundtracks that bring back memories, inspire traditions, and make the festive season feel special.",
-      "url": "https://www.designboom.com/design/designboom-listens-festive-soundtrack-favorite-holiday-films/",
-      "publishedAt": "2026-12-23T11:22:45.000Z",
-      "firstSeen": "2026-12-23T14:08:12.199Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/designboom-listens-festive-soundtrack-favorite-holiday-films-designboom-700-500x400-22b08q85r315.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "This year, we launched designboom listens as a way to get closer to the people shaping the worlds of art, architecture, and design through the music they love. With the festive season here, we invited the designboom team to revisit some of their favorite Christmas and winter movie moments, choosing the songs that have stayed with them long after the credits rolled.",
-        "keywords": [
-          "designboom listens",
-          "favorite Christmas",
-          "festive",
-          "movie"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "32751e5ec16d",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -1569,34 +1595,6 @@
       },
       "tags": [
         "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "44dca35ccb32",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "snøhetta and batlleiroig win competition for liceu mar, a cultural landmark on barcelona’s waterfront",
-      "excerpt": "the winning proposal allocates just 10–15% of the 46,000 sqm moll d’espanya site to the cultural building, prioritizing open space and public access to the mediterranean.",
-      "url": "https://www.designboom.com/architecture/snohetta-batlleiroig-competition-liceu-mar-cultural-landmark-barcelona-waterfront/",
-      "publishedAt": "2026-12-23T10:56:15.000Z",
-      "firstSeen": "2026-12-23T14:06:12.199Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/snohetta-batlleiroig-competition-liceu-mar-cultural-landmark-barcelona-waterfront-designboom-700-500x400-22b08q85r699.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The team led by Snøhetta and Batlleiroig wins the international architecture and urban design competition for Liceu Mar, a new cultural venue on Barcelona’s Mediterranean waterfront. Developed in collaboration with the Gran Teatre del Liceu, Barcelona’s historic opera house, and the Port of Barcelona, the project aims to extend the artistic, educational, and social mission of the institution towards the sea.",
-        "keywords": [
-          "Liceu Mar",
-          "Gran Teatre",
-          "historic opera",
-          "cultural"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -2392,34 +2390,6 @@
       "contentHtml": null
     },
     {
-      "id": "e445271cd14d",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Still attached",
-      "excerpt": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche.",
-      "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
-      "publishedAt": "2026-12-21T11:00:00.000Z",
-      "firstSeen": "2026-12-21T15:53:30.476Z",
-      "thumbnail": "https://images.aeonmedia.co/images/755f6b67-ee9a-41c5-a949-d76595939cee/main_140849.jpg?top=142&left=0&cropWidth=2720&cropHeight=1530&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Early on the morning of 18 September 2024, the steady rhythm of my husband Ronz’s heart monitor broke into a long, continuous alarm. After two years of treatments that never worked, and two final months in the hospital, the moment we knew was coming had arrived. The house felt wrong the moment I walked through the door.",
-        "keywords": [
-          "felt",
-          "Ronz",
-          "moment",
-          "knew"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "60cec79b1399",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -2439,6 +2409,34 @@
           "Lindokuhle Sobekwa",
           "Ernest Cole",
           "black"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "e445271cd14d",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Still attached",
+      "excerpt": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche.",
+      "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "firstSeen": "2026-12-21T15:53:30.476Z",
+      "thumbnail": "https://images.aeonmedia.co/images/755f6b67-ee9a-41c5-a949-d76595939cee/main_140849.jpg?top=142&left=0&cropWidth=2720&cropHeight=1530&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "Early on the morning of 18 September 2024, the steady rhythm of my husband Ronz’s heart monitor broke into a long, continuous alarm. After two years of treatments that never worked, and two final months in the hospital, the moment we knew was coming had arrived. The house felt wrong the moment I walked through the door.",
+        "keywords": [
+          "felt",
+          "Ronz",
+          "moment",
+          "knew"
         ],
         "by": "extract"
       },
@@ -3682,33 +3680,6 @@
       "contentHtml": null
     },
     {
-      "id": "7d7321a0b563",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Why catharsis isn’t the answer to anger",
-      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
-      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "firstSeen": "2026-12-16T21:17:39.250Z",
-      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
-        "keywords": [
-          "anger",
-          "husband",
-          "punching"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "fe2465461f68",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3728,6 +3699,33 @@
           "Tim Mathis",
           "little",
           "special"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "7d7321a0b563",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Why catharsis isn’t the answer to anger",
+      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
+      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "firstSeen": "2026-12-16T21:17:39.250Z",
+      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
+        "keywords": [
+          "anger",
+          "husband",
+          "punching"
         ],
         "by": "extract"
       },
