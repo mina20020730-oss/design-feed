@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T06:08:37.561Z",
+  "updated": "2026-12-27T13:45:07.661Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,63 @@
   "public": true,
   "items": [
     {
+      "id": "13d97235e446",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "How China’s EVs became an existential threat to the US",
+      "excerpt": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes.",
+      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "publishedAt": "2026-12-27T12:00:00.000Z",
+      "firstSeen": "2026-12-27T13:42:48.174Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry",
+        "HMI / Mobility"
+      ],
+      "digest": {
+        "brief": "Few people have watched the global auto industry transform from as close range as Michael Dunne. Now the head of advisory firm Dunne Insights, Dunne has spent years warning Western automakers about the “tsunami” of Chinese electric vehicles reshaping global markets — even as those cars remain largely invisible on American roads.",
+        "keywords": [
+          "auto industry",
+          "Michael Dunne",
+          "Western automakers",
+          "cars"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "6b11ef0c525c",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "layered ceramic tiles echo overlapping textures of samurai armor inside yokozuna izakaya bar in brazil",
+      "excerpt": "a contemporary reinterpretation of the japanese izakaya, where overlapping ceramic roof tiles, layered fabrics and expressive timber joinery draw inspiration from traditional samurai attire and japanese craftsmanship.",
+      "url": "https://www.designboom.com/architecture/layered-ceramic-tiles-overlapping-textures-samurai-armor-yokozuna-izakaya-bar-brazil-faust-arquitetos/",
+      "publishedAt": "2026-12-27T07:15:02.000Z",
+      "firstSeen": "2026-12-27T13:44:03.162Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/faust-arquitetos-yokozuna-izakaya-traditional-japanese-izakaya-brazil-designboom-700-500x400-22b08q85r209.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Designed by Faust Arquitetos, Yokozuna Izakaya in Curitiba, Brazil, reinterprets the traditional Japanese izakaya as an informal urban gathering space organized around a central counter. Ceramic roof tiles, common to both Japanese and Brazilian architecture, are repositioned to clad the counter in overlapping, slightly flared rows that recall the lamellae of ō-yoroi samurai armor.",
+        "keywords": [
+          "Yokozuna Izakaya",
+          "samurai armor",
+          "Faust Arquitetos",
+          "traditional Japanese"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "82a2604f3b32",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -484,9 +541,6 @@
       "firstSeen": "2026-12-27T06:07:32.673Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/weetap-bank-card-filament-multigenerational-families-sq-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Scottish design studio Filament has created a split bank card that only works when both parts are connected, encouraging multigenerational families to spend time and money together. To create a payment method that only functions when the two parts come together, Filament took a standard contactless bank card and simply separated the chip and pin element from the embedded antenna.",
         "keywords": [
@@ -497,6 +551,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -526,6 +583,88 @@
         "Tech Industry",
         "Product"
       ],
+      "contentHtml": null
+    },
+    {
+      "id": "81e7348d5d1c",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "How to Hear the Voice of Intuition: Music, the Harmonics of Wholeness, and the Key to the Prison of Reason",
+      "excerpt": "We are singing stardust. Before we spoke, before we summed, we sang — older than language, more primal than mathematics, it is music we sent into interstellar space when we reached for contact, trying to articulate to an alien civilization who and what we are.",
+      "url": "https://www.themarginalian.org/2026/12/26/alice-parker-music/",
+      "publishedAt": "2026-12-26T18:06:51.000Z",
+      "firstSeen": "2026-12-27T13:44:37.960Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2024/07/walker_bubbles_TheMarginalian.jpg?resize=680%2C941&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "Before we spoke, before we summed, we sang — older than language, more primal than mathematics, it is music we sent into interstellar space when we reached for contact, trying to articulate to an alien civilization who and what we are. “The use of music is to remind us how short a time we have a body,” Richard Powers wrote in one of my favorite books.",
+        "keywords": [
+          "music",
+          "body"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "9853e4d74817",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "Henry Miller on the Secret to Growth, in Art and in Life",
+      "excerpt": "\"The reality is always there, and it is preceded by vision. And if one keeps looking steadily the vision crystallizes into fact or deed. There is no escaping it. It doesn’t matter what route one travels.\"",
+      "url": "https://www.themarginalian.org/2026/12/26/henry-miller-watercolor/",
+      "publishedAt": "2026-12-26T17:29:49.000Z",
+      "firstSeen": "2026-12-27T13:43:37.960Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2022/08/thewatersreglitterized_henrymiller.jpg?fit=320%2C481&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "Painting was always something he did in the margins of his primary calling, but it sprang from the heart of his being and made him fall in love with life anew. Two decades before publishing the aptly titled out-of-print treasure To Paint Is to Love Again, Miller first began formulating his thoughts on art, life, and the dialogue between the two in the slender 1950 book The Waters Reglitterized (public library).",
+        "keywords": [
+          "life",
+          "Miller",
+          "art",
+          "love"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "acf659406677",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "The Third Self: Mary Oliver on Creativity and Time",
+      "excerpt": "\"The most regretful people on earth are those who felt the call to creative work, who felt their own creative power restive and uprising, and gave to it neither power nor time.\"",
+      "url": "https://www.themarginalian.org/2026/12/26/mary-oliver-upstream-creativity-power-time/",
+      "publishedAt": "2026-12-26T17:15:07.000Z",
+      "firstSeen": "2026-12-27T13:42:37.960Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2016/10/maryoliver_upstream.jpg?fit=320%2C485&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "“In the wholeheartedness of concentration,” the poet Jane Hirshfield wrote in her beautiful inquiry into the effortless effort of creativity, “world and self begin to cohere. Echoing Borges’s puzzlement over our divided personhood, Oliver sets out to excavate the building blocks of the self in order to understand its parallel capacities for focused creative flow and merciless interruption.",
+        "keywords": [
+          "self",
+          "Jane Hirshfield",
+          "Oliver",
+          "concentration"
+        ],
+        "by": "extract"
+      },
       "contentHtml": null
     },
     {
@@ -1007,34 +1146,6 @@
       "contentHtml": null
     },
     {
-      "id": "ee648ce0942b",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-      "excerpt": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras.",
-      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-      "publishedAt": "2026-12-24T12:34:55.000Z",
-      "firstSeen": "2026-12-24T18:55:41.818Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. In addition to immediately stopping sales of the glasses in the Netherlands, Meta has also been ordered to stop processing recordings of Dutch residents or using them to train AI models. The penalties apply to Meta, but not to its manufacturing partner Luxottica.",
-        "keywords": [
-          "Meta",
-          "glasses",
-          "ordered",
-          "smart"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "4d3c23316acf",
       "sourceId": "designboom",
       "sourceName": "designboom",
@@ -1347,35 +1458,6 @@
       "tags": [
         "Speculative"
       ],
-      "contentHtml": null
-    },
-    {
-      "id": "9d9d1e7c7cf0",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "TOP 10 personal gadgets of 2026: from retro tech to playful inventions",
-      "excerpt": "from apple’s first foldable iphone to wearable tamagotchis and compostable cameras, these ten devices rethink how we interact with everyday technology.",
-      "url": "https://www.designboom.com/technology/top-10-personal-gadgets-of-2026/",
-      "publishedAt": "2026-12-24T00:34:29.000Z",
-      "firstSeen": "2026-12-27T05:58:35.314Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-personal-gadgets-of-20261-500x400-22b08q85r441.jpg",
-      "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "Product"
-      ],
-      "digest": {
-        "brief": "2026 has been a particularly playful year for personal technology, with designers and manufacturers exploring new ways to interact with everyday devices. While Apple enters the foldable smartphone era, teenage engineering revisits the compact disc, Bandai transforms its iconic Tamagotchi into a piece of jewelry, and Google Japan puts the conventional keyboard in motion.",
-        "keywords": [
-          "teenage engineering",
-          "compact disc",
-          "conventional keyboard",
-          "iconic Tamagotchi"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -2610,33 +2692,6 @@
       "contentHtml": null
     },
     {
-      "id": "7bd163be0342",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "Finding Sanity in Sprezzatura: The Lost 16th-century Italian Art of Living with Fluency, Serenity, and Openness to Wonder",
-      "excerpt": "Language is a container for thought and feeling that shapes the contents. The great danger is that we come to mistake the shape for the substance, reducing concepts and experiences we cannot name or contain to the words tasked with holding the spill of the ineffable.",
-      "url": "https://www.themarginalian.org/2026/12/19/sprezzatura/",
-      "publishedAt": "2026-12-19T09:00:25.000Z",
-      "firstSeen": "2026-12-20T12:39:45.298Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2025/07/unforgivable_campo.jpg?fit=320%2C512&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The more complex and tessellated the concept, the emotion, the experience, the more deficient the word for it and the more urgent the yearning to speak it with the tongue of the mind, to give it shape in sound and meaning in metaphor. Over and over, we have struggled to name that quality of being, that state of mind, that orientation of the spirit which “the good life” asks of us.",
-        "keywords": [
-          "name",
-          "word",
-          "life"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "0597212614d7",
       "sourceId": "core77",
       "sourceName": "Core77",
@@ -2678,35 +2733,6 @@
       "tags": [
         "Product",
         "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "0a79fe43ff8a",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "How to Get Over Someone: Help for Heartbreak from the Evolutionary History of Hiccups",
-      "excerpt": "Long before he became the world’s most beloved neurologist, Oliver Sacks was a twenty-seven-year-old medical resident on his first hospital post when an operation left one of his patients with an unstoppable hiccup.",
-      "url": "https://www.themarginalian.org/2026/12/18/heartbreak-hiccups/",
-      "publishedAt": "2026-12-18T21:01:12.000Z",
-      "firstSeen": "2026-12-19T12:36:54.614Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/02/TadpoleGalaxy_TheMarginalian.jpg?resize=680%2C743&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Fearing his patient might suffer the same fate unless something jolted his brain out of the spasmodic loop, Oliver suggested something radical yet emblematic of what would become his lifelong gift for harmonizing the physiology of the body and the poetry of the mind: bringing in a hypnotist. The patient woke up, free from hiccups, and they never recurred.",
-        "keywords": [
-          "hiccups",
-          "patient",
-          "brain",
-          "Oliver"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative",
-        "Health"
       ],
       "contentHtml": null
     },
@@ -2765,29 +2791,6 @@
       "tags": [
         "Product",
         "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "918cb57cfd19",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "Bertrand Russell on the Two Ingredients of Sanity in a Crazy World",
-      "excerpt": "“It is said that his time was easier than ours,” James Baldwin wrote in his magnificent essay on Shakespeare, “but I doubt it — no time can be easy if one is living through it.” The world has always been ending.",
-      "url": "https://www.themarginalian.org/2026/12/18/bertrand-russell-sanity/",
-      "publishedAt": "2026-12-18T17:27:28.000Z",
-      "firstSeen": "2026-12-19T12:35:54.614Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/05/inpraiseofidleness_essays_russell.jpg?fit=320%2C434&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The attempt to escape from pain drives men to triviality, to self-deception, to the invention of vast collective myths. Perhaps we can let philosopher Martha Nussbaum edit him instead with her rigorously reasoned insistence that “emotions are not just the fuel that powers the psychological mechanism of a reasoning creature, they are parts, highly complex and messy parts, of this creature’s reasoning itself.”",
-        "keywords": [],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
       ],
       "contentHtml": null
     },
@@ -3680,33 +3683,6 @@
       "contentHtml": null
     },
     {
-      "id": "7d7321a0b563",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Why catharsis isn’t the answer to anger",
-      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
-      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "firstSeen": "2026-12-16T21:17:39.250Z",
-      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
-        "keywords": [
-          "anger",
-          "husband",
-          "punching"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "fe2465461f68",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3726,6 +3702,33 @@
           "Tim Mathis",
           "little",
           "special"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "7d7321a0b563",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Why catharsis isn’t the answer to anger",
+      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
+      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "firstSeen": "2026-12-16T21:17:39.250Z",
+      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
+        "keywords": [
+          "anger",
+          "husband",
+          "punching"
         ],
         "by": "extract"
       },
