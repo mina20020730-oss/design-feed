@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T13:45:07.661Z",
+  "updated": "2026-12-27T22:32:46.973Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,62 @@
   "public": true,
   "items": [
     {
+      "id": "399bf0738b19",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "architecture that asks us to bow: designing for ritual and restraint",
+      "excerpt": "through acts of bowing and kneeling, architects invite us to experience space with a heightened sense of reverence. The post architecture that asks us to bow: designing for ritual and restraint appeared first on designboom .",
+      "url": "https://www.designboom.com/architecture/bow-ritual-restraint-japanese-teahouses-mosques-altars-appetites/",
+      "publishedAt": "2026-12-27T21:35:53.000Z",
+      "firstSeen": "2026-12-27T22:31:42.378Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/architecture-teaches-bow-kneel-ceremony-altar-appetite-tea-house-designboom-700-1-500x400-22b08q85r458.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "To enter a traditional Japanese teahouse, or chashitsu, a guest must first bring their body close to the ground. In Islamic architecture, a ritual ‘ablution’ before prayer calls for spaces with their own architectural vocabulary. Architect Terunobu Fujimori takes the physical demands of the traditional teahouse in an entirely different direction with his Takasugi-an, completed in 2004 in Chino, Japan.",
+        "keywords": [
+          "architecture",
+          "ritual",
+          "teahouse",
+          "physical"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "7c3859b2ebca",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+      "excerpt": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music.",
+      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+      "publishedAt": "2026-12-27T14:00:00.000Z",
+      "firstSeen": "2026-12-27T22:30:30.101Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&strip=all&crop=13.6,11.040267362631,68.799993896484,78.639467684466",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. My son has been spending a lot of time with the latest generation of Yoto’s music player since it launched in late September for $109. The Yoto Mini offers a lot that isn’t of interest to our son yet, much of which is accessible via the green button located on its right-hand side.",
+        "keywords": [
+          "Yoto Mini",
+          "music player",
+          "green button",
+          "kid"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "13d97235e446",
       "sourceId": "verge",
       "sourceName": "The Verge",
@@ -484,10 +540,6 @@
       "firstSeen": "2026-12-27T13:42:48.174Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "HMI / Mobility"
-      ],
       "digest": {
         "brief": "Few people have watched the global auto industry transform from as close range as Michael Dunne. Now the head of advisory firm Dunne Insights, Dunne has spent years warning Western automakers about the “tsunami” of Chinese electric vehicles reshaping global markets — even as those cars remain largely invisible on American roads.",
         "keywords": [
@@ -498,6 +550,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry",
+        "HMI / Mobility"
+      ],
       "contentHtml": null
     },
     {
@@ -513,9 +569,6 @@
       "firstSeen": "2026-12-27T13:44:03.162Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/faust-arquitetos-yokozuna-izakaya-traditional-japanese-izakaya-brazil-designboom-700-500x400-22b08q85r209.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Designed by Faust Arquitetos, Yokozuna Izakaya in Curitiba, Brazil, reinterprets the traditional Japanese izakaya as an informal urban gathering space organized around a central counter. Ceramic roof tiles, common to both Japanese and Brazilian architecture, are repositioned to clad the counter in overlapping, slightly flared rows that recall the lamellae of ō-yoroi samurai armor.",
         "keywords": [
@@ -526,6 +579,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -567,7 +623,7 @@
       "url": "https://www.designboom.com/technology/vertical-aluminum-turntable-ruka-studio-records-td-1/",
       "publishedAt": "2026-12-26T21:35:56.000Z",
       "firstSeen": "2026-12-26T22:10:06.195Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/td-1-turntable-ruka-studio-designboom-700-500x400-22b08q85r687.jpg",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/td-1-turntable-ruka-studio-designboom-05-1-500x400-22b08q85r968.jpg",
       "extractionStatus": "full",
       "digest": {
         "brief": "A team of former Apple engineers and designers at Los Angeles-based Ruka Studio has developed the TD-1, a vertical turntable that puts spinning vinyl on display. Behind the pared-back industrial design, the team at Ruka Studio had to rethink some of the fundamental mechanics of a record player. The TD-1 marks the debut product from Ruka Studio, led by industrial designer Sam Kapor.",
@@ -598,9 +654,6 @@
       "firstSeen": "2026-12-27T13:44:37.960Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2024/07/walker_bubbles_TheMarginalian.jpg?resize=680%2C941&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "Before we spoke, before we summed, we sang — older than language, more primal than mathematics, it is music we sent into interstellar space when we reached for contact, trying to articulate to an alien civilization who and what we are. “The use of music is to remind us how short a time we have a body,” Richard Powers wrote in one of my favorite books.",
         "keywords": [
@@ -609,6 +662,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -624,9 +680,6 @@
       "firstSeen": "2026-12-27T13:43:37.960Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2022/08/thewatersreglitterized_henrymiller.jpg?fit=320%2C481&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "Painting was always something he did in the margins of his primary calling, but it sprang from the heart of his being and made him fall in love with life anew. Two decades before publishing the aptly titled out-of-print treasure To Paint Is to Love Again, Miller first began formulating his thoughts on art, life, and the dialogue between the two in the slender 1950 book The Waters Reglitterized (public library).",
         "keywords": [
@@ -637,6 +690,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -652,9 +708,6 @@
       "firstSeen": "2026-12-27T13:42:37.960Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2016/10/maryoliver_upstream.jpg?fit=320%2C485&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "“In the wholeheartedness of concentration,” the poet Jane Hirshfield wrote in her beautiful inquiry into the effortless effort of creativity, “world and self begin to cohere. Echoing Borges’s puzzlement over our divided personhood, Oliver sets out to excavate the building blocks of the self in order to understand its parallel capacities for focused creative flow and merciless interruption.",
         "keywords": [
@@ -665,6 +718,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -735,7 +791,7 @@
       "url": "https://www.designboom.com/architecture/closer-look-james-turrell-as-seen-below-lens-david-altrath/",
       "publishedAt": "2026-12-26T11:50:46.000Z",
       "firstSeen": "2026-12-26T13:31:16.688Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/closer-look-james-turrell-as-seen-below-lens-david-altrath-designboom-700-500x400-22b08q85r212.jpg",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/closer-look-james-turrell-as-seen-below-lens-david-altrath-designboom-700-500x400-22b08q85r961.jpg",
       "extractionStatus": "full",
       "digest": {
         "brief": "David Altrath explores James Turrell’s As Seen Below, the subterranean Skyspace at ARoS Aarhus Art Museum in Denmark, through a photographic series capturing its shifting relationship between architecture, light, and perception. Across Altrath’s photographs, the chamber moves through warm amber and orange tones before shifting into saturated blue, violet, and pink.",
@@ -1013,7 +1069,7 @@
       "url": "https://www.designboom.com/architecture/top-10-public-spaces-2026/",
       "publishedAt": "2026-12-24T21:35:27.000Z",
       "firstSeen": "2026-12-25T06:35:28.054Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-public-spaces-designboom-700-500x400-22b08q85r417.jpg",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-public-spaces-designboom-700-500x400-22b08q85r428.jpg",
       "extractionStatus": "full",
       "digest": {
         "brief": "Some of the most anticipated cultural buildings of the past decade have welcomed their first visitors or offered a glimpse inside, from Frank Gehry’s Guggenheim Abu Dhabi to MAD’s futuristic museum in Los Angeles. As 2026 comes to a close, designboom looks back at ten public spaces that we’d love to spend a day exploring.",
@@ -1113,34 +1169,6 @@
       },
       "tags": [
         "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "cb7abed354f4",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-      "excerpt": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree.",
-      "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-      "publishedAt": "2026-12-24T13:00:00.000Z",
-      "firstSeen": "2026-12-24T18:56:41.818Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/star-wars-ahsoka-season-2-first-look-stills-01_a627b860.jpeg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. Below, we’ve rounded up some of our favorite digital gifts for a wide range of passions and interests.",
-        "keywords": [
-          "gifts",
-          "thoughtful",
-          "digital",
-          "Christmas"
-        ],
-        "by": "extract"
-      },
-      "tags": [
         "Tech Industry"
       ],
       "contentHtml": null
@@ -1282,34 +1310,6 @@
         "AI",
         "Speculative",
         "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "89047d0f7ec0",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "cyril lancelin reimagines christmas tree as immersive inflatable hexflake in perth",
-      "excerpt": "hexflake stacks inflated hexagonal modules into an eight-meter pyramidal tree lined with layered graphics, walkable passages, and programmed lighting.",
-      "url": "https://www.designboom.com/art/cyril-lancelin-christmas-tree-immersive-inflatable-hexflake-perth/",
-      "publishedAt": "2026-12-24T07:15:07.000Z",
-      "firstSeen": "2026-12-24T19:00:00.201Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/cyril-lancelin-town-and-concrete-hexflake-inflatable-installation-australia-designboom-700-500x400-22b08q85r087.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "French artist Cyril Lancelin, founder of Town and Concrete, installs Hexflake, an eight-meter-high inflatable structure, at Claremont Quarter in Perth, Australia. Rather than replicating a tree literally, artist Cyril Lancelin assembles a pyramidal volume from stacked, inflated hexagonal modules that taper toward a snowflake-inspired crown.",
-        "keywords": [
-          "Cyril Lancelin",
-          "Claremont Quarter",
-          "Hexflake",
-          "Perth"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -3683,6 +3683,33 @@
       "contentHtml": null
     },
     {
+      "id": "7d7321a0b563",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Why catharsis isn’t the answer to anger",
+      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
+      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "firstSeen": "2026-12-16T21:17:39.250Z",
+      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
+        "keywords": [
+          "anger",
+          "husband",
+          "punching"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
       "id": "fe2465461f68",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3702,33 +3729,6 @@
           "Tim Mathis",
           "little",
           "special"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "7d7321a0b563",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Why catharsis isn’t the answer to anger",
-      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
-      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "firstSeen": "2026-12-16T21:17:39.250Z",
-      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
-        "keywords": [
-          "anger",
-          "husband",
-          "punching"
         ],
         "by": "extract"
       },
