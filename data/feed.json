@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T22:11:11.817Z",
+  "updated": "2026-12-27T06:08:37.561Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,34 @@
   "public": true,
   "items": [
     {
+      "id": "82a2604f3b32",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Weetap bank card clips together to make spending a shared experience",
+      "excerpt": "Scottish design studio Filament has created a split bank card that only works when both parts are connected, encouraging multigenerational families to spend time and money together.",
+      "url": "https://www.dezeen.com/2026/12/27/weetap-bank-card-filament/",
+      "publishedAt": "2026-12-27T06:00:00.000Z",
+      "firstSeen": "2026-12-27T06:07:32.673Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/weetap-bank-card-filament-multigenerational-families-sq-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Scottish design studio Filament has created a split bank card that only works when both parts are connected, encouraging multigenerational families to spend time and money together. To create a payment method that only functions when the two parts come together, Filament took a standard contactless bank card and simply separated the chip and pin element from the embedded antenna.",
+        "keywords": [
+          "bank card",
+          "together",
+          "Filament",
+          "payment"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "24e6ccf38f2d",
       "sourceId": "designboom",
       "sourceName": "designboom",
@@ -484,10 +512,6 @@
       "firstSeen": "2026-12-26T22:10:06.195Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/td-1-turntable-ruka-studio-designboom-700-500x400-22b08q85r687.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "Product"
-      ],
       "digest": {
         "brief": "A team of former Apple engineers and designers at Los Angeles-based Ruka Studio has developed the TD-1, a vertical turntable that puts spinning vinyl on display. Behind the pared-back industrial design, the team at Ruka Studio had to rethink some of the fundamental mechanics of a record player. The TD-1 marks the debut product from Ruka Studio, led by industrial designer Sam Kapor.",
         "keywords": [
@@ -498,6 +522,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -577,33 +605,6 @@
           "James Turrell",
           "Seen",
           "chamber"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "5bf71d56e3fc",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "students adapt bangladeshi floodplain house into timber pavilion for delft’s botanical garden",
-      "excerpt": "developed within tu delft’s out of place? studio, the dohar pavilion reconfigures marina tabassum’s donated bangladeshi floodplain house into a temporary, reversible timber structure for delft’s botanical garden.",
-      "url": "https://www.designboom.com/architecture/students-bangladeshi-floodplain-dohar-house-timber-pavilion-delft-botanical-garden/",
-      "publishedAt": "2026-12-26T07:25:09.000Z",
-      "firstSeen": "2026-12-26T13:30:16.688Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/tu-delft-out-of-place-dohar-pavilion-bangladeshi-floodplain-house-temporary-timber-pavilion-designboom-700-1-500x400-22b08q85r500.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Following Marina Tabassum’s 2024 Inheriting Wetness exhibition at TU Delft, the architect gifted her prefabricated Dohar House, originally designed for Bangladesh’s shifting Ganges Delta floodplains, to the university. Nineteen students dismantled, measured, and graded the stored materials: dark Nigerian teak framing, Koroi wood flooring, and corrugated metal cladding.",
-        "keywords": [
-          "students",
-          "Delft",
-          "House"
         ],
         "by": "extract"
       },
@@ -808,30 +809,28 @@
       "contentHtml": null
     },
     {
-      "id": "ddf1fed52aaf",
+      "id": "5bf71d56e3fc",
       "sourceId": "designboom",
       "sourceName": "designboom",
       "feedUrl": "https://www.designboom.com/feed/",
       "mode": "inspiration",
-      "title": "ulf mejergren architects stacks wrapped christmas presents into tapering winter shelter",
-      "excerpt": "using cardboard boxes, wrapping paper, and ribbons as uniform building units, UMA applies principles of material accumulation to carve a small interior space inside a pile of christmas presents.",
-      "url": "https://www.designboom.com/art/ulf-mejergren-architects-uma-wrapped-christmas-presents-tapering-winter-shelter/",
-      "publishedAt": "2026-12-25T07:25:40.000Z",
-      "firstSeen": "2026-12-23T14:04:12.199Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/christmas-gift.hut-ulf-mejergren-architects-uma-sweden-designboom-700-500x400-22b08q85r638.jpg",
+      "title": "students adapt bangladeshi floodplain house into timber pavilion for delft’s botanical garden",
+      "excerpt": "developed within tu delft’s out of place? studio, the dohar pavilion reconfigures marina tabassum’s donated bangladeshi floodplain house into a temporary, reversible timber structure for delft’s botanical garden.",
+      "url": "https://www.designboom.com/architecture/students-bangladeshi-floodplain-dohar-house-timber-pavilion-delft-botanical-garden/",
+      "publishedAt": "2026-12-25T07:25:09.000Z",
+      "firstSeen": "2026-12-26T13:30:16.688Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/tu-delft-out-of-place-dohar-pavilion-bangladeshi-floodplain-house-temporary-timber-pavilion-designboom-700-1-500x400-22b08q85r500.jpg",
       "extractionStatus": "full",
       "digest": {
-        "brief": "In Christmas Gift Hut, Ulf Mejergren Architects (UMA) repurposes wrapped holiday presents as modular building blocks for a temporary winter shelter in Sweden. Larger packages form the base, supporting progressively smaller boxes stacked upward until the walls and roof merge into a continuous, tapering volume.",
+        "brief": "Following Marina Tabassum’s 2024 Inheriting Wetness exhibition at TU Delft, the architect gifted her prefabricated Dohar House, originally designed for Bangladesh’s shifting Ganges Delta floodplains, to the university. Nineteen students dismantled, measured, and graded the stored materials: dark Nigerian teak framing, Koroi wood flooring, and corrugated metal cladding.",
         "keywords": [
-          "Ulf Mejergren",
-          "winter shelter",
-          "Larger packages",
-          "wrapped"
+          "students",
+          "Delft",
+          "House"
         ],
         "by": "extract"
       },
       "tags": [
-        "HMI / Mobility",
         "Product"
       ],
       "contentHtml": null
@@ -1348,6 +1347,35 @@
       "tags": [
         "Speculative"
       ],
+      "contentHtml": null
+    },
+    {
+      "id": "9d9d1e7c7cf0",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "TOP 10 personal gadgets of 2026: from retro tech to playful inventions",
+      "excerpt": "from apple’s first foldable iphone to wearable tamagotchis and compostable cameras, these ten devices rethink how we interact with everyday technology.",
+      "url": "https://www.designboom.com/technology/top-10-personal-gadgets-of-2026/",
+      "publishedAt": "2026-12-24T00:34:29.000Z",
+      "firstSeen": "2026-12-27T05:58:35.314Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-personal-gadgets-of-20261-500x400-22b08q85r441.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry",
+        "Product"
+      ],
+      "digest": {
+        "brief": "2026 has been a particularly playful year for personal technology, with designers and manufacturers exploring new ways to interact with everyday devices. While Apple enters the foldable smartphone era, teenage engineering revisits the compact disc, Bandai transforms its iconic Tamagotchi into a piece of jewelry, and Google Japan puts the conventional keyboard in motion.",
+        "keywords": [
+          "teenage engineering",
+          "compact disc",
+          "conventional keyboard",
+          "iconic Tamagotchi"
+        ],
+        "by": "extract"
+      },
       "contentHtml": null
     },
     {
@@ -3350,34 +3378,6 @@
       "contentHtml": null
     },
     {
-      "id": "9ba577bbd2b0",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Barcelona Pavilion transformed into ghostly glass labyrinth in installation by Ciro Najle and Josep Ferrando",
-      "excerpt": "Architects Ciro Najle and Josep Ferrando have installed 343 panels of laminated glass inside the iconic Barcelona Pavilion by Ludwig Mies van der Rohe and Lilly Reich, turning it into an iridescent maze.",
-      "url": "https://www.dezeen.com/2026/12/17/barcelona-pavilion-labyrinth-ciro-najle-josep-ferrando/",
-      "publishedAt": "2026-12-17T11:30:00.000Z",
-      "firstSeen": "2026-12-17T13:32:55.527Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/pavilion-labyrinth-barcelona_dezeen_2364_sq_0-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Architects Ciro Najle and Josep Ferrando have installed 343 panels of laminated glass inside the iconic Barcelona Pavilion by Ludwig Mies van der Rohe and Lilly Reich, turning it into an iridescent maze. Titled Pavilion-Labyrinth, the installation took over the modernist landmark, also known as the Mies van der Rohe Pavilion, for two weeks, from 12 to 26 November.",
-        "keywords": [
-          "Barcelona Pavilion",
-          "Josep Ferrando",
-          "Ciro Najle",
-          "Mies van"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "24fb6edf8f78",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3680,6 +3680,33 @@
       "contentHtml": null
     },
     {
+      "id": "7d7321a0b563",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Why catharsis isn’t the answer to anger",
+      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
+      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "firstSeen": "2026-12-16T21:17:39.250Z",
+      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
+        "keywords": [
+          "anger",
+          "husband",
+          "punching"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
       "id": "fe2465461f68",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3699,33 +3726,6 @@
           "Tim Mathis",
           "little",
           "special"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "7d7321a0b563",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Why catharsis isn’t the answer to anger",
-      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
-      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "firstSeen": "2026-12-16T21:17:39.250Z",
-      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
-        "keywords": [
-          "anger",
-          "husband",
-          "punching"
         ],
         "by": "extract"
       },
