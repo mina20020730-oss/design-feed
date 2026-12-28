@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T22:32:46.973Z",
+  "updated": "2026-12-28T07:04:43.714Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,35 @@
   "public": true,
   "items": [
     {
+      "id": "4c110acfc1b6",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Heirloom designs Ardan as a workplace robot \"you’ll want to hug\"",
+      "excerpt": "London design studio Heirloom and Silicon Valley start-up Verne Robotics have developed a playful AI-powered robot that aims to offer a less creepy alternative to humanoid machines.",
+      "url": "https://www.dezeen.com/2026/12/28/heirloom-ardan-workplace-robot/",
+      "publishedAt": "2026-12-28T06:00:00.000Z",
+      "firstSeen": "2026-12-28T07:03:35.300Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/verne-robotics-heirloom-ai-powered-robot-design-sq-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product",
+        "AI"
+      ],
+      "digest": {
+        "brief": "London design studio Heirloom and Silicon Valley start-up Verne Robotics have developed a playful AI-powered robot that aims to offer a less creepy alternative to humanoid machines. Ardan is Verne's first general-purpose robot and was designed by Heirloom to make use of the company's proprietary physical AI technology, which enables staff to train the robot themselves.",
+        "keywords": [
+          "robot",
+          "Silicon Valley",
+          "Ardan",
+          "Heirloom"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "399bf0738b19",
       "sourceId": "designboom",
       "sourceName": "designboom",
@@ -484,9 +513,6 @@
       "firstSeen": "2026-12-27T22:31:42.378Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/architecture-teaches-bow-kneel-ceremony-altar-appetite-tea-house-designboom-700-1-500x400-22b08q85r458.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "To enter a traditional Japanese teahouse, or chashitsu, a guest must first bring their body close to the ground. In Islamic architecture, a ritual ‘ablution’ before prayer calls for spaces with their own architectural vocabulary. Architect Terunobu Fujimori takes the physical demands of the traditional teahouse in an entirely different direction with his Takasugi-an, completed in 2004 in Chino, Japan.",
         "keywords": [
@@ -497,6 +523,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -512,9 +541,6 @@
       "firstSeen": "2026-12-27T22:30:30.101Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&strip=all&crop=13.6,11.040267362631,68.799993896484,78.639467684466",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. My son has been spending a lot of time with the latest generation of Yoto’s music player since it launched in late September for $109. The Yoto Mini offers a lot that isn’t of interest to our son yet, much of which is accessible via the green button located on its right-hand side.",
         "keywords": [
@@ -525,6 +551,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -3344,34 +3373,6 @@
           "Karyn Olivier",
           "staircase installation",
           "Free Library"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "8c8d045408ee",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Paola Lenti's seating, tables and accessories feature on Dezeen Showroom",
-      "excerpt": "Italian indoor and outdoor furniture design brand Paola Lenti has listed an array of its seating, tables and accessories on Dezeen Showroom.",
-      "url": "https://www.dezeen.com/2026/12/17/paola-lenti-seating-tables-accessories-dezeen-showroom/",
-      "publishedAt": "2026-12-17T14:00:00.000Z",
-      "firstSeen": "2026-12-17T22:18:32.817Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/naga-bench-paola-lenti-dezeen-showroom_dezeen_2364_col_1-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Italian indoor and outdoor furniture design brand Paola Lenti has listed an array of its seating, tables and accessories on Dezeen Showroom. Paola Lenti frequently uses lengths of wrapped fabric as detailing in its products, of which the Naga bench is an example. Naga has a sold ash timber frame with fabric wound around it, creating a seat that is both visually distinctive and comfortable for the sitter.",
-        "keywords": [
-          "Paola Lenti",
-          "Dezeen Showroom",
-          "tables",
-          "accessories"
         ],
         "by": "extract"
       },
