@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T07:04:43.714Z",
+  "updated": "2026-12-28T22:49:14.651Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,458 @@
   "public": true,
   "items": [
     {
+      "id": "8b63da177a7e",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "Best Organizational Objects & Designs Spotted in 2026",
+      "excerpt": "We've got so much stuff that there's an entire category of product design dedicated to helping us organize that stuff. Here are the best organizational objects and designs we spotted this year, with examples from all over the globe.",
+      "url": "https://www.core77.com/posts/146442/Best-Organizational-Objects-n-Designs-Spotted-in-2026",
+      "publishedAt": null,
+      "firstSeen": "2026-12-28T22:46:47.557Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866739_lead_400_146442_.jpeg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "We've got so much stuff that there's an entire category of product design dedicated to helping us organize that stuff. Here are the best organizational objects and designs we spotted this year, with examples from all over the globe.",
+        "keywords": [
+          "organizational",
+          "objects",
+          "spotted",
+          "designs"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "fe389bc297a8",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "Best Alternative Design Solutions Spotted in 2026",
+      "excerpt": "As usual, it's the outside-the-box design solutions that most catch our attention (whether they're attractive or hideous). We love the designers who are brave enough to ask: Hey, what if we did it this way?",
+      "url": "https://www.core77.com/posts/146440/Best-Alternative-Design-Solutions-Spotted-in-2026",
+      "publishedAt": null,
+      "firstSeen": "2026-12-28T22:45:47.557Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866730_lead_400_146440_.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "As usual, it's the outside-the-box design solutions that most catch our attention (whether they're attractive or hideous). We love the designers who are brave enough to ask: Hey, what if we did it this way?",
+        "keywords": [
+          "solutions",
+          "design"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "34ea83c3160d",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "TOP 10 chapter stories of 2026",
+      "excerpt": "explore 10 designboom stories from 2026, covering architecture, craft, experimental homes, material innovation, and new ways of living. The post TOP 10 chapter stories of 2026 appeared first on designboom .",
+      "url": "https://www.designboom.com/design/top-10-chapter-stories-2026/",
+      "publishedAt": "2026-12-28T21:35:38.000Z",
+      "firstSeen": "2026-12-28T22:48:03.582Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-chapter-stories-2026-designboom-700-500x400-22b08q85r570.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "In 2026, we introduced a new editorial structure built around curated chapters, bringing architecture, art, design, and technology together through shared cultural questions. From houses lifted above a car-sized void to structures that allow vehicles to sit beneath living spaces, these projects reveal how a seemingly ordinary requirement can influence the form of an entire building and relationship with the street.",
+        "keywords": [
+          "living spaces",
+          "relationship",
+          "structure",
+          "chapters"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "ffca1c17f501",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "excerpt": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year.",
+      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "publishedAt": "2026-12-28T17:16:06.000Z",
+      "firstSeen": "2026-12-28T22:46:46.383Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.webp?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price to date.",
+        "keywords": [
+          "Apple Watch",
+          "Series",
+          "Amazon",
+          "ahead"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "64c11c067fd0",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "excerpt": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports.",
+      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "publishedAt": "2026-12-28T15:46:39.000Z",
+      "firstSeen": "2026-12-28T22:45:46.384Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The research publisher behind Nature said it plans to bring its platforms back online in phases after the dayslong outage. Springer Nature said in a LinkedIn post on Friday that it had “proactively suspended some systems” while it investigated the cybersecurity incident, noting that “there is currently no evidence that customer data has been impacted.”",
+        "keywords": [
+          "Springer Nature",
+          "dayslong outage",
+          "research publisher",
+          "online"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "15b7a4e9afca",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "excerpt": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "publishedAt": "2026-12-28T15:13:10.000Z",
+      "firstSeen": "2026-12-28T22:44:46.385Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Trump claims the bill will ‘damage’ US relations with China. President Donald Trump says he won’t sign an export control bill limiting China’s access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. On Truth Social, Trump says the bill will decrease China’s reliance on the US for AI chips and will “greatly accelerate” their chipmaking efforts.",
+        "keywords": [
+          "Trump claims",
+          "become law",
+          "Truth Social",
+          "bill"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "f209a8fe6d0d",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+      "excerpt": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with Alexa Plus.",
+      "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "publishedAt": "2026-12-28T14:00:00.000Z",
+      "firstSeen": "2026-12-28T22:43:46.385Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7300.jpeg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Amazon’s new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with Alexa Plus.",
+        "keywords": [
+          "smart home",
+          "Alexa Plus",
+          "voice assistant",
+          "Amazon"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "a99654489733",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "I’m ready to hand my inbox over to AI",
+      "excerpt": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "publishedAt": "2026-12-28T13:00:00.000Z",
+      "firstSeen": "2026-12-28T22:42:46.385Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Managing an inbox is a chore that’s rarely worth the effort. Right on cue, Gmail’s AI Inbox started appearing as an option on both my personal and work email. If you want to dirty your hands as little as possible, AI Inbox even gives you a button to tap that will jump into the email thread and start generating an AI-written response for you.",
+        "keywords": [
+          "inbox",
+          "email"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "ceb80ababb20",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The year AI broke our faith in the written world",
+      "excerpt": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have.",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "publishedAt": "2026-12-28T12:30:00.000Z",
+      "firstSeen": "2026-12-28T22:41:46.385Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you’ve never heard of, and magazines you have. In her email, Barbato said she didn’t want to “police other writers or literary journals” or get the writer in trouble, and she acknowledged that many recent accusations of AI use have involved authors of color.",
+        "keywords": [
+          "literary journals",
+          "major newspapers",
+          "writer",
+          "Barbato"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "b7a640fb26e6",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The Pixel Tag is almost the best Android tracker around",
+      "excerpt": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile.",
+      "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "firstSeen": "2026-12-28T22:40:46.385Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/google-pixel-tag-7.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry",
+        "Product"
+      ],
+      "digest": {
+        "brief": "The Pixel Tag doesn’t do anything we’ve never seen before, so it’s not like Google used that time to reinvent the tracker. The Moto Tag 2 is the Pixel Tag’s immediate Android competition. The Pixel Tag includes UWB for compatible phones, but it supplements it with Channel Sounding.",
+        "keywords": [
+          "Pixel Tag",
+          "Channel Sounding",
+          "includes UWB",
+          "Android"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "24aa254149a0",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The AI race to where?",
+      "excerpt": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […].",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "firstSeen": "2026-12-28T22:39:46.385Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The most recognizable of these races — and probably the one I have spent the most time writing about — is the race to build ever more capable AI models. Given that companies are still trying to find customers and applications for much less capable models, it is clear that the object of this particular race is something other than meeting existing demand for AI.",
+        "keywords": [
+          "particular race",
+          "clear",
+          "models",
+          "companies"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "629b1f01fc5c",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "matt proctor builds electric guitars that look like they grew out of wood",
+      "excerpt": "drawing on a background in metal sculpture, the portland-based maker approaches instrument-making as an open-ended creative process.",
+      "url": "https://www.designboom.com/design/matt-proctor-electric-guitars-wood-sculptural-interview/",
+      "publishedAt": "2026-12-28T10:15:59.000Z",
+      "firstSeen": "2026-12-28T22:47:03.582Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/matt-proctor-electric-guitars-wood-sculptural-interview-designboom-700-500x400-22b08q85r103.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "‘My challenge is to make flawless instruments that give the illusion of breaking all the rules of guitar building,’ Matt Proctor tells designboom, describing the tension that shapes his sculptural guitar-making practice. Proctor moves away from the mirror-like finishes commonly associated with electric guitars, favoring carved surfaces, visible wood grain, and natural patinas.",
+        "keywords": [
+          "Matt Proctor",
+          "electric guitars",
+          "carved surfaces",
+          "wood"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "acff034bb9ee",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "This invisible light could make indoor air safer",
+      "excerpt": "Lamps using far-UVC technology promise to rid indoor air of pathogens, but it may not be a one-shot solution. Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs.",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "publishedAt": "2026-12-28T10:00:00.000Z",
+      "firstSeen": "2026-12-28T22:48:49.143Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/jinhwajang_f1.jpg?resize=1200,600",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. By comparison, far-UVC has a wavelength of 222 nanometers; when filtered, that light penetrates skin and eye tissues less deeply, reducing the risk of damage.",
+        "keywords": [
+          "air",
+          "light",
+          "far-UVC",
+          "lamps"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "159ea79d8866",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "What’s next in space for 2027",
+      "excerpt": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite.",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "publishedAt": "2026-12-28T10:00:00.000Z",
+      "firstSeen": "2026-12-28T22:47:49.144Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/NHQ20260830_admin_0002origNGRT-launch.jpg?w=840",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Fittingly for this anniversary, 2027 is also poised to see quite a few firsts of its own, including a commercial space station; the first in a series of controversial space mirrors to be pointed at Earth; and some next steps toward putting humans on the moon. The mission will send four astronauts into Earth orbit to practice rendezvousing and docking with moon landers from Blue Origin and SpaceX.",
+        "keywords": [
+          "commercial space",
+          "Earth orbit",
+          "SpaceX",
+          "moon"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "b846a12c0215",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "oval skylight lets lush japanese garden spill into yamazaki kentaro’s concrete chapel in tokyo",
+      "excerpt": "set within a japanese garden in tokyo, the chapel features an oval skylight that draws the surrounding treetops, natural light, and shifting shadows into its serene interior.",
+      "url": "https://www.designboom.com/architecture/oval-skylight-lush-japanese-garden-yamazaki-kentaro-ykdw-concrete-chapel-tokyo/",
+      "publishedAt": "2026-12-28T09:16:13.000Z",
+      "firstSeen": "2026-12-28T22:46:03.582Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/oval-skylight-lush-japanese-garden-yamazaki-kentaro-ykdw-concrete-chapel-tokyo-designboom-700-500x400-22b08q85r587.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "HMI / Mobility",
+        "Product"
+      ],
+      "digest": {
+        "brief": "Set within a verdant Japanese garden in Shirokanedai, Tokyo, Chapel in the Garden is a single-story religious building designed by Yamazaki Kentaro Design Workshop. Through these elements, Chapel in the Garden brings together religious architecture, landscape, and natural processes within a compact concrete structure in central Tokyo.",
+        "keywords": [
+          "Yamazaki Kentaro",
+          "Japanese garden",
+          "concrete",
+          "Chapel"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "4f1571f9a8be",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "rotated terracotta bricks weave former factory into chengdu museum by ARCHSTUDIO",
+      "excerpt": "ARCHSTUDIO adapts a disused red-brick agricultural machinery factory in chengdu into the shu brocade culture museum, using a lifted brick gable facade, perforated terracotta screens, and a suspended exhibition hall modeled on a weaving shuttle.",
+      "url": "https://www.designboom.com/architecture/rotated-terracotta-bricks-former-factory-chengdu-museum-archstudio/",
+      "publishedAt": "2026-12-28T07:05:25.000Z",
+      "firstSeen": "2026-12-28T22:45:03.582Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/rotated-terracotta-bricks-former-factory-chengdu-museum-archstudio-designboom-700-500x400-22b08q85r453.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Located in Chengdu’s Banqiao Village, the 3,046-sqm Shu Brocade Culture Museum by ARCHSTUDIO adapts a disused red-brick agricultural machinery factory, originally two parallel 37. Across the exterior and interior, rotated terracotta bricks create perforated screens, and reclaimed brick fragments are woven into the paving and terrazzo floors to translate textile patterns into architecture.",
+        "keywords": [
+          "rotated terracotta",
+          "Shu Brocade",
+          "ARCHSTUDIO",
+          "Chengdu"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "4c110acfc1b6",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -484,10 +936,6 @@
       "firstSeen": "2026-12-28T07:03:35.300Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/verne-robotics-heirloom-ai-powered-robot-design-sq-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "AI"
-      ],
       "digest": {
         "brief": "London design studio Heirloom and Silicon Valley start-up Verne Robotics have developed a playful AI-powered robot that aims to offer a less creepy alternative to humanoid machines. Ardan is Verne's first general-purpose robot and was designed by Heirloom to make use of the company's proprietary physical AI technology, which enables staff to train the robot themselves.",
         "keywords": [
@@ -498,6 +946,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product",
+        "AI"
+      ],
       "contentHtml": null
     },
     {
@@ -753,63 +1205,6 @@
       "contentHtml": null
     },
     {
-      "id": "b53fef626f03",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "One company says Congress just gave it a green light for deep-sea mining",
-      "excerpt": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor.",
-      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-      "publishedAt": "2026-12-26T13:00:00.000Z",
-      "firstSeen": "2026-12-26T13:29:59.792Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The proposed project still needs to undergo an environmental review before TMC can get the permit it needs to break ground. Nevertheless, Trump signed an executive order in 2025 attempting to open international waters to commercial deep-sea mining for the first time, directing NOAA to expedite permitting “in areas beyond national jurisdiction” under the 1980 US Deep Seabed Hard Mineral Resources Act (DSHMRA).",
-        "keywords": [
-          "deep-sea mining",
-          "national jurisdiction",
-          "Trump signed",
-          "international waters"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "588894669ce2",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-      "excerpt": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town.",
-      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-      "publishedAt": "2026-12-26T12:00:00.000Z",
-      "firstSeen": "2026-12-26T13:28:59.793Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2228882579.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance — enough for useful extra hours on the road before you recharge, especially around town. The BMW, Mercedes, and a smartly designed Volvo EX60 underscore how European automakers are steadily closing a once-yawning technology gap with Tesla and top Chinese models.",
-        "keywords": [
-          "European automakers",
-          "BMW iX3",
-          "Chinese models",
-          "Mercedes"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "HMI / Mobility",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "d82dfbc8b7d3",
       "sourceId": "designboom",
       "sourceName": "designboom",
@@ -894,88 +1289,6 @@
       "contentHtml": null
     },
     {
-      "id": "eed303663640",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "excerpt": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post.",
-      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-      "publishedAt": "2026-12-25T13:00:00.000Z",
-      "firstSeen": "2026-12-25T18:52:19.774Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Adam Mosseri’s Negroni, as described by the recipe in the post, contains seven ingredients — none of which are Campari. The Negroni is Italian by birth, and according to my copy of 3-Ingredient Cocktails by cocktail writer Robert Simonson, was named after “a bibulous, globetrotting, rodeo-riding Florentine count who liked his Americanos strong… a crazy origin story that nonetheless seems to be true.”",
-        "keywords": [
-          "Adam Mosseri",
-          "Negroni",
-          "recipe",
-          "Campari"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "c1091c55604d",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "excerpt": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "publishedAt": "2026-12-25T12:00:00.000Z",
-      "firstSeen": "2026-12-25T18:51:19.775Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Huang had, after all, resigned from Nvidia, after two affairs — one with a businesswoman who had ties to the Chinese intelligence community and one with a subordinate — came to public attention. When Huang made his public return to Nvidia’s throne, just days after he stepped down, the founder class celebrated.",
-        "keywords": [
-          "founder class",
-          "Huang",
-          "Nvidia",
-          "return"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry",
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "24bf34fe365c",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Volkswagen is the canary in China’s automotive coal mine",
-      "excerpt": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix.",
-      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-      "publishedAt": "2026-12-25T12:00:00.000Z",
-      "firstSeen": "2026-12-25T18:50:19.776Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "5 billion quarterly loss - and facing an existential threat that money alone can't fix. That regulatory debacle, stemming from the EPA's 2015 discovery that VW's diesel engines could detect regulatory emissions tests and run more cleanly to pass them, was surely expensive, but the fallout never broke VW's core business.",
-        "keywords": [],
-        "by": "extract"
-      },
-      "tags": [
-        "HMI / Mobility",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "2c42585982cc",
       "sourceId": "mittr",
       "sourceName": "MIT Technology Review",
@@ -1028,205 +1341,6 @@
         "by": "extract"
       },
       "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "5bf71d56e3fc",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "students adapt bangladeshi floodplain house into timber pavilion for delft’s botanical garden",
-      "excerpt": "developed within tu delft’s out of place? studio, the dohar pavilion reconfigures marina tabassum’s donated bangladeshi floodplain house into a temporary, reversible timber structure for delft’s botanical garden.",
-      "url": "https://www.designboom.com/architecture/students-bangladeshi-floodplain-dohar-house-timber-pavilion-delft-botanical-garden/",
-      "publishedAt": "2026-12-25T07:25:09.000Z",
-      "firstSeen": "2026-12-26T13:30:16.688Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/tu-delft-out-of-place-dohar-pavilion-bangladeshi-floodplain-house-temporary-timber-pavilion-designboom-700-1-500x400-22b08q85r500.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Following Marina Tabassum’s 2024 Inheriting Wetness exhibition at TU Delft, the architect gifted her prefabricated Dohar House, originally designed for Bangladesh’s shifting Ganges Delta floodplains, to the university. Nineteen students dismantled, measured, and graded the stored materials: dark Nigerian teak framing, Koroi wood flooring, and corrugated metal cladding.",
-        "keywords": [
-          "students",
-          "Delft",
-          "House"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "c7a418ec8352",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "200 illuminated bubbles form inflatable canopy suspended above eindhoven square",
-      "excerpt": "playing with surreal shifts in scale, the light installation places visitors beneath a giant, glowing bubble bath overhead. The post 200 illuminated bubbles form inflatable canopy suspended above eindhoven square appeared first on designboom .",
-      "url": "https://www.designboom.com/art/200-illuminated-bubbles-inflatable-canopy-suspended-eindhoven-square-bubbelbath/",
-      "publishedAt": "2026-12-25T07:05:31.000Z",
-      "firstSeen": "2026-12-25T18:51:36.064Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/glow-eindhoven-studio-koen-steger-atelier-hendriksen-bubbelbath-light-installation-designboom-700-500x400-22b08q85r087.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "For the GLOW 2026 light festival in Eindhoven, Studio Koen Steger, in collaboration with Atelier Hendriksen, installs The Bubbelbath, a temporary light installation that reinterprets a public square as an oversized bathtub. The post 200 illuminated bubbles form inflatable canopy suspended above eindhoven square appeared first on designboom.",
-        "keywords": [
-          "Koen Steger",
-          "Atelier Hendriksen",
-          "Eindhoven",
-          "square"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "6cda6180be9f",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "TOP 10 public spaces of 2026",
-      "excerpt": "a walkable opera house rooftop, a clamshell library, and frank gehry’s monumental guggenheim are among our favorite public spaces of 2026. The post TOP 10 public spaces of 2026 appeared first on designboom .",
-      "url": "https://www.designboom.com/architecture/top-10-public-spaces-2026/",
-      "publishedAt": "2026-12-24T21:35:27.000Z",
-      "firstSeen": "2026-12-25T06:35:28.054Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-public-spaces-designboom-700-500x400-22b08q85r428.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Some of the most anticipated cultural buildings of the past decade have welcomed their first visitors or offered a glimpse inside, from Frank Gehry’s Guggenheim Abu Dhabi to MAD’s futuristic museum in Los Angeles. As 2026 comes to a close, designboom looks back at ten public spaces that we’d love to spend a day exploring.",
-        "keywords": [
-          "public spaces",
-          "Los Angeles",
-          "Frank Gehry",
-          "Abu Dhabi"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "dd87d41dc2fa",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "excerpt": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "publishedAt": "2026-12-24T18:00:00.000Z",
-      "firstSeen": "2026-12-24T18:59:41.816Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a “rebirth” for the poorly received hardware. While the R1 launched as a mostly standalone AI gadget, Rabbit founder and CEO Jesse Lyu now sees it as just one device in a network of hardware running OS3.",
-        "keywords": [
-          "OS3",
-          "Rabbit",
-          "Lyu",
-          "rebirth"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Product",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "b543c165d022",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-      "excerpt": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort.",
-      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-      "publishedAt": "2026-12-24T15:30:00.000Z",
-      "firstSeen": "2026-12-24T18:58:41.817Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Aqaras-Thermostat-Hub-W200-Deal-Image.png?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.",
-        "keywords": [
-          "thermostat",
-          "Aqara",
-          "smart",
-          "energy"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "ef080b5efb91",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "excerpt": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "publishedAt": "2026-12-24T13:08:03.000Z",
-      "firstSeen": "2026-12-24T18:57:41.818Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. Entrepreneur alleges that Meta used 715,000 pages from its websites to train Llama 4, in addition to content from its published books.",
-        "keywords": [
-          "Meta employees",
-          "Llama",
-          "websites",
-          "Entrepreneur"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "4d3c23316acf",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "lee jimin stitches memories of food, family and hospitality into delicate sculptures",
-      "excerpt": "the seoul-based artist recreates the familiar forms of bread, fruit and other foods in delicate textile compositions, examining how everyday acts of nourishment become carriers of memory, care and hospitality.",
-      "url": "https://www.designboom.com/art/lee-jimin-memories-food-family-hospitality-delicate-sculptures/",
-      "publishedAt": "2026-12-24T11:35:50.000Z",
-      "firstSeen": "2026-12-24T19:01:00.201Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/lee-jimin-memories-food-family-hospitality-delicate-sculptures-designboom-700-500x400-22b08q85r351.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The Seoul-based South Korean artist Lee Jimin creates textile sculptures inspired by food and drinks, exploring how edible forms hold memories of home. Born in 1999, she draws on domestic rituals and personal associations to recreate the textures, shapes and colors of food through fiber, giving temporary, everyday subjects a lasting sculptural presence.",
-        "keywords": [
-          "Lee Jimin",
-          "edible forms",
-          "food",
-          "memories"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health",
         "Product"
       ],
       "contentHtml": null
@@ -2178,63 +2292,6 @@
       "contentHtml": null
     },
     {
-      "id": "454545459dca",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "AI in science: 5 existential questions, answered",
-      "excerpt": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts.",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "publishedAt": "2026-12-22T10:00:00.000Z",
-      "firstSeen": "2026-12-22T14:26:46.862Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Two decades later, AI has swept across science, logging discoveries and igniting worry among some researchers that the tech could swipe their ideas. In a 2025 survey of doctoral students published in Nature, 75% thought AI helped them work more efficiently; 65% thought that it might weaken their critical thinking, research, and writing skills.",
-        "keywords": [
-          "doctoral students",
-          "critical thinking",
-          "writing skills",
-          "science"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "02c4ee198c41",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "MIT Technology Review’s most popular stories of 2026",
-      "excerpt": "Breakthrough technologies, data center haters and organs kept alive outside the body captivated our readers this year. Before we dive into whatever 2027 may hold, let’s take a brief look back at the year that was—and some of the stories that resonated the most with our readers.",
-      "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
-      "publishedAt": "2026-12-22T10:00:00.000Z",
-      "firstSeen": "2026-12-22T14:25:46.862Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_MostRead.jpg?resize=1200,600",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. Ten years after AlphaGo’s match against the Go champion Lee Sedol, today’s AI still isn’t tapping into the machinery that made that win possible, Thore Graepel, chair of machine learning at University College London, argued in an opinion piece.",
-        "keywords": [
-          "technology",
-          "AlphaGo"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative",
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "54f3d4634991",
       "sourceId": "sidebar",
       "sourceName": "Sidebar",
@@ -3131,59 +3188,6 @@
       "contentHtml": null
     },
     {
-      "id": "72b049c7d0bc",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "Design for a Low-Cost Manual Washing Machine Impacts Over 100,000 People",
-      "excerpt": "British engineer Dr. Navjot Sawhney formerly worked at Dyson as a Cost Engineer, fine-tuning both the BOM and manufacturing methods to keep costs down.",
-      "url": "https://www.core77.com/posts/145707/Design-for-a-Low-Cost-Manual-Washing-Machine-Impacts-Over-100000-People",
-      "publishedAt": null,
-      "firstSeen": "2026-12-17T22:16:11.406Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1854674_lead_400_145707_.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Sawhney would often catch up with Divya, who'd be doing chores—cooking, doing dishes, washing clothes—\"for the entire evening.\" \"It occurred to me that I could make a washing machine for Divya,\" Dr. Sawhney set up a social enterprise to design and produce a low-cost washing machine that would save time, money, labor, and wear-and-tear on the human body.",
-        "keywords": [
-          "washing machine",
-          "Divya",
-          "Sawhney",
-          "design"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "3ab9fadcffa7",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "Sketchbooks With Dark-Colored Pages",
-      "excerpt": "Perhaps this will appeal to those who set their tablets on night mode, preferring to read white text on a dark background. These Chalkline Notebooks come in green, blue, black and dark pink, making them a bit easier on the eyes under harsh lighting.",
-      "url": "https://www.core77.com/posts/145950/Sketchbooks-With-Dark-Colored-Pages",
-      "publishedAt": null,
-      "firstSeen": "2026-12-17T22:15:11.406Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1857568_lead_400_145950_.png",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Perhaps this will appeal to those who set their tablets on night mode, preferring to read white text on a dark background. If you're out of white Prismacolors, these come with a white-gel-ink pen by art supply company Sakura. While the appeal of these seems self-evident, the manufacturer felt compelled to add a bit of marketing spin: \"The color changes how the page feels,\" they write.",
-        "keywords": [
-          "bit"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "7fa1ce9487df",
       "sourceId": "claude",
       "sourceName": "Claude",
@@ -3684,33 +3688,6 @@
       "contentHtml": null
     },
     {
-      "id": "7d7321a0b563",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Why catharsis isn’t the answer to anger",
-      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
-      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "firstSeen": "2026-12-16T21:17:39.250Z",
-      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
-        "keywords": [
-          "anger",
-          "husband",
-          "punching"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "fe2465461f68",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3730,6 +3707,33 @@
           "Tim Mathis",
           "little",
           "special"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "7d7321a0b563",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Why catharsis isn’t the answer to anger",
+      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
+      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "firstSeen": "2026-12-16T21:17:39.250Z",
+      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
+        "keywords": [
+          "anger",
+          "husband",
+          "punching"
         ],
         "by": "extract"
       },
