@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T07:30:09.090Z",
+  "updated": "2026-12-29T20:15:46.547Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,484 @@
   "public": true,
   "items": [
     {
+      "id": "f3d0d3a4f065",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "Best Power Tools Spotted in 2026",
+      "excerpt": "We're used to seeing new tools from established brands like Makita, Skil and Milwaukee. But this year designey Chinese tool brands Hoto and Hozo continued to make a name for themselves, perhaps spelling future trouble for the incumbents.",
+      "url": "https://www.core77.com/posts/146448/Best-Power-Tools-Spotted-in-2026",
+      "publishedAt": null,
+      "firstSeen": "2026-12-29T20:13:21.428Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866759_lead_400_146448_.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative",
+        "Product"
+      ],
+      "digest": {
+        "brief": "We're used to seeing new tools from established brands like Makita, Skil and Milwaukee. But this year designey Chinese tool brands Hoto and Hozo continued to make a name for themselves, perhaps spelling future trouble for the incumbents. Also, we saw a rash of clever inventions created by contractors and independent inventors.",
+        "keywords": [
+          "tools"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "f2475cd44926",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "2026's Notable Tech Objects and Rise of the Robots",
+      "excerpt": "As always we saw a rash of new tech objects this year, from hi-tech toys to devices designed to keep you on, or off, screens. Unlike in previous years, drone developments were relatively quiet, but robot news positively exploded.",
+      "url": "https://www.core77.com/posts/146446/2026s-Notable-Tech-Objects-and-Rise-of-the-Robots",
+      "publishedAt": null,
+      "firstSeen": "2026-12-29T20:12:21.428Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866751_lead_400_146446_.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "As always we saw a rash of new tech objects this year, from hi-tech toys to devices designed to keep you on, or off, screens. Unlike in previous years, drone developments were relatively quiet, but robot news positively exploded.",
+        "keywords": [
+          "objects",
+          "tech"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "82d1f36800bd",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+      "excerpt": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price.",
+      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+      "publishedAt": "2026-12-29T16:30:00.000Z",
+      "firstSeen": "2026-12-29T20:13:20.081Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/Beats-Powerbeats-Pro-2-Deal-Header.png?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Other colors are also on sale for $10 more at Amazon, Best Buy, and Target, matching their Black Friday price. Unlike most wireless earbuds, the Powerbeats Pro 2 can pull double duty as a fitness tracker of sorts.",
+        "keywords": [
+          "Powerbeats Pro",
+          "Beats",
+          "low",
+          "price"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "9b6ce95c127b",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+      "excerpt": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet.",
+      "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+      "publishedAt": "2026-12-29T16:04:50.000Z",
+      "firstSeen": "2026-12-29T20:12:20.082Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry",
+        "Product"
+      ],
+      "digest": {
+        "brief": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. When Wooting launched its last full-size keyboard, Hall effect switches were still niche, but its smaller keyboards, like the 60HE, have popularized them in the years since.",
+        "keywords": [
+          "Wooting",
+          "full-size",
+          "keyboard"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "d51189b95f3e",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+      "excerpt": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September.",
+      "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+      "publishedAt": "2026-12-29T14:00:00.000Z",
+      "firstSeen": "2026-12-29T20:11:20.082Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Steelseries-Aeon-Pro-Review-2.png?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The buttons, joysticks, and triggers are excellent, and there are features you won’t find on most other Xbox / PC controllers, including swappable batteries and a built-in OLED display.",
+        "keywords": [
+          "Aeon Pro",
+          "buttons",
+          "SteelSeries",
+          "joysticks"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "28ab2c2be65d",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "A new app tries to redefine your relationship with phone calls",
+      "excerpt": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might.",
+      "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+      "publishedAt": "2026-12-29T14:00:00.000Z",
+      "firstSeen": "2026-12-29T20:10:20.082Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Catch-Party-Call.png?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Every new app or startup says they’ll improve your life in some way; Catch is the rare service that sounds like it actually might. Catch helps you find pockets of time throughout your day when you’d be open to a phone call, like when you’re in the car or on a walk. During those chunks of time, you can indicate in the app that you’re available for a phone call.",
+        "keywords": [
+          "phone call",
+          "app",
+          "Catch",
+          "available"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "91e4d69ff76f",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "excerpt": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week.",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "publishedAt": "2026-12-29T13:57:14.000Z",
+      "firstSeen": "2026-12-29T20:09:20.082Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. Archival snapshots of the PlayStation policy show that the updated sections around AI training were quietly added in September despite Sony only now choosing to notify its users.",
+        "keywords": [
+          "PlayStation",
+          "personal",
+          "training",
+          "policy"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "6577ca1e06b8",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "excerpt": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "publishedAt": "2026-12-29T13:00:00.000Z",
+      "firstSeen": "2026-12-29T20:08:20.082Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Claude’s version of Google Docs makes perfect sense. On Claude’s library tab, you’ll find a familiar set of tools: docs, sheets, and slides included. All of the familiar formatting tools are present inside Claude’s office apps, and if you want to you could happily type up a doc without ever involving AI.",
+        "keywords": [
+          "office",
+          "Claude",
+          "doc",
+          "slides"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "0c742d8bacd1",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "excerpt": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action.",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "publishedAt": "2026-12-29T13:00:00.000Z",
+      "firstSeen": "2026-12-29T20:07:20.082Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "House Oversight Committee member James Walkinshaw (D-VA) wrote on X, “I’d just like you to explain to Congress and the American people why DOGE failed so miserably and why you then lied about the savings.” Incoming House Oversight Committee Chair Robert Garcia (D-CA) demanded that Trump’s sons, executives at the Trump Organization, preserve documents related to their cryptocurrency venture, World Liberty Financial.",
+        "keywords": [
+          "Incoming House",
+          "Committee Chair",
+          "preserve documents",
+          "Congress"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "be538502a6f0",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The movies we couldn’t stop talking about in 2026",
+      "excerpt": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the silent era - but, more interestingly, people seemed to show up in droves for less expected, often more challenging […].",
+      "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "firstSeen": "2026-12-29T20:06:20.082Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BEST-MOVIES.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Movies were a legitimately hot commodity this year, and these are nine we couldn’t stop talking about. The stakes are brain-breakingly high, the story ends seemingly minutes before the film’s release, and Andrew Garfield (as Sam Altman) and Ike Barinholtz (as Elon Musk) are locked in some kind of cage match for the most audacious portrayal of a real-life figure.",
+        "keywords": [
+          "Movies",
+          "film",
+          "story",
+          "stop"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "711573dcb633",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "excerpt": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\"",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "publishedAt": "2026-12-29T11:11:29.000Z",
+      "firstSeen": "2026-12-29T20:05:20.082Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The undocumented “Umber Finch” module was collecting information about users’ computers without clear notice. Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users’ devices, following backlash that described the inspection feature as “spyware.”",
+        "keywords": [
+          "Umber Finch",
+          "collecting information",
+          "Claude Desktop",
+          "clear notice"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "167eb9e75ae4",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "mikko rikala layers global news headlines with images of nature to explore time",
+      "excerpt": "the finnish artist combines delayed newspapers with photographs of natural phenomena to reconsider how we perceive the passing of time.",
+      "url": "https://www.designboom.com/art/mikko-rikala-global-news-headlines-images-nature-time/",
+      "publishedAt": "2026-12-29T11:05:42.000Z",
+      "firstSeen": "2026-12-29T20:14:36.230Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/mikko-rikala-global-news-headlines-images-nature-time-designboom-700-500x400-22b08q85r257.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Mikko Rikala places Japanese washi paper over pages of the Financial Times, softening their headlines, photographs and columns into hazy compositions. The interval between publication and delivery softened the immediacy of the news, allowing the newspaper to become a space where global developments and personal experiences could meet.",
+        "keywords": [
+          "Mikko Rikala",
+          "news",
+          "headlines",
+          "global"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "f7fab74bd7a1",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "How will we know when we’ve found life beyond Earth?",
+      "excerpt": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here.",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "publishedAt": "2026-12-29T10:00:00.000Z",
+      "firstSeen": "2026-12-29T20:15:20.801Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/1-PIA26368-Perseverance_Finds_a_Rock_with_Leopard_Spots.jpg?w=840",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "In the years since Viking, there have been many other claims to have found “biosignatures”—traces suggestive of current or past life. Others have spotted methane, a gas that could potentially be released by living microbes, in the Martian atmosphere, and some astronomers claim to have found phosphine, another gas emitted by life, on Venus.",
+        "keywords": [
+          "life",
+          "found",
+          "phosphine",
+          "biosignatures"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "4578982f5daa",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "Four predictions for cybersecurity in 2027",
+      "excerpt": "Think 2026’s high-profile software outages were bad? Buckle up, because 2027 will likely be worse—but the pain could be temporary with the right changes.",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "publishedAt": "2026-12-29T10:00:00.000Z",
+      "firstSeen": "2026-12-29T20:14:20.802Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/cybersecurity27d.jpg?resize=1200,600",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple, United Airlines, the National Security Agency, and the Federal Aviation Administration, which grounded flights nationwide.",
+        "keywords": [
+          "National Security",
+          "software updates",
+          "flaws",
+          "outages"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "e28458ed6f60",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "zeo zhang’s fugue turns visitors’ typed feelings into falling, crystallizing light",
+      "excerpt": "in los angeles, zeo zhang uses projection mapping and LED strands to give human language physical weight, gravity, and decay. The post zeo zhang’s fugue turns visitors’ typed feelings into falling, crystallizing light appeared first on designboom .",
+      "url": "https://www.designboom.com/readers/zeo-zhang-fugue-on-the-weight-of-words-art-installation/",
+      "publishedAt": "2026-12-29T08:57:35.000Z",
+      "firstSeen": "2026-12-29T20:13:36.230Z",
+      "thumbnail": "https://www.designboom.com/wp-content/dbsub/471571/2026-12-16/zeo-zhangs-fugue-turns-visitors-typed-feelings-into-falling-crystallizing-light-700-6b223975cd69c-500x400-22b08q85r196.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "In August 2026, Los Angeles-based artist Zeo Zhang unveiled her first solo exhibition in the United States: Fugue: On the Weight of Words (2024–2026). Inside a darkened room, visitors type how they feel into a simple prompt, only to watch their private thoughts disintegrate into loose letters, pile up, crystallize into branching graphs, and eventually dissolve into noise.",
+        "keywords": [
+          "Zeo Zhang",
+          "Fugue",
+          "visitors"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "326cf22845f9",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "WITHIN gives centuries-old indian craft new life through sculptural collectible furniture",
+      "excerpt": "working closely with master artisans, indian design studio WITHIN turns traditional materials and techniques into tactile furniture, lighting, sculpture, and custom woodwork made for present-day living.",
+      "url": "https://www.designboom.com/design/within-gives-centuries-old-indian-craft-new-life-through-sculptural-collectible-furniture/",
+      "publishedAt": "2026-12-29T08:07:21.000Z",
+      "firstSeen": "2026-12-29T20:12:36.230Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/within-designboom-700-500x400-22b08q85r418.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Across furniture, lighting, sculpture, and custom millwork, WITHIN brings centuries-old Indian craftsmanship into the language of contemporary interiors. Uniting traditional making techniques, material experimentation, and modern production methods, WITHIN builds close collaboration between contemporary designers and master artisans, bringing original, detailed Indian craftsmanship to interiors on a global scale.",
+        "keywords": [
+          "centuries-old Indian",
+          "master artisans",
+          "furniture",
+          "contemporary"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "7504e26b0db1",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "david del valle reinterprets canoe as sculptural stainless steel flower vessel at art basel paris",
+      "excerpt": "canoe reinterprets the elemental archetype of the traditional riverboat through the semi-industrial stainless steel landscape of medellín.",
+      "url": "https://www.designboom.com/design/david-del-valle-canoe-sculptural-stainless-steel-flower-vessel-holder-art-basel-paris/",
+      "publishedAt": "2026-12-29T07:15:13.000Z",
+      "firstSeen": "2026-12-29T20:11:36.230Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/david-del-valle-holder-canoe-sculptural-stainless-steel-flower-vessel-designboom-700-500x400-22b08q85r496.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "During Art Basel Paris, Berlin-based digital gallery and platform Holder partnered with CØR Studio for RADIANT, an independent collaborative presentation uniting international galleries to showcase contemporary art and collectible design. For the exhibition, Holder presented Canoe, a sculptural work by Colombian designer David Del Valle, founder of Tu Taller.",
+        "keywords": [
+          "Del Valle",
+          "Basel Paris",
+          "designer David",
+          "Canoe"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "cc04c2b69a56",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -484,10 +962,6 @@
       "firstSeen": "2026-12-29T07:28:59.970Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/made-by-insects-ori-orisun-merhav-design_dezeen_2364_sq-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Insect-made lac polymer is blown, shaped and 3D-printed into intricate layers by designer Ori Orisun Merhav, whose work occupies a rare space between biomaterial experimentation and collectible design. With her studio Made By Insects, the Paris-based designer works with the natural resin produced by the kerria lacca insect, best known as the basis for the coating shellac.",
         "keywords": [
@@ -496,6 +970,33 @@
           "Ori",
           "collectible"
         ],
+        "by": "extract"
+      },
+      "tags": [
+        "Product",
+        "Tech Industry"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "4fd48681322d",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "The Bird in the Heart, the Sea in the Soul, and How to Be More Alive: The Best of The Marginalian 2026",
+      "excerpt": "Hindsight is where we recognize the patterns of our lives, lives shaped by the quality and direction of our attention. What we pay attention to says more about who we are than all of our declarations, bios, and resumés combined.",
+      "url": "https://www.themarginalian.org/2026/12/28/best-of-2026/",
+      "publishedAt": "2026-12-29T01:19:33.000Z",
+      "firstSeen": "2026-12-29T20:15:10.395Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/08/poppies_love.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "Hindsight is where we recognize the patterns of our lives, lives shaped by the quality and direction of our attention. What we pay attention to says more about who we are than all of our declarations, bios, and resumés combined. If this labor makes your own life more livable in any way, please consider lending a helping hand with a donation.",
+        "keywords": [],
         "by": "extract"
       },
       "contentHtml": null
@@ -583,6 +1084,34 @@
       "contentHtml": null
     },
     {
+      "id": "7e40b16df820",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "Ursula K. Le Guin on the Meaning of Life",
+      "excerpt": "We are the survivors of immense and minute events — violent cosmic collisions and subtle genetic mutations, the deaths of innumerable suns and the births of innumerable cells, the splitting of continents and the splitting of atoms.",
+      "url": "https://www.themarginalian.org/2026/12/28/le-guin-life/",
+      "publishedAt": "2026-12-28T18:17:50.000Z",
+      "firstSeen": "2026-12-29T20:14:10.395Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/06/leguin_languageofthenight.jpg?fit=320%2C487&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "Le Guin (October 21, 1929–January 22, 2018) leavens the onus and magnifies the gift in a wonderful passage from her 1975 essay “Science Fiction and Mrs. Complement with other beautiful perspectives on the meaning of life from Mary Oliver, Oliver Sacks, Loren Eiseley, Maya Angelou, and Fyodor Dostoyevsky, then revisit Le Guin on how to live fully.",
+        "keywords": [
+          "Science Fiction",
+          "meaning",
+          "Guin",
+          "life"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "ffca1c17f501",
       "sourceId": "verge",
       "sourceName": "The Verge",
@@ -611,60 +1140,30 @@
       "contentHtml": null
     },
     {
-      "id": "64c11c067fd0",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
-      "excerpt": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports.",
-      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-      "publishedAt": "2026-12-28T15:46:39.000Z",
-      "firstSeen": "2026-12-28T22:45:46.384Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "id": "f90038fce292",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "Truth, Fact, and the Patterning of Reality: Virginia Woolf on How We Come to Know the World",
+      "excerpt": "The great myth is that truth is an emergent property of fact, that it bubbles up from the bottom of reality once the mind attains enough fathoms of factuality.",
+      "url": "https://www.themarginalian.org/2026/12/28/virginia-woolf-truth/",
+      "publishedAt": "2026-12-28T16:05:17.000Z",
+      "firstSeen": "2026-12-29T20:13:10.395Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2017/03/woolf_commonreader.jpg?fit=320%2C488&ssl=1",
       "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
       "digest": {
-        "brief": "The research publisher behind Nature said it plans to bring its platforms back online in phases after the dayslong outage. Springer Nature said in a LinkedIn post on Friday that it had “proactively suspended some systems” while it investigated the cybersecurity incident, noting that “there is currently no evidence that customer data has been impacted.”",
+        "brief": "The great myth is that truth is an emergent property of fact, that it bubbles up from the bottom of reality once the mind attains enough fathoms of factuality. What we call truth, and how we arrive at it, has more to do with that tessellated totality than with the mind’s rational analysis of reality.",
         "keywords": [
-          "Springer Nature",
-          "dayslong outage",
-          "research publisher",
-          "online"
+          "truth",
+          "reality",
+          "fact"
         ],
         "by": "extract"
       },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "15b7a4e9afca",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "excerpt": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "publishedAt": "2026-12-28T15:13:10.000Z",
-      "firstSeen": "2026-12-28T22:44:46.385Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Trump claims the bill will ‘damage’ US relations with China. President Donald Trump says he won’t sign an export control bill limiting China’s access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. On Truth Social, Trump says the bill will decrease China’s reliance on the US for AI chips and will “greatly accelerate” their chipmaking efforts.",
-        "keywords": [
-          "Trump claims",
-          "become law",
-          "Truth Social",
-          "bill"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "contentHtml": null
     },
     {
@@ -693,148 +1192,6 @@
       "tags": [
         "HMI / Mobility",
         "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "f209a8fe6d0d",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
-      "excerpt": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with Alexa Plus.",
-      "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
-      "publishedAt": "2026-12-28T14:00:00.000Z",
-      "firstSeen": "2026-12-28T22:43:46.385Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7300.jpeg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Amazon’s new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with Alexa Plus.",
-        "keywords": [
-          "smart home",
-          "Alexa Plus",
-          "voice assistant",
-          "Amazon"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "a99654489733",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "I’m ready to hand my inbox over to AI",
-      "excerpt": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "publishedAt": "2026-12-28T13:00:00.000Z",
-      "firstSeen": "2026-12-28T22:42:46.385Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Managing an inbox is a chore that’s rarely worth the effort. Right on cue, Gmail’s AI Inbox started appearing as an option on both my personal and work email. If you want to dirty your hands as little as possible, AI Inbox even gives you a button to tap that will jump into the email thread and start generating an AI-written response for you.",
-        "keywords": [
-          "inbox",
-          "email"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "ceb80ababb20",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The year AI broke our faith in the written world",
-      "excerpt": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have.",
-      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "publishedAt": "2026-12-28T12:30:00.000Z",
-      "firstSeen": "2026-12-28T22:41:46.385Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you’ve never heard of, and magazines you have. In her email, Barbato said she didn’t want to “police other writers or literary journals” or get the writer in trouble, and she acknowledged that many recent accusations of AI use have involved authors of color.",
-        "keywords": [
-          "literary journals",
-          "major newspapers",
-          "writer",
-          "Barbato"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "b7a640fb26e6",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The Pixel Tag is almost the best Android tracker around",
-      "excerpt": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile.",
-      "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
-      "publishedAt": "2026-12-28T12:00:00.000Z",
-      "firstSeen": "2026-12-28T22:40:46.385Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/google-pixel-tag-7.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The Pixel Tag doesn’t do anything we’ve never seen before, so it’s not like Google used that time to reinvent the tracker. The Moto Tag 2 is the Pixel Tag’s immediate Android competition. The Pixel Tag includes UWB for compatible phones, but it supplements it with Channel Sounding.",
-        "keywords": [
-          "Pixel Tag",
-          "Channel Sounding",
-          "includes UWB",
-          "Android"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry",
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "24aa254149a0",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The AI race to where?",
-      "excerpt": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […].",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "publishedAt": "2026-12-28T12:00:00.000Z",
-      "firstSeen": "2026-12-28T22:39:46.385Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The most recognizable of these races — and probably the one I have spent the most time writing about — is the race to build ever more capable AI models. Given that companies are still trying to find customers and applications for much less capable models, it is clear that the object of this particular race is something other than meeting existing demand for AI.",
-        "keywords": [
-          "particular race",
-          "clear",
-          "models",
-          "companies"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
       ],
       "contentHtml": null
     },
@@ -1010,63 +1367,6 @@
       "contentHtml": null
     },
     {
-      "id": "7c3859b2ebca",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-      "excerpt": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music.",
-      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-      "publishedAt": "2026-12-27T14:00:00.000Z",
-      "firstSeen": "2026-12-27T22:30:30.101Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&strip=all&crop=13.6,11.040267362631,68.799993896484,78.639467684466",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. My son has been spending a lot of time with the latest generation of Yoto’s music player since it launched in late September for $109. The Yoto Mini offers a lot that isn’t of interest to our son yet, much of which is accessible via the green button located on its right-hand side.",
-        "keywords": [
-          "Yoto Mini",
-          "music player",
-          "green button",
-          "kid"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "13d97235e446",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "How China’s EVs became an existential threat to the US",
-      "excerpt": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes.",
-      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-      "publishedAt": "2026-12-27T12:00:00.000Z",
-      "firstSeen": "2026-12-27T13:42:48.174Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Few people have watched the global auto industry transform from as close range as Michael Dunne. Now the head of advisory firm Dunne Insights, Dunne has spent years warning Western automakers about the “tsunami” of Chinese electric vehicles reshaping global markets — even as those cars remain largely invisible on American roads.",
-        "keywords": [
-          "auto industry",
-          "Michael Dunne",
-          "Western automakers",
-          "cars"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry",
-        "HMI / Mobility"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "6b11ef0c525c",
       "sourceId": "designboom",
       "sourceName": "designboom",
@@ -1118,35 +1418,6 @@
         "by": "extract"
       },
       "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "24e6ccf38f2d",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "vertical aluminum turntable by ruka studio transforms spinning records into kinetic art",
-      "excerpt": "developed by former apple engineers, this TD-1 turntable plays vinyl vertically from a slim, machined aluminum body. The post vertical aluminum turntable by ruka studio transforms spinning records into kinetic art appeared first on designboom .",
-      "url": "https://www.designboom.com/technology/vertical-aluminum-turntable-ruka-studio-records-td-1/",
-      "publishedAt": "2026-12-26T21:35:56.000Z",
-      "firstSeen": "2026-12-26T22:10:06.195Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/td-1-turntable-ruka-studio-designboom-05-1-500x400-22b08q85r968.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "A team of former Apple engineers and designers at Los Angeles-based Ruka Studio has developed the TD-1, a vertical turntable that puts spinning vinyl on display. Behind the pared-back industrial design, the team at Ruka Studio had to rethink some of the fundamental mechanics of a record player. The TD-1 marks the debut product from Ruka Studio, led by industrial designer Sam Kapor.",
-        "keywords": [
-          "Ruka Studio",
-          "record player",
-          "turntable",
-          "industrial design"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry",
         "Product"
       ],
       "contentHtml": null
@@ -1234,62 +1505,6 @@
       "contentHtml": null
     },
     {
-      "id": "d82dfbc8b7d3",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "a closer look inside james turrell’s as seen below through the lens of david altrath",
-      "excerpt": "descending beneath a grassy landscape in αarhus, the subterranean installation transforms a circular architectural chamber into an ever-changing field of light.",
-      "url": "https://www.designboom.com/architecture/closer-look-james-turrell-as-seen-below-lens-david-altrath/",
-      "publishedAt": "2026-12-26T11:50:46.000Z",
-      "firstSeen": "2026-12-26T13:31:16.688Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/closer-look-james-turrell-as-seen-below-lens-david-altrath-designboom-700-500x400-22b08q85r961.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "David Altrath explores James Turrell’s As Seen Below, the subterranean Skyspace at ARoS Aarhus Art Museum in Denmark, through a photographic series capturing its shifting relationship between architecture, light, and perception. Across Altrath’s photographs, the chamber moves through warm amber and orange tones before shifting into saturated blue, violet, and pink.",
-        "keywords": [
-          "David Altrath",
-          "James Turrell",
-          "Seen",
-          "chamber"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "3d88a1248f2c",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "TOP 10 chairs of 2026",
-      "excerpt": "from a mycelium chair grown underground to retired road-bike frames rebuilt as seating, we look back at the ten chair projects that we couldn’t stop thinking about in 2026.",
-      "url": "https://www.designboom.com/design/top-10-chairs-2026/",
-      "publishedAt": "2026-12-25T21:35:12.000Z",
-      "firstSeen": "2026-12-26T06:20:15.710Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/charlotte-kingsnorth-hybrid-furniture-craft-designboom-700-3-500x400-22b08q85r932.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Rounding out the list are Yinka Ilori’s light-blue Candle Holder Chair, Léa Mestres’ glass-mosaic bench depicting clouds and grass, Camilo Huinca’s hand-carved Palma Sucia, and Paweł Grunert’s wild wicker escaping a polished steel frame. Together, they capture the range of seating design that held our attention over the past twelve months, making this year’s top 10 list of chairs.",
-        "keywords": [
-          "Holder Chair",
-          "steel frame",
-          "Yinka Ilori",
-          "Camilo Huinca"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "56e19cc8f2e0",
       "sourceId": "nngroup",
       "sourceName": "NN/g",
@@ -1343,34 +1558,6 @@
       "tags": [
         "AI",
         "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "4749db5267e6",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "inside a french chapel, wooden automata set silk in motion to reveal the invisible language of air",
-      "excerpt": "seven wooden machines set silk flags in motion inside a chapel in france, turning air currents into a six-and-a-half-minute choreography of ripples, rotations, and falls.",
-      "url": "https://www.designboom.com/art/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage/",
-      "publishedAt": "2026-12-25T09:07:34.000Z",
-      "firstSeen": "2026-12-23T14:07:12.199Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage-designboom-700-500x400-22b08q85r688.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In the chapel of Les 3 CHA art center in Châteaugiron, France, seven wooden automata move large pieces of silk through the air in Fanion Locomotion, an installation by Pinaffo & Pluvinage. In the installation by the French artist duo Pinaffo & Pluvinage, the silk fabrics act as instruments for recording these invisible forces, responding to air currents through subtle changes in shape and direction.",
-        "keywords": [
-          "wooden automata",
-          "Fanion Locomotion",
-          "air",
-          "silk"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -1881,35 +2068,6 @@
       "contentHtml": null
     },
     {
-      "id": "8870f878293a",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "This astrophysicist’s techniques could reveal the very first stars",
-      "excerpt": "Seiji Fujimoto’s work on the first galaxies is giving us a whole new window into how the universe began. Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic.",
-      "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
-      "publishedAt": "2026-12-23T10:00:00.000Z",
-      "firstSeen": "2026-12-23T14:07:58.189Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/DS_C1A8169_Final-thumb.jpg?resize=1200,600",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Like many astronomers, Fujimoto examines distant objects by exploiting gravitational lensing, a celestial phenomenon in which the gravity of an object, such as a cluster of galaxies, can magnify the light of more distant objects as that light makes its way to Earth. The effort combined ALMA’s powerful array with the effects of gravitational lensing to uncover and study distant or faint galaxies.",
-        "keywords": [
-          "distant objects",
-          "gravitational lensing",
-          "Fujimoto",
-          "galaxies"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "1c9d70d99d34",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -2181,35 +2339,6 @@
       },
       "tags": [
         "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "7897f9fcce77",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.",
-      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-      "publishedAt": "2026-12-22T13:10:00.000Z",
-      "firstSeen": "2026-12-22T14:27:46.862Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2025/12/MIT-TR-TR102026-Thumbnail-Centered-1.jpg?w=840",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than wise. For more tech misfires, revisit last year’s pick of technology flops, from the Cybertruck to a dire wolf that wasn’t.",
-        "keywords": [
-          "tech",
-          "worst",
-          "technology",
-          "list"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
       ],
       "contentHtml": null
     },
@@ -2726,87 +2855,6 @@
       "contentHtml": null
     },
     {
-      "id": "f29a9811881b",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "I Work Like a Gardener: Artist Joan Miró on the Proper Pace for Creative Work",
-      "excerpt": "“Art can die; what matters is that it should have sown seeds on the earth... It must give birth to a world.” In 2026 — the 20th year of The Marginalian — I spent thousands of hours and thousands of dollars keeping it going.",
-      "url": "https://www.themarginalian.org/2026/12/20/i-work-like-a-gardener-joan-miro/",
-      "publishedAt": "2026-12-20T23:08:47.000Z",
-      "firstSeen": "2026-12-21T15:52:46.571Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2015/09/miro_iworklikeagardener.jpg?w=680&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Few artists have captured this stillness more movingly than the Spanish painter and sculptor Joan Miró (April 20, 1893–December 25, 1983), whose masterpieces upended the conventions of visual art by giving life to a new aesthetic of vibrant stillness. The result was Miró: I Work Like a Gardener (public library) — a beautiful bilingual volume in French and English, published as a limited edition of 75 copies in 1964.",
-        "keywords": [
-          "Mir",
-          "Gardener",
-          "stillness",
-          "art"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "806cc3a413fc",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "The Weather Keeper: An Illustrated Ode to Hearing the Call of Your Calling",
-      "excerpt": "“The love for and dedication to one’s work seems to me the basis for happiness,” the Nobel-winning biochemist Gerty Cori reflected in her short and splendid meditation on the good life.",
-      "url": "https://www.themarginalian.org/2026/12/19/the-weather-keeper/",
-      "publishedAt": "2026-12-20T02:24:23.000Z",
-      "firstSeen": "2026-12-20T12:42:45.298Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/WeatherKeeper_cover.jpg?fit=320%2C299&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "“The love for and dedication to one’s work seems to me the basis for happiness,” the Nobel-winning biochemist Gerty Cori reflected in her short and splendid meditation on the good life. Inspired by a real woman in Iceland, The Weather Keeper (public library) by Nelly Buchet portrays a woman, part of a lineage of women, who tends to a little yellow lighthouse “on the edge of the world” and “reads the sky.”",
-        "keywords": [
-          "Weather Keeper",
-          "life"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "fafc954a355a",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "Roots and the Meaning of Life",
-      "excerpt": "They are so far out of sight for us, creatures of the upper world, that we don’t readily think of them. But as soon as we do, as soon as we plunge the mind into the cold dark humus to which the body will one day return, they become a spell against despair and a consecration of all that is alive.",
-      "url": "https://www.themarginalian.org/2026/12/19/roots/",
-      "publishedAt": "2026-12-19T12:43:27.000Z",
-      "firstSeen": "2026-12-20T12:40:45.298Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/03/roots1.jpg?resize=680%2C544&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Beneath our feet, roots spread fractal and pulmonary, veining the biosphere with the bloodstream of life. Belonging to the last generation of scientists who were not yet schooled out of art and its power to magnify thought, he illustrated the book himself, drawing the root systems as he excavated them, always to exact measurements, and later retracing them in India ink.",
-        "keywords": [
-          "root systems",
-          "life",
-          "Beneath"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "0597212614d7",
       "sourceId": "core77",
       "sourceName": "Core77",
@@ -3159,59 +3207,6 @@
         "by": "extract"
       },
       "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "92d8b8df36c3",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "Manual Golub's Tachomesas: 5-Gallon-Bucket Rolling End Tables",
-      "excerpt": "A few years ago we looked at this project by industrial designer Manuel Golub . His Tachoseat experiments sought to turn discarded 5-gallon buckets into low-cost DIY seating, thanks to a few 3D-printed components: Now he's simplified the caster design and rolled out this Tachomesa , a rolling table variant meant to double as storage.",
-      "url": "https://www.core77.com/posts/145710/Manual-Golubs-Tachomesas-5-Gallon-Bucket-Rolling-End-Tables",
-      "publishedAt": null,
-      "firstSeen": "2026-12-17T22:18:11.406Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1854734_lead_400_145710_.jpg",
-      "extractionStatus": "excerpt-only",
-      "digest": {
-        "brief": "A few years ago we looked at this project by industrial designer Manuel Golub. Now he's simplified the caster design and rolled out this Tachomesa, a rolling table variant meant to double as storage. The price is listed as $72,000 per pop; note that Golub is based in Argentina, which uses \"$\" to denote their pesos.",
-        "keywords": [
-          "Golub",
-          "rolling"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "0bd5bc1264e6",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "SKIL's Two-Headed Drill Quickly Switches Between Drilling and Driving",
-      "excerpt": "This Brushless Flip Drill by SKIL features a nifty trick: Its Janus-like head rotates, giving you drill or drive functionality without changing tools or bits. The buttons aft of the handle let you adjust the torque.",
-      "url": "https://www.core77.com/posts/145953/SKILs-Two-Headed-Drill-Quickly-Switches-Between-Drilling-and-Driving",
-      "publishedAt": null,
-      "firstSeen": "2026-12-17T22:17:11.406Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1857586_lead_400_145953_.jpg",
-      "extractionStatus": "excerpt-only",
-      "digest": {
-        "brief": "This Brushless Flip Drill by SKIL features a nifty trick: Its Janus-like head rotates, giving you drill or drive functionality without changing tools or bits. The latter sits on the top of the tool, which I prefer; some other manufacturers have it on the front or side, and I find those locations make it easier for the fastener to break free (typically when you're up on a ladder).",
-        "keywords": [
-          "Drill",
-          "SKIL"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "HMI / Mobility",
         "Product"
       ],
       "contentHtml": null
