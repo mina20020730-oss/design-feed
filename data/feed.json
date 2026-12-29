@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T22:49:14.651Z",
+  "updated": "2026-12-29T07:30:09.090Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,35 @@
   "public": true,
   "items": [
     {
+      "id": "cc04c2b69a56",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Biodesign meets collectible objects in the insect resin lights of Ori Orisun Merhav",
+      "excerpt": "Insect-made lac polymer is blown, shaped and 3D-printed into intricate layers by designer Ori Orisun Merhav, whose work occupies a rare space between biomaterial experimentation and collectible design.",
+      "url": "https://www.dezeen.com/2026/12/29/made-by-insects-ori-orisun-merhav/",
+      "publishedAt": "2026-12-29T06:00:00.000Z",
+      "firstSeen": "2026-12-29T07:28:59.970Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/made-by-insects-ori-orisun-merhav-design_dezeen_2364_sq-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Insect-made lac polymer is blown, shaped and 3D-printed into intricate layers by designer Ori Orisun Merhav, whose work occupies a rare space between biomaterial experimentation and collectible design. With her studio Made By Insects, the Paris-based designer works with the natural resin produced by the kerria lacca insect, best known as the basis for the coating shellac.",
+        "keywords": [
+          "Orisun Merhav",
+          "Insect",
+          "Ori",
+          "collectible"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "8b63da177a7e",
       "sourceId": "core77",
       "sourceName": "Core77",
@@ -484,9 +513,6 @@
       "firstSeen": "2026-12-28T22:46:47.557Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866739_lead_400_146442_.jpeg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "We've got so much stuff that there's an entire category of product design dedicated to helping us organize that stuff. Here are the best organizational objects and designs we spotted this year, with examples from all over the globe.",
         "keywords": [
@@ -497,6 +523,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -512,9 +541,6 @@
       "firstSeen": "2026-12-28T22:45:47.557Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866730_lead_400_146440_.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "As usual, it's the outside-the-box design solutions that most catch our attention (whether they're attractive or hideous). We love the designers who are brave enough to ask: Hey, what if we did it this way?",
         "keywords": [
@@ -523,6 +549,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -536,11 +565,8 @@
       "url": "https://www.designboom.com/design/top-10-chapter-stories-2026/",
       "publishedAt": "2026-12-28T21:35:38.000Z",
       "firstSeen": "2026-12-28T22:48:03.582Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-chapter-stories-2026-designboom-700-500x400-22b08q85r570.jpg",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-chapter-stories-2026-designboom-700-500x400-22b08q85r914.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "In 2026, we introduced a new editorial structure built around curated chapters, bringing architecture, art, design, and technology together through shared cultural questions. From houses lifted above a car-sized void to structures that allow vehicles to sit beneath living spaces, these projects reveal how a seemingly ordinary requirement can influence the form of an entire building and relationship with the street.",
         "keywords": [
@@ -551,6 +577,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -566,9 +595,6 @@
       "firstSeen": "2026-12-28T22:46:46.383Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.webp?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price to date.",
         "keywords": [
@@ -579,6 +605,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -594,9 +623,6 @@
       "firstSeen": "2026-12-28T22:45:46.384Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "The research publisher behind Nature said it plans to bring its platforms back online in phases after the dayslong outage. Springer Nature said in a LinkedIn post on Friday that it had “proactively suspended some systems” while it investigated the cybersecurity incident, noting that “there is currently no evidence that customer data has been impacted.”",
         "keywords": [
@@ -607,6 +633,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -622,10 +651,6 @@
       "firstSeen": "2026-12-28T22:44:46.385Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Trump claims the bill will ‘damage’ US relations with China. President Donald Trump says he won’t sign an export control bill limiting China’s access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. On Truth Social, Trump says the bill will decrease China’s reliance on the US for AI chips and will “greatly accelerate” their chipmaking efforts.",
         "keywords": [
@@ -636,6 +661,39 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "b846a12c0215",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "oval skylight lets lush japanese garden spill into yamazaki kentaro’s concrete chapel in tokyo",
+      "excerpt": "set within a japanese garden in tokyo, the chapel features an oval skylight that draws the surrounding treetops, natural light, and shifting shadows into its serene interior.",
+      "url": "https://www.designboom.com/architecture/oval-skylight-lush-japanese-garden-yamazaki-kentaro-ykdw-concrete-chapel-tokyo/",
+      "publishedAt": "2026-12-28T14:16:13.000Z",
+      "firstSeen": "2026-12-28T22:46:03.582Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/oval-skylight-lush-japanese-garden-yamazaki-kentaro-ykdw-concrete-chapel-tokyo-designboom-700-500x400-22b08q85r692.jpg",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "Set within a verdant Japanese garden in Shirokanedai, Tokyo, Chapel in the Garden is a single-story religious building designed by Yamazaki Kentaro Design Workshop. Through these elements, Chapel in the Garden brings together religious architecture, landscape, and natural processes within a compact concrete structure in central Tokyo.",
+        "keywords": [
+          "Yamazaki Kentaro",
+          "Japanese garden",
+          "concrete",
+          "Chapel"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "HMI / Mobility",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -651,9 +709,6 @@
       "firstSeen": "2026-12-28T22:43:46.385Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7300.jpeg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Amazon’s new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with Alexa Plus.",
         "keywords": [
@@ -664,6 +719,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -679,10 +737,6 @@
       "firstSeen": "2026-12-28T22:42:46.385Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Managing an inbox is a chore that’s rarely worth the effort. Right on cue, Gmail’s AI Inbox started appearing as an option on both my personal and work email. If you want to dirty your hands as little as possible, AI Inbox even gives you a button to tap that will jump into the email thread and start generating an AI-written response for you.",
         "keywords": [
@@ -691,6 +745,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -706,10 +764,6 @@
       "firstSeen": "2026-12-28T22:41:46.385Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you’ve never heard of, and magazines you have. In her email, Barbato said she didn’t want to “police other writers or literary journals” or get the writer in trouble, and she acknowledged that many recent accusations of AI use have involved authors of color.",
         "keywords": [
@@ -720,6 +774,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -735,10 +793,6 @@
       "firstSeen": "2026-12-28T22:40:46.385Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/google-pixel-tag-7.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "Product"
-      ],
       "digest": {
         "brief": "The Pixel Tag doesn’t do anything we’ve never seen before, so it’s not like Google used that time to reinvent the tracker. The Moto Tag 2 is the Pixel Tag’s immediate Android competition. The Pixel Tag includes UWB for compatible phones, but it supplements it with Channel Sounding.",
         "keywords": [
@@ -749,6 +803,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -764,10 +822,6 @@
       "firstSeen": "2026-12-28T22:39:46.385Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "The most recognizable of these races — and probably the one I have spent the most time writing about — is the race to build ever more capable AI models. Given that companies are still trying to find customers and applications for much less capable models, it is clear that the object of this particular race is something other than meeting existing demand for AI.",
         "keywords": [
@@ -778,6 +832,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -791,11 +849,8 @@
       "url": "https://www.designboom.com/design/matt-proctor-electric-guitars-wood-sculptural-interview/",
       "publishedAt": "2026-12-28T10:15:59.000Z",
       "firstSeen": "2026-12-28T22:47:03.582Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/matt-proctor-electric-guitars-wood-sculptural-interview-designboom-700-500x400-22b08q85r103.jpg",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/matt-proctor-electric-guitars-wood-sculptural-interview-designboom-700-500x400-22b08q85r918.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "‘My challenge is to make flawless instruments that give the illusion of breaking all the rules of guitar building,’ Matt Proctor tells designboom, describing the tension that shapes his sculptural guitar-making practice. Proctor moves away from the mirror-like finishes commonly associated with electric guitars, favoring carved surfaces, visible wood grain, and natural patinas.",
         "keywords": [
@@ -806,6 +861,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -821,10 +879,6 @@
       "firstSeen": "2026-12-28T22:48:49.143Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/jinhwajang_f1.jpg?resize=1200,600",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. By comparison, far-UVC has a wavelength of 222 nanometers; when filtered, that light penetrates skin and eye tissues less deeply, reducing the risk of damage.",
         "keywords": [
@@ -835,6 +889,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -850,10 +908,6 @@
       "firstSeen": "2026-12-28T22:47:49.144Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/NHQ20260830_admin_0002origNGRT-launch.jpg?w=840",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Fittingly for this anniversary, 2027 is also poised to see quite a few firsts of its own, including a commercial space station; the first in a series of controversial space mirrors to be pointed at Earth; and some next steps toward putting humans on the moon. The mission will send four astronauts into Earth orbit to practice rendezvousing and docking with moon landers from Blue Origin and SpaceX.",
         "keywords": [
@@ -864,35 +918,10 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "b846a12c0215",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "oval skylight lets lush japanese garden spill into yamazaki kentaro’s concrete chapel in tokyo",
-      "excerpt": "set within a japanese garden in tokyo, the chapel features an oval skylight that draws the surrounding treetops, natural light, and shifting shadows into its serene interior.",
-      "url": "https://www.designboom.com/architecture/oval-skylight-lush-japanese-garden-yamazaki-kentaro-ykdw-concrete-chapel-tokyo/",
-      "publishedAt": "2026-12-28T09:16:13.000Z",
-      "firstSeen": "2026-12-28T22:46:03.582Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/oval-skylight-lush-japanese-garden-yamazaki-kentaro-ykdw-concrete-chapel-tokyo-designboom-700-500x400-22b08q85r587.jpg",
-      "extractionStatus": "full",
       "tags": [
-        "HMI / Mobility",
-        "Product"
+        "AI",
+        "Tech Industry"
       ],
-      "digest": {
-        "brief": "Set within a verdant Japanese garden in Shirokanedai, Tokyo, Chapel in the Garden is a single-story religious building designed by Yamazaki Kentaro Design Workshop. Through these elements, Chapel in the Garden brings together religious architecture, landscape, and natural processes within a compact concrete structure in central Tokyo.",
-        "keywords": [
-          "Yamazaki Kentaro",
-          "Japanese garden",
-          "concrete",
-          "Chapel"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -908,9 +937,6 @@
       "firstSeen": "2026-12-28T22:45:03.582Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/rotated-terracotta-bricks-former-factory-chengdu-museum-archstudio-designboom-700-500x400-22b08q85r453.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Located in Chengdu’s Banqiao Village, the 3,046-sqm Shu Brocade Culture Museum by ARCHSTUDIO adapts a disused red-brick agricultural machinery factory, originally two parallel 37. Across the exterior and interior, rotated terracotta bricks create perforated screens, and reclaimed brick fragments are woven into the paving and terrazzo floors to translate textile patterns into architecture.",
         "keywords": [
@@ -921,6 +947,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -2586,34 +2615,6 @@
       "contentHtml": null
     },
     {
-      "id": "e445271cd14d",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Still attached",
-      "excerpt": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche.",
-      "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
-      "publishedAt": "2026-12-21T11:00:00.000Z",
-      "firstSeen": "2026-12-21T15:53:30.476Z",
-      "thumbnail": "https://images.aeonmedia.co/images/755f6b67-ee9a-41c5-a949-d76595939cee/main_140849.jpg?top=142&left=0&cropWidth=2720&cropHeight=1530&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Early on the morning of 18 September 2024, the steady rhythm of my husband Ronz’s heart monitor broke into a long, continuous alarm. After two years of treatments that never worked, and two final months in the hospital, the moment we knew was coming had arrived. The house felt wrong the moment I walked through the door.",
-        "keywords": [
-          "felt",
-          "Ronz",
-          "moment",
-          "knew"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "60cec79b1399",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -2633,6 +2634,34 @@
           "Lindokuhle Sobekwa",
           "Ernest Cole",
           "black"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "e445271cd14d",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Still attached",
+      "excerpt": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche.",
+      "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "firstSeen": "2026-12-21T15:53:30.476Z",
+      "thumbnail": "https://images.aeonmedia.co/images/755f6b67-ee9a-41c5-a949-d76595939cee/main_140849.jpg?top=142&left=0&cropWidth=2720&cropHeight=1530&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "Early on the morning of 18 September 2024, the steady rhythm of my husband Ronz’s heart monitor broke into a long, continuous alarm. After two years of treatments that never worked, and two final months in the hospital, the moment we knew was coming had arrived. The house felt wrong the moment I walked through the door.",
+        "keywords": [
+          "felt",
+          "Ronz",
+          "moment",
+          "knew"
         ],
         "by": "extract"
       },
@@ -3358,34 +3387,6 @@
       "contentHtml": null
     },
     {
-      "id": "484c97e9a01f",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Karyn Olivier creates staircase installation with banned books in Philadelphia",
-      "excerpt": "Karyn Olivier used thousands of books to create the Sit With It interactive staircase installation in the Free Library of Philadelphia lobby, highlighting the importance of free expression.",
-      "url": "https://www.dezeen.com/2026/12/17/karyn-olivier-banned-book-staircase-philadelphia/",
-      "publishedAt": "2026-12-17T15:00:00.000Z",
-      "firstSeen": "2026-12-17T22:19:32.817Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/karyn-olivier-sit-with-it-philadelphia-library_dezeen_2364_sq-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Artist Karyn Olivier used thousands of books to create the Sit With It interactive staircase installation in the Free Library of Philadelphia lobby, designed to highlight the importance of free expression. The installation consists of approximately 3,500 books, hard and soft cover, secured to a metal-and-wood bleacher. \"The initial idea was to build the staircase out of only banned books,\" Olivier told Dezeen.",
-        "keywords": [
-          "banned books",
-          "Karyn Olivier",
-          "staircase installation",
-          "Free Library"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "24fb6edf8f78",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3688,6 +3689,33 @@
       "contentHtml": null
     },
     {
+      "id": "7d7321a0b563",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Why catharsis isn’t the answer to anger",
+      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
+      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "firstSeen": "2026-12-16T21:17:39.250Z",
+      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
+        "keywords": [
+          "anger",
+          "husband",
+          "punching"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
       "id": "fe2465461f68",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3707,33 +3735,6 @@
           "Tim Mathis",
           "little",
           "special"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "7d7321a0b563",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Why catharsis isn’t the answer to anger",
-      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
-      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "firstSeen": "2026-12-16T21:17:39.250Z",
-      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
-        "keywords": [
-          "anger",
-          "husband",
-          "punching"
         ],
         "by": "extract"
       },
@@ -4813,36 +4814,6 @@
       },
       "tags": [
         "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "8cadf84f5012",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/technology/feed/",
-      "mode": "inspiration",
-      "title": "Kohler's gut-health tracker clips onto the toilet bowl",
-      "excerpt": "American bathroom brand Kohler has created Dekoda, a health tracker specifically for the toilet, through its spin-off venture, Kohler Health.",
-      "url": "https://www.dezeen.com/2026/11/15/kohler-gut-health-tracker-dekoda/",
-      "publishedAt": "2026-11-15T06:00:00.000Z",
-      "firstSeen": "2026-11-24T13:11:48.949Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/11/kohler-health-dekoda-design_dezeen_2364_sq-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "American bathroom brand Kohler has created Dekoda, a health tracker specifically for the toilet, through its spin-off venture, Kohler Health. Dekoda is designed to be discreet and intuitive, clipping to the side of the toilet bowl to give insights on gut health and hydration levels, and to detect the presence of blood.",
-        "keywords": [
-          "Kohler Health",
-          "toilet bowl",
-          "tracker",
-          "blood"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product",
-        "Tech Industry",
-        "Health"
       ],
       "contentHtml": null
     },
