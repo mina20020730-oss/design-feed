@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T06:56:42.575Z",
+  "updated": "2026-12-30T19:48:08.046Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,507 @@
   "public": true,
   "items": [
     {
+      "id": "70644ae55d93",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "UI/UX Hits and Misses Spotted in 2026",
+      "excerpt": "In our society, it's often aesthetics or branding that will sell products. User dissatisfaction from poor UI/UX comes later, when the company's already got your money.",
+      "url": "https://www.core77.com/posts/146444/UIUX-Hits-and-Misses-Spotted-in-2026",
+      "publishedAt": null,
+      "firstSeen": "2026-12-30T19:45:48.992Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866764_lead_400_146444_.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product",
+        "UX"
+      ],
+      "digest": {
+        "brief": "In our society, it's often aesthetics or branding that will sell products. User dissatisfaction from poor UI/UX comes later, when the company's already got your money. (They don't always get it right, particularly in the automotive space.)",
+        "keywords": [],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "5807b95533e2",
+      "sourceId": "core77",
+      "sourceName": "Core77",
+      "feedUrl": "http://feeds.feedburner.com/core77/blog",
+      "mode": "pulse",
+      "title": "Best Analog Tool Designs Spotted in 2026",
+      "excerpt": "Surprisingly, this year we saw more innovation in the low-tech, unpowered hand tool space than we did in power tools. Here are the best analog tool solutions from 2026: From Japan, a sexy matte black sledge.",
+      "url": "https://www.core77.com/posts/146451/Best-Analog-Tool-Designs-Spotted-in-2026",
+      "publishedAt": null,
+      "firstSeen": "2026-12-30T19:44:48.992Z",
+      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866754_lead_400_146451_.jpg",
+      "extractionStatus": "no-digest",
+      "tags": [
+        "Product"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "bc25b8d46514",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Trump signs ban on prediction market gambling involving war and death",
+      "excerpt": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer.",
+      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+      "publishedAt": "2026-12-30T18:25:25.000Z",
+      "firstSeen": "2026-12-30T19:45:47.855Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry",
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The Death Bets Act’s Senate cosponsors Adam Schiff (D-CA) and John Curtis (R-UT) have also introduced the Prediction Markets Are Gambling Act (S.",
+        "keywords": [
+          "prediction markets",
+          "Death Bets",
+          "Gambling",
+          "CFTC"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "41f4a66d4985",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+      "excerpt": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US.",
+      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+      "publishedAt": "2026-12-30T15:23:46.000Z",
+      "firstSeen": "2026-12-30T19:44:47.856Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. The lawsuit accuses Snapchat and other social media platforms, including Meta’s Facebook and Instagram, Google’s YouTube, and TikTok, of making their platforms “addictive” to kids by design.",
+        "keywords": [
+          "Snapchat",
+          "teens",
+          "limit",
+          "minute"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "ed9dec0346a1",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "tomas schats comments through poetic humor and sculptural in a play on reality",
+      "excerpt": "schats' sculptures play with reality by balancing poetry, humor and subtle critique. The post tomas schats comments through poetic humor and sculptural in a play on reality appeared first on designboom .",
+      "url": "https://www.designboom.com/readers/tomas-schats-comments-through-poetic-humor-and-sculptural-in-a-play-on-reality/",
+      "publishedAt": "2026-12-30T15:01:23.000Z",
+      "firstSeen": "2026-12-30T19:46:59.922Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/tomas-schats-a-play-on-reality-designboom700-500x400-22b08q85r837.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "With A Play on Reality, designer and sculptor Tomas Schats invites viewers to look twice at the familiar world around them. Creating sculptures alongside occasional functional objects, Schats offers a poetic and subtly humorous lens on everyday society. Crafted primarily from foam and resin, Tomas Schats’ works are intentionally pared back, stripped of unnecessary detail to sharpen their narrative punch.",
+        "keywords": [
+          "Tomas Schats",
+          "poetic",
+          "Play",
+          "Reality"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "cbb9f8e25f6f",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "excerpt": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "publishedAt": "2026-12-30T14:28:47.000Z",
+      "firstSeen": "2026-12-30T19:43:47.857Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing “a person familiar with the matter,” the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed.",
+        "keywords": [
+          "Carbon models",
+          "Gemini",
+          "Google",
+          "code"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "cefe7bf109d6",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+      "excerpt": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me.",
+      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+      "publishedAt": "2026-12-30T14:00:00.000Z",
+      "firstSeen": "2026-12-30T19:42:47.857Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry",
+        "AI"
+      ],
+      "digest": {
+        "brief": "Ihave never been a big fan of color E Ink displays. Despite its shortcomings, the Art Frame 2 is a surprisingly versatile way to bring more art into your home without adding another distracting, glowing screen. Like its predecessor and the like-minded Aura Ink, the Frame 2 uses a full-color E Ink Spectra 6 display.",
+        "keywords": [
+          "Art Frame",
+          "Aura Ink",
+          "color",
+          "display"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "14b2d5809146",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "excerpt": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "publishedAt": "2026-12-30T13:00:00.000Z",
+      "firstSeen": "2026-12-30T19:41:47.857Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. Megaspeed rented compute to Chinese companies including Alibaba, and there have been questions about whether that company helped circumvent export controls on Nvidia’s most advanced chips by diverting them to China.",
+        "keywords": [
+          "Nvidia chips",
+          "companies",
+          "Neoclouds",
+          "compute"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "8914a7e81871",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The year AI hacked it all",
+      "excerpt": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "firstSeen": "2026-12-30T19:40:47.857Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "In the past year or two, before the high-profile hacks, some of them had convinced labs like OpenAI and Anthropic to grant them non-public access to study their models, but they were often under strict NDAs and operated in heavily controlled environments. According to METR’s findings, Anthropic cannot currently reliably stop, or even detect, a majority of these incidents from occurring.",
+        "keywords": [
+          "METR",
+          "Anthropic",
+          "access",
+          "incidents"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "d07bbd2e5254",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "‘naked in the bath, we are all the same’: yuval zohar on japan’s onsen culture",
+      "excerpt": "from historic wooden bathhouses to neighborhood sento, communal bathing in japan brings strangers together, dissolves social hierarchies and offers lessons for the future of public space.",
+      "url": "https://www.designboom.com/architecture/naked-bath-all-same-yuval-zohar-japan-onsen-culture-sauna-channel-film-interview/",
+      "publishedAt": "2026-12-30T11:15:23.000Z",
+      "firstSeen": "2026-12-30T19:45:59.922Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/naked-bath-all-same-yuval-zohar-japan-onsen-culture-sauna-channel-film-interview-designboom-700-500x400-22b08q85r310.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative",
+        "Product"
+      ],
+      "digest": {
+        "brief": "‘Everyone is equal in the communal waters of an onsen (natural hot springs) or sento (public bathhouses), where nudity strips away any indication of rank, allowing a kind of authentic social interaction to emerge,’ Yuval Zohar tells designboom. For Yuval Zohar, this arrangement is part of what makes Japanese bathing culture so interesting.",
+        "keywords": [
+          "Yuval Zohar",
+          "bathing culture",
+          "hot springs",
+          "public bathhouses"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "b0383381971f",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "excerpt": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos.",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "publishedAt": "2026-12-30T11:00:48.000Z",
+      "firstSeen": "2026-12-30T19:39:47.857Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry",
+        "Product"
+      ],
+      "digest": {
+        "brief": "Camera Coach will be removed from Pixel 10 and Pixel 11 devices at the end of January. After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that’s designed to help you take better photos. While Google withdrew Daily Hub to “enhance its performance,” it makes no mention in its email as to why Camera Coach is also now being retired.",
+        "keywords": [
+          "Camera Coach",
+          "Pixel",
+          "Daily Hub",
+          "feature"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "9e57e4f301ae",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "ROAR brings neuroscience design, spatial rhythm and chicago heritage to law office",
+      "excerpt": "spanning three LEED gold floors, ROAR blends spatial rhythm with chicago’s parks, rail, and jazz heritage for white & case. The post ROAR brings neuroscience design, spatial rhythm and chicago heritage to law office appeared first on designboom .",
+      "url": "https://www.designboom.com/readers/roar-white-case-law-office-chicago-interior-design/",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "firstSeen": "2026-12-30T19:44:59.922Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/roar-white-case-law-office-chicago-interior-design-designboom700-500x400-22b08q85r613.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Stepping across the corporate floors designed by Dubai-based studio ROAR for White & Case feels more like moving through a layered portrait of Chicago than a typical law firm office. By working with the building’s natural window bay rhythm, ROAR varied the shape and orientation of each office, mixing two-bay, three-bay, and interior configurations to break up linear corridors.",
+        "keywords": [
+          "office",
+          "ROAR",
+          "rhythm",
+          "Chicago"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "443f8329e5c1",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "Job titles of the future: Neural implant trainer",
+      "excerpt": "Nicholas Card spent 84 sessions teaching an algorithm to translate signals from Casey Harrell’s brain into speech. One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS).",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "firstSeen": "2026-12-30T19:47:42.624Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/JOVANAMugosa-jf27.jpg?resize=1200,600",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Speculative",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Card meets with patients like Harrell for weekly sessions, gathering data to expand and improve the system.",
+        "keywords": [
+          "training sessions",
+          "Harrell",
+          "Card",
+          "speech"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "911b0418227d",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "Here are the climate highs and lows of 2026",
+      "excerpt": "Our reporters consider the good news and bad news in energy and climate tech this year. Covering climate change in any given year requires making sense of a mishmash of advances and setbacks.",
+      "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "firstSeen": "2026-12-30T19:46:42.624Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-97399039.jpg?resize=1200,600",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. Renewable power smashed records around the world, and support for climate action is growing in many countries. Cheap energy technologies are making a massive difference for our climate future.",
+        "keywords": [
+          "climate change",
+          "energy",
+          "power",
+          "action"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "fe37c7b9686b",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "excerpt": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future.",
+      "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "firstSeen": "2026-12-30T19:45:42.624Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2024/01/Mat-Honan-1.png",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative",
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne Iozzio for a first look at the advances that we think will drive progress or incite the most change—for better or worse—in the years ahead.",
+        "keywords": [
+          "technologies",
+          "breakthrough"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "24e94de1e308",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "we are hiring – lab editor",
+      "excerpt": "join designboom as a lab editor: write narrative-driven content, manage client campaigns, and turn editorial data into insights. The post we are hiring – lab editor appeared first on designboom .",
+      "url": "https://www.designboom.com/design/we-are-hiring-lab-editor-2027/",
+      "publishedAt": "2026-12-30T08:42:57.000Z",
+      "firstSeen": "2026-12-30T19:43:59.922Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/designboom-lab-editor-700x560-1-500x400-22b08q85r996.png",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "The designboom brand has been growing its reputation for 27 years, spreading utopian optimism through the architecture, design, art and technology that make a better future feel within reach. As our in-house branded content studio (designboom lab) evolves into a consultancy model, we’re looking to hire a lab Editor to bring client stories, data, and community submissions to life.",
+        "keywords": [
+          "lab Editor",
+          "branded content",
+          "utopian optimism",
+          "client"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "e4d240d6ff28",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "beyond buildings, sharjah architecture triennial 2026 frames architecture as a civic practice",
+      "excerpt": "running november 14, 2026, to april 14, 2027, sharjah architecture triennial 2026 explores architecture as a tool for public life through installations, performances, films, and talks across the emirate.",
+      "url": "https://www.designboom.com/architecture/beyond-buildings-sharjah-architecture-triennial-2026-frames-architecture-as-a-civic-practice/",
+      "publishedAt": "2026-12-30T08:00:09.000Z",
+      "firstSeen": "2026-12-30T19:42:59.922Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/sharjah-architecture-designboom-700-500x400-22b08q85r380.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "On view across the emirate for its third edition from November 14, 2026, to April 14, 2027, the Sharjah Architecture Triennial (SAT03) explores what makes a city thrive. Spanning West Asia, South Asia, and the African continent, the Sharjah Architecture Triennial examines how architecture and urban design can shape a more welcoming, livable city.",
+        "keywords": [
+          "Sharjah Architecture",
+          "Triennial",
+          "city",
+          "edition"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "7770d75b146a",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "brick and glass-block screen revive former seoul mill turned into design headquarters by studio heech",
+      "excerpt": "mill 765 preserves the ordinary neighborhood mill’s textures and proportions while introducing a translucent glass-block perimeter to diffuse daylight and soften the street boundary.",
+      "url": "https://www.designboom.com/architecture/brick-glass-block-screen-former-seoul-mill-765-design-headquarters-studio-heech/",
+      "publishedAt": "2026-12-30T07:25:58.000Z",
+      "firstSeen": "2026-12-30T19:41:59.922Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/brick-glass-block-screen-seoul-mill-765-design-headquarters-studio-heech-designboom-700-500x400-22b08q85r144.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "In Seoul’s Daeheung-dong neighborhood, Studio Heech converts a long-vacant former mill into the headquarters of a design company. Retaining the proportions and placement of the former shutter openings keeps the spatial rhythm of the original workplace legible along the facade. Around the ground floor, Seoul-based design practice Studio Heech wraps a continuous glass-block screen against the aged brick.",
+        "keywords": [
+          "Studio Heech",
+          "glass-block screen",
+          "shutter openings",
+          "headquarters"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "5138f338ef81",
       "sourceId": "verge",
       "sourceName": "The Verge",
@@ -484,9 +985,6 @@
       "firstSeen": "2026-12-30T06:54:23.232Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&strip=all&crop=0%2C10.774015657569%2C100%2C78.451968684863&w=1200",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba.",
         "keywords": [
@@ -496,6 +994,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -511,10 +1012,6 @@
       "firstSeen": "2026-12-30T06:53:23.233Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Alexandr Wang, Meta’s 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would “obviously” outrun their capabilities at some point, reports The New York Times. The quotes have a different tone from the way Meta and Mark Zuckerberg have preferred to portray its AI goals in public.",
         "keywords": [
@@ -524,6 +1021,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -539,9 +1040,6 @@
       "firstSeen": "2026-12-30T06:55:40.194Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-the-most-inventive-homes-under-50-sqm-of-2026-designboom-1-copy-2-1-500x400-22b08q85r071.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "A sleeping mezzanine sits above the kitchen, dining area, and bathroom, leaving the living room open to the full height of the vaulted roof. Taking advantage of ceilings nearly five meters high, the architects introduce a 15-sqm mezzanine overlooking the double-height living area. With limited room for horizontal expansion, the architects build upward, distributing 35 sqm of living space across multiple levels.",
         "keywords": [
@@ -552,6 +1050,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -630,206 +1131,6 @@
         "by": "extract"
       },
       "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "9b6ce95c127b",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
-      "excerpt": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet.",
-      "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-      "publishedAt": "2026-12-29T16:04:50.000Z",
-      "firstSeen": "2026-12-29T20:12:20.082Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. When Wooting launched its last full-size keyboard, Hall effect switches were still niche, but its smaller keyboards, like the 60HE, have popularized them in the years since.",
-        "keywords": [
-          "Wooting",
-          "full-size",
-          "keyboard"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry",
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "d51189b95f3e",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
-      "excerpt": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September.",
-      "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
-      "publishedAt": "2026-12-29T14:00:00.000Z",
-      "firstSeen": "2026-12-29T20:11:20.082Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Steelseries-Aeon-Pro-Review-2.png?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The buttons, joysticks, and triggers are excellent, and there are features you won’t find on most other Xbox / PC controllers, including swappable batteries and a built-in OLED display.",
-        "keywords": [
-          "Aeon Pro",
-          "buttons",
-          "SteelSeries",
-          "joysticks"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "28ab2c2be65d",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "A new app tries to redefine your relationship with phone calls",
-      "excerpt": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might.",
-      "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
-      "publishedAt": "2026-12-29T14:00:00.000Z",
-      "firstSeen": "2026-12-29T20:10:20.082Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Catch-Party-Call.png?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Every new app or startup says they’ll improve your life in some way; Catch is the rare service that sounds like it actually might. Catch helps you find pockets of time throughout your day when you’d be open to a phone call, like when you’re in the car or on a walk. During those chunks of time, you can indicate in the app that you’re available for a phone call.",
-        "keywords": [
-          "phone call",
-          "app",
-          "Catch",
-          "available"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "91e4d69ff76f",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "PlayStation has been training AI on your personal data for months",
-      "excerpt": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week.",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "publishedAt": "2026-12-29T13:57:14.000Z",
-      "firstSeen": "2026-12-29T20:09:20.082Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. Archival snapshots of the PlayStation policy show that the updated sections around AI training were quietly added in September despite Sony only now choosing to notify its users.",
-        "keywords": [
-          "PlayStation",
-          "personal",
-          "training",
-          "policy"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "6577ca1e06b8",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "excerpt": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "publishedAt": "2026-12-29T13:00:00.000Z",
-      "firstSeen": "2026-12-29T20:08:20.082Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Claude’s version of Google Docs makes perfect sense. On Claude’s library tab, you’ll find a familiar set of tools: docs, sheets, and slides included. All of the familiar formatting tools are present inside Claude’s office apps, and if you want to you could happily type up a doc without ever involving AI.",
-        "keywords": [
-          "office",
-          "Claude",
-          "doc",
-          "slides"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "0c742d8bacd1",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "excerpt": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action.",
-      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "publishedAt": "2026-12-29T13:00:00.000Z",
-      "firstSeen": "2026-12-29T20:07:20.082Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "House Oversight Committee member James Walkinshaw (D-VA) wrote on X, “I’d just like you to explain to Congress and the American people why DOGE failed so miserably and why you then lied about the savings.” Incoming House Oversight Committee Chair Robert Garcia (D-CA) demanded that Trump’s sons, executives at the Trump Organization, preserve documents related to their cryptocurrency venture, World Liberty Financial.",
-        "keywords": [
-          "Incoming House",
-          "Committee Chair",
-          "preserve documents",
-          "Congress"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "be538502a6f0",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The movies we couldn’t stop talking about in 2026",
-      "excerpt": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the silent era - but, more interestingly, people seemed to show up in droves for less expected, often more challenging […].",
-      "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "firstSeen": "2026-12-29T20:06:20.082Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BEST-MOVIES.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Movies were a legitimately hot commodity this year, and these are nine we couldn’t stop talking about. The stakes are brain-breakingly high, the story ends seemingly minutes before the film’s release, and Andrew Garfield (as Sam Altman) and Ike Barinholtz (as Elon Musk) are locked in some kind of cage match for the most audacious portrayal of a real-life figure.",
-        "keywords": [
-          "Movies",
-          "film",
-          "story",
-          "stop"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative",
         "Tech Industry"
       ],
       "contentHtml": null
@@ -976,34 +1277,6 @@
       "contentHtml": null
     },
     {
-      "id": "7504e26b0db1",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "david del valle reinterprets canoe as sculptural stainless steel flower vessel at art basel paris",
-      "excerpt": "canoe reinterprets the elemental archetype of the traditional riverboat through the semi-industrial stainless steel landscape of medellín.",
-      "url": "https://www.designboom.com/design/david-del-valle-canoe-sculptural-stainless-steel-flower-vessel-holder-art-basel-paris/",
-      "publishedAt": "2026-12-29T07:15:13.000Z",
-      "firstSeen": "2026-12-29T20:11:36.230Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/david-del-valle-holder-canoe-sculptural-stainless-steel-flower-vessel-designboom-700-500x400-22b08q85r496.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "During Art Basel Paris, Berlin-based digital gallery and platform Holder partnered with CØR Studio for RADIANT, an independent collaborative presentation uniting international galleries to showcase contemporary art and collectible design. For the exhibition, Holder presented Canoe, a sculptural work by Colombian designer David Del Valle, founder of Tu Taller.",
-        "keywords": [
-          "Del Valle",
-          "Basel Paris",
-          "designer David",
-          "Canoe"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "cc04c2b69a56",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -1110,34 +1383,6 @@
       "contentHtml": null
     },
     {
-      "id": "34ea83c3160d",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "TOP 10 chapter stories of 2026",
-      "excerpt": "explore 10 designboom stories from 2026, covering architecture, craft, experimental homes, material innovation, and new ways of living. The post TOP 10 chapter stories of 2026 appeared first on designboom .",
-      "url": "https://www.designboom.com/design/top-10-chapter-stories-2026/",
-      "publishedAt": "2026-12-28T21:35:38.000Z",
-      "firstSeen": "2026-12-28T22:48:03.582Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-chapter-stories-2026-designboom-700-500x400-22b08q85r914.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In 2026, we introduced a new editorial structure built around curated chapters, bringing architecture, art, design, and technology together through shared cultural questions. From houses lifted above a car-sized void to structures that allow vehicles to sit beneath living spaces, these projects reveal how a seemingly ordinary requirement can influence the form of an entire building and relationship with the street.",
-        "keywords": [
-          "living spaces",
-          "relationship",
-          "structure",
-          "chapters"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "7e40b16df820",
       "sourceId": "marginalian",
       "sourceName": "The Marginalian",
@@ -1189,63 +1434,6 @@
       },
       "tags": [
         "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "b846a12c0215",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "oval skylight lets lush japanese garden spill into yamazaki kentaro’s concrete chapel in tokyo",
-      "excerpt": "set within a japanese garden in tokyo, the chapel features an oval skylight that draws the surrounding treetops, natural light, and shifting shadows into its serene interior.",
-      "url": "https://www.designboom.com/architecture/oval-skylight-lush-japanese-garden-yamazaki-kentaro-ykdw-concrete-chapel-tokyo/",
-      "publishedAt": "2026-12-28T14:16:13.000Z",
-      "firstSeen": "2026-12-28T22:46:03.582Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/oval-skylight-lush-japanese-garden-yamazaki-kentaro-ykdw-concrete-chapel-tokyo-designboom-700-500x400-22b08q85r692.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Set within a verdant Japanese garden in Shirokanedai, Tokyo, Chapel in the Garden is a single-story religious building designed by Yamazaki Kentaro Design Workshop. Through these elements, Chapel in the Garden brings together religious architecture, landscape, and natural processes within a compact concrete structure in central Tokyo.",
-        "keywords": [
-          "Yamazaki Kentaro",
-          "Japanese garden",
-          "concrete",
-          "Chapel"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "HMI / Mobility",
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "629b1f01fc5c",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "matt proctor builds electric guitars that look like they grew out of wood",
-      "excerpt": "drawing on a background in metal sculpture, the portland-based maker approaches instrument-making as an open-ended creative process.",
-      "url": "https://www.designboom.com/design/matt-proctor-electric-guitars-wood-sculptural-interview/",
-      "publishedAt": "2026-12-28T10:15:59.000Z",
-      "firstSeen": "2026-12-28T22:47:03.582Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/matt-proctor-electric-guitars-wood-sculptural-interview-designboom-700-500x400-22b08q85r918.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "‘My challenge is to make flawless instruments that give the illusion of breaking all the rules of guitar building,’ Matt Proctor tells designboom, describing the tension that shapes his sculptural guitar-making practice. Proctor moves away from the mirror-like finishes commonly associated with electric guitars, favoring carved surfaces, visible wood grain, and natural patinas.",
-        "keywords": [
-          "Matt Proctor",
-          "electric guitars",
-          "carved surfaces",
-          "wood"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -1308,34 +1496,6 @@
       "contentHtml": null
     },
     {
-      "id": "4f1571f9a8be",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "rotated terracotta bricks weave former factory into chengdu museum by ARCHSTUDIO",
-      "excerpt": "ARCHSTUDIO adapts a disused red-brick agricultural machinery factory in chengdu into the shu brocade culture museum, using a lifted brick gable facade, perforated terracotta screens, and a suspended exhibition hall modeled on a weaving shuttle.",
-      "url": "https://www.designboom.com/architecture/rotated-terracotta-bricks-former-factory-chengdu-museum-archstudio/",
-      "publishedAt": "2026-12-28T07:05:25.000Z",
-      "firstSeen": "2026-12-28T22:45:03.582Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/rotated-terracotta-bricks-former-factory-chengdu-museum-archstudio-designboom-700-500x400-22b08q85r453.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Located in Chengdu’s Banqiao Village, the 3,046-sqm Shu Brocade Culture Museum by ARCHSTUDIO adapts a disused red-brick agricultural machinery factory, originally two parallel 37. Across the exterior and interior, rotated terracotta bricks create perforated screens, and reclaimed brick fragments are woven into the paving and terrazzo floors to translate textile patterns into architecture.",
-        "keywords": [
-          "rotated terracotta",
-          "Shu Brocade",
-          "ARCHSTUDIO",
-          "Chengdu"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "4c110acfc1b6",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -1361,34 +1521,6 @@
       "tags": [
         "Product",
         "AI"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "399bf0738b19",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "architecture that asks us to bow: designing for ritual and restraint",
-      "excerpt": "through acts of bowing and kneeling, architects invite us to experience space with a heightened sense of reverence. The post architecture that asks us to bow: designing for ritual and restraint appeared first on designboom .",
-      "url": "https://www.designboom.com/architecture/bow-ritual-restraint-japanese-teahouses-mosques-altars-appetites/",
-      "publishedAt": "2026-12-27T21:35:53.000Z",
-      "firstSeen": "2026-12-27T22:31:42.378Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/architecture-teaches-bow-kneel-ceremony-altar-appetite-tea-house-designboom-700-1-500x400-22b08q85r458.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "To enter a traditional Japanese teahouse, or chashitsu, a guest must first bring their body close to the ground. In Islamic architecture, a ritual ‘ablution’ before prayer calls for spaces with their own architectural vocabulary. Architect Terunobu Fujimori takes the physical demands of the traditional teahouse in an entirely different direction with his Takasugi-an, completed in 2004 in Chino, Japan.",
-        "keywords": [
-          "architecture",
-          "ritual",
-          "teahouse",
-          "physical"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -1890,91 +2022,6 @@
           "fuel",
           "emissions",
           "carbon"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "c400439ee7c4",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "See the data behind our investigation of deaths at the border",
-      "excerpt": "Researchers can now access a first-of-its-kind collection of data showing where people have died crossing the US-Mexico border and what surveillance technology was in place when they did.",
-      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "publishedAt": "2026-12-23T17:00:00.000Z",
-      "firstSeen": "2026-12-23T23:19:08.559Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AP22270725694999.jpg?resize=1200,600",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Our dataset includes records on surveillance towers and the locations of human remains found along the border. Our surveillance tower records originated with data from the Electronic Frontier Foundation.",
-        "keywords": [
-          "surveillance technology",
-          "border",
-          "records",
-          "investigation"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "394918179be1",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "excerpt": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "publishedAt": "2026-12-23T17:00:00.000Z",
-      "firstSeen": "2026-12-23T23:18:08.559Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. In Southern California, local policing agencies along the border said they routinely review other surveillance video in death investigations but rarely if ever see footage from the border towers; some said they had never even requested it.",
-        "keywords": [
-          "San Diego",
-          "Medical Examiner",
-          "surveillance video",
-          "death investigations"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Health",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "04267a1b341b",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "The Download: Science’s existential AI crisis and the right to know",
-      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.",
-      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-      "publishedAt": "2026-12-23T13:10:00.000Z",
-      "firstSeen": "2026-12-23T14:08:58.189Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/09/martincic-2026-supertopic-thumb_d7484f.jpg?w=840",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "AI has swept across science, logging discoveries and igniting worry among some researchers. Sociologist James Evans and philosopher Eamon Duede call this era “Science After Science.” Over the last few years, venture-backed startups have raised upwards of $100 million to collect data from thousands of agencies and turn it into AI-powered “signals” that help businesses sell to governments.",
-        "keywords": [
-          "science"
         ],
         "by": "extract"
       },
@@ -2853,51 +2900,6 @@
       "contentHtml": null
     },
     {
-      "id": "0597212614d7",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "Our Favorite Minimalist Furniture Designs Spotted in 2026",
-      "excerpt": "Here are pieces from 16 industrial designers and furniture designers who did more with less this year. Industrial designer Martina Claesson's Plinth stool, for Andersen Furniture.",
-      "url": "https://www.core77.com/posts/146422/Our-Favorite-Minimalist-Furniture-Designs-Spotted-in-2026",
-      "publishedAt": null,
-      "firstSeen": "2026-12-18T22:13:38.922Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866635_lead_400_146422_.jpg",
-      "extractionStatus": "no-digest",
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "6e94ef5f67d9",
-      "sourceId": "core77",
-      "sourceName": "Core77",
-      "feedUrl": "http://feeds.feedburner.com/core77/blog",
-      "mode": "pulse",
-      "title": "Noteworthy Vintage/Classic Furniture Designs Spotted in 2026",
-      "excerpt": "Like the fashion industry, the furniture design industry relentlessly churns out new product. It's at times wearying. The salve is to look back at what furniture designers did before Instagram.",
-      "url": "https://www.core77.com/posts/146420/Noteworthy-VintageClassic-Furniture-Designs-Spotted-in-2026",
-      "publishedAt": null,
-      "firstSeen": "2026-12-18T22:12:38.923Z",
-      "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866600_lead_400_146420_.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Like the fashion industry, the furniture design industry relentlessly churns out new product. The salve is to look back at what furniture designers did before Instagram. Here's a list of old designs that we found edifying, inspiring or plain-ol' eye-catching this year.",
-        "keywords": [
-          "furniture",
-          "designs"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "f9d3c054037b",
       "sourceId": "claude",
       "sourceName": "Claude",
@@ -3682,6 +3684,33 @@
       "contentHtml": null
     },
     {
+      "id": "7d7321a0b563",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Why catharsis isn’t the answer to anger",
+      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
+      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "firstSeen": "2026-12-16T21:17:39.250Z",
+      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
+        "keywords": [
+          "anger",
+          "husband",
+          "punching"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
       "id": "fe2465461f68",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3701,33 +3730,6 @@
           "Tim Mathis",
           "little",
           "special"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "7d7321a0b563",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Why catharsis isn’t the answer to anger",
-      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
-      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "firstSeen": "2026-12-16T21:17:39.250Z",
-      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
-        "keywords": [
-          "anger",
-          "husband",
-          "punching"
         ],
         "by": "extract"
       },
