@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T20:15:46.547Z",
+  "updated": "2026-12-30T06:56:42.575Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,89 @@
   "public": true,
   "items": [
     {
+      "id": "5138f338ef81",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "excerpt": "Energy analysts weren’t too worried about Cuba threatening tankers off the Gulf Coast until the Trump administration struck Havana. Posts from this topic will be added to your daily email digest and your homepage feed.",
+      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "publishedAt": "2026-12-29T23:24:45.000Z",
+      "firstSeen": "2026-12-30T06:54:23.232Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&strip=all&crop=0%2C10.774015657569%2C100%2C78.451968684863&w=1200",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba.",
+        "keywords": [
+          "Cuba",
+          "Trump",
+          "shipping"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "f8c877cc7fa4",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "excerpt": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "publishedAt": "2026-12-29T22:44:41.000Z",
+      "firstSeen": "2026-12-30T06:53:23.233Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Alexandr Wang, Meta’s 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would “obviously” outrun their capabilities at some point, reports The New York Times. The quotes have a different tone from the way Meta and Mark Zuckerberg have preferred to portray its AI goals in public.",
+        "keywords": [
+          "private event",
+          "Meta",
+          "chief"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "98df667cfb64",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "TOP 10: 2026’s most innovative homes under 65 sqm",
+      "excerpt": "from compact urban apartments to secluded cabins, we revisit ten small homes that make every square meter count. The post TOP 10: 2026’s most innovative homes under 65 sqm appeared first on designboom .",
+      "url": "https://www.designboom.com/architecture/top-10-homes-under-65-sqm-of-2026/",
+      "publishedAt": "2026-12-29T21:25:20.000Z",
+      "firstSeen": "2026-12-30T06:55:40.194Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-the-most-inventive-homes-under-50-sqm-of-2026-designboom-1-copy-2-1-500x400-22b08q85r071.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "A sleeping mezzanine sits above the kitchen, dining area, and bathroom, leaving the living room open to the full height of the vaulted roof. Taking advantage of ceilings nearly five meters high, the architects introduce a 15-sqm mezzanine overlooking the double-height living area. With limited room for horizontal expansion, the architects build upward, distributing 35 sqm of living space across multiple levels.",
+        "keywords": [
+          "living room",
+          "sqm",
+          "sleeping",
+          "meters"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "f3d0d3a4f065",
       "sourceId": "core77",
       "sourceName": "Core77",
@@ -484,10 +567,6 @@
       "firstSeen": "2026-12-29T20:13:21.428Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866759_lead_400_146448_.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative",
-        "Product"
-      ],
       "digest": {
         "brief": "We're used to seeing new tools from established brands like Makita, Skil and Milwaukee. But this year designey Chinese tool brands Hoto and Hozo continued to make a name for themselves, perhaps spelling future trouble for the incumbents. Also, we saw a rash of clever inventions created by contractors and independent inventors.",
         "keywords": [
@@ -495,6 +574,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -510,9 +593,6 @@
       "firstSeen": "2026-12-29T20:12:21.428Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866751_lead_400_146446_.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "As always we saw a rash of new tech objects this year, from hi-tech toys to devices designed to keep you on, or off, screens. Unlike in previous years, drone developments were relatively quiet, but robot news positively exploded.",
         "keywords": [
@@ -521,6 +601,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -536,9 +619,6 @@
       "firstSeen": "2026-12-29T20:13:20.081Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/Beats-Powerbeats-Pro-2-Deal-Header.png?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Other colors are also on sale for $10 more at Amazon, Best Buy, and Target, matching their Black Friday price. Unlike most wireless earbuds, the Powerbeats Pro 2 can pull double duty as a fitness tracker of sorts.",
         "keywords": [
@@ -549,6 +629,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -564,10 +647,6 @@
       "firstSeen": "2026-12-29T20:12:20.082Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "Product"
-      ],
       "digest": {
         "brief": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. When Wooting launched its last full-size keyboard, Hall effect switches were still niche, but its smaller keyboards, like the 60HE, have popularized them in the years since.",
         "keywords": [
@@ -577,6 +656,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -592,9 +675,6 @@
       "firstSeen": "2026-12-29T20:11:20.082Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Steelseries-Aeon-Pro-Review-2.png?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The buttons, joysticks, and triggers are excellent, and there are features you won’t find on most other Xbox / PC controllers, including swappable batteries and a built-in OLED display.",
         "keywords": [
@@ -605,6 +685,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -620,9 +703,6 @@
       "firstSeen": "2026-12-29T20:10:20.082Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Catch-Party-Call.png?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Every new app or startup says they’ll improve your life in some way; Catch is the rare service that sounds like it actually might. Catch helps you find pockets of time throughout your day when you’d be open to a phone call, like when you’re in the car or on a walk. During those chunks of time, you can indicate in the app that you’re available for a phone call.",
         "keywords": [
@@ -633,6 +713,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -648,10 +731,6 @@
       "firstSeen": "2026-12-29T20:09:20.082Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. Archival snapshots of the PlayStation policy show that the updated sections around AI training were quietly added in September despite Sony only now choosing to notify its users.",
         "keywords": [
@@ -662,6 +741,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -677,10 +760,6 @@
       "firstSeen": "2026-12-29T20:08:20.082Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Claude’s version of Google Docs makes perfect sense. On Claude’s library tab, you’ll find a familiar set of tools: docs, sheets, and slides included. All of the familiar formatting tools are present inside Claude’s office apps, and if you want to you could happily type up a doc without ever involving AI.",
         "keywords": [
@@ -691,6 +770,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -706,10 +789,6 @@
       "firstSeen": "2026-12-29T20:07:20.082Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "House Oversight Committee member James Walkinshaw (D-VA) wrote on X, “I’d just like you to explain to Congress and the American people why DOGE failed so miserably and why you then lied about the savings.” Incoming House Oversight Committee Chair Robert Garcia (D-CA) demanded that Trump’s sons, executives at the Trump Organization, preserve documents related to their cryptocurrency venture, World Liberty Financial.",
         "keywords": [
@@ -720,6 +799,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -735,10 +818,6 @@
       "firstSeen": "2026-12-29T20:06:20.082Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BEST-MOVIES.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Movies were a legitimately hot commodity this year, and these are nine we couldn’t stop talking about. The stakes are brain-breakingly high, the story ends seemingly minutes before the film’s release, and Andrew Garfield (as Sam Altman) and Ike Barinholtz (as Elon Musk) are locked in some kind of cage match for the most audacious portrayal of a real-life figure.",
         "keywords": [
@@ -749,35 +828,10 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "711573dcb633",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "excerpt": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\"",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "publishedAt": "2026-12-29T11:11:29.000Z",
-      "firstSeen": "2026-12-29T20:05:20.082Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
       "tags": [
-        "AI",
+        "Speculative",
         "Tech Industry"
       ],
-      "digest": {
-        "brief": "The undocumented “Umber Finch” module was collecting information about users’ computers without clear notice. Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users’ devices, following backlash that described the inspection feature as “spyware.”",
-        "keywords": [
-          "Umber Finch",
-          "collecting information",
-          "Claude Desktop",
-          "clear notice"
-        ],
-        "by": "extract"
-      },
       "contentHtml": null
     },
     {
@@ -791,11 +845,8 @@
       "url": "https://www.designboom.com/art/mikko-rikala-global-news-headlines-images-nature-time/",
       "publishedAt": "2026-12-29T11:05:42.000Z",
       "firstSeen": "2026-12-29T20:14:36.230Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/mikko-rikala-global-news-headlines-images-nature-time-designboom-700-500x400-22b08q85r257.jpg",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/mikko-rikala-global-news-headlines-images-nature-time-designboom-700-500x400-22b08q85r890.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Mikko Rikala places Japanese washi paper over pages of the Financial Times, softening their headlines, photographs and columns into hazy compositions. The interval between publication and delivery softened the immediacy of the news, allowing the newspaper to become a space where global developments and personal experiences could meet.",
         "keywords": [
@@ -806,6 +857,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -821,10 +875,6 @@
       "firstSeen": "2026-12-29T20:15:20.801Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/1-PIA26368-Perseverance_Finds_a_Rock_with_Leopard_Spots.jpg?w=840",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "In the years since Viking, there have been many other claims to have found “biosignatures”—traces suggestive of current or past life. Others have spotted methane, a gas that could potentially be released by living microbes, in the Martian atmosphere, and some astronomers claim to have found phosphine, another gas emitted by life, on Venus.",
         "keywords": [
@@ -835,6 +885,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -850,10 +904,6 @@
       "firstSeen": "2026-12-29T20:14:20.802Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/cybersecurity27d.jpg?resize=1200,600",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple, United Airlines, the National Security Agency, and the Federal Aviation Administration, which grounded flights nationwide.",
         "keywords": [
@@ -864,6 +914,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -879,9 +933,6 @@
       "firstSeen": "2026-12-29T20:13:36.230Z",
       "thumbnail": "https://www.designboom.com/wp-content/dbsub/471571/2026-12-16/zeo-zhangs-fugue-turns-visitors-typed-feelings-into-falling-crystallizing-light-700-6b223975cd69c-500x400-22b08q85r196.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "In August 2026, Los Angeles-based artist Zeo Zhang unveiled her first solo exhibition in the United States: Fugue: On the Weight of Words (2024–2026). Inside a darkened room, visitors type how they feel into a simple prompt, only to watch their private thoughts disintegrate into loose letters, pile up, crystallize into branching graphs, and eventually dissolve into noise.",
         "keywords": [
@@ -891,6 +942,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -906,9 +960,6 @@
       "firstSeen": "2026-12-29T20:12:36.230Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/within-designboom-700-500x400-22b08q85r418.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Across furniture, lighting, sculpture, and custom millwork, WITHIN brings centuries-old Indian craftsmanship into the language of contemporary interiors. Uniting traditional making techniques, material experimentation, and modern production methods, WITHIN builds close collaboration between contemporary designers and master artisans, bringing original, detailed Indian craftsmanship to interiors on a global scale.",
         "keywords": [
@@ -919,6 +970,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -934,9 +988,6 @@
       "firstSeen": "2026-12-29T20:11:36.230Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/david-del-valle-holder-canoe-sculptural-stainless-steel-flower-vessel-designboom-700-500x400-22b08q85r496.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "During Art Basel Paris, Berlin-based digital gallery and platform Holder partnered with CØR Studio for RADIANT, an independent collaborative presentation uniting international galleries to showcase contemporary art and collectible design. For the exhibition, Holder presented Canoe, a sculptural work by Colombian designer David Del Valle, founder of Tu Taller.",
         "keywords": [
@@ -947,6 +998,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -991,14 +1045,14 @@
       "firstSeen": "2026-12-29T20:15:10.395Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/08/poppies_love.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "Hindsight is where we recognize the patterns of our lives, lives shaped by the quality and direction of our attention. What we pay attention to says more about who we are than all of our declarations, bios, and resumés combined. If this labor makes your own life more livable in any way, please consider lending a helping hand with a donation.",
         "keywords": [],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -1096,9 +1150,6 @@
       "firstSeen": "2026-12-29T20:14:10.395Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/06/leguin_languageofthenight.jpg?fit=320%2C487&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "Le Guin (October 21, 1929–January 22, 2018) leavens the onus and magnifies the gift in a wonderful passage from her 1975 essay “Science Fiction and Mrs. Complement with other beautiful perspectives on the meaning of life from Mary Oliver, Oliver Sacks, Loren Eiseley, Maya Angelou, and Fyodor Dostoyevsky, then revisit Le Guin on how to live fully.",
         "keywords": [
@@ -1109,33 +1160,8 @@
         ],
         "by": "extract"
       },
-      "contentHtml": null
-    },
-    {
-      "id": "ffca1c17f501",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-      "excerpt": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year.",
-      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-      "publishedAt": "2026-12-28T17:16:06.000Z",
-      "firstSeen": "2026-12-28T22:46:46.383Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.webp?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price to date.",
-        "keywords": [
-          "Apple Watch",
-          "Series",
-          "Amazon",
-          "ahead"
-        ],
-        "by": "extract"
-      },
       "tags": [
-        "Tech Industry"
+        "Speculative"
       ],
       "contentHtml": null
     },
@@ -1152,9 +1178,6 @@
       "firstSeen": "2026-12-29T20:13:10.395Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2017/03/woolf_commonreader.jpg?fit=320%2C488&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "The great myth is that truth is an emergent property of fact, that it bubbles up from the bottom of reality once the mind attains enough fathoms of factuality. What we call truth, and how we arrive at it, has more to do with that tessellated totality than with the mind’s rational analysis of reality.",
         "keywords": [
@@ -1164,6 +1187,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -1358,34 +1384,6 @@
           "ritual",
           "teahouse",
           "physical"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "6b11ef0c525c",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "layered ceramic tiles echo overlapping textures of samurai armor inside yokozuna izakaya bar in brazil",
-      "excerpt": "a contemporary reinterpretation of the japanese izakaya, where overlapping ceramic roof tiles, layered fabrics and expressive timber joinery draw inspiration from traditional samurai attire and japanese craftsmanship.",
-      "url": "https://www.designboom.com/architecture/layered-ceramic-tiles-overlapping-textures-samurai-armor-yokozuna-izakaya-bar-brazil-faust-arquitetos/",
-      "publishedAt": "2026-12-27T07:15:02.000Z",
-      "firstSeen": "2026-12-27T13:44:03.162Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/faust-arquitetos-yokozuna-izakaya-traditional-japanese-izakaya-brazil-designboom-700-500x400-22b08q85r209.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Designed by Faust Arquitetos, Yokozuna Izakaya in Curitiba, Brazil, reinterprets the traditional Japanese izakaya as an informal urban gathering space organized around a central counter. Ceramic roof tiles, common to both Japanese and Brazilian architecture, are repositioned to clad the counter in overlapping, slightly flared rows that recall the lamellae of ō-yoroi samurai armor.",
-        "keywords": [
-          "Yokozuna Izakaya",
-          "samurai armor",
-          "Faust Arquitetos",
-          "traditional Japanese"
         ],
         "by": "extract"
       },
@@ -2744,34 +2742,6 @@
       "contentHtml": null
     },
     {
-      "id": "60cec79b1399",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Afterimages",
-      "excerpt": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche.",
-      "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
-      "publishedAt": "2026-12-21T11:00:00.000Z",
-      "firstSeen": "2026-12-21T15:52:30.476Z",
-      "thumbnail": "https://images.aeonmedia.co/images/b188084f-779e-43a7-9685-de65931e6013/main-nn11555517.jpg?top=138&left=0&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In September 1966, the photographer Ernest Cole landed in New York after fleeing South Africa. The documentary photographer Lindokuhle Sobekwa, 31, was ‘born free’ the year after apartheid in South Africa was formally dismantled, but his main subject is the aftermath of violence. Sobekwa shot the project – an exploration of lives ravaged by drug addiction in Thokoza – in black and white, as an homage to Cole.",
-        "keywords": [
-          "South Africa",
-          "Lindokuhle Sobekwa",
-          "Ernest Cole",
-          "black"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "e445271cd14d",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -2791,6 +2761,34 @@
           "Ronz",
           "moment",
           "knew"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "60cec79b1399",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Afterimages",
+      "excerpt": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche.",
+      "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "firstSeen": "2026-12-21T15:52:30.476Z",
+      "thumbnail": "https://images.aeonmedia.co/images/b188084f-779e-43a7-9685-de65931e6013/main-nn11555517.jpg?top=138&left=0&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "In September 1966, the photographer Ernest Cole landed in New York after fleeing South Africa. The documentary photographer Lindokuhle Sobekwa, 31, was ‘born free’ the year after apartheid in South Africa was formally dismantled, but his main subject is the aftermath of violence. Sobekwa shot the project – an exploration of lives ravaged by drug addiction in Thokoza – in black and white, as an homage to Cole.",
+        "keywords": [
+          "South Africa",
+          "Lindokuhle Sobekwa",
+          "Ernest Cole",
+          "black"
         ],
         "by": "extract"
       },
@@ -3684,33 +3682,6 @@
       "contentHtml": null
     },
     {
-      "id": "7d7321a0b563",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Why catharsis isn’t the answer to anger",
-      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
-      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "firstSeen": "2026-12-16T21:17:39.250Z",
-      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
-        "keywords": [
-          "anger",
-          "husband",
-          "punching"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "fe2465461f68",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3730,6 +3701,33 @@
           "Tim Mathis",
           "little",
           "special"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "7d7321a0b563",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Why catharsis isn’t the answer to anger",
+      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
+      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "firstSeen": "2026-12-16T21:17:39.250Z",
+      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
+        "keywords": [
+          "anger",
+          "husband",
+          "punching"
         ],
         "by": "extract"
       },
