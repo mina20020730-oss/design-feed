@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T19:48:08.046Z",
+  "updated": "2026-12-31T06:58:55.102Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,60 @@
   "public": true,
   "items": [
     {
+      "id": "c3491ec5dd67",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Berlin design student reinvents wine glass to curb excessive drinking",
+      "excerpt": "German designer Toni Müller has created a glassware set that aims to promote the mindful consumption of alcoholic drinks by regulating the size of users' sips and the overall amount they consume.",
+      "url": "https://www.dezeen.com/2026/12/31/toni-muller-entkatert-glassware/",
+      "publishedAt": "2026-12-31T06:00:00.000Z",
+      "firstSeen": "2026-12-31T06:57:49.605Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/sq-toni-muller-glassware-to-stop-people-getting-drunk-design_dezeen_2364_col_1-1513x2048-1-1024x1024.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "German designer Toni Müller has created a glassware set that aims to promote the mindful consumption of alcoholic drinks by regulating the size of users' sips and the overall amount they consume. The wine glass contains a plastic sphere that reduces the volume of liquid it can hold and blocks the narrow opening after a small sip is taken, prompting the user to pause and savour the taste.",
+        "keywords": [
+          "wine glass",
+          "ller",
+          "glassware",
+          "users"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "96841d53f4b5",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "excerpt": "The EPA is delaying plans to take down 30 years of environmental records. Posts from this topic will be added to your daily email digest and your homepage feed.",
+      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "publishedAt": "2026-12-30T22:59:07.000Z",
+      "firstSeen": "2026-12-31T06:56:40.346Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now.",
+        "keywords": [
+          "EPA",
+          "archive"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "70644ae55d93",
       "sourceId": "core77",
       "sourceName": "Core77",
@@ -484,15 +538,15 @@
       "firstSeen": "2026-12-30T19:45:48.992Z",
       "thumbnail": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866764_lead_400_146444_.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product",
-        "UX"
-      ],
       "digest": {
         "brief": "In our society, it's often aesthetics or branding that will sell products. User dissatisfaction from poor UI/UX comes later, when the company's already got your money. (They don't always get it right, particularly in the automotive space.)",
         "keywords": [],
         "by": "extract"
       },
+      "tags": [
+        "Product",
+        "UX"
+      ],
       "contentHtml": null
     },
     {
@@ -526,10 +580,6 @@
       "firstSeen": "2026-12-30T19:45:47.855Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "Speculative"
-      ],
       "digest": {
         "brief": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The Death Bets Act’s Senate cosponsors Adam Schiff (D-CA) and John Curtis (R-UT) have also introduced the Prediction Markets Are Gambling Act (S.",
         "keywords": [
@@ -540,6 +590,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry",
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -555,9 +609,6 @@
       "firstSeen": "2026-12-30T19:44:47.856Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. The lawsuit accuses Snapchat and other social media platforms, including Meta’s Facebook and Instagram, Google’s YouTube, and TikTok, of making their platforms “addictive” to kids by design.",
         "keywords": [
@@ -568,6 +619,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -583,9 +637,6 @@
       "firstSeen": "2026-12-30T19:46:59.922Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/tomas-schats-a-play-on-reality-designboom700-500x400-22b08q85r837.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "With A Play on Reality, designer and sculptor Tomas Schats invites viewers to look twice at the familiar world around them. Creating sculptures alongside occasional functional objects, Schats offers a poetic and subtly humorous lens on everyday society. Crafted primarily from foam and resin, Tomas Schats’ works are intentionally pared back, stripped of unnecessary detail to sharpen their narrative punch.",
         "keywords": [
@@ -596,6 +647,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -611,10 +665,6 @@
       "firstSeen": "2026-12-30T19:43:47.857Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing “a person familiar with the matter,” the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed.",
         "keywords": [
@@ -625,6 +675,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -640,10 +694,6 @@
       "firstSeen": "2026-12-30T19:42:47.857Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "AI"
-      ],
       "digest": {
         "brief": "Ihave never been a big fan of color E Ink displays. Despite its shortcomings, the Art Frame 2 is a surprisingly versatile way to bring more art into your home without adding another distracting, glowing screen. Like its predecessor and the like-minded Aura Ink, the Frame 2 uses a full-color E Ink Spectra 6 display.",
         "keywords": [
@@ -654,6 +704,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry",
+        "AI"
+      ],
       "contentHtml": null
     },
     {
@@ -669,10 +723,6 @@
       "firstSeen": "2026-12-30T19:41:47.857Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. Megaspeed rented compute to Chinese companies including Alibaba, and there have been questions about whether that company helped circumvent export controls on Nvidia’s most advanced chips by diverting them to China.",
         "keywords": [
@@ -683,6 +733,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -698,10 +752,6 @@
       "firstSeen": "2026-12-30T19:40:47.857Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "In the past year or two, before the high-profile hacks, some of them had convinced labs like OpenAI and Anthropic to grant them non-public access to study their models, but they were often under strict NDAs and operated in heavily controlled environments. According to METR’s findings, Anthropic cannot currently reliably stop, or even detect, a majority of these incidents from occurring.",
         "keywords": [
@@ -712,6 +762,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -727,10 +781,6 @@
       "firstSeen": "2026-12-30T19:45:59.922Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/naked-bath-all-same-yuval-zohar-japan-onsen-culture-sauna-channel-film-interview-designboom-700-500x400-22b08q85r310.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative",
-        "Product"
-      ],
       "digest": {
         "brief": "‘Everyone is equal in the communal waters of an onsen (natural hot springs) or sento (public bathhouses), where nudity strips away any indication of rank, allowing a kind of authentic social interaction to emerge,’ Yuval Zohar tells designboom. For Yuval Zohar, this arrangement is part of what makes Japanese bathing culture so interesting.",
         "keywords": [
@@ -741,6 +791,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -756,11 +810,6 @@
       "firstSeen": "2026-12-30T19:39:47.857Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry",
-        "Product"
-      ],
       "digest": {
         "brief": "Camera Coach will be removed from Pixel 10 and Pixel 11 devices at the end of January. After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that’s designed to help you take better photos. While Google withdrew Daily Hub to “enhance its performance,” it makes no mention in its email as to why Camera Coach is also now being retired.",
         "keywords": [
@@ -771,6 +820,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -786,9 +840,6 @@
       "firstSeen": "2026-12-30T19:44:59.922Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/roar-white-case-law-office-chicago-interior-design-designboom700-500x400-22b08q85r613.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Stepping across the corporate floors designed by Dubai-based studio ROAR for White & Case feels more like moving through a layered portrait of Chicago than a typical law firm office. By working with the building’s natural window bay rhythm, ROAR varied the shape and orientation of each office, mixing two-bay, three-bay, and interior configurations to break up linear corridors.",
         "keywords": [
@@ -799,6 +850,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -814,11 +868,6 @@
       "firstSeen": "2026-12-30T19:47:42.624Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/JOVANAMugosa-jf27.jpg?resize=1200,600",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Speculative",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Card meets with patients like Harrell for weekly sessions, gathering data to expand and improve the system.",
         "keywords": [
@@ -829,6 +878,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Speculative",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -844,10 +898,6 @@
       "firstSeen": "2026-12-30T19:46:42.624Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-97399039.jpg?resize=1200,600",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. Renewable power smashed records around the world, and support for climate action is growing in many countries. Cheap energy technologies are making a massive difference for our climate future.",
         "keywords": [
@@ -858,6 +908,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -873,11 +927,6 @@
       "firstSeen": "2026-12-30T19:45:42.624Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2024/01/Mat-Honan-1.png",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative",
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne Iozzio for a first look at the advances that we think will drive progress or incite the most change—for better or worse—in the years ahead.",
         "keywords": [
@@ -886,6 +935,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative",
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -901,9 +955,6 @@
       "firstSeen": "2026-12-30T19:43:59.922Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/designboom-lab-editor-700x560-1-500x400-22b08q85r996.png",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "The designboom brand has been growing its reputation for 27 years, spreading utopian optimism through the architecture, design, art and technology that make a better future feel within reach. As our in-house branded content studio (designboom lab) evolves into a consultancy model, we’re looking to hire a lab Editor to bring client stories, data, and community submissions to life.",
         "keywords": [
@@ -914,6 +965,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -929,9 +983,6 @@
       "firstSeen": "2026-12-30T19:42:59.922Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/sharjah-architecture-designboom-700-500x400-22b08q85r380.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "On view across the emirate for its third edition from November 14, 2026, to April 14, 2027, the Sharjah Architecture Triennial (SAT03) explores what makes a city thrive. Spanning West Asia, South Asia, and the African continent, the Sharjah Architecture Triennial examines how architecture and urban design can shape a more welcoming, livable city.",
         "keywords": [
@@ -942,6 +993,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -957,9 +1011,6 @@
       "firstSeen": "2026-12-30T19:41:59.922Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/brick-glass-block-screen-seoul-mill-765-design-headquarters-studio-heech-designboom-700-500x400-22b08q85r144.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "In Seoul’s Daeheung-dong neighborhood, Studio Heech converts a long-vacant former mill into the headquarters of a design company. Retaining the proportions and placement of the former shutter openings keeps the spatial rhythm of the original workplace legible along the facade. Around the ground floor, Seoul-based design practice Studio Heech wraps a continuous glass-block screen against the aged brick.",
         "keywords": [
@@ -970,6 +1021,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -1104,34 +1158,6 @@
       },
       "tags": [
         "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "82d1f36800bd",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
-      "excerpt": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price.",
-      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
-      "publishedAt": "2026-12-29T16:30:00.000Z",
-      "firstSeen": "2026-12-29T20:13:20.081Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/Beats-Powerbeats-Pro-2-Deal-Header.png?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Other colors are also on sale for $10 more at Amazon, Best Buy, and Target, matching their Black Friday price. Unlike most wireless earbuds, the Powerbeats Pro 2 can pull double duty as a fitness tracker of sorts.",
-        "keywords": [
-          "Powerbeats Pro",
-          "Beats",
-          "low",
-          "price"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
       ],
       "contentHtml": null
     },
@@ -2789,34 +2815,6 @@
       "contentHtml": null
     },
     {
-      "id": "e445271cd14d",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Still attached",
-      "excerpt": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche.",
-      "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
-      "publishedAt": "2026-12-21T11:00:00.000Z",
-      "firstSeen": "2026-12-21T15:53:30.476Z",
-      "thumbnail": "https://images.aeonmedia.co/images/755f6b67-ee9a-41c5-a949-d76595939cee/main_140849.jpg?top=142&left=0&cropWidth=2720&cropHeight=1530&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Early on the morning of 18 September 2024, the steady rhythm of my husband Ronz’s heart monitor broke into a long, continuous alarm. After two years of treatments that never worked, and two final months in the hospital, the moment we knew was coming had arrived. The house felt wrong the moment I walked through the door.",
-        "keywords": [
-          "felt",
-          "Ronz",
-          "moment",
-          "knew"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "60cec79b1399",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -2836,6 +2834,34 @@
           "Lindokuhle Sobekwa",
           "Ernest Cole",
           "black"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "e445271cd14d",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Still attached",
+      "excerpt": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche.",
+      "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "firstSeen": "2026-12-21T15:53:30.476Z",
+      "thumbnail": "https://images.aeonmedia.co/images/755f6b67-ee9a-41c5-a949-d76595939cee/main_140849.jpg?top=142&left=0&cropWidth=2720&cropHeight=1530&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "Early on the morning of 18 September 2024, the steady rhythm of my husband Ronz’s heart monitor broke into a long, continuous alarm. After two years of treatments that never worked, and two final months in the hospital, the moment we knew was coming had arrived. The house felt wrong the moment I walked through the door.",
+        "keywords": [
+          "felt",
+          "Ronz",
+          "moment",
+          "knew"
         ],
         "by": "extract"
       },
@@ -3175,34 +3201,6 @@
           "Dezeen Weekly",
           "Dhabi",
           "architecture"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "cdcd930cff62",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Etihad Rail transforms passenger train into sandworm ahead of Dune: Part Three release",
-      "excerpt": "To mark the arrival of Dune: Part Three in cinemas, the UAE's national rail network has disguised one of its desert-crossing trains as one of the movie's giant sandworms.",
-      "url": "https://www.dezeen.com/2026/12/18/etihad-rail-train-dune-sandworm/",
-      "publishedAt": "2026-12-18T09:00:00.000Z",
-      "firstSeen": "2026-12-18T13:04:53.240Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/dune-sandworm-etihad-rail-train_dezeen_2364_sq_2-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "To mark the arrival of Dune: Part Three in cinemas, the UAE's national rail network has disguised one of its desert-crossing trains as one of the movie's giant sandworms. Etihad Rail partnered with the Creative Media Authority, Abu Dhabi Film Commission and Legendary Pictures to transform the passenger train, whose route travels through the desert where all three Dune movies were filmed.",
-        "keywords": [
-          "Etihad Rail",
-          "passenger train",
-          "Dune movies",
-          "Abu Dhabi"
         ],
         "by": "extract"
       },
