@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T06:58:55.102Z",
+  "updated": "2026-12-31T20:02:53.174Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,261 @@
   "public": true,
   "items": [
     {
+      "id": "0cb1bc3a7bb9",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "What made California storms bad enough to postpone the Rose Parade",
+      "excerpt": "This is no ordinary storm system. Posts from this topic will be added to your daily email digest and your homepage feed. Posts from this topic will be added to your daily email digest and your homepage feed.",
+      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+      "publishedAt": "2026-12-31T19:24:54.000Z",
+      "firstSeen": "2026-12-31T20:00:29.613Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&strip=all&crop=0%2C10.736894961026%2C100%2C78.526210077947&w=1200",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since 1890.",
+        "keywords": [
+          "Rose Parade",
+          "California",
+          "storms"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "df54759295f0",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "2026: a year in art on The Verge",
+      "excerpt": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day.",
+      "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+      "publishedAt": "2026-12-31T13:00:00.000Z",
+      "firstSeen": "2026-12-31T19:59:29.615Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ART.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry",
+        "AI"
+      ],
+      "digest": {
+        "brief": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. Richard Parry created a scrolling intro to compare how different uses for GPUs — whether they’re inside gaming consoles or massive data centers — affect the chips’ environmental impact, and get at how we feel about that.",
+        "keywords": [
+          "data centers",
+          "GPUs",
+          "environmental",
+          "Apple"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "c6effd7a310e",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "2026’s biggest power play",
+      "excerpt": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses.",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "firstSeen": "2026-12-31T19:58:29.616Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Since then, the project has ballooned, with Entergy now planning to build 10 new gas plants as the data center proposal has grown in scale to a $50 billion project requiring quadruple the peak electricity demand of New Orleans. Tech companies have become power brokers, inciting the build-out of new energy infrastructure that might even outlast the data centers they’re supposed to serve.",
+        "keywords": [
+          "data centers",
+          "energy infrastructure",
+          "Tech companies",
+          "gas plants"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "f457474579d2",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
+      "excerpt": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.",
+      "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "firstSeen": "2026-12-31T19:57:29.616Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/mercedes-amg-gt-63-4-door-coupe-manufaktur-sunny-lime-magno-european-model-shown-22.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "HMI / Mobility",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "At Formula 1’s Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG’s famous 4. Pulling both shift paddles at once unleashes a wave of boosted power, and launch control starts lift output to 805 horsepower and an insane 1,372 pound-feet of torque.",
+        "keywords": [
+          "Door Coupe",
+          "Mercedes",
+          "AMG",
+          "Mercedes-AMG"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "86951589c974",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "the intimacy of spoons and how they can change the taste of food",
+      "excerpt": "experiments with the weight and material of cutlery reveal how the design of a spoon can influence flavor and our perception of a meal.",
+      "url": "https://www.designboom.com/design/intimacy-spoons-how-changes-taste-food-cutlery/",
+      "publishedAt": "2026-12-31T11:50:21.000Z",
+      "firstSeen": "2026-12-31T20:01:46.729Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/intimacy-cutlery-spoons-change-taste-food-designboom-700-500x400-22b08q85r113.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "One evening in 2012, materials researcher Zoe Laughlin and materials scientist Mark Miodownik hosted an unusual dinner party at Quilon, a Michelin-starred Indian restaurant in London. In an earlier Oxford study, participants sampled yogurt from plastic spoons, some of which the researchers had secretly made heavier.",
+        "keywords": [
+          "spoons",
+          "materials",
+          "plastic",
+          "yogurt"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "538796962f7a",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "a kitchen doubles as a library in this playful renovation of a 1950s apartment",
+      "excerpt": "designer guillermo trapiello turns an old apartment into a testing ground for furniture prototypes, domestic experiments and an ever-changing collection of objects.",
+      "url": "https://www.designboom.com/architecture/double-sided-kitchen-doubles-library-renovation-house-apartment-guillermo-trapiello/",
+      "publishedAt": "2026-12-31T10:23:22.000Z",
+      "firstSeen": "2026-12-31T20:00:46.729Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/double-sided-kitchen-doubles-library-renovation-house-apartment-guillermo-trapiello-designboom-1-500x400-22b08q85r648.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "The apartment originally had an abundance of small rooms and an equally generous allocation of corridors. Sitting between the more public and private areas of the apartment, the kitchen posed a familiar design dilemma for Trapiello. Working with CUBRO for the second time in his own home, the designer approached the kitchen as a piece of furniture with two distinct identities.",
+        "keywords": [
+          "apartment originally",
+          "kitchen",
+          "Trapiello",
+          "home"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "2a0aa6dd6d81",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Dezeen's top 10 architecture and design videos of 2026",
+      "excerpt": "We round up 10 of the best architecture and design videos produced by Dezeen in 2026, featuring Es Devlin, Lanza Atelier and Tola Ojuolape among others.",
+      "url": "https://www.dezeen.com/2026/12/31/top-architecture-design-videos-2026-review/",
+      "publishedAt": "2026-12-31T10:00:00.000Z",
+      "firstSeen": "2026-12-31T20:01:43.758Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/dezeen_top_videos_2364_sq-1024x1024.png",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Continuing our review of the year, we've selected 10 of the best architecture and design videos produced by Dezeen in 2026. Our selection features exclusive interviews with designers and architects including Es Devlin, Lanza Atelier and Tola Ojuolape, as well as films exploring major exhibitions, installations, architecture and design projects from around the world.",
+        "keywords": [
+          "design videos",
+          "Tola Ojuolape",
+          "Lanza Atelier",
+          "Dezeen"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "ab9d27f1a042",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "How Copenhagen charts a path forward for clean shipping",
+      "excerpt": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming.",
+      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+      "publishedAt": "2026-12-31T10:00:00.000Z",
+      "firstSeen": "2026-12-31T20:02:31.973Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/map-jf27.jpg?w=840",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Dubey heads up the fleet transition program at the Mærsk Mc-Kinney Møller Center for Zero Carbon Shipping, an independent research organization focused on helping the industry hit that ambitious goal. Moving forward, shipping hubs like Copenhagen must store low-emissions fuels like ammonia or methanol to resupply a new generation of ships that have already ditched dirty petroleum-based fuels.",
+        "keywords": [
+          "Shipping",
+          "Copenhagen",
+          "emissions",
+          "Dubey"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "0728cd537ddb",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "yuji okitsu translates bao bao issey miyake’s geometric bags into optical lens installation in hong kong",
+      "excerpt": "drawing on the geometric transformation of bao bao issey miyake’s bags, yuji okitsu constructs faceted lens screens that reflect ambient light, mall scenery, and harbor views.",
+      "url": "https://www.designboom.com/design/yuji-okitsu-bao-bao-issey-miyake-geometric-bags-optical-lens-installation-hong-kong/",
+      "publishedAt": "2026-12-31T07:45:07.000Z",
+      "firstSeen": "2026-12-31T19:59:46.729Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/yuji-okitsu-bao-bao-issey-miyake-geometric-bag-optical-lens-installation-hong-kong-designboom-700-500x400-22b08q85r134.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "For BAO BAO ISSEY MIYAKE’s The Motion of Light event in Hong Kong, November 6th to November 30th, 2026, designer YUJI OKITSU created both a temporary retail space and an outdoor spatial installation. The post yuji okitsu translates bao bao issey miyake’s geometric bags into optical lens installation in hong kong appeared first on designboom.",
+        "keywords": [
+          "YUJI OKITSU",
+          "BAO BAO",
+          "ISSEY MIYAKE",
+          "Hong Kong"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "c3491ec5dd67",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -484,9 +739,6 @@
       "firstSeen": "2026-12-31T06:57:49.605Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/sq-toni-muller-glassware-to-stop-people-getting-drunk-design_dezeen_2364_col_1-1513x2048-1-1024x1024.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "German designer Toni Müller has created a glassware set that aims to promote the mindful consumption of alcoholic drinks by regulating the size of users' sips and the overall amount they consume. The wine glass contains a plastic sphere that reduces the volume of liquid it can hold and blocks the narrow opening after a small sip is taken, prompting the user to pause and savour the taste.",
         "keywords": [
@@ -494,6 +746,36 @@
           "ller",
           "glassware",
           "users"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Product"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "691eae5e6cea",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "New Year’s Eve: Astronomer and Poet Rebecca Elson’s Spare, Stunning Meditation on the Mystery of Being",
+      "excerpt": "The wonder of wading into the black lake boiling with light. In 2026 — the 20th year of The Marginalian — I spent thousands of hours and thousands of dollars keeping it going.",
+      "url": "https://www.themarginalian.org/2026/12/30/new-years-eve-rebecca-elson/",
+      "publishedAt": "2026-12-31T00:39:07.000Z",
+      "firstSeen": "2026-12-31T20:02:22.198Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2019/04/aresponsibilitytoawe.jpg?fit=320%2C512&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "Rebecca Elson (January 2, 1960–May 19, 1999) was sixteen and already in university when she glimpsed Andromeda for the first time and was instantly besotted by our sister galaxy’s “delicate wisp of milky spiral light floating in what seemed a bottomless well of empty space.” Composed at a time when Elson knew her store of new years had run out, the poem reverberates with a love of life larger than her own existence.",
+        "keywords": [
+          "Elson",
+          "Rebecca",
+          "life"
         ],
         "by": "extract"
       },
@@ -512,9 +794,6 @@
       "firstSeen": "2026-12-31T06:56:40.346Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now.",
         "keywords": [
@@ -523,6 +802,37 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "98df667cfb64",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "TOP 10: 2026’s most innovative homes under 65 sqm",
+      "excerpt": "from compact urban apartments to secluded cabins, we revisit ten small homes that make every square meter count. The post TOP 10: 2026’s most innovative homes under 65 sqm appeared first on designboom .",
+      "url": "https://www.designboom.com/architecture/top-10-homes-under-65-sqm-of-2026/",
+      "publishedAt": "2026-12-30T21:25:20.000Z",
+      "firstSeen": "2026-12-30T06:55:40.194Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-the-most-inventive-homes-under-50-sqm-of-2026-designboom-1-copy-2-1-500x400-22b08q85r318.jpg",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "A sleeping mezzanine sits above the kitchen, dining area, and bathroom, leaving the living room open to the full height of the vaulted roof. Taking advantage of ceilings nearly five meters high, the architects introduce a 15-sqm mezzanine overlooking the double-height living area. With limited room for horizontal expansion, the architects build upward, distributing 35 sqm of living space across multiple levels.",
+        "keywords": [
+          "living room",
+          "sqm",
+          "sleeping",
+          "meters"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -594,6 +904,34 @@
         "Tech Industry",
         "Speculative"
       ],
+      "contentHtml": null
+    },
+    {
+      "id": "7bc928eeac2a",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "C.S. Lewis on How to Structure the Days of a Creative Life and Train the Receptive Imagination",
+      "excerpt": "There are, in my experience, two fundaments of the creative life: putting yourself regularly in the path of wonder and getting out of your own way in order to receive what you encounter there.",
+      "url": "https://www.themarginalian.org/2026/12/30/c-s-lewis-schedule/",
+      "publishedAt": "2026-12-30T17:13:49.000Z",
+      "firstSeen": "2026-12-31T20:01:22.198Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/09/cslewis_surprisedbyjoy.jpg?fit=320%2C482&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "Paradoxically, what makes such spontaneity possible is structure — an organizing principle for the hours of the day that makes room, and reserves it, for these moments of magic. Observing that, unlike walking and talking, “eating and reading are two pleasures that combine admirably,” he recounts always dining with a book — though not all books would do.",
+        "keywords": [
+          "organizing principle",
+          "structure",
+          "reading",
+          "hours"
+        ],
+        "by": "extract"
+      },
       "contentHtml": null
     },
     {
@@ -740,35 +1078,6 @@
       "contentHtml": null
     },
     {
-      "id": "8914a7e81871",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The year AI hacked it all",
-      "excerpt": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-      "publishedAt": "2026-12-30T12:00:00.000Z",
-      "firstSeen": "2026-12-30T19:40:47.857Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In the past year or two, before the high-profile hacks, some of them had convinced labs like OpenAI and Anthropic to grant them non-public access to study their models, but they were often under strict NDAs and operated in heavily controlled environments. According to METR’s findings, Anthropic cannot currently reliably stop, or even detect, a majority of these incidents from occurring.",
-        "keywords": [
-          "METR",
-          "Anthropic",
-          "access",
-          "incidents"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "d07bbd2e5254",
       "sourceId": "designboom",
       "sourceName": "designboom",
@@ -793,36 +1102,6 @@
       },
       "tags": [
         "Speculative",
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "b0383381971f",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "excerpt": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos.",
-      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "publishedAt": "2026-12-30T11:00:48.000Z",
-      "firstSeen": "2026-12-30T19:39:47.857Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Camera Coach will be removed from Pixel 10 and Pixel 11 devices at the end of January. After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that’s designed to help you take better photos. While Google withdrew Daily Hub to “enhance its performance,” it makes no mention in its email as to why Camera Coach is also now being retired.",
-        "keywords": [
-          "Camera Coach",
-          "Pixel",
-          "Daily Hub",
-          "feature"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry",
         "Product"
       ],
       "contentHtml": null
@@ -1027,89 +1306,6 @@
       "contentHtml": null
     },
     {
-      "id": "5138f338ef81",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
-      "excerpt": "Energy analysts weren’t too worried about Cuba threatening tankers off the Gulf Coast until the Trump administration struck Havana. Posts from this topic will be added to your daily email digest and your homepage feed.",
-      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
-      "publishedAt": "2026-12-29T23:24:45.000Z",
-      "firstSeen": "2026-12-30T06:54:23.232Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&strip=all&crop=0%2C10.774015657569%2C100%2C78.451968684863&w=1200",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba.",
-        "keywords": [
-          "Cuba",
-          "Trump",
-          "shipping"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "f8c877cc7fa4",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "excerpt": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "publishedAt": "2026-12-29T22:44:41.000Z",
-      "firstSeen": "2026-12-30T06:53:23.233Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Alexandr Wang, Meta’s 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would “obviously” outrun their capabilities at some point, reports The New York Times. The quotes have a different tone from the way Meta and Mark Zuckerberg have preferred to portray its AI goals in public.",
-        "keywords": [
-          "private event",
-          "Meta",
-          "chief"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "98df667cfb64",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "TOP 10: 2026’s most innovative homes under 65 sqm",
-      "excerpt": "from compact urban apartments to secluded cabins, we revisit ten small homes that make every square meter count. The post TOP 10: 2026’s most innovative homes under 65 sqm appeared first on designboom .",
-      "url": "https://www.designboom.com/architecture/top-10-homes-under-65-sqm-of-2026/",
-      "publishedAt": "2026-12-29T21:25:20.000Z",
-      "firstSeen": "2026-12-30T06:55:40.194Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-the-most-inventive-homes-under-50-sqm-of-2026-designboom-1-copy-2-1-500x400-22b08q85r071.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "A sleeping mezzanine sits above the kitchen, dining area, and bathroom, leaving the living room open to the full height of the vaulted roof. Taking advantage of ceilings nearly five meters high, the architects introduce a 15-sqm mezzanine overlooking the double-height living area. With limited room for horizontal expansion, the architects build upward, distributing 35 sqm of living space across multiple levels.",
-        "keywords": [
-          "living room",
-          "sqm",
-          "sleeping",
-          "meters"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "f3d0d3a4f065",
       "sourceId": "core77",
       "sourceName": "Core77",
@@ -1153,34 +1349,6 @@
         "keywords": [
           "objects",
           "tech"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "167eb9e75ae4",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "mikko rikala layers global news headlines with images of nature to explore time",
-      "excerpt": "the finnish artist combines delayed newspapers with photographs of natural phenomena to reconsider how we perceive the passing of time.",
-      "url": "https://www.designboom.com/art/mikko-rikala-global-news-headlines-images-nature-time/",
-      "publishedAt": "2026-12-29T11:05:42.000Z",
-      "firstSeen": "2026-12-29T20:14:36.230Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/mikko-rikala-global-news-headlines-images-nature-time-designboom-700-500x400-22b08q85r890.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Mikko Rikala places Japanese washi paper over pages of the Financial Times, softening their headlines, photographs and columns into hazy compositions. The interval between publication and delivery softened the immediacy of the news, allowing the newspaper to become a space where global developments and personal experiences could meet.",
-        "keywords": [
-          "Mikko Rikala",
-          "news",
-          "headlines",
-          "global"
         ],
         "by": "extract"
       },
@@ -1244,61 +1412,6 @@
       "tags": [
         "AI",
         "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "e28458ed6f60",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "zeo zhang’s fugue turns visitors’ typed feelings into falling, crystallizing light",
-      "excerpt": "in los angeles, zeo zhang uses projection mapping and LED strands to give human language physical weight, gravity, and decay. The post zeo zhang’s fugue turns visitors’ typed feelings into falling, crystallizing light appeared first on designboom .",
-      "url": "https://www.designboom.com/readers/zeo-zhang-fugue-on-the-weight-of-words-art-installation/",
-      "publishedAt": "2026-12-29T08:57:35.000Z",
-      "firstSeen": "2026-12-29T20:13:36.230Z",
-      "thumbnail": "https://www.designboom.com/wp-content/dbsub/471571/2026-12-16/zeo-zhangs-fugue-turns-visitors-typed-feelings-into-falling-crystallizing-light-700-6b223975cd69c-500x400-22b08q85r196.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In August 2026, Los Angeles-based artist Zeo Zhang unveiled her first solo exhibition in the United States: Fugue: On the Weight of Words (2024–2026). Inside a darkened room, visitors type how they feel into a simple prompt, only to watch their private thoughts disintegrate into loose letters, pile up, crystallize into branching graphs, and eventually dissolve into noise.",
-        "keywords": [
-          "Zeo Zhang",
-          "Fugue",
-          "visitors"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "326cf22845f9",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "WITHIN gives centuries-old indian craft new life through sculptural collectible furniture",
-      "excerpt": "working closely with master artisans, indian design studio WITHIN turns traditional materials and techniques into tactile furniture, lighting, sculpture, and custom woodwork made for present-day living.",
-      "url": "https://www.designboom.com/design/within-gives-centuries-old-indian-craft-new-life-through-sculptural-collectible-furniture/",
-      "publishedAt": "2026-12-29T08:07:21.000Z",
-      "firstSeen": "2026-12-29T20:12:36.230Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/within-designboom-700-500x400-22b08q85r418.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Across furniture, lighting, sculpture, and custom millwork, WITHIN brings centuries-old Indian craftsmanship into the language of contemporary interiors. Uniting traditional making techniques, material experimentation, and modern production methods, WITHIN builds close collaboration between contemporary designers and master artisans, bringing original, detailed Indian craftsmanship to interiors on a global scale.",
-        "keywords": [
-          "centuries-old Indian",
-          "master artisans",
-          "furniture",
-          "contemporary"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -2029,35 +2142,6 @@
       "contentHtml": null
     },
     {
-      "id": "77f2236660bf",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "The problem with crop-based jet fuel",
-      "excerpt": "Some new fuels could help clean up aviation, but those made from crops could be counterproductive. Jet fuel prices have basically doubled over the past year.",
-      "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-      "publishedAt": "2026-12-23T17:00:00.000Z",
-      "firstSeen": "2026-12-23T23:20:08.558Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-618853990.jpg?resize=1200,600",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The land problem is bigger than it looks: Meeting the UK's SAF targets using food crops alone would require farmland equal to nearly 40% of the country's existing agricultural area—and global crop demand is already set to nearly double by 2050. The term can refer to fuel made from crops, used cooking oil, or carbon emissions captured from industrial facilities like steel mills.",
-        "keywords": [
-          "food crops",
-          "fuel",
-          "emissions",
-          "carbon"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "32751e5ec16d",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -2704,32 +2788,6 @@
       "contentHtml": null
     },
     {
-      "id": "11bf469b4ca2",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "How Not to Be a Victim of Time: Rebecca West on Music and Life",
-      "excerpt": "Time is the book we fill with the story of our lives. All great storytelling has the shape of music. All music is a shelter in time.",
-      "url": "https://www.themarginalian.org/2026/12/21/rebecca-west-music/",
-      "publishedAt": "2026-12-21T12:29:07.000Z",
-      "firstSeen": "2026-12-22T14:25:35.972Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2017/02/rebeccawest_blacklambgreyfalcon.jpg?fit=320%2C498&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Music can deal with more than literature… Art covers not even a corner of life, only a knot or two here and there, far apart and without relation to the pattern. The greatest music offers something even greater than itself — an amelioration of the most subterranean struggle of human life: our anxiety about time.",
-        "keywords": [
-          "Music",
-          "life"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "f63cade73ebd",
       "sourceId": "dezeen",
       "sourceName": "Dezeen",
@@ -2895,33 +2953,6 @@
       },
       "tags": [
         "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "b3db24d3d368",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "The Woman Who Mapped the Moon",
-      "excerpt": "“That best fact, the Moon,” Margaret Fuller called it, living through the golden age of astronomy. A town over, a young daguerreotypist had just sharpened its factuality by taking the first photograph of the Moon through the world’s largest telescope.",
-      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
-      "publishedAt": "2026-12-21T01:43:24.000Z",
-      "firstSeen": "2026-12-21T15:53:46.571Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2014/08/hevelius15.jpg?w=680&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "“That best fact, the Moon,” Margaret Fuller called it, living through the golden age of astronomy. A small team of geologists at the United States Geological Survey set out to do the impossible — decipher the conversation between time and matter that made the Moon, using only photographs taken through telescopes on Earth.",
-        "keywords": [
-          "United States",
-          "Moon",
-          "Geological Survey"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
       ],
       "contentHtml": null
     },
@@ -3178,34 +3209,6 @@
       "tags": [
         "Speculative",
         "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "2c1da4fbcbfd",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Can the Guggenheim Abu Dhabi repeat the Bilbao effect?",
-      "excerpt": "The long-awaited Guggenheim Abu Dhabi is here, but has it arrived too late? And, is GTA VI a Trojan horse advert for investment in public transport? The post Can the Guggenheim Abu Dhabi repeat the Bilbao effect?",
-      "url": "https://www.dezeen.com/2026/12/18/guggenheim-abu-dhabi-gta-vi-dezeen-weekly/",
-      "publishedAt": "2026-12-18T10:15:00.000Z",
-      "firstSeen": "2026-12-18T13:05:53.239Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/dezeen-weekly-podcast-18-december-2026-sq-1024x1024.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "For the final Dezeen Weekly episode of the year, Jennifer Hahn, Nat Barker and Cajsa Carlson discuss the long-awaited opening of the Frank Gehry-designed Guggenheim Abu Dhabi. Dezeen Weekly is an original Dezeen podcast in which our journalists talk about the key design and architecture stories of the week.",
-        "keywords": [
-          "Guggenheim Abu",
-          "Dezeen Weekly",
-          "Dhabi",
-          "architecture"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -3682,33 +3685,6 @@
       "contentHtml": null
     },
     {
-      "id": "7d7321a0b563",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Why catharsis isn’t the answer to anger",
-      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
-      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "firstSeen": "2026-12-16T21:17:39.250Z",
-      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
-        "keywords": [
-          "anger",
-          "husband",
-          "punching"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "fe2465461f68",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3728,6 +3704,33 @@
           "Tim Mathis",
           "little",
           "special"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "7d7321a0b563",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Why catharsis isn’t the answer to anger",
+      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
+      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "firstSeen": "2026-12-16T21:17:39.250Z",
+      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
+        "keywords": [
+          "anger",
+          "husband",
+          "punching"
         ],
         "by": "extract"
       },
