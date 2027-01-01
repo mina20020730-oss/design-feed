@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T07:22:05.237Z",
+  "updated": "2027-01-01T20:11:52.988Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,235 @@
   "public": true,
   "items": [
     {
+      "id": "4db02d5414d5",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "excerpt": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life.",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "publishedAt": "2027-01-01T18:03:32.000Z",
+      "firstSeen": "2027-01-01T20:09:27.366Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The base Pixel 11 Pro now costs $1,199 instead of $1,099. Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom’s Guide and Droid Life. Google’s price increases also apply to the Pixel 11 Pro XL and Fold models.",
+        "keywords": [
+          "base Pixel",
+          "price increases",
+          "Google",
+          "Pro"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "953292800cf8",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "excerpt": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "publishedAt": "2027-01-01T16:56:47.000Z",
+      "firstSeen": "2027-01-01T20:08:27.367Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Anthropic said it “unintentionally” sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that “Sift doesn’t need all this data, and we shouldn’t have sent it,” as reported earlier by Axios and Business Insider.",
+        "keywords": [
+          "chat titles",
+          "Anthropic",
+          "location",
+          "data"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "8ae0750b5fdb",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+      "excerpt": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain.",
+      "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "publishedAt": "2027-01-01T14:00:00.000Z",
+      "firstSeen": "2027-01-01T20:07:27.368Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "The new year marks a new beginning — not only for you and me, but also for the trove of copyrighted works entering the public domain. Duke Law School’s Center for the Study of the Public Domain and copyright attorney Aaron Moss have each shared lists of some of the most well-known works that are now free to use.",
+        "keywords": [
+          "public domain",
+          "copyright",
+          "entering",
+          "Duke"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "c6fd94d5401c",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Meet the new tech laws of 2027",
+      "excerpt": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more.",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "publishedAt": "2027-01-01T13:00:00.000Z",
+      "firstSeen": "2027-01-01T20:06:27.368Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry",
+        "Health"
+      ],
+      "digest": {
+        "brief": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI chatbots can interact with kids.",
+        "keywords": [
+          "social media",
+          "laws",
+          "transparency",
+          "rules"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "6d2175c5a0f0",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "What to expect at CES 2027",
+      "excerpt": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops.",
+      "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "publishedAt": "2027-01-01T13:00:00.000Z",
+      "firstSeen": "2027-01-01T20:05:27.368Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "Tech Industry",
+        "Product"
+      ],
+      "digest": {
+        "brief": "At the top of our watch list: laptops, TVs, smart home gadgets, wearables, and the huge push for health tech this year. CES usually has tons of laptop announcements, complete with super-expensive flagship models and wacky concepts likely to never come out. Even if it’s a quieter CES for laptops, I’m hoping we slowly see more software refinements as laptop makers wrestle with selling new models with less RAM.",
+        "keywords": [
+          "smart home",
+          "health tech",
+          "laptop makers",
+          "CES"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "c61d774d93e5",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "self-locking oyster-shell bioconcrete modules form artificial coral reef system in china’s waters",
+      "excerpt": "co-designed with local divers, fishers, and marine biologists, chengjun li’s xreef restores degraded coral reefs off china’s weizhou island.",
+      "url": "https://www.designboom.com/design/self-locking-oyster-shell-bioconcrete-modules-artificial-coral-reef-system-china-waters-chengjun-li/",
+      "publishedAt": "2027-01-01T10:35:57.000Z",
+      "firstSeen": "2027-01-01T20:10:42.846Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2027/01/xreef-modular-artificial-coral-reef-system-china-weizhou-island-designboom-700-500x400-22b08q85r504.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Developed by Chengjun Li, XREEF is a modular artificial coral reef system designed to support the recovery of degraded reef ecosystems off China’s Weizhou Island, where average live coral cover declined from approximately 42% in 1984 to 10% in 2015. Ten preformed, 20-mm planting holes per unit allow divers to adhere coral fragments in positions that minimize shading when stacked.",
+        "keywords": [
+          "coral reef",
+          "Weizhou Island",
+          "China",
+          "artificial"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "e4da0e864a27",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/",
+      "mode": "research",
+      "title": "Until breathing feels good",
+      "excerpt": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. He signs it simultaneously, either to butter her up or because he has his daughter this week and his hands are in the habit.",
+      "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "publishedAt": "2027-01-01T10:00:00.000Z",
+      "firstSeen": "2027-01-01T20:11:29.809Z",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-1238235682-thumb.jpg?resize=1200,600",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Egor Vaught II was murdered right in the middle: The forensics techs have the body blocked off with knee-high nanotube barriers, and a camdrone hovers directly overhead to provide a conical spotlight. The forensics techs have already jellied the victim’s hands, encasing potential residue evidence in wobbly memebrane, and they obviously lifted his head long enough to inspect his cratered temple.",
+        "keywords": [
+          "forensics techs",
+          "Egor Vaught",
+          "already jellied",
+          "head"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "ddc9308e45eb",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "a trace of dinner transforms bones, shells, and glass bottles into ceramic glazes",
+      "excerpt": "working with local restaurants, this KABK graduate develops ceramic glazes from food scraps and considers the environmental cost of materials.",
+      "url": "https://www.designboom.com/design/a-trace-of-dinner-transforms-bones-shells-and-glass-bottles-into-glazes-into-ceramic-glazes/",
+      "publishedAt": "2027-01-01T07:25:06.000Z",
+      "firstSeen": "2027-01-01T20:09:42.847Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/trace-of-dinner-designboom-700-1-500x400-22b08q85r077.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "In her master’s thesis project, A Trace of Dinner, KABK graduate student Zizi Mitrou asks herself: how might we use dinner scraps like animal bones, eggshells, and wine bottles to create glazes for ceramics? By giving kitchen waste a second life as ceramic glaze, A Trace of Dinner makes this relationship tangible, turning the remains of a shared meal into objects that may eventually return to the table.",
+        "keywords": [
+          "kitchen waste",
+          "wine bottles",
+          "bones",
+          "Dinner"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "c71e716209a1",
       "sourceId": "designboom",
       "sourceName": "designboom",
@@ -482,11 +711,8 @@
       "url": "https://www.designboom.com/art/january-2026-exhibition-radar/",
       "publishedAt": "2027-01-01T07:15:28.000Z",
       "firstSeen": "2027-01-01T07:20:59.854Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/january-exhibition-radar-2027-designboom-700-500x400-22b08q85r688.jpg",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/january-exhibition-radar-2027-designboom-700-500x400-22b08q85r357.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "January’s exhibition radar takes us inside a Brutalist church in Amsterdam, where the sound of a film by Pierre Huyghe draws on quantum physics, and into a mirrored room in Seoul built from the visual records of space exploration. Works by Bacon enter the museum’s permanent collection galleries, where their proximity to Picasso’s paintings reveals connections between the two artists’ approaches to the human figure.",
         "keywords": [
@@ -494,6 +720,53 @@
           "Brutalist church",
           "Pierre Huyghe",
           "exhibition"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Product"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "9d61205de134",
+      "sourceId": "dezeen",
+      "sourceName": "Dezeen",
+      "feedUrl": "https://www.dezeen.com/design/feed/",
+      "mode": "inspiration",
+      "title": "Happy new year from Dezeen!",
+      "excerpt": "Happy new year from Dezeen! We'll be back tomorrow, but in the meantime, you can dig into our review of the best architecture, design and interiors of 2026. The post Happy new year from Dezeen! appeared first on Dezeen .",
+      "url": "https://www.dezeen.com/2027/01/01/happy-new-year-2027/",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "firstSeen": "2027-01-01T20:10:39.930Z",
+      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/sq-lore-supreme-christopher-benton-cutwork-miami-2026_dezeen_2364_col_5-1024x1024.jpg",
+      "extractionStatus": null,
+      "tags": [
+        "Product"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "d6788da3a183",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "A Spell Against Stagnation: John O’Donohue on Beginnings",
+      "excerpt": "\"Our very life here depends directly on continuous acts of beginning.\" In 2026 — the 20th year of The Marginalian — I spent thousands of hours and thousands of dollars keeping it going.",
+      "url": "https://www.themarginalian.org/2026/12/31/john-odonohue-blessings-beginnings/",
+      "publishedAt": "2026-12-31T23:50:55.000Z",
+      "firstSeen": "2027-01-01T20:11:18.958Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2023/12/odonohue_bless.jpg?fit=320%2C485&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "On this primeval ground I feel I have entered into a pristine permanence, a continuity here that knew the wind hundreds of millions of years before a human face ever felt it. Shelter and energy come alive when a beginning is embraced… We are never as alone in our beginnings as it might seem at the time.",
+        "keywords": [
+          "beginnings",
+          "never"
         ],
         "by": "extract"
       },
@@ -524,6 +797,62 @@
       "tags": [
         "Tech Industry"
       ],
+      "contentHtml": null
+    },
+    {
+      "id": "b91e7a3f6857",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "A Divination for Deeper Living: How to Bless Your Own Life for a New Year or a New Day",
+      "excerpt": "So much is given us by the impartial hand of chance and so much taken, leaving us so little choice in the operations of the grand scheme.",
+      "url": "https://www.themarginalian.org/2026/12/31/hummingbird-divination/",
+      "publishedAt": "2026-12-31T17:27:32.000Z",
+      "firstSeen": "2027-01-01T20:10:18.959Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2024/12/Hummingbird_blessed.jpg?resize=680%2C1052&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative"
+      ],
+      "digest": {
+        "brief": "If The Marginalian has brought you any joy or solace this year, know that it takes thousands of hours and thousands of dollars to exist, and it has remained a free, ad-free, sponsorship-free, AI-free, fully human one-woman labor of love for twenty years thanks to patronage from readers. If this labor makes your own life more livable in any way, please consider lending a helping hand with a donation.",
+        "keywords": [
+          "one-woman labor",
+          "life",
+          "thousands"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "9262820e1688",
+      "sourceId": "marginalian",
+      "sourceName": "The Marginalian",
+      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
+      "mode": "deep",
+      "title": "Legendary Artist Sheila Hicks, at 92, on the Secret to Creative Vitality",
+      "excerpt": "Art, Georgia O’Keeffe believed, springs from “the desire to make the unknown known… and keeping the unknown always beyond you.” We seem to have drifted lightyears away from that motive force, the majority of our epoch’s cultural production aiming to render the market maximally known — its profitably proven preferences, its self-interests, its moral fashions — in order to cater the creation to it, to virtue-signal enough to go viral.",
+      "url": "https://www.themarginalian.org/2026/12/31/sheila-hicks/",
+      "publishedAt": "2026-12-31T16:33:08.000Z",
+      "firstSeen": "2027-01-01T20:09:18.959Z",
+      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/06/SheilaHicks_WeaveSpace-scaled.jpg?resize=680%2C510&ssl=1",
+      "extractionStatus": "full",
+      "tags": [
+        "Speculative",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Art, Georgia O’Keeffe believed, springs from “the desire to make the unknown known… and keeping the unknown always beyond you.” At ninety-two, Hicks opens the door to her life and work — which are so clearly one — in a feisty Time Sensitive conversation, in which she keeps pushing back against being classified as an artist.",
+        "keywords": [
+          "Hicks",
+          "artist",
+          "Art",
+          "life"
+        ],
+        "by": "extract"
+      },
       "contentHtml": null
     },
     {
@@ -906,35 +1235,6 @@
       "contentHtml": null
     },
     {
-      "id": "bc25b8d46514",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Trump signs ban on prediction market gambling involving war and death",
-      "excerpt": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer.",
-      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-      "publishedAt": "2026-12-30T18:25:25.000Z",
-      "firstSeen": "2026-12-30T19:45:47.855Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The Death Bets Act’s Senate cosponsors Adam Schiff (D-CA) and John Curtis (R-UT) have also introduced the Prediction Markets Are Gambling Act (S.",
-        "keywords": [
-          "prediction markets",
-          "Death Bets",
-          "Gambling",
-          "CFTC"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry",
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "7bc928eeac2a",
       "sourceId": "marginalian",
       "sourceName": "The Marginalian",
@@ -963,34 +1263,6 @@
       "contentHtml": null
     },
     {
-      "id": "41f4a66d4985",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-      "excerpt": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US.",
-      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
-      "publishedAt": "2026-12-30T15:23:46.000Z",
-      "firstSeen": "2026-12-30T19:44:47.856Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. The lawsuit accuses Snapchat and other social media platforms, including Meta’s Facebook and Instagram, Google’s YouTube, and TikTok, of making their platforms “addictive” to kids by design.",
-        "keywords": [
-          "Snapchat",
-          "teens",
-          "limit",
-          "minute"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "ed9dec0346a1",
       "sourceId": "designboom",
       "sourceName": "designboom",
@@ -1015,93 +1287,6 @@
       },
       "tags": [
         "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "cbb9f8e25f6f",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "excerpt": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "publishedAt": "2026-12-30T14:28:47.000Z",
-      "firstSeen": "2026-12-30T19:43:47.857Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing “a person familiar with the matter,” the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed.",
-        "keywords": [
-          "Carbon models",
-          "Gemini",
-          "Google",
-          "code"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "cefe7bf109d6",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
-      "excerpt": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me.",
-      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
-      "publishedAt": "2026-12-30T14:00:00.000Z",
-      "firstSeen": "2026-12-30T19:42:47.857Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Ihave never been a big fan of color E Ink displays. Despite its shortcomings, the Art Frame 2 is a surprisingly versatile way to bring more art into your home without adding another distracting, glowing screen. Like its predecessor and the like-minded Aura Ink, the Frame 2 uses a full-color E Ink Spectra 6 display.",
-        "keywords": [
-          "Art Frame",
-          "Aura Ink",
-          "color",
-          "display"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry",
-        "AI"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "14b2d5809146",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "excerpt": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "publishedAt": "2026-12-30T13:00:00.000Z",
-      "firstSeen": "2026-12-30T19:41:47.857Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. Megaspeed rented compute to Chinese companies including Alibaba, and there have been questions about whether that company helped circumvent export controls on Nvidia’s most advanced chips by diverting them to China.",
-        "keywords": [
-          "Nvidia chips",
-          "companies",
-          "Neoclouds",
-          "compute"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Tech Industry"
       ],
       "contentHtml": null
     },
@@ -1246,62 +1431,6 @@
         "Speculative",
         "AI",
         "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "24e94de1e308",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "we are hiring – lab editor",
-      "excerpt": "join designboom as a lab editor: write narrative-driven content, manage client campaigns, and turn editorial data into insights. The post we are hiring – lab editor appeared first on designboom .",
-      "url": "https://www.designboom.com/design/we-are-hiring-lab-editor-2027/",
-      "publishedAt": "2026-12-30T08:42:57.000Z",
-      "firstSeen": "2026-12-30T19:43:59.922Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/designboom-lab-editor-700x560-1-500x400-22b08q85r996.png",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The designboom brand has been growing its reputation for 27 years, spreading utopian optimism through the architecture, design, art and technology that make a better future feel within reach. As our in-house branded content studio (designboom lab) evolves into a consultancy model, we’re looking to hire a lab Editor to bring client stories, data, and community submissions to life.",
-        "keywords": [
-          "lab Editor",
-          "branded content",
-          "utopian optimism",
-          "client"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "e4d240d6ff28",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "beyond buildings, sharjah architecture triennial 2026 frames architecture as a civic practice",
-      "excerpt": "running november 14, 2026, to april 14, 2027, sharjah architecture triennial 2026 explores architecture as a tool for public life through installations, performances, films, and talks across the emirate.",
-      "url": "https://www.designboom.com/architecture/beyond-buildings-sharjah-architecture-triennial-2026-frames-architecture-as-a-civic-practice/",
-      "publishedAt": "2026-12-30T08:00:09.000Z",
-      "firstSeen": "2026-12-30T19:42:59.922Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/sharjah-architecture-designboom-700-500x400-22b08q85r380.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "On view across the emirate for its third edition from November 14, 2026, to April 14, 2027, the Sharjah Architecture Triennial (SAT03) explores what makes a city thrive. Spanning West Asia, South Asia, and the African continent, the Sharjah Architecture Triennial examines how architecture and urban design can shape a more welcoming, livable city.",
-        "keywords": [
-          "Sharjah Architecture",
-          "Triennial",
-          "city",
-          "edition"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -1912,36 +2041,6 @@
       "contentHtml": null
     },
     {
-      "id": "28332c26199e",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "feedUrl": "https://www.technologyreview.com/feed/",
-      "mode": "research",
-      "title": "AI is giving people an extreme case of future shock",
-      "excerpt": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son.",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "publishedAt": "2026-12-24T10:00:00.000Z",
-      "firstSeen": "2026-12-24T19:01:44.241Z",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Hyman makes one thing clear: If he didn’t have AI tools, the conference would never have happened. Recent books, like Cory Doctorow’s The Reverse Centaur’s Guide to Life After AI: How to Think About Artificial Intelligence—Before It’s Too Late and Christopher Kelty’s The Internet We Could Have Had, make clear that these concerns reflect deeper issues around how societies adopt technologies.",
-        "keywords": [
-          "Reverse Centaur",
-          "Christopher Kelty",
-          "Doctorow",
-          "Hyman"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
-        "Speculative",
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "1445865ae5b3",
       "sourceId": "sidebar",
       "sourceName": "Sidebar",
@@ -2444,60 +2543,6 @@
       "contentHtml": null
     },
     {
-      "id": "f67a1da66e36",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "The Art of Aimlessness: A Japanese Archery Master on How to Let Go of Yourself in Order to Lay Hold of Your Goal",
-      "excerpt": "It is an admirable thing, exerting a disciplined effort along the vector of your dreams and desires. A rewarded thing, in a culture that has replaced religion with achievement as its chief distraction from mortality.",
-      "url": "https://www.themarginalian.org/2026/12/22/zen-archery/",
-      "publishedAt": "2026-12-22T18:29:20.000Z",
-      "firstSeen": "2026-12-23T14:08:48.714Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/zen_arhery.jpg?fit=320%2C492&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Twenty years later, he recounted his revelatory experience in the quiet classic Zen in the Art of Archery (public library), which, besides originating the Zen and…/ Zen in… trope of book titles, was largely responsible for introducing Eastern philosophy into the West. Again, Herrigel fell victim to his culture and found himself exerting a concerted effort to relax.",
-        "keywords": [
-          "Archery",
-          "Art",
-          "effort",
-          "Zen"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "3dcf4dbcf0e9",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "How to Feel Whole in a Broken World: An Astronaut’s Antidote to Despair",
-      "excerpt": "Once our basic physical needs for sustenance and shelter are met, most of our psychological suffering is a problem of selfing — contracting the scope of reality to the pinhole of the self and using that to explain, always painfully, the actions and motives of others, the course and causality of events.",
-      "url": "https://www.themarginalian.org/2026/12/22/astronaut-aurora-despair/",
-      "publishedAt": "2026-12-22T16:43:43.000Z",
-      "firstSeen": "2026-12-23T14:07:48.715Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/03/ISS_TheMarginalian.jpg?resize=680%2C680&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "As this cognitive corkscrew of rumination burrows deeper and deeper into the inner world, the outer — the world of clouds and crocuses and flickering spring light — recedes further and further past the horizon of our awareness, isolating us from all that is beautiful and true and full of wonder. A single gasp of elemental beauty is enough to reanimate the deflated lung of life, to undermine the narratives of despair.",
-        "keywords": [
-          "despair",
-          "life"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "dfc659cabaaa",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -2715,31 +2760,6 @@
       },
       "tags": [
         "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "79c690b3ebb9",
-      "sourceId": "marginalian",
-      "sourceName": "The Marginalian",
-      "feedUrl": "https://feeds.feedburner.com/brainpickings/rss",
-      "mode": "deep",
-      "title": "How to Break Free from the Tyranny of Certainty: The Japanese Concept of “Ma”",
-      "excerpt": "“Whatever inspiration is, it’s born from a continuous ‘I don’t know,'” the Polish poet Wisława Szymborska observed in her magnificent Nobel Prize acceptance speech.",
-      "url": "https://www.themarginalian.org/2026/12/21/ma/",
-      "publishedAt": "2026-12-21T18:10:36.000Z",
-      "firstSeen": "2026-12-22T14:26:35.972Z",
-      "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/09/travelinginthebardo.jpg?fit=320%2C463&ssl=1",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "“Whatever inspiration is, it’s born from a continuous ‘I don’t know,'” the Polish poet Wisława Szymborska observed in her magnificent Nobel Prize acceptance speech. Ma is found in unpainted areas on folding screens, void areas in a photograph, silence during conversation, the hush between breaking waves.",
-        "keywords": [
-          "void"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Speculative"
       ],
       "contentHtml": null
     },
@@ -3098,34 +3118,6 @@
         "AI",
         "Product",
         "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "03cbd87422be",
-      "sourceId": "dezeen",
-      "sourceName": "Dezeen",
-      "feedUrl": "https://www.dezeen.com/design/feed/",
-      "mode": "inspiration",
-      "title": "Dezeen Showroom's 10 most popular products of 2026",
-      "excerpt": "We published over 200 products on our Showroom section this year. As part of our 2026 review, we've rounded up those that were the most popular with our readers.",
-      "url": "https://www.dezeen.com/2026/12/18/dezeen-showrooms-10-most-popular-products-2026/",
-      "publishedAt": "2026-12-18T14:00:00.000Z",
-      "firstSeen": "2026-12-18T22:14:40.665Z",
-      "thumbnail": "https://static-2026.dezeen.com/uploads/2026/05/very-simple-kitchen-smart-shelf-showroom_dezeen_2364_col_0-411x411.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "The selection includes seating, lighting and kitchens, ranging from a pizza oven and a two-tone basin to a zip-up sofa bed and a freestanding wooden larder. Finnish company Khoy's pioneering sofa bed caught the attention of our readers this year, thanks to its simplistic zip-up functionality that deviates from the overly complex mechanisms within conventional sofa beds.",
-        "keywords": [
-          "pizza oven",
-          "sofa bed",
-          "larder",
-          "readers"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
       ],
       "contentHtml": null
     },
@@ -3685,33 +3677,6 @@
       "contentHtml": null
     },
     {
-      "id": "7d7321a0b563",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Why catharsis isn’t the answer to anger",
-      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
-      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "firstSeen": "2026-12-16T21:17:39.250Z",
-      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
-        "keywords": [
-          "anger",
-          "husband",
-          "punching"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "fe2465461f68",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3731,6 +3696,33 @@
           "Tim Mathis",
           "little",
           "special"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "7d7321a0b563",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Why catharsis isn’t the answer to anger",
+      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
+      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "firstSeen": "2026-12-16T21:17:39.250Z",
+      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
+        "keywords": [
+          "anger",
+          "husband",
+          "punching"
         ],
         "by": "extract"
       },
