@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T20:02:53.174Z",
+  "updated": "2027-01-01T07:22:05.237Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,34 @@
   "public": true,
   "items": [
     {
+      "id": "c71e716209a1",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "designboom radar: exhibitions to see around the world this january",
+      "excerpt": "explore our monthly round up of must-see art, design, and architecture exhibitions to check out around the world. The post designboom radar: exhibitions to see around the world this january appeared first on designboom .",
+      "url": "https://www.designboom.com/art/january-2026-exhibition-radar/",
+      "publishedAt": "2027-01-01T07:15:28.000Z",
+      "firstSeen": "2027-01-01T07:20:59.854Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/january-exhibition-radar-2027-designboom-700-500x400-22b08q85r688.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "January’s exhibition radar takes us inside a Brutalist church in Amsterdam, where the sound of a film by Pierre Huyghe draws on quantum physics, and into a mirrored room in Seoul built from the visual records of space exploration. Works by Bacon enter the museum’s permanent collection galleries, where their proximity to Picasso’s paintings reveals connections between the two artists’ approaches to the human figure.",
+        "keywords": [
+          "space exploration",
+          "Brutalist church",
+          "Pierre Huyghe",
+          "exhibition"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "0cb1bc3a7bb9",
       "sourceId": "verge",
       "sourceName": "The Verge",
@@ -484,9 +512,6 @@
       "firstSeen": "2026-12-31T20:00:29.613Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&strip=all&crop=0%2C10.736894961026%2C100%2C78.526210077947&w=1200",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since 1890.",
         "keywords": [
@@ -496,6 +521,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -511,10 +539,6 @@
       "firstSeen": "2026-12-31T19:59:29.615Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ART.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "AI"
-      ],
       "digest": {
         "brief": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. Richard Parry created a scrolling intro to compare how different uses for GPUs — whether they’re inside gaming consoles or massive data centers — affect the chips’ environmental impact, and get at how we feel about that.",
         "keywords": [
@@ -525,6 +549,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry",
+        "AI"
+      ],
       "contentHtml": null
     },
     {
@@ -540,10 +568,6 @@
       "firstSeen": "2026-12-31T19:58:29.616Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Since then, the project has ballooned, with Entergy now planning to build 10 new gas plants as the data center proposal has grown in scale to a $50 billion project requiring quadruple the peak electricity demand of New Orleans. Tech companies have become power brokers, inciting the build-out of new energy infrastructure that might even outlast the data centers they’re supposed to serve.",
         "keywords": [
@@ -554,6 +578,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -569,10 +597,6 @@
       "firstSeen": "2026-12-31T19:57:29.616Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/mercedes-amg-gt-63-4-door-coupe-manufaktur-sunny-lime-magno-european-model-shown-22.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "HMI / Mobility",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "At Formula 1’s Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG’s famous 4. Pulling both shift paddles at once unleashes a wave of boosted power, and launch control starts lift output to 805 horsepower and an insane 1,372 pound-feet of torque.",
         "keywords": [
@@ -583,6 +607,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "HMI / Mobility",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -598,9 +626,6 @@
       "firstSeen": "2026-12-31T20:01:46.729Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/intimacy-cutlery-spoons-change-taste-food-designboom-700-500x400-22b08q85r113.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "One evening in 2012, materials researcher Zoe Laughlin and materials scientist Mark Miodownik hosted an unusual dinner party at Quilon, a Michelin-starred Indian restaurant in London. In an earlier Oxford study, participants sampled yogurt from plastic spoons, some of which the researchers had secretly made heavier.",
         "keywords": [
@@ -611,6 +636,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -626,9 +654,6 @@
       "firstSeen": "2026-12-31T20:00:46.729Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/double-sided-kitchen-doubles-library-renovation-house-apartment-guillermo-trapiello-designboom-1-500x400-22b08q85r648.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "The apartment originally had an abundance of small rooms and an equally generous allocation of corridors. Sitting between the more public and private areas of the apartment, the kitchen posed a familiar design dilemma for Trapiello. Working with CUBRO for the second time in his own home, the designer approached the kitchen as a piece of furniture with two distinct identities.",
         "keywords": [
@@ -639,6 +664,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -654,9 +682,6 @@
       "firstSeen": "2026-12-31T20:01:43.758Z",
       "thumbnail": "https://static-2026.dezeen.com/uploads/2026/12/dezeen_top_videos_2364_sq-1024x1024.png",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Continuing our review of the year, we've selected 10 of the best architecture and design videos produced by Dezeen in 2026. Our selection features exclusive interviews with designers and architects including Es Devlin, Lanza Atelier and Tola Ojuolape, as well as films exploring major exhibitions, installations, architecture and design projects from around the world.",
         "keywords": [
@@ -667,6 +692,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -682,10 +710,6 @@
       "firstSeen": "2026-12-31T20:02:31.973Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/map-jf27.jpg?w=840",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Dubey heads up the fleet transition program at the Mærsk Mc-Kinney Møller Center for Zero Carbon Shipping, an independent research organization focused on helping the industry hit that ambitious goal. Moving forward, shipping hubs like Copenhagen must store low-emissions fuels like ammonia or methanol to resupply a new generation of ships that have already ditched dirty petroleum-based fuels.",
         "keywords": [
@@ -696,6 +720,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -711,9 +739,6 @@
       "firstSeen": "2026-12-31T19:59:46.729Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/yuji-okitsu-bao-bao-issey-miyake-geometric-bag-optical-lens-installation-hong-kong-designboom-700-500x400-22b08q85r134.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "For BAO BAO ISSEY MIYAKE’s The Motion of Light event in Hong Kong, November 6th to November 30th, 2026, designer YUJI OKITSU created both a temporary retail space and an outdoor spatial installation. The post yuji okitsu translates bao bao issey miyake’s geometric bags into optical lens installation in hong kong appeared first on designboom.",
         "keywords": [
@@ -724,6 +749,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -767,9 +795,6 @@
       "firstSeen": "2026-12-31T20:02:22.198Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2019/04/aresponsibilitytoawe.jpg?fit=320%2C512&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "Rebecca Elson (January 2, 1960–May 19, 1999) was sixteen and already in university when she glimpsed Andromeda for the first time and was instantly besotted by our sister galaxy’s “delicate wisp of milky spiral light floating in what seemed a bottomless well of empty space.” Composed at a time when Elson knew her store of new years had run out, the poem reverberates with a love of life larger than her own existence.",
         "keywords": [
@@ -779,6 +804,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -919,9 +947,6 @@
       "firstSeen": "2026-12-31T20:01:22.198Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/09/cslewis_surprisedbyjoy.jpg?fit=320%2C482&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "Paradoxically, what makes such spontaneity possible is structure — an organizing principle for the hours of the day that makes room, and reserves it, for these moments of magic. Observing that, unlike walking and talking, “eating and reading are two pleasures that combine admirably,” he recounts always dining with a book — though not all books would do.",
         "keywords": [
@@ -932,6 +957,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -1269,34 +1297,6 @@
           "Triennial",
           "city",
           "edition"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "7770d75b146a",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "brick and glass-block screen revive former seoul mill turned into design headquarters by studio heech",
-      "excerpt": "mill 765 preserves the ordinary neighborhood mill’s textures and proportions while introducing a translucent glass-block perimeter to diffuse daylight and soften the street boundary.",
-      "url": "https://www.designboom.com/architecture/brick-glass-block-screen-former-seoul-mill-765-design-headquarters-studio-heech/",
-      "publishedAt": "2026-12-30T07:25:58.000Z",
-      "firstSeen": "2026-12-30T19:41:59.922Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/brick-glass-block-screen-seoul-mill-765-design-headquarters-studio-heech-designboom-700-500x400-22b08q85r144.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In Seoul’s Daeheung-dong neighborhood, Studio Heech converts a long-vacant former mill into the headquarters of a design company. Retaining the proportions and placement of the former shutter openings keeps the spatial rhythm of the original workplace legible along the facade. Around the ground floor, Seoul-based design practice Studio Heech wraps a continuous glass-block screen against the aged brick.",
-        "keywords": [
-          "Studio Heech",
-          "glass-block screen",
-          "shutter openings",
-          "headquarters"
         ],
         "by": "extract"
       },
@@ -3685,6 +3685,33 @@
       "contentHtml": null
     },
     {
+      "id": "7d7321a0b563",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Why catharsis isn’t the answer to anger",
+      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
+      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "firstSeen": "2026-12-16T21:17:39.250Z",
+      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
+        "keywords": [
+          "anger",
+          "husband",
+          "punching"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
       "id": "fe2465461f68",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -3704,33 +3731,6 @@
           "Tim Mathis",
           "little",
           "special"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "7d7321a0b563",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Why catharsis isn’t the answer to anger",
-      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche.",
-      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "firstSeen": "2026-12-16T21:17:39.250Z",
-      "thumbnail": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "My husband and I have similar emotional responses: we laugh at the same TV shows and both get a little over-excited at parties. In fact, a study from 2002 that gave angry participants the opportunity to let off steam with a punch bag (as opposed to sitting still for two minutes) found that punching seemed to sustain or even amplify their anger and led them to behave more aggressively afterwards.",
-        "keywords": [
-          "anger",
-          "husband",
-          "punching"
         ],
         "by": "extract"
       },
