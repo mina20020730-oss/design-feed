@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T20:11:52.988Z",
+  "updated": "2027-01-02T06:52:53.388Z",
   "modes": [
     {
       "id": "pulse",
@@ -472,6 +472,62 @@
   "public": true,
   "items": [
     {
+      "id": "2917082ceb3c",
+      "sourceId": "designboom",
+      "sourceName": "designboom",
+      "feedUrl": "https://www.designboom.com/feed/",
+      "mode": "inspiration",
+      "title": "yilin wu catches passing clouds and gives them shape to stay",
+      "excerpt": "inspired by everyday encounters with the sky, the artist translates fleeting cloud formations into ceramic sculptures and unconventional plant vessels, giving physical form to moments that would otherwise disappear.",
+      "url": "https://www.designboom.com/art/yilin-wu-passing-clouds-shape-ceramics-clay-interview/",
+      "publishedAt": "2027-01-01T21:35:40.000Z",
+      "firstSeen": "2027-01-02T06:51:44.580Z",
+      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/yilin-wu-passing-clouds-shape-ceramics-clay-designboom-700-500x400-22b08q85r654.jpg",
+      "extractionStatus": "full",
+      "tags": [
+        "Product"
+      ],
+      "digest": {
+        "brief": "Yilin Wu turns passing clouds into ceramic sculptures in her ongoing series I Watched 100 Clouds…, translating fleeting observations of the sky into tactile forms. A selection also becomes unconventional vessels, with openings for plants that recreate the visual relationships Wu notices between clouds and the natural world.",
+        "keywords": [
+          "passing clouds",
+          "Yilin",
+          "plants"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
+      "id": "51d23a277cd2",
+      "sourceId": "verge",
+      "sourceName": "The Verge",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "mode": "pulse",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "excerpt": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said.",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "publishedAt": "2027-01-01T21:08:31.000Z",
+      "firstSeen": "2027-01-02T06:50:27.033Z",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100",
+      "extractionStatus": "full",
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
+      "digest": {
+        "brief": "Plaud just announced a data breach, one where a hacker actually accessed the data. On December 15th, the company says it detected a “cybersecurity incident” — one where “certain recordings, transcriptions, and AI summaries belonging to a subset of our customers” were accessed by an “unauthorized actor.”",
+        "keywords": [
+          "Plaud",
+          "hacker",
+          "accessed",
+          "customers"
+        ],
+        "by": "extract"
+      },
+      "contentHtml": null
+    },
+    {
       "id": "4db02d5414d5",
       "sourceId": "verge",
       "sourceName": "The Verge",
@@ -484,9 +540,6 @@
       "firstSeen": "2027-01-01T20:09:27.366Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "The base Pixel 11 Pro now costs $1,199 instead of $1,099. Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom’s Guide and Droid Life. Google’s price increases also apply to the Pixel 11 Pro XL and Fold models.",
         "keywords": [
@@ -494,6 +547,37 @@
           "price increases",
           "Google",
           "Pro"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Tech Industry"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "289d6455a0a2",
+      "sourceId": "nngroup",
+      "sourceName": "NN/g",
+      "feedUrl": "https://www.nngroup.com/feed/rss/",
+      "mode": "practice",
+      "title": "UX Quiz: 2026 Year in Review",
+      "excerpt": "Test your usability knowledge by taking our quiz. All questions and answers are based on articles that we published last year.",
+      "url": "https://www.nngroup.com/articles/ux-quiz/",
+      "publishedAt": "2027-01-01T18:00:00.000Z",
+      "firstSeen": "2027-01-02T06:51:40.621Z",
+      "thumbnail": "https://media.nngroup.com/media/articles/opengraph_images/Course_Cards-1_b4s7qAE.png",
+      "extractionStatus": "full",
+      "tags": [
+        "UX"
+      ],
+      "digest": {
+        "brief": "Synthetic users are AI models of specific individuals; digital twins are generic simulations of a user group. Synthetic users simulate a user segment using group-level descriptors, while digital twins simulate a particular individual using rich, person-specific data. Synthetic users are based only on past behavioral logs, while digital twins are based only on demographic information.",
+        "keywords": [
+          "digital twins",
+          "Synthetic users",
+          "rich",
+          "based"
         ],
         "by": "extract"
       },
@@ -512,10 +596,6 @@
       "firstSeen": "2027-01-01T20:08:27.367Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Anthropic said it “unintentionally” sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that “Sift doesn’t need all this data, and we shouldn’t have sent it,” as reported earlier by Axios and Business Insider.",
         "keywords": [
@@ -526,6 +606,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -541,9 +625,6 @@
       "firstSeen": "2027-01-01T20:07:27.368Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "The new year marks a new beginning — not only for you and me, but also for the trove of copyrighted works entering the public domain. Duke Law School’s Center for the Study of the Public Domain and copyright attorney Aaron Moss have each shared lists of some of the most well-known works that are now free to use.",
         "keywords": [
@@ -554,6 +635,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -569,11 +653,6 @@
       "firstSeen": "2027-01-01T20:06:27.368Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry",
-        "Health"
-      ],
       "digest": {
         "brief": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI chatbots can interact with kids.",
         "keywords": [
@@ -584,6 +663,11 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry",
+        "Health"
+      ],
       "contentHtml": null
     },
     {
@@ -599,10 +683,6 @@
       "firstSeen": "2027-01-01T20:05:27.368Z",
       "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&strip=all&crop=0,0,100,100",
       "extractionStatus": "full",
-      "tags": [
-        "Tech Industry",
-        "Product"
-      ],
       "digest": {
         "brief": "At the top of our watch list: laptops, TVs, smart home gadgets, wearables, and the huge push for health tech this year. CES usually has tons of laptop announcements, complete with super-expensive flagship models and wacky concepts likely to never come out. Even if it’s a quieter CES for laptops, I’m hoping we slowly see more software refinements as laptop makers wrestle with selling new models with less RAM.",
         "keywords": [
@@ -613,6 +693,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Tech Industry",
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -628,9 +712,6 @@
       "firstSeen": "2027-01-01T20:10:42.846Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2027/01/xreef-modular-artificial-coral-reef-system-china-weizhou-island-designboom-700-500x400-22b08q85r504.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "Developed by Chengjun Li, XREEF is a modular artificial coral reef system designed to support the recovery of degraded reef ecosystems off China’s Weizhou Island, where average live coral cover declined from approximately 42% in 1984 to 10% in 2015. Ten preformed, 20-mm planting holes per unit allow divers to adhere coral fragments in positions that minimize shading when stacked.",
         "keywords": [
@@ -641,6 +722,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -656,10 +740,6 @@
       "firstSeen": "2027-01-01T20:11:29.809Z",
       "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-1238235682-thumb.jpg?resize=1200,600",
       "extractionStatus": "full",
-      "tags": [
-        "AI",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Egor Vaught II was murdered right in the middle: The forensics techs have the body blocked off with knee-high nanotube barriers, and a camdrone hovers directly overhead to provide a conical spotlight. The forensics techs have already jellied the victim’s hands, encasing potential residue evidence in wobbly memebrane, and they obviously lifted his head long enough to inspect his cratered temple.",
         "keywords": [
@@ -670,6 +750,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "AI",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -685,9 +769,6 @@
       "firstSeen": "2027-01-01T20:09:42.847Z",
       "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/trace-of-dinner-designboom-700-1-500x400-22b08q85r077.jpg",
       "extractionStatus": "full",
-      "tags": [
-        "Product"
-      ],
       "digest": {
         "brief": "In her master’s thesis project, A Trace of Dinner, KABK graduate student Zizi Mitrou asks herself: how might we use dinner scraps like animal bones, eggshells, and wine bottles to create glazes for ceramics? By giving kitchen waste a second life as ceramic glaze, A Trace of Dinner makes this relationship tangible, turning the remains of a shared meal into objects that may eventually return to the table.",
         "keywords": [
@@ -698,6 +779,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Product"
+      ],
       "contentHtml": null
     },
     {
@@ -759,9 +843,6 @@
       "firstSeen": "2027-01-01T20:11:18.958Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2023/12/odonohue_bless.jpg?fit=320%2C485&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "On this primeval ground I feel I have entered into a pristine permanence, a continuity here that knew the wind hundreds of millions of years before a human face ever felt it. Shelter and energy come alive when a beginning is embraced… We are never as alone in our beginnings as it might seem at the time.",
         "keywords": [
@@ -770,6 +851,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -812,9 +896,6 @@
       "firstSeen": "2027-01-01T20:10:18.959Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2024/12/Hummingbird_blessed.jpg?resize=680%2C1052&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative"
-      ],
       "digest": {
         "brief": "If The Marginalian has brought you any joy or solace this year, know that it takes thousands of hours and thousands of dollars to exist, and it has remained a free, ad-free, sponsorship-free, AI-free, fully human one-woman labor of love for twenty years thanks to patronage from readers. If this labor makes your own life more livable in any way, please consider lending a helping hand with a donation.",
         "keywords": [
@@ -824,6 +905,9 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative"
+      ],
       "contentHtml": null
     },
     {
@@ -839,10 +923,6 @@
       "firstSeen": "2027-01-01T20:09:18.959Z",
       "thumbnail": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/06/SheilaHicks_WeaveSpace-scaled.jpg?resize=680%2C510&ssl=1",
       "extractionStatus": "full",
-      "tags": [
-        "Speculative",
-        "Tech Industry"
-      ],
       "digest": {
         "brief": "Art, Georgia O’Keeffe believed, springs from “the desire to make the unknown known… and keeping the unknown always beyond you.” At ninety-two, Hicks opens the door to her life and work — which are so clearly one — in a feisty Time Sensitive conversation, in which she keeps pushing back against being classified as an artist.",
         "keywords": [
@@ -853,6 +933,10 @@
         ],
         "by": "extract"
       },
+      "tags": [
+        "Speculative",
+        "Tech Industry"
+      ],
       "contentHtml": null
     },
     {
@@ -1139,32 +1223,6 @@
       "contentHtml": null
     },
     {
-      "id": "96841d53f4b5",
-      "sourceId": "verge",
-      "sourceName": "The Verge",
-      "feedUrl": "https://www.theverge.com/rss/index.xml",
-      "mode": "pulse",
-      "title": "The EPA won’t pull the plug on its online archive just yet",
-      "excerpt": "The EPA is delaying plans to take down 30 years of environmental records. Posts from this topic will be added to your daily email digest and your homepage feed.",
-      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-      "publishedAt": "2026-12-30T22:59:07.000Z",
-      "firstSeen": "2026-12-31T06:56:40.346Z",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now.",
-        "keywords": [
-          "EPA",
-          "archive"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Tech Industry"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "98df667cfb64",
       "sourceId": "designboom",
       "sourceName": "designboom",
@@ -1315,34 +1373,6 @@
       },
       "tags": [
         "Speculative",
-        "Product"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "9e57e4f301ae",
-      "sourceId": "designboom",
-      "sourceName": "designboom",
-      "feedUrl": "https://www.designboom.com/feed/",
-      "mode": "inspiration",
-      "title": "ROAR brings neuroscience design, spatial rhythm and chicago heritage to law office",
-      "excerpt": "spanning three LEED gold floors, ROAR blends spatial rhythm with chicago’s parks, rail, and jazz heritage for white & case. The post ROAR brings neuroscience design, spatial rhythm and chicago heritage to law office appeared first on designboom .",
-      "url": "https://www.designboom.com/readers/roar-white-case-law-office-chicago-interior-design/",
-      "publishedAt": "2026-12-30T10:00:00.000Z",
-      "firstSeen": "2026-12-30T19:44:59.922Z",
-      "thumbnail": "https://www.designboom.com/wp-content/uploads/2026/12/roar-white-case-law-office-chicago-interior-design-designboom700-500x400-22b08q85r613.jpg",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Stepping across the corporate floors designed by Dubai-based studio ROAR for White & Case feels more like moving through a layered portrait of Chicago than a typical law firm office. By working with the building’s natural window bay rhythm, ROAR varied the shape and orientation of each office, mixing two-bay, three-bay, and interior configurations to break up linear corridors.",
-        "keywords": [
-          "office",
-          "ROAR",
-          "rhythm",
-          "Chicago"
-        ],
-        "by": "extract"
-      },
-      "tags": [
         "Product"
       ],
       "contentHtml": null
@@ -2893,34 +2923,6 @@
       "contentHtml": null
     },
     {
-      "id": "60cec79b1399",
-      "sourceId": "aeon",
-      "sourceName": "Aeon / Psyche",
-      "feedUrl": "https://psyche.co/feed.rss",
-      "mode": "deep",
-      "title": "Afterimages",
-      "excerpt": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche.",
-      "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
-      "publishedAt": "2026-12-21T11:00:00.000Z",
-      "firstSeen": "2026-12-21T15:52:30.476Z",
-      "thumbnail": "https://images.aeonmedia.co/images/b188084f-779e-43a7-9685-de65931e6013/main-nn11555517.jpg?top=138&left=0&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "In September 1966, the photographer Ernest Cole landed in New York after fleeing South Africa. The documentary photographer Lindokuhle Sobekwa, 31, was ‘born free’ the year after apartheid in South Africa was formally dismantled, but his main subject is the aftermath of violence. Sobekwa shot the project – an exploration of lives ravaged by drug addiction in Thokoza – in black and white, as an homage to Cole.",
-        "keywords": [
-          "South Africa",
-          "Lindokuhle Sobekwa",
-          "Ernest Cole",
-          "black"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "Health"
-      ],
-      "contentHtml": null
-    },
-    {
       "id": "e445271cd14d",
       "sourceId": "aeon",
       "sourceName": "Aeon / Psyche",
@@ -2940,6 +2942,34 @@
           "Ronz",
           "moment",
           "knew"
+        ],
+        "by": "extract"
+      },
+      "tags": [
+        "Health"
+      ],
+      "contentHtml": null
+    },
+    {
+      "id": "60cec79b1399",
+      "sourceId": "aeon",
+      "sourceName": "Aeon / Psyche",
+      "feedUrl": "https://psyche.co/feed.rss",
+      "mode": "deep",
+      "title": "Afterimages",
+      "excerpt": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche.",
+      "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "firstSeen": "2026-12-21T15:52:30.476Z",
+      "thumbnail": "https://images.aeonmedia.co/images/b188084f-779e-43a7-9685-de65931e6013/main-nn11555517.jpg?top=138&left=0&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto",
+      "extractionStatus": "full",
+      "digest": {
+        "brief": "In September 1966, the photographer Ernest Cole landed in New York after fleeing South Africa. The documentary photographer Lindokuhle Sobekwa, 31, was ‘born free’ the year after apartheid in South Africa was formally dismantled, but his main subject is the aftermath of violence. Sobekwa shot the project – an exploration of lives ravaged by drug addiction in Thokoza – in black and white, as an homage to Cole.",
+        "keywords": [
+          "South Africa",
+          "Lindokuhle Sobekwa",
+          "Ernest Cole",
+          "black"
         ],
         "by": "extract"
       },
@@ -4716,35 +4746,6 @@
         "by": "extract"
       },
       "tags": [
-        "UX"
-      ],
-      "contentHtml": null
-    },
-    {
-      "id": "900bd834bc22",
-      "sourceId": "nngroup",
-      "sourceName": "NN/g",
-      "feedUrl": "https://www.nngroup.com/feed/rss/",
-      "mode": "practice",
-      "title": "Can AI Generate Good Designs from Raw User Data?",
-      "excerpt": "In our study, AI-generated designs were better when the AI received synthesized findings and recommendations instead of raw user comments alone.",
-      "url": "https://www.nngroup.com/articles/raw-data-vs-synthesized-data/",
-      "publishedAt": "2026-11-20T18:00:00.000Z",
-      "firstSeen": "2026-11-24T13:35:23.135Z",
-      "thumbnail": "https://media.nngroup.com/media/articles/opengraph_images/Can_AI_Card.png",
-      "extractionStatus": "full",
-      "digest": {
-        "brief": "Summary: In our study, AI-generated designs were better when the AI received synthesized findings and recommendations instead of raw user comments alone. AI can now analyze user data, provide design recommendations, and generate interfaces all in one go. To find out, we asked an AI model to generate interfaces from different types of research context.",
-        "keywords": [
-          "raw user",
-          "generate interfaces",
-          "synthesized findings",
-          "research context"
-        ],
-        "by": "extract"
-      },
-      "tags": [
-        "AI",
         "UX"
       ],
       "contentHtml": null
